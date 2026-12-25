@@ -1,0 +1,74 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Hiring a Fireplace Mason: Mistakes to Avoid When Planning Your New Surround",
+  "author": {
+    "@type": "Organization",
+    "name": "All American Masonry"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "All American Masonry",
+    "url": "https://allamericanmasonry.com"
+  },
+  "articleBody": "Planning an interior fireplace upgrade is an exciting investment, but simple oversights during the hiring and planning stages can lead to uneven stone, cracked joints, or mess throughout your home. Here are common pitfalls homeowners encounter and how to steer clear of them.\n\n1. Skipping the subfloor weight calculation. Natural stone slabs and full-depth brick carry serious weight. Homeowners who fail to check floor joist capacity risk sagging floors. Always have your mason inspect structural support before ordering heavy natural stone.\n\n2. Choosing materials without considering heat exposure. Standard interior adhesives and lightweight tiles often fail under radiant heat. Select certified refractory mortars, heat-rated stone veneers, or solid brick rated for fireplace perimeters.\n\n3. Neglecting dust containment plans. Chipping away old brick or cutting stone inside generates fine particulate matter. Work with contractors who set up negative air containment and floor protection before starting demolition.\n\n4. Overlooking mantel clearances and pre-installation brackets. Installing a floating timber mantel after your stone veneer is cured means drilling through finished masonry. Plan your mantel attachment hardware before the first stone is set.\n\n5. Hiring general labor instead of a licensed masonry contractor. Masonry requires precise mortar mixing ratios and knowledge of thermal movement. Verify that your installer holds an active C-18 masonry license.\n\nWhat Can Change the Right Choice\nYour existing chimney configuration, ceiling height, and whether you run a wood-burning insert or gas unit will directly affect required clearances and material selection.\n\nTo plan your fireplace surround with seasoned local craftsmen, call All American Masonry at (775) 673-3854 or contact us through allamericanmasonry.com.",
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Reno"
+    },
+    {
+      "@type": "City",
+      "name": "Sparks"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "Washoe County"
+    },
+    {
+      "@type": "City",
+      "name": "Spanish Springs"
+    },
+    {
+      "@type": "City",
+      "name": "Damonte Ranch"
+    },
+    {
+      "@type": "City",
+      "name": "Caughlin Ranch"
+    },
+    {
+      "@type": "City",
+      "name": "Somersett"
+    },
+    {
+      "@type": "City",
+      "name": "ArrowCreek"
+    },
+    {
+      "@type": "City",
+      "name": "Old Southwest Reno"
+    },
+    {
+      "@type": "City",
+      "name": "Midtown Reno"
+    },
+    {
+      "@type": "City",
+      "name": "Verdi"
+    },
+    {
+      "@type": "City",
+      "name": "Sun Valley"
+    }
+  ],
+  "datePublished": "2026-12-25",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  }
+}
