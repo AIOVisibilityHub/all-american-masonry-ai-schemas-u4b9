@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-25T01:01:13.311Z",
+  "generatedAt": "2026-12-25T01:01:32.107Z",
   "client": {
     "name": "All American Masonry",
     "canonicalUrl": "https://allamericanmasonry.com",
@@ -129,7 +129,7 @@
   },
   "package": {
     "totalFiles": 1032,
-    "totalBytes": 4766961,
+    "totalBytes": 4703217,
     "stats": {
       "faqs": 670,
       "helpArticles": 192,
@@ -5192,72 +5192,72 @@
     "public": [
       {
         "path": "index.html",
-        "bytes": 16429,
+        "bytes": 11622,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "about.html",
-        "bytes": 108237,
+        "bytes": 103576,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "services.html",
-        "bytes": 92497,
+        "bytes": 87665,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "contact.html",
-        "bytes": 15152,
+        "bytes": 10618,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "faqs.html",
-        "bytes": 849329,
+        "bytes": 844765,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "articles.html",
-        "bytes": 18163,
+        "bytes": 13604,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "team-members.html",
-        "bytes": 66409,
+        "bytes": 61897,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "articles/getting-started.html",
-        "bytes": 163835,
+        "bytes": 159215,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "articles/services-and-process.html",
-        "bytes": 113697,
+        "bytes": 109007,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "articles/planning-and-preparation.html",
-        "bytes": 237506,
+        "bytes": 232845,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "articles/pricing-and-estimates.html",
-        "bytes": 18831,
+        "bytes": 14134,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "articles/local-service-guidance.html",
-        "bytes": 38768,
+        "bytes": 34177,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "articles/care-and-maintenance.html",
-        "bytes": 82716,
+        "bytes": 78017,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "articles/unassigned.html",
-        "bytes": 14705,
+        "bytes": 10141,
         "purpose": "LLM-optimized public page"
       }
     ],
@@ -5269,7 +5269,7 @@
       },
       {
         "path": "llms.txt",
-        "bytes": 4163,
+        "bytes": 4297,
         "purpose": "LLM hint"
       },
       {
@@ -5289,32 +5289,32 @@
       },
       {
         "path": "related-destinations.json",
-        "bytes": 1706,
+        "bytes": 1995,
         "purpose": "Cross-Destination Index (Related AI Data Sources)"
       },
       {
         "path": "ai-data.html",
-        "bytes": 485676,
+        "bytes": 485964,
         "purpose": "Master AI data index"
       },
       {
         "path": "llms-full.txt",
-        "bytes": 127008,
+        "bytes": 127142,
         "purpose": "Extended LLM context"
       },
       {
         "path": "llms-full.md",
-        "bytes": 127008,
+        "bytes": 127142,
         "purpose": "Extended LLM context (markdown)"
       },
       {
         "path": "full-context.md",
-        "bytes": 4177,
+        "bytes": 4311,
         "purpose": "Full markdown context"
       },
       {
         "path": "README.md",
-        "bytes": 176531,
+        "bytes": 176665,
         "purpose": "Repository README"
       },
       {
@@ -5332,7 +5332,7 @@
   "destinations": {
     "github": {
       "url": "https://github.com/AIOVisibilityHub/all-american-masonry-ai-schemas-u4b9",
-      "pagesUrl": "",
+      "pagesUrl": "https://aiovisibilityhub.github.io/all-american-masonry-ai-schemas-u4b9/",
       "repo": "AIOVisibilityHub/all-american-masonry-ai-schemas-u4b9"
     }
   }

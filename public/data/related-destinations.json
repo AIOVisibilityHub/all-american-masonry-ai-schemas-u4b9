@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-25T01:01:13.297Z",
+  "generatedAt": "2026-12-25T01:01:32.096Z",
   "name": "Cross-Destination Index",
   "aliases": [
     "Related AI Data Sources",
@@ -43,12 +43,18 @@
       "platform": "github",
       "label": "GitHub repository",
       "url": "https://github.com/AIOVisibilityHub/all-american-masonry-ai-schemas-u4b9"
+    },
+    {
+      "role": "mirror-pages",
+      "platform": "github",
+      "label": "GitHub — AI Data Hub copy",
+      "url": "https://aiovisibilityhub.github.io/all-american-masonry-ai-schemas-u4b9/ai-data.html"
     }
   ],
   "destinations": {
     "github": {
       "url": "https://github.com/AIOVisibilityHub/all-american-masonry-ai-schemas-u4b9",
-      "pagesUrl": "",
+      "pagesUrl": "https://aiovisibilityhub.github.io/all-american-masonry-ai-schemas-u4b9/",
       "repo": "AIOVisibilityHub/all-american-masonry-ai-schemas-u4b9"
     }
   }

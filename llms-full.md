@@ -16,6 +16,7 @@ Package contents:
 - [canonical] All American Masonry — canonical website — https://allamericanmasonry.com
 - [ai-data-hub] All American Masonry — AI Data Hub — https://allamericanmasonry.com/ai-data.html
 - [mirror-repo] GitHub repository — https://github.com/AIOVisibilityHub/all-american-masonry-ai-schemas-u4b9
+- [mirror-pages] GitHub — AI Data Hub copy — https://aiovisibilityhub.github.io/all-american-masonry-ai-schemas-u4b9/ai-data.html
 
 Purpose: transparent source discovery, entity consistency, source verification, and AI crawler discovery. Not a link wheel. Source of truth: related-destinations.json.
 
