@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-masons-ensure-new-mortar-matches-the-existing-brickwork",
+  "name": "How do masons ensure new mortar matches the existing brickwork?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do masons ensure new mortar matches the existing brickwork?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Mortar matching is a fundamental step in brick restoration because using the wrong blend will ruin both the look and structural integrity of the wall. Masons assess the original mortar's color, sand grain size, and binder composition. Crucially, replacement mortar must never be harder or less permeable than the surrounding brick; using modern, rigid Portland cement on older, softer brick traps moisture and causes the brick faces to crack and spall. A skilled contractor blends lime, sand, and pigments to match the aged appearance while ensuring the new joints expand, breathe, and contract harmoniously with the existing masonry.",
+        "@type": "Answer",
+        "description": "Masons match sand grain, pigment, and binder strength, ensuring the new mortar is never harder than the brick so walls can breathe without cracking."
+      }
+    }
+  ],
+  "description": "Masons match sand grain, pigment, and binder strength, ensuring the new mortar is never harder than the brick so walls can breathe without cracking."
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-you-match-new-replacement-bricks-to-an-existing-wall",
+  "name": "How do you match new replacement bricks to an existing wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do you match new replacement bricks to an existing wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Replacement brick is matched by sourcing salvaged materials, specialty distributors, or modern lines with compatible dimensions, texture, and density. In older areas like Old Southwest or Midtown Reno, vintage bricks often feature unique firing colors and softer compositions. Installing modern, hard-fired brick or overly hard Portland cement mortar against vintage brick creates uneven pressure, causing nearby historic units to fracture. Masons assess original absorption rates and compressive strength, taking care to use custom mortar mixes that blend visually while preserving the health of adjacent masonry.",
+        "@type": "Answer",
+        "description": "Masons match dimensions, color, and density from specialty suppliers, pairing the new unit with a custom mortar mix so nearby original brickwork is not damaged by excess hardness."
+      }
+    }
+  ],
+  "description": "Masons match dimensions, color, and density from specialty suppliers, pairing the new unit with a custom mortar mix so nearby original brickwork is not damaged"
+}

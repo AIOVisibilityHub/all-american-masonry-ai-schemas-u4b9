@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-property-owners-prepare-before-scheduling-a-brick-construction-consu",
+  "name": "What should property owners prepare before scheduling a brick construction consultation?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should property owners prepare before scheduling a brick construction consultation?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Before calling for an estimate, determine your project goals, measure the approximate length and height of the planned area, and check for existing blueprints or property boundary surveys. If you want to tie new construction into an existing home or business, take clear photos of the surrounding architecture and note any drainage issues or slope nearby. Reviewing homeowners association architectural guidelines or municipal setback rules beforehand prevents design conflicts later. Having a clear idea of your timeline and access points for equipment also speeds up the consultation.",
+        "@type": "Answer",
+        "description": "Gather approximate project dimensions, property surveys or HOA rules, photos of the work area, and notes on site access and drainage conditions."
+      }
+    }
+  ],
+  "description": "Gather approximate project dimensions, property surveys or HOA rules, photos of the work area, and notes on site access and drainage conditions."
+}

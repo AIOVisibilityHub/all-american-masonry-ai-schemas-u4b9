@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-should-a-property-owner-prepare-for-a-mortar-repair-and-repointing-job",
+  "name": "How should a property owner prepare for a mortar repair and repointing job?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How should a property owner prepare for a mortar repair and repointing job?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Before a masonry contractor arrives, clear personal items, outdoor furniture, planters, and vehicles away from the work zone. Raking out damaged joints generates fine dust, so close nearby windows and turn off exterior ventilation intakes. Ensure the crew has clear access to exterior water and electrical hookups, and note any delicate landscape features near the walls so crews can protect them with heavy drop cloths.",
+        "@type": "Answer",
+        "description": "Clear the perimeter of patio furniture, vehicles, and planters. Close nearby windows to keep out dust, and ensure outdoor water and electrical connections are accessible."
+      }
+    }
+  ],
+  "description": "Clear the perimeter of patio furniture, vehicles, and planters. Close nearby windows to keep out dust, and ensure outdoor water and electrical connections are a"
+}

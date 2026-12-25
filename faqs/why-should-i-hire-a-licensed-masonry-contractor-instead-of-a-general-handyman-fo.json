@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/why-should-i-hire-a-licensed-masonry-contractor-instead-of-a-general-handyman-fo",
+  "name": "Why should I hire a licensed masonry contractor instead of a general handyman for brick repairs?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why should I hire a licensed masonry contractor instead of a general handyman for brick repairs?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "You should always hire a licensed masonry contractor because structural brickwork requires deep technical knowledge of load paths, seismic stability, and proper expansion control. In Nevada, licensed masonry contractors carry specific C-18 classifications, bond coverage, and liability insurance that protect property owners from code violations or liability. Unlicensed handymen often use incorrect, excessively hard mortars that cause permanent spalling on older brickwork, or they skip vital flashing and weep hole systems in veneer walls. Working with an experienced contractor who holds an active state license ensures your project complies with regional building codes and withstands local ground movement and weather.",
+        "@type": "Answer",
+        "description": "Licensed masonry contractors have specialized trade expertise, proper bond and insurance coverage, and knowledge of correct mortar blends and drainage systems to prevent costly wall damage."
+      }
+    }
+  ],
+  "description": "Licensed masonry contractors have specialized trade expertise, proper bond and insurance coverage, and knowledge of correct mortar blends and drainage systems t"
+}

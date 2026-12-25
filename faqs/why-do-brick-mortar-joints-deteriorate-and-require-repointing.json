@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/why-do-brick-mortar-joints-deteriorate-and-require-repointing",
+  "name": "Why do brick mortar joints deteriorate and require repointing?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why do brick mortar joints deteriorate and require repointing?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Repointing is necessary primarily because mortar is intentionally designed to be softer and more sacrificial than the brick itself. Over decades, exposure to rain, wind, settling, and temperature fluctuations naturally breaks down the binders in the mortar. If decaying mortar is ignored, rainwater penetrates deep behind the brick veneer, rotting structural framing, corroding wall ties, and causing bricks to crack under pressure. Repointing seals out moisture, restores load-bearing contact across masonry units, and stops minor surface degradation from turning into an expensive structural wall collapse.",
+        "@type": "Answer",
+        "description": "Mortar is designed to be sacrificial and weathers over time; repointing restores weather resistance and structural support before trapped water ruins the bricks."
+      }
+    }
+  ],
+  "description": "Mortar is designed to be sacrificial and weathers over time; repointing restores weather resistance and structural support before trapped water ruins the bricks"
+}

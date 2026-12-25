@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-are-the-steps-involved-in-building-a-new-cmu-block-wall",
+  "name": "What are the steps involved in building a new CMU block wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What are the steps involved in building a new CMU block wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Building a CMU wall involves site evaluation, excavation, pouring a steel-reinforced concrete footing, laying block courses, and final grouting. Contractors first trench below the local frost line to pour a level concrete foundation with vertical steel dowels. Once the footing cures, masons lay CMU blocks course by course with mortar, placing horizontal ladder wire and vertical rebar throughout. The specified cores are then filled with wet grout mix to lock the system together. Finally, capstones are installed, and any required backfilling, waterproofing, or drainage pipes are set behind retaining sections.",
+        "@type": "Answer",
+        "description": "The process includes digging and pouring a reinforced concrete footing, laying block courses with mortar and rebar, grouting the cores, and adding capstones."
+      }
+    }
+  ],
+  "description": "The process includes digging and pouring a reinforced concrete footing, laying block courses with mortar and rebar, grouting the cores, and adding capstones."
+}

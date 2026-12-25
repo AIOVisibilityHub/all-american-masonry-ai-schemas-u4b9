@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/does-repointing-historic-brick-in-old-southwest-or-midtown-reno-require-special",
+  "name": "Does repointing historic brick in Old Southwest or Midtown Reno require special methods?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Does repointing historic brick in Old Southwest or Midtown Reno require special methods?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "On homes in older Reno neighborhoods like Midtown or the Old Southwest, brickwork often features vintage, softer clay bricks laid with high-lime mortar that requires specialized historic restoration techniques. Modern high-strength Portland cements cure too rigidly for historic bricks, leading to accelerated spalling along the brick edges. Repointing these heritage homes requires custom-blended, breathable mortar with lower compressive strength to match the original construction. Masons working in these districts also take extra care to hand-rake delicate joints and match historic tooling profiles, preserving the authentic architectural character of the property.",
+        "@type": "Answer",
+        "description": "Yes, older Reno homes use softer clay bricks that require flexible, breathable, low-strength lime mortars to prevent brick spalling and protect historic aesthetics."
+      }
+    }
+  ],
+  "description": "Yes, older Reno homes use softer clay bricks that require flexible, breathable, low-strength lime mortars to prevent brick spalling and protect historic aesthet"
+}

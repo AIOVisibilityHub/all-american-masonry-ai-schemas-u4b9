@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-long-does-it-take-to-construct-a-perimeter-block-wall",
+  "name": "How long does it take to construct a perimeter block wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does it take to construct a perimeter block wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The timeline for building a residential block wall generally ranges from several days to a couple of weeks, depending on total length, terrain, and weather. A basic hundred-foot wall on level, accessible ground can often have footings poured and block laid within five to seven working days. Several factors can extend this schedule, including digging through hard caliche or rocky soil, clearing old fencing, and managing sloped elevations that require stepped footings. Concrete footings and core grouting also require adequate curing time before structural loads or decorative finishes can be applied. Severe freezing weather or heavy precipitation can also pause active masonry work.",
+        "@type": "Answer",
+        "description": "Most residential block wall installations take between five and ten working days, depending on wall length, soil excavation difficulty, terrain slope, and concrete curing time."
+      }
+    }
+  ],
+  "description": "Most residential block wall installations take between five and ten working days, depending on wall length, soil excavation difficulty, terrain slope, and concr"
+}

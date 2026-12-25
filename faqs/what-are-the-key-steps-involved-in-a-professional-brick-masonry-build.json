@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-are-the-key-steps-involved-in-a-professional-brick-masonry-build",
+  "name": "What are the key steps involved in a professional brick masonry build?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What are the key steps involved in a professional brick masonry build?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Brick construction projects generally begin with structural design review, site excavation, and pouring a concrete footing reinforced with rebar. Once the foundation cures, masons lay initial courses using plumb lines, incorporating cavity insulation, moisture barriers, and wall ties if constructing veneer. Mortar joints are struck and tooled as the wall rises to create a weather-tight seal. Finally, the masonry undergoes acid-free cleaning to remove mortar smears, followed by optional breathable sealant application after the mortar fully cures.",
+        "@type": "Answer",
+        "description": "The process involves pouring reinforced footings, laying brick with proper ties and joint tooling, cleaning mortar residue, and sealing the surface."
+      }
+    }
+  ],
+  "description": "The process involves pouring reinforced footings, laying brick with proper ties and joint tooling, cleaning mortar residue, and sealing the surface."
+}

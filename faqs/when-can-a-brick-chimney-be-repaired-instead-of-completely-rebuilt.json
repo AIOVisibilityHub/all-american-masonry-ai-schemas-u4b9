@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/when-can-a-brick-chimney-be-repaired-instead-of-completely-rebuilt",
+  "name": "When can a brick chimney be repaired instead of completely rebuilt?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "When can a brick chimney be repaired instead of completely rebuilt?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "You should replace a chimney when its structural integrity is compromised, such as when it leans, displays extensive stair-step cracking through multiple brick courses, or has a collapsed flue liner. In contrast, repair is sufficient when damage is limited to cracked crowns, surface spalling on a few units, or eroding exterior mortar joints. A licensed masonry contractor inspects the chimney from the roofline down to determine whether repointing and partial rebuilding will suffice or if full teardown is safer.",
+        "@type": "Answer",
+        "description": "Chimneys can be repaired if damage is limited to mortar joints or surface bricks. If the chimney leans, has deep structural cracks, or unstable framing, rebuilding is needed."
+      }
+    }
+  ],
+  "description": "Chimneys can be repaired if damage is limited to mortar joints or surface bricks. If the chimney leans, has deep structural cracks, or unstable framing, rebuild"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-are-the-warning-signs-that-my-brickwork-needs-repair",
+  "name": "What are the warning signs that my brickwork needs repair?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What are the warning signs that my brickwork needs repair?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "You need brick repair when you notice crumbling mortar, cracked or spalling brick faces, loose units, or white powdery salt deposits known as efflorescence. In Northern Nevada, moisture penetrates unsealed hairline cracks and expands during freezing winter nights, popping the brick faces off. Delaying repairs allows water to seep behind the wall, leading to structural instability, interior water damage, or rot in the backup framing. Catching joint deterioration early allows for straightforward repointing before individual brick replacement becomes necessary.",
+        "@type": "Answer",
+        "description": "Signs include crumbling mortar, flaking or spalling brick faces, loose bricks, and cracks. Freeze-thaw cycles worsen these quickly, so addressing them early prevents structural issues."
+      }
+    }
+  ],
+  "description": "Signs include crumbling mortar, flaking or spalling brick faces, loose bricks, and cracks. Freeze-thaw cycles worsen these quickly, so addressing them early pre"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-i-prepare-before-contacting-a-masonry-contractor-for-brick-repair",
+  "name": "What should I prepare before contacting a masonry contractor for brick repair?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I prepare before contacting a masonry contractor for brick repair?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Before your consultation, locate any spare bricks left over from the home's original construction, often stored in crawlspaces, sheds, or side yards. Take clear, well-lit photos of the damage from both close-up and wide angles to help the contractor evaluate scope and access. Inspect your property to determine where water is coming from, such as overflowing gutters, missing drip edges, or irrigation heads hitting the wall. Disclosing these moisture patterns helps ensure the masonry contractor addresses the root cause rather than just replacing cosmetic damage.",
+        "@type": "Answer",
+        "description": "Look for leftover original bricks, take close and wide-angle photos of the damage, and check for water sources like misdirected sprinklers or leaky gutters soaking the wall."
+      }
+    }
+  ],
+  "description": "Look for leftover original bricks, take close and wide-angle photos of the damage, and check for water sources like misdirected sprinklers or leaky gutters soak"
+}

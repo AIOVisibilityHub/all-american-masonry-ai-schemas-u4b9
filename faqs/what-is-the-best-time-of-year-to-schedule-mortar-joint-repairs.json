@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-is-the-best-time-of-year-to-schedule-mortar-joint-repairs",
+  "name": "What is the best time of year to schedule mortar joint repairs?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What is the best time of year to schedule mortar joint repairs?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Repointing should ideally be conducted when outdoor ambient temperatures consistently stay above 40 degrees Fahrenheit and below 90 degrees Fahrenheit during curing. In early spring or late fall, sudden overnight freezes can freeze the mixing water within fresh mortar, ruining its structural bond. Planning joint restoration during stable weather ensures mortar cures at the proper rate, achieving full compressive strength and uniform color.",
+        "@type": "Answer",
+        "description": "Spring through autumn is ideal. Mortar requires temperatures reliably between 40 and 90 degrees Fahrenheit to cure properly without freezing or drying out too quickly."
+      }
+    }
+  ],
+  "description": "Spring through autumn is ideal. Mortar requires temperatures reliably between 40 and 90 degrees Fahrenheit to cure properly without freezing or drying out too q"
+}

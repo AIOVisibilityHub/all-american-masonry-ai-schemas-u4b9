@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/why-does-brick-damage-occur-so-frequently-in-northern-nevada",
+  "name": "Why does brick damage occur so frequently in Northern Nevada?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why does brick damage occur so frequently in Northern Nevada?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Reno and Sparks experience severe freeze-thaw cycles, where melting snow soaks into porous masonry during the day and freezes overnight. This rapid thermal expansion causes spalling, where brick surfaces crack and flake away. Repaired brickwork in Washoe County requires carefully matched mortar that flexes with temperature swings rather than overly hard commercial mixes that trap moisture. Applying breathable masonry sealants after repairs provides essential protection against this regional weather pattern without trapping vapor inside the wall.",
+        "@type": "Answer",
+        "description": "Northern Nevada's intense freeze-thaw cycles force trapped water to expand inside unsealed brick and mortar, causing surface flaking, cracking, and rapid joint failure."
+      }
+    }
+  ],
+  "description": "Northern Nevada's intense freeze-thaw cycles force trapped water to expand inside unsealed brick and mortar, causing surface flaking, cracking, and rapid joint"
+}

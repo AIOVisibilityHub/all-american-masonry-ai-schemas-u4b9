@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-does-northern-nevada-s-freeze-thaw-climate-affect-block-wall-construction",
+  "name": "How does Northern Nevada's freeze-thaw climate affect block wall construction?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does Northern Nevada's freeze-thaw climate affect block wall construction?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Perimeter block walls built in Reno, Sparks, and Washoe County must be engineered to withstand Northern Nevada's intense freeze-thaw climate and seasonal wind gusts. Freezing temperatures cause ground moisture to expand, which can heave and crack shallow masonry work. To prevent this, concrete footings must be excavated down to solid ground below the local frost line. Structural durability also relies on steel rebar placed vertically and horizontally inside the block cells, which are then filled with concrete grout. Proper water management, such as applying masonry sealers and ensuring surrounding grading directs water away from the base, protects the mortar joints from freeze-thaw damage over decades.",
+        "@type": "Answer",
+        "description": "Northern Nevada freeze-thaw cycles require footings poured below the frost depth, steel rebar reinforcement, and solid grout filling to prevent shifting, cracking, and moisture damage."
+      }
+    }
+  ],
+  "description": "Northern Nevada freeze-thaw cycles require footings poured below the frost depth, steel rebar reinforcement, and solid grout filling to prevent shifting, cracki"
+}

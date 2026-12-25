@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-factors-determine-the-cost-of-a-brick-masonry-installation-or-repair",
+  "name": "What factors determine the cost of a brick masonry installation or repair?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What factors determine the cost of a brick masonry installation or repair?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The cost of a brick masonry project depends on the overall square footage, accessibility of the site, whether structural reinforcement is needed, and material selection. Simple surface repairs, such as localized tuckpointing on an accessible garden wall, require fewer hours and lower setup costs. In contrast, complex jobs like dismantling and rebuilding a multi-story chimney, matching custom vintage brick shapes, or building load-bearing retaining walls require scaffolding, specialized disposal, and extensive labor. Homeowners can prepare for an estimate by documenting where cracking occurs, noting any interior water leaks, and determining whether matching existing architectural brick is a priority.",
+        "@type": "Answer",
+        "description": "Costs depend on the project's square footage, height and accessibility, structural reinforcement needs, custom brick sourcing, and the extent of prep work or demolition required."
+      }
+    }
+  ],
+  "description": "Costs depend on the project's square footage, height and accessibility, structural reinforcement needs, custom brick sourcing, and the extent of prep work or de"
+}

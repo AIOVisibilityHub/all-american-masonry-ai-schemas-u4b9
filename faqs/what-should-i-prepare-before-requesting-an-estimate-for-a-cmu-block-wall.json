@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-i-prepare-before-requesting-an-estimate-for-a-cmu-block-wall",
+  "name": "What should I prepare before requesting an estimate for a CMU block wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I prepare before requesting an estimate for a CMU block wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Before meeting with a masonry contractor, locate your legal property corners or recorded survey to ensure the proposed layout stays within boundary limits. Note any significant elevation changes, standing water patterns, or overhead and underground utilities that could interfere with deep footing excavation. Check neighborhood HOA guidelines for height restrictions, color requirements, or approved masonry styles. Deciding whether your primary goal is privacy, earth retention, or sound reduction helps the contractor recommend the correct block thickness, rebar schedule, and footing design during the estimate.",
+        "@type": "Answer",
+        "description": "Identify your property boundaries, note ground slope and utility lines, check HOA rules, and determine whether the wall must retain soil or provide privacy."
+      }
+    }
+  ],
+  "description": "Identify your property boundaries, note ground slope and utility lines, check HOA rules, and determine whether the wall must retain soil or provide privacy."
+}

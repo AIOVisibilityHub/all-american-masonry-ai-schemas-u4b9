@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-is-the-difference-between-tuckpointing-and-replacing-individual-bricks",
+  "name": "What is the difference between tuckpointing and replacing individual bricks?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What is the difference between tuckpointing and replacing individual bricks?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Tuckpointing replaces damaged, missing mortar between bricks, while brick replacement removes and swaps out cracked, spalling, or disintegrated brick units. If your bricks remain intact but the joints are powdery or recessed, repointing restores weather resistance without disturbing the wall structure. If the brick face has sheared off from freeze-thaw damage or the unit is cracked through, that specific brick must be carefully extracted and replaced alongside fresh mortar. Many repair projects combine both methods.",
+        "@type": "Answer",
+        "description": "Tuckpointing addresses failing mortar joints between sound bricks, whereas brick replacement removes and replaces damaged, cracked, or crumbling brick units themselves."
+      }
+    }
+  ],
+  "description": "Tuckpointing addresses failing mortar joints between sound bricks, whereas brick replacement removes and replaces damaged, cracked, or crumbling brick units the"
+}

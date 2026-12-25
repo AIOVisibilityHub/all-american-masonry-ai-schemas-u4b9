@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-are-the-risks-of-ignoring-spalled-brick-instead-of-replacing-it",
+  "name": "What are the risks of ignoring spalled brick instead of replacing it?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What are the risks of ignoring spalled brick instead of replacing it?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The primary tradeoff is long-term wall stability versus immediate repair costs. Ignoring spalled brick allows moisture to penetrate deeper behind the facade, which quickly spreads freeze damage to adjacent bricks and underlying framing. Delaying action often turns a simple localized repair into a full structural tear-down and rebuild. However, replacing individual units requires finding an acceptable visual match and ensuring the new mortar strength does not exceed the brick's compressive limits, which requires careful sourcing and trade experience.",
+        "@type": "Answer",
+        "description": "Ignoring spalling allows water to penetrate deeper into the structure, rapidly spreading freeze damage to neighboring bricks and turning minor repairs into major rebuilds."
+      }
+    }
+  ],
+  "description": "Ignoring spalling allows water to penetrate deeper into the structure, rapidly spreading freeze damage to neighboring bricks and turning minor repairs into majo"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-does-northern-nevada-s-climate-impact-mortar-joint-longevity",
+  "name": "How does Northern Nevada’s climate impact mortar joint longevity?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does Northern Nevada’s climate impact mortar joint longevity?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Northern Nevada experiences frequent freeze-thaw cycles where daytime snowmelt penetrates tiny joint fissures and freezes solid overnight. This expansion widens hairline cracks into major structural voids. Washoe County properties also face intense summer sun and low humidity, which dries and weathers external masonry. Timely mortar repair and breathable sealing prevent moisture entry while letting trapped water vapor escape, preserving block, brick, and stone walls.",
+        "@type": "Answer",
+        "description": "Winter freeze-thaw cycles force water into tiny cracks, expanding them as it freezes. Summer heat accelerates weathering, making intact mortar essential to prevent structural water damage."
+      }
+    }
+  ],
+  "description": "Winter freeze-thaw cycles force water into tiny cracks, expanding them as it freezes. Summer heat accelerates weathering, making intact mortar essential to prev"
+}

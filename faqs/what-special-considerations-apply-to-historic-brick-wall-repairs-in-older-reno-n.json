@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-special-considerations-apply-to-historic-brick-wall-repairs-in-older-reno-n",
+  "name": "What special considerations apply to historic brick wall repairs in older Reno neighborhoods?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What special considerations apply to historic brick wall repairs in older Reno neighborhoods?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Older brick homes in neighborhoods like Old Southwest and Midtown Reno often feature historic, softer clay bricks that require specialized restoration techniques. Modern, high-strength Portland mortars are too hard for historic brick and will crack the masonry as temperatures fluctuate. Proper historic restoration involves using softer lime-based mortar mixes, sourcing period-appropriate replacement bricks with matching textures and dimensions, and employing gentle, low-pressure cleaning methods that do not strip the brick's aged exterior protective crust.",
+        "@type": "Answer",
+        "description": "Historic brick requires softer, lime-compatible mortar and gentle techniques so modern, rigid mixes do not crack the delicate vintage clay bricks."
+      }
+    }
+  ],
+  "description": "Historic brick requires softer, lime-compatible mortar and gentle techniques so modern, rigid mixes do not crack the delicate vintage clay bricks."
+}

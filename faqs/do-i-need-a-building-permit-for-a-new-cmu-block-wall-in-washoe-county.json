@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/do-i-need-a-building-permit-for-a-new-cmu-block-wall-in-washoe-county",
+  "name": "Do I need a building permit for a new CMU block wall in Washoe County?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need a building permit for a new CMU block wall in Washoe County?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "In Reno, Sparks, and unincorporated Washoe County, CMU walls generally require a building permit if they exceed certain height thresholds or retain soil. Freestanding privacy or boundary walls over six feet tall usually require a building permit and structural plan review. Retaining walls typically mandate permits if they exceed four feet measured from the bottom of the footing, or if they support an overhead load like a driveway, patio, or slope. Before construction begins, property lines must be confirmed and regional building codes consulted to ensure footing depth and setback rules are met.",
+        "@type": "Answer",
+        "description": "Yes, permits are generally required in Washoe County for freestanding walls over six feet and retaining walls over four feet or those supporting slopes."
+      }
+    }
+  ],
+  "description": "Yes, permits are generally required in Washoe County for freestanding walls over six feet and retaining walls over four feet or those supporting slopes."
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-long-does-it-take-to-build-a-residential-cmu-block-wall-from-start-to-finish",
+  "name": "How long does it take to build a residential CMU block wall from start to finish?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does it take to build a residential CMU block wall from start to finish?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "For an average residential perimeter wall of 50 to 100 linear feet, construction typically takes about one to two weeks once site excavation begins. However, overall timing depends on several variables: permit processing with the local building department, utility line locating, soil conditions, and concrete curing times between the footing pour and block laying. Severe weather, such as sub-freezing winter mornings or heavy rain, can also cause minor delays because mortar and grout require proper ambient temperatures to set and cure to full strength.",
+        "@type": "Answer",
+        "description": "Physical installation usually takes one to two weeks for an average yard, though permitting, engineering, concrete curing, and winter weather conditions can influence the overall schedule."
+      }
+    }
+  ],
+  "description": "Physical installation usually takes one to two weeks for an average yard, though permitting, engineering, concrete curing, and winter weather conditions can inf"
+}

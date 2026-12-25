@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-long-does-it-take-to-install-an-interior-brick-accent-wall",
+  "name": "How long does it take to install an interior brick accent wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does it take to install an interior brick accent wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A typical residential brick accent wall takes between two to four days to complete. The first day involves preparing the wall surface, securing backer board or lath, and setting chalk lines. The second phase involves laying the thin brick courses with mortar adhesive and letting the bond set. Grouting the mortar joints with a grout bag and tooling them takes another full day, followed by curing and final cleanup. Larger feature walls, two-story great rooms, or designs with integrated fireplace surrounds and electrical chases will add time to the schedule.",
+        "@type": "Answer",
+        "description": "Most interior brick accent walls take two to four days, covering wall prep, brick setting, joint mortaring, tooling, and final cleanup."
+      }
+    }
+  ],
+  "description": "Most interior brick accent walls take two to four days, covering wall prep, brick setting, joint mortaring, tooling, and final cleanup."
+}

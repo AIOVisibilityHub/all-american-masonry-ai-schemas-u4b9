@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-decorative-finishes-and-textures-are-available-for-cmu-block-walls",
+  "name": "What decorative finishes and textures are available for CMU block walls?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What decorative finishes and textures are available for CMU block walls?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "You can enhance standard CMU block walls with split-face textures, stucco, stone veneer, and custom coping caps. While smooth gray CMU is popular for clean, modern looks or basic property boundaries, split-face blocks provide a rough-hewn, chiseled stone appearance straight from installation. If you prefer a monolithic look matching your home's exterior, the wall can be finished with a color-matched stucco coat. For a high-end look, masons can apply natural or cultured stone veneer along the face or on decorative pilasters. Specialized concrete or precast coping caps complete the top of the wall while shedding water away from the mortar joints.",
+        "@type": "Answer",
+        "description": "Block walls can be built using smooth or split-face CMU, finished with exterior stucco, accented with natural or manufactured stone veneer, and topped with decorative coping caps."
+      }
+    }
+  ],
+  "description": "Block walls can be built using smooth or split-face CMU, finished with exterior stucco, accented with natural or manufactured stone veneer, and topped with deco"
+}

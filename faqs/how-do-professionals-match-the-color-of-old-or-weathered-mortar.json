@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-professionals-match-the-color-of-old-or-weathered-mortar",
+  "name": "How do professionals match the color of old or weathered mortar?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do professionals match the color of old or weathered mortar?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A professional mason extracts a small sample of the existing mortar to evaluate its original sand grain size, aggregate blend, and natural binders. Mortar naturally weathers, oxidizes, and darkens with age, meaning standard off-the-shelf mixes will stand out as mismatched patches. Specialized iron oxide pigments and specific sand types are custom-blended and tested against dry wall sections to ensure seamless visual integration once fully cured.",
+        "@type": "Answer",
+        "description": "Masons analyze existing sand aggregates and binders, then custom-blend iron oxide pigments with matching sand to ensure the new mix matches weathered mortar once dry."
+      }
+    }
+  ],
+  "description": "Masons analyze existing sand aggregates and binders, then custom-blend iron oxide pigments with matching sand to ensure the new mix matches weathered mortar onc"
+}

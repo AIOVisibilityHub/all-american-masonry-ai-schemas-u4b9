@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-is-the-difference-between-real-thin-brick-and-faux-brick-panels",
+  "name": "What is the difference between real thin brick and faux brick panels?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What is the difference between real thin brick and faux brick panels?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Real thin brick veneer provides superior texture, thermal mass, and durability compared to faux brick panels or peel-and-stick wallpaper. While faux panels made from foam or printed composite are cheaper and quicker to install, they look repetitive and can dent or peel over time. Real thin brick uses kiln-fired clay and real mortar, providing authentic variation in every piece and the ability to withstand heat around wood stoves or fireplace inserts where synthetic panels would pose a fire or melt risk.",
+        "@type": "Answer",
+        "description": "Real thin brick uses genuine kiln-fired clay and structural mortar, offering fire resistance, lasting durability, and natural color variation that synthetic panels lack."
+      }
+    }
+  ],
+  "description": "Real thin brick uses genuine kiln-fired clay and structural mortar, offering fire resistance, lasting durability, and natural color variation that synthetic pan"
+}

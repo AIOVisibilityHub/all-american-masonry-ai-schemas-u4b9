@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-should-i-prepare-my-property-before-a-brick-masonry-crew-begins-work",
+  "name": "How should I prepare my property before a brick masonry crew begins work?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How should I prepare my property before a brick masonry crew begins work?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Before your masonry crew arrives, clear a five- to ten-foot perimeter around the work area of patio furniture, potted plants, hoses, and outdoor decorations. Masonry work produces dust and requires room for mixing stations, scaffolding, and material staging. Ensure the contractor has clear access to an exterior water spigot and a dedicated electrical outlet. If work is taking place along a shared fence line or close to a neighbor's driveway, notify them in advance so cars can be relocated away from airborne dust. Lastly, keep pets and children indoors during active demolition, grinding, and mixing.",
+        "@type": "Answer",
+        "description": "Clear a 5-to-10-foot perimeter around the work site, secure outdoor furniture, provide access to an outdoor hose spigot and power, and keep pets and vehicles away from the work zone."
+      }
+    }
+  ],
+  "description": "Clear a 5-to-10-foot perimeter around the work site, secure outdoor furniture, provide access to an outdoor hose spigot and power, and keep pets and vehicles aw"
+}

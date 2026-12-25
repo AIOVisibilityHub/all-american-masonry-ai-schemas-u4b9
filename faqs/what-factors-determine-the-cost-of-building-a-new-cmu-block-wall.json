@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-factors-determine-the-cost-of-building-a-new-cmu-block-wall",
+  "name": "What factors determine the cost of building a new CMU block wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What factors determine the cost of building a new CMU block wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Total cost depends on wall height, overall length, site slope, access constraints, structural rebar specifications, and decorative finishes. Standard grey cinder block walls are the most economical option, while split-face textured blocks, integral color blocks, or applied stucco and stone veneer increase material and labor expenses. Additional site factors that influence pricing include extensive excavation, difficult soil, working on steep slopes, and whether the wall requires engineered drainage, heavy footings, or demolition of an existing boundary fence. A detailed on-site assessment is necessary to determine structural requirements and accurate project estimates.",
+        "@type": "Answer",
+        "description": "Cost depends on wall height, length, site grade, access, excavation depth, structural engineering requirements, and whether you choose standard or decorative block."
+      }
+    }
+  ],
+  "description": "Cost depends on wall height, length, site grade, access, excavation depth, structural engineering requirements, and whether you choose standard or decorative bl"
+}

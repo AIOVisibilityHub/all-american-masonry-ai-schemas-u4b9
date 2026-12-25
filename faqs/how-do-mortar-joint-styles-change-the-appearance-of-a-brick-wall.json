@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-mortar-joint-styles-change-the-appearance-of-a-brick-wall",
+  "name": "How do mortar joint styles change the appearance of a brick wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do mortar joint styles change the appearance of a brick wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Mortar joint style dramatically influences whether an accent wall feels historic, modern, or rustic. A flush joint, where mortar sits even with the brick face, gives a clean, continuous look. A raked or concave joint indents the mortar, casting shadows that emphasize individual brick contours for traditional depth. If you prefer an Old World or distressed look, German smear or overgrout techniques spread mortar lightly across the brick faces to soften contrasting colors and replicate vintage, weathered construction.",
+        "@type": "Answer",
+        "description": "Joint styles change depth and character; concave joints create distinct shadows around each brick, flush joints look uniform, and German smear softens lines for a rustic look."
+      }
+    }
+  ],
+  "description": "Joint styles change depth and character; concave joints create distinct shadows around each brick, flush joints look uniform, and German smear softens lines for"
+}

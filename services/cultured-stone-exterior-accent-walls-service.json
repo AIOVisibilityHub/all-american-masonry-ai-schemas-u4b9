@@ -1,0 +1,68 @@
+{
+  "url": "https://allamericanmasonry.com",
+  "name": "Cultured Stone Exterior Accent Walls",
+  "@type": "GeneralContractor",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Reno"
+  },
+  "@context": "https://schema.org",
+  "provider": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "GeneralContractor",
+    "telephone": "(775) 673-3854"
+  },
+  "telephone": "(775) 673-3854",
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "serviceType": "Cultured Stone Exterior Accent Walls"
+}

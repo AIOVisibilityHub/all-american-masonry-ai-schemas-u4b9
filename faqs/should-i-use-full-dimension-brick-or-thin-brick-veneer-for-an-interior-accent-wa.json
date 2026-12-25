@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/should-i-use-full-dimension-brick-or-thin-brick-veneer-for-an-interior-accent-wa",
+  "name": "Should I use full-dimension brick or thin brick veneer for an interior accent wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I use full-dimension brick or thin brick veneer for an interior accent wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Thin brick veneer is the standard choice for interior accent walls because full-dimension bricks require dedicated foundation footings to support their weight. Full brick adds hundreds of pounds per square foot, making it impractical over standard interior subfloors or framed drywall. Thin brick tiles range from half-inch to one-inch thick, giving you the authentic texture, color, and mortar joints of real clay masonry without overloading your structural framing. If your project includes an integrated masonry fireplace hearth built down to a concrete slab, full brick may be evaluated, but thin brick installs directly over prepared drywall or cement backer board throughout standard living spaces.",
+        "@type": "Answer",
+        "description": "Thin brick veneer is best for interior walls because it provides genuine brick texture without requiring structural footings or framing reinforcements needed for heavy full brick."
+      }
+    }
+  ],
+  "description": "Thin brick veneer is best for interior walls because it provides genuine brick texture without requiring structural footings or framing reinforcements needed fo"
+}

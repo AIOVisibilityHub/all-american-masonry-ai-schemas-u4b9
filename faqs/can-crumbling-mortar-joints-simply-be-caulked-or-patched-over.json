@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-crumbling-mortar-joints-simply-be-caulked-or-patched-over",
+  "name": "Can crumbling mortar joints simply be caulked or patched over?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can crumbling mortar joints simply be caulked or patched over?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Surface caulking provides a short-term, visually jarring band-aid that often traps moisture inside the wall. Caulk seals the face of the joint, preventing water that enters from above or behind from evaporating naturally. Over winter, trapped moisture freezes and accelerates brick spalling behind the silicone. Proper tuckpointing cuts failing mortar back at least one-half to three-quarters of an inch and replaces it with breathable, matching masonry material.",
+        "@type": "Answer",
+        "description": "No. Caulking traps moisture inside the wall assembly, which leads to spalling and hidden rot. Lasting repair requires grinding out dead mortar and repointing with breathable mix."
+      }
+    }
+  ],
+  "description": "No. Caulking traps moisture inside the wall assembly, which leads to spalling and hidden rot. Lasting repair requires grinding out dead mortar and repointing wi"
+}

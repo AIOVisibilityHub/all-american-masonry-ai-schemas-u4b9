@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/why-are-brick-walls-in-reno-and-washoe-county-prone-to-cracking-and-spalling",
+  "name": "Why are brick walls in Reno and Washoe County prone to cracking and spalling?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why are brick walls in Reno and Washoe County prone to cracking and spalling?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Northern Nevada experiences intense freeze-thaw cycles, where winter moisture enters hairline cracks, freezes overnight, expands, and causes the brick surface to pop off—a defect known as spalling. Summer heat and high UV exposure can also dry out and deteriorate aging lime mortars. When repairing brick in Reno, Sparks, and Washoe County, masons use durable mortar mixes designed for wide temperature swings, replace water-damaged units, and often recommend breathable masonry sealers to prevent water penetration through harsh winters.",
+        "@type": "Answer",
+        "description": "Northern Nevada's harsh freeze-thaw cycles cause trapped moisture to freeze and expand, which cracks joints and pops brick faces (spalling) over time."
+      }
+    }
+  ],
+  "description": "Northern Nevada's harsh freeze-thaw cycles cause trapped moisture to freeze and expand, which cracks joints and pops brick faces (spalling) over time."
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-should-i-evaluate-a-masonry-contractor-for-a-major-brick-installation",
+  "name": "How should I evaluate a masonry contractor for a major brick installation?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How should I evaluate a masonry contractor for a major brick installation?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Verify that the contractor holds an active C-18 Masonry license from the Nevada State Contractors Board and carries adequate general liability and workers' compensation coverage. Check whether the company has documented experience with local freeze-thaw requirements, seismic tie-ins, and proper mortar formulations. Ask to see examples of completed projects, particularly structural walls or chimney work, and review their history with organizations like the Better Business Bureau. An established contractor should provide a written scope outlining footing specs, wall ties, and clean-up procedures.",
+        "@type": "Answer",
+        "description": "Check for an active C-18 masonry license, verified liability insurance, strong local references, and proven experience with freeze-thaw mortar matching."
+      }
+    }
+  ],
+  "description": "Check for an active C-18 masonry license, verified liability insurance, strong local references, and proven experience with freeze-thaw mortar matching."
+}

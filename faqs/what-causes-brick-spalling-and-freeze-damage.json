@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-causes-brick-spalling-and-freeze-damage",
+  "name": "What causes brick spalling and freeze damage?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What causes brick spalling and freeze damage?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Brick spalling happens when water penetrates porous brick and undergoes repeated freeze-thaw cycles. As trapped moisture freezes into ice, it expands by roughly nine percent, creating internal pressure that flakes, cracks, or pops off the outer brick face. In Northern Nevada, rapid temperature swings between sunny winter days and freezing nights accelerate this breakdown. Damaged bricks lose their protective outer glaze, allowing water to soak deeper into the masonry core. Once this degradation starts, the affected brick cannot heal itself and requires mechanical removal and replacement to protect the wall.",
+        "@type": "Answer",
+        "description": "Spalling occurs when trapped water freezes, expands, and pops the brick's outer surface off. Northern Nevada's frequent winter freeze-thaw cycles speed up this deterioration."
+      }
+    }
+  ],
+  "description": "Spalling occurs when trapped water freezes, expands, and pops the brick's outer surface off. Northern Nevada's frequent winter freeze-thaw cycles speed up this"
+}

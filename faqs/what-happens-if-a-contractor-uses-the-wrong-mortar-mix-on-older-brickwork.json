@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-happens-if-a-contractor-uses-the-wrong-mortar-mix-on-older-brickwork",
+  "name": "What happens if a contractor uses the wrong mortar mix on older brickwork?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What happens if a contractor uses the wrong mortar mix on older brickwork?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Using the wrong mortar type can cause irreversible damage to surrounding brick or stone. Modern Type S and Type M mortars contain high concentrations of Portland cement, making them exceptionally hard and rigid. Vintage brickwork, such as that found on historic homes in Old Southwest or Midtown Reno, requires softer, lime-rich mortar. If new mortar is harder than the original bricks, natural thermal expansion will crack or spall the brick faces instead of flexing.",
+        "@type": "Answer",
+        "description": "Using mortar that is too hard will cause historic or soft bricks to crack and spall during temperature shifts, causing permanent structural damage to the masonry face."
+      }
+    }
+  ],
+  "description": "Using mortar that is too hard will cause historic or soft bricks to crack and spall during temperature shifts, causing permanent structural damage to the masonr"
+}

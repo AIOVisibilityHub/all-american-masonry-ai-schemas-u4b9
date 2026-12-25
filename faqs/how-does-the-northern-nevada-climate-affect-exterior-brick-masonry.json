@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-does-the-northern-nevada-climate-affect-exterior-brick-masonry",
+  "name": "How does the Northern Nevada climate affect exterior brick masonry?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does the Northern Nevada climate affect exterior brick masonry?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Northern Nevada's intense freeze-thaw climate puts brick masonry through extreme stress as moisture enters porous joints, freezes, expands, and then thaws rapidly. In areas like Reno and Sparks, winter days often bring bright sunshine and thawing temperatures followed by sub-freezing nights. This continuous movement causes unsealed or deteriorating brick to spall, which means the outer face chips or flakes off entirely. To withstand these local conditions, exterior brickwork requires proper slope away from foundation edges, sound mortar joints that prevent moisture intrusion, and commercial-grade breathable masonry sealers that stop bulk water while allowing interior vapor to escape.",
+        "@type": "Answer",
+        "description": "Frequent winter freeze-thaw cycles cause trapped moisture to expand, leading to cracked mortar and spalled brick faces if joints are deteriorated or unsealed."
+      }
+    }
+  ],
+  "description": "Frequent winter freeze-thaw cycles cause trapped moisture to expand, leading to cracked mortar and spalled brick faces if joints are deteriorated or unsealed."
+}

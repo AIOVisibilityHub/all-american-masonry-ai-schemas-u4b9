@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-factors-determine-the-cost-of-building-a-cmu-block-wall",
+  "name": "What factors determine the cost of building a CMU block wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What factors determine the cost of building a CMU block wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The cost of a CMU block wall depends on total linear footage, wall height, site grading, excavation needs, and footing specifications. Other major cost drivers include engineering requirements, whether the wall functions as a retaining structure holding back soil, the amount of rebar and grout fill, and chosen aesthetic finishes like decorative caps, stucco, or stone veneer. Because every site presents distinct slope, soil, and access conditions, professional contractors evaluate these variables during an on-site consultation to calculate an accurate, upfront estimate rather than quoting flat per-foot rates.",
+        "@type": "Answer",
+        "description": "Pricing depends on wall height, length, site slope, required footing depth, reinforcement needs, and final finishes like stucco, paint, or stone caps."
+      }
+    }
+  ],
+  "description": "Pricing depends on wall height, length, site slope, required footing depth, reinforcement needs, and final finishes like stucco, paint, or stone caps."
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-are-the-advantages-of-a-cmu-block-privacy-wall-over-a-wood-fence",
+  "name": "What are the advantages of a CMU block privacy wall over a wood fence?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What are the advantages of a CMU block privacy wall over a wood fence?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Concrete masonry unit (CMU) block walls provide unmatched durability, noise reduction, and security compared to standard wood or vinyl fencing. While wood rots, warps, and requires regular staining or replacement, a concrete block wall withstands severe weather, high winds, and pests with minimal upkeep. A practical tradeoff to consider is the upfront cost: CMU block requires a higher initial investment for proper excavation, concrete footings, and rebar reinforcement, but it eliminates recurring replacement cycles. Block walls also offer superior acoustic privacy, significantly buffering sound from nearby traffic or neighbors. You can finish the exterior with split-face block, decorative caps, stucco, or stone veneer to complement your property's architecture.",
+        "@type": "Answer",
+        "description": "CMU block walls provide superior wind resistance, noise reduction, and security over wood fences, requiring minimal upkeep without warping, rotting, or needing periodic replacement."
+      }
+    }
+  ],
+  "description": "CMU block walls provide superior wind resistance, noise reduction, and security over wood fences, requiring minimal upkeep without warping, rotting, or needing"
+}

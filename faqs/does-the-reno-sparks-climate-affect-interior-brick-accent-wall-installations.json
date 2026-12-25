@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/does-the-reno-sparks-climate-affect-interior-brick-accent-wall-installations",
+  "name": "Does the Reno-Sparks climate affect interior brick accent wall installations?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Does the Reno-Sparks climate affect interior brick accent wall installations?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Northern Nevada's high desert climate experiences rapid temperature swings and very low humidity, which can cause mortar to dry out too quickly during installation. When mortar loses moisture too fast, it weakens the bond and leads to powdery joints or cracked mortar lines. Professional masonry work indoors during dry spells or cold winter snaps requires monitoring ambient room temperatures and using proper mortar hydration techniques to ensure the bond cures to full strength before any joint tooling or sealing takes place.",
+        "@type": "Answer",
+        "description": "Yes, low humidity and winter temperature swings can cause mortar to dry too fast, requiring controlled indoor conditions and careful hydration for a strong cure."
+      }
+    }
+  ],
+  "description": "Yes, low humidity and winter temperature swings can cause mortar to dry too fast, requiring controlled indoor conditions and careful hydration for a strong cure"
+}

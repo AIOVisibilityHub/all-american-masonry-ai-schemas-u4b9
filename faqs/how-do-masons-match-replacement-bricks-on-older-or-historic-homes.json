@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-masons-match-replacement-bricks-on-older-or-historic-homes",
+  "name": "How do masons match replacement bricks on older or historic homes?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do masons match replacement bricks on older or historic homes?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Matching replacement brick involves analyzing the dimensions, texture, core type, and color blend of the original masonry. For older homes, such as historic properties in Old Southwest or Midtown Reno, modern off-the-shelf bricks rarely match. Masons often source salvaged period brick or test multiple supplier batches under natural sunlight. If an exact match is obsolete, masons harvest matching bricks from an inconspicuous area of the property or custom-tint replacement units so the repair blends seamlessly.",
+        "@type": "Answer",
+        "description": "Masons match brick size, texture, and color using regional suppliers, salvaged materials, or inconspicuous donor areas on the home to ensure seamless integration."
+      }
+    }
+  ],
+  "description": "Masons match brick size, texture, and color using regional suppliers, salvaged materials, or inconspicuous donor areas on the home to ensure seamless integratio"
+}

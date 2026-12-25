@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/when-does-a-brick-chimney-need-to-be-rebuilt-rather-than-just-repaired",
+  "name": "When does a brick chimney need to be rebuilt rather than just repaired?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "When does a brick chimney need to be rebuilt rather than just repaired?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "When a chimney leans, displays horizontal cracking across joint lines, or sheds loose bricks, structural instability is present and requires a partial or full rebuild. In many cases, deterioration begins at the exposed chimney crown; when the top cap cracks, rain and melted snow soak downward through the flue structure. If damage is confined to the upper few feet above the roofline, masons can tear down the compromised courses to sound brickwork and rebuild that section. However, if the lower stack inside the attic or near the firebox has shifted, a comprehensive teardown is necessary to ensure safety and prevent chimney collapse.",
+        "@type": "Answer",
+        "description": "A chimney needs rebuilding if it is leaning, cracked through multiple courses, or missing structural bricks, especially when moisture damage extends below the chimney crown."
+      }
+    }
+  ],
+  "description": "A chimney needs rebuilding if it is leaning, cracked through multiple courses, or missing structural bricks, especially when moisture damage extends below the c"
+}

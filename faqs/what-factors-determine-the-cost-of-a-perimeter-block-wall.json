@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-factors-determine-the-cost-of-a-perimeter-block-wall",
+  "name": "What factors determine the cost of a perimeter block wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What factors determine the cost of a perimeter block wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The cost of a perimeter block wall depends on total linear footage, wall height, foundation depth, and decorative finishes. Basic gray utility block is the most economical material choice, while split-face block, integral color block, or decorative capstones add to material costs. Labor and site preparation represent significant parts of the overall budget. Sloped yards require stepped foundations and additional excavation, which increases project complexity compared to flat ground. Incorporating retaining elements, exterior stucco, or natural stone veneer will also increase the scope. Getting an on-site evaluation ensures that soil conditions, access constraints, and property layout are factored into the estimate.",
+        "@type": "Answer",
+        "description": "Total cost depends on wall length and height, soil excavation conditions, foundation depth, grading needs, and whether you choose standard CMU, split-face block, or stone veneer."
+      }
+    }
+  ],
+  "description": "Total cost depends on wall length and height, soil excavation conditions, foundation depth, grading needs, and whether you choose standard CMU, split-face block"
+}

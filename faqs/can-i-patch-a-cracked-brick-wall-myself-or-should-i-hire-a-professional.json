@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-i-patch-a-cracked-brick-wall-myself-or-should-i-hire-a-professional",
+  "name": "Can I patch a cracked brick wall myself, or should I hire a professional?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I patch a cracked brick wall myself, or should I hire a professional?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "DIY mortar patching with store-bought caulk or pre-mixed tub mortar usually makes problems worse. Silicone or synthetic caulks trap water inside the brick, accelerating freeze-thaw damage behind the surface. Improper mortar formulas can also be far too rigid, causing the surrounding brick to fracture under normal thermal expansion. Hiring a licensed, specialized masonry contractor ensures proper depth grinding, dust control, structural shoring if needed, and accurate color and strength matching that protects the lifespan of the wall.",
+        "@type": "Answer",
+        "description": "DIY patching with caulk or improper mortar often traps moisture and damages bricks. A licensed mason ensures the right mortar strength and a seamless repair."
+      }
+    }
+  ],
+  "description": "DIY patching with caulk or improper mortar often traps moisture and damages bricks. A licensed mason ensures the right mortar strength and a seamless repair."
+}

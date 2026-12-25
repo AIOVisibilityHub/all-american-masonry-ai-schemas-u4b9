@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-i-know-when-mortar-joints-need-to-be-repaired-instead-of-replaced-entirel",
+  "name": "How do I know when mortar joints need to be repaired instead of replaced entirely?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I know when mortar joints need to be repaired instead of replaced entirely?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "You need mortar joint repair when mortar is flaking, crumbling, missing, or displaying visible gaps between bricks or stone. In Northern Nevada, cracked joints expose your masonry to moisture that expands and contracts during winter freeze-thaw cycles, accelerating wall damage. A simple way to check is scraping a key or screwdriver across the joint; if the mortar turns to powder or falls away easily, it has failed and requires repointing before water infiltrates the underlying structure.",
+        "@type": "Answer",
+        "description": "Repair mortar joints when you see crumbling, flaking, or gaps. If mortar turns to powder when scraped with a key, it has failed and needs repointing before water causes structural issues."
+      }
+    }
+  ],
+  "description": "Repair mortar joints when you see crumbling, flaking, or gaps. If mortar turns to powder when scraped with a key, it has failed and needs repointing before wate"
+}

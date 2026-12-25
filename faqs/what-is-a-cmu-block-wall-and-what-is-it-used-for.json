@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-is-a-cmu-block-wall-and-what-is-it-used-for",
+  "name": "What is a CMU block wall and what is it used for?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What is a CMU block wall and what is it used for?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A CMU block wall is a structure built using concrete masonry units, commonly called cinder blocks or concrete blocks. These hollow or solid modular blocks are laid with mortar and can be reinforced with internal steel rebar and solid grout. They are widely used for structural perimeter fences, retaining walls, foundation stems, and trash enclosures because they resist fire, rot, pests, and high winds. To finish the installation, blocks can be left bare, painted, surfaced with stucco, or capped with stone veneer to match surrounding residential or commercial architecture.",
+        "@type": "Answer",
+        "description": "A CMU block wall is built from concrete masonry units bonded with mortar and rebar. It is commonly used for durable perimeter privacy walls, retaining walls, and commercial enclosures."
+      }
+    }
+  ],
+  "description": "A CMU block wall is built from concrete masonry units bonded with mortar and rebar. It is commonly used for durable perimeter privacy walls, retaining walls, an"
+}

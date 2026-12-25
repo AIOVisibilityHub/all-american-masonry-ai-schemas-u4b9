@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/why-is-freeze-thaw-brick-damage-so-common-in-reno-and-sparks",
+  "name": "Why is freeze-thaw brick damage so common in Reno and Sparks?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why is freeze-thaw brick damage so common in Reno and Sparks?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Northern Nevada experiences frequent freeze-thaw cycles, with winter temperatures climbing well above freezing during sunny afternoons and plummeting below freezing at night. In areas like Reno, Sparks, and Washoe County, masonry is subjected to dozens of these cycles every winter. Unsealed brick, chimney caps with poor drip edges, or walls exposed to persistent snowdrifts absorb meltwater by day that freezes and fractures the units after sundown. Exterior masonry in this region must use weather-resistant brick grades and mortar mixes compatible with these rapid temperature swings.",
+        "@type": "Answer",
+        "description": "Reno and Sparks experience frequent freeze-thaw cycles where daytime snowmelt penetrates porous brick and refreezes overnight, creating rapid expansion that breaks the brickwork."
+      }
+    }
+  ],
+  "description": "Reno and Sparks experience frequent freeze-thaw cycles where daytime snowmelt penetrates porous brick and refreezes overnight, creating rapid expansion that bre"
+}

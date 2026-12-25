@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-i-prepare-before-having-a-brick-accent-wall-installed",
+  "name": "What should I prepare before having a brick accent wall installed?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I prepare before having a brick accent wall installed?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Before scheduling an installation, measure the total wall dimensions and note any obstacles like electrical outlets, switches, wall sconces, or baseboards. You should decide whether baseboards will be removed and reinstalled over the brick or left in place with brick cut down to meet them. If you plan to mount a heavy television or floating shelves, identify stud locations or add solid blocking behind the wall prior to brickwork, as retrofitting anchors through cured masonry is more labor-intensive.",
+        "@type": "Answer",
+        "description": "Measure wall dimensions, decide on baseboard placement, note electrical outlet locations, and install wood blocking if you plan to hang heavy TVs or floating shelves."
+      }
+    }
+  ],
+  "description": "Measure wall dimensions, decide on baseboard placement, note electrical outlet locations, and install wood blocking if you plan to hang heavy TVs or floating sh"
+}

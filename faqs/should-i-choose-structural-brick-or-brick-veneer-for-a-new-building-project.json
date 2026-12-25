@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/should-i-choose-structural-brick-or-brick-veneer-for-a-new-building-project",
+  "name": "Should I choose structural brick or brick veneer for a new building project?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I choose structural brick or brick veneer for a new building project?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Solid brick construction uses multiple wythes of full brick to bear structural weight, while brick veneer consists of a single non-structural layer anchored to a wood or steel frame. Veneer provides the classic appearance of brick alongside modern insulation cavities and moisture drainage planes, making it standard for residential builds. Commercial projects often weigh structural CMU block walls with brick veneer against solid masonry for strength and cost efficiency. Veneer requires inspection of internal wall ties and weep holes to ensure long-term stability.",
+        "@type": "Answer",
+        "description": "Brick veneer provides an authentic exterior finish over insulated framing, whereas structural brick bears building loads without wood or steel framing."
+      }
+    }
+  ],
+  "description": "Brick veneer provides an authentic exterior finish over insulated framing, whereas structural brick bears building loads without wood or steel framing."
+}

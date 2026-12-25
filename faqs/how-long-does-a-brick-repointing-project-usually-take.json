@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-long-does-a-brick-repointing-project-usually-take",
+  "name": "How long does a brick repointing project usually take?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does a brick repointing project usually take?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A complete repointing job on an average residential project, such as a chimney or garden wall, typically takes between one and four days. Larger projects, like an entire home exterior or commercial facade, can take a week or longer depending on overall wall area and site accessibility. Weather plays a critical role in scheduling and curing times, as mortar requires stable temperatures and controlled moisture to harden properly without shrinking or cracking. Before work starts, moving patio furniture, clearing shrubs, and ensuring outdoor water access help the crew proceed without delays.",
+        "@type": "Answer",
+        "description": "Most residential repointing projects take one to four days, though whole-house restorations take longer depending on accessibility, wall size, and curing weather."
+      }
+    }
+  ],
+  "description": "Most residential repointing projects take one to four days, though whole-house restorations take longer depending on accessibility, wall size, and curing weathe"
+}

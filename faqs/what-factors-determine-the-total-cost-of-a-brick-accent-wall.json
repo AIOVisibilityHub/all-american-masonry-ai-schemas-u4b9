@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-factors-determine-the-total-cost-of-a-brick-accent-wall",
+  "name": "What factors determine the total cost of a brick accent wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What factors determine the total cost of a brick accent wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The cost of a brick accent wall depends on total square footage, the type of brick selected, and site preparation. Key variables include whether you choose reclaimed vintage brick or manufactured thin brick, the complexity of electrical cutouts, and wall height requiring scaffolding. Corner pieces also cost more than flat wall tiles because they are molded or cut to wrap edges seamlessly. Surface preparation, such as installing cement backer board or reinforcing framing around wall-mounted TVs, will also adjust the labor scope before bricklaying begins.",
+        "@type": "Answer",
+        "description": "Cost depends on wall square footage, thin brick style, corner pieces, ceiling height, and surface prep like installing cement backer board or cutting around electrical boxes."
+      }
+    }
+  ],
+  "description": "Cost depends on wall square footage, thin brick style, corner pieces, ceiling height, and surface prep like installing cement backer board or cutting around ele"
+}

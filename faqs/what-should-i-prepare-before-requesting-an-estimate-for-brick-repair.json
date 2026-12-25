@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-i-prepare-before-requesting-an-estimate-for-brick-repair",
+  "name": "What should I prepare before requesting an estimate for brick repair?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I prepare before requesting an estimate for brick repair?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Before contacting a masonry contractor, inspect the affected area and note when you first noticed the damage, whether moisture is entering the home, and whether bricks are actively falling. Take wide and close-up photos in natural daylight. Clear vegetation, outdoor furniture, and debris away from the wall to provide clear physical access. If you have spare original bricks left over from previous construction or remodeling, gather them so the contractor can evaluate them for repairs.",
+        "@type": "Answer",
+        "description": "Take clear photos of the damage, note any active leaks, clear bushes or patio items away from the work area, and locate any leftover original bricks on your property."
+      }
+    }
+  ],
+  "description": "Take clear photos of the damage, note any active leaks, clear bushes or patio items away from the work area, and locate any leftover original bricks on your pro"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-factors-influence-the-cost-of-commercial-and-residential-brick-construction",
+  "name": "What factors influence the cost of commercial and residential brick construction?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What factors influence the cost of commercial and residential brick construction?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Cost varies based on overall square footage, wall height, site accessibility, and the choice between standard utility brick and specialized historic or architectural units. Structural engineering requirements, such as deep concrete footings or steel lintel integration over large openings, also impact the final investment. Commercial brickwork often requires specialized staging or equipment, whereas residential jobs may carry unique costs for tying into existing rooflines or landscaping. Repairing surrounding hardscaping or matching obsolete brick colors can also influence total project pricing.",
+        "@type": "Answer",
+        "description": "Pricing depends on square footage, material selection, engineering for footings and lintels, site accessibility, and custom mortar or brick matching needs."
+      }
+    }
+  ],
+  "description": "Pricing depends on square footage, material selection, engineering for footings and lintels, site accessibility, and custom mortar or brick matching needs."
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-is-the-difference-between-standard-gray-block-and-split-face-cmu",
+  "name": "What is the difference between standard gray block and split-face CMU?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What is the difference between standard gray block and split-face CMU?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Standard precision CMU blocks offer a smooth, utilitarian gray concrete face, making them the most cost-effective choice for utility boundaries or walls intended to receive stucco paint or stone veneer. Split-face blocks feature a rough, fractured stone texture manufactured directly into the block, providing a finished, decorative appearance without secondary surface treatments. While split-face block costs more initially, it eliminates the long-term maintenance, repainting, and recoating required by stucco finishes. Both options provide identical structural strength when reinforced and grouted properly.",
+        "@type": "Answer",
+        "description": "Standard CMU has a smooth, plain concrete face often finished with stucco, while split-face CMU features a rough, decorative texture that requires no veneer."
+      }
+    }
+  ],
+  "description": "Standard CMU has a smooth, plain concrete face often finished with stucco, while split-face CMU features a rough, decorative texture that requires no veneer."
+}

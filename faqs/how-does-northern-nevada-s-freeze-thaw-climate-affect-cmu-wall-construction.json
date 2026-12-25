@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-does-northern-nevada-s-freeze-thaw-climate-affect-cmu-wall-construction",
+  "name": "How does Northern Nevada's freeze-thaw climate affect CMU wall construction?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does Northern Nevada's freeze-thaw climate affect CMU wall construction?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Northern Nevada experiences extreme winter temperature swings that cause soil and moisture to rapidly freeze and thaw. If a CMU wall footing is poured above the regional frost depth, frozen ground expansion can heave the foundation, creating stepped cracks through mortar joints and destabilizing the structure. All American Masonry pours deep, steel-reinforced footings tied into native subgrade to counteract soil movement. Proper mortar mix ratios, structural grout, and backfill drainage prevent water penetration, ensuring the wall remains stable through decades of freezing winters and hot high-desert summers.",
+        "@type": "Answer",
+        "description": "Freeze-thaw cycles cause soil heave and moisture expansion, requiring footings placed below frost depth and proper drainage to prevent joint cracking."
+      }
+    }
+  ],
+  "description": "Freeze-thaw cycles cause soil heave and moisture expansion, requiring footings placed below frost depth and proper drainage to prevent joint cracking."
+}

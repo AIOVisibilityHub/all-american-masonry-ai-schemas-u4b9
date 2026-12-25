@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-i-know-when-my-brickwork-needs-repointing",
+  "name": "How do I know when my brickwork needs repointing?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I know when my brickwork needs repointing?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "You should repoint your brickwork when mortar joints show visible deterioration, such as flaking, cracking, crumbling, or receding deeper than the brick faces. A practical test is to scrape a joint gently with a key or screwdriver; if the mortar turns to powder or falls away easily, it has failed. Other warning signs include loose bricks, visible gaps, damp interior walls, or white powdery salt deposits known as efflorescence. Catching failing joints early protects your masonry from deeper water intrusion and prevents localized issues from spreading into full wall or chimney rebuilds.",
+        "@type": "Answer",
+        "description": "Brickwork needs repointing when mortar is crumbling, cracked, recessed, or turns to powder when scraped, or if you notice loose bricks and damp interior spots."
+      }
+    }
+  ],
+  "description": "Brickwork needs repointing when mortar is crumbling, cracked, recessed, or turns to powder when scraped, or if you notice loose bricks and damp interior spots."
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-factors-determine-the-cost-of-a-brick-repair-project",
+  "name": "What factors determine the cost of a brick repair project?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What factors determine the cost of a brick repair project?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Repair costs depend on access, the extent of brick deterioration, structural stability, and the type of mortar required. A minor localized repointing job on an accessible ground-level wall costs significantly less than repairing multi-story chimney brickwork or sourcing discontinued vintage bricks. Factors like custom color-matching old mortar, grinding out failed joints without chipping adjacent masonry, and applying breathable sealers to protect against water intrusion also influence the final estimate. Providing clear photos helps contractors establish initial project scope.",
+        "@type": "Answer",
+        "description": "Brick repair costs depend on the damaged area's size, height and accessibility, mortar matching needs, whether bricks must be replaced, and surface sealing requirements."
+      }
+    }
+  ],
+  "description": "Brick repair costs depend on the damaged area's size, height and accessibility, mortar matching needs, whether bricks must be replaced, and surface sealing requ"
+}

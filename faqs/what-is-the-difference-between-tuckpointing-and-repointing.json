@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-is-the-difference-between-tuckpointing-and-repointing",
+  "name": "What is the difference between tuckpointing and repointing?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What is the difference between tuckpointing and repointing?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Tuckpointing and repointing are related masonry repairs, but they serve slightly different visual purposes. Repointing is the fundamental repair process of removing damaged, crumbling mortar from joints and filling them with fresh mortar to restore wall strength and prevent water entry. Tuckpointing takes repointing a step further by using mortar that matches the bricks, followed by embedding a thin, contrasting line of colored mortar down the center of the joint to give the illusion of crisp, narrow, and perfectly uniform joints. If your main concern is structural stability and water resistance, standard repointing handles the job, while tuckpointing is chosen when you want to restore the clean, historic aesthetic of brickwork.",
+        "@type": "Answer",
+        "description": "Repointing replaces deteriorated mortar to restore structural strength, while tuckpointing adds a contrasting mortar line to create the appearance of perfectly uniform joints."
+      }
+    }
+  ],
+  "description": "Repointing replaces deteriorated mortar to restore structural strength, while tuckpointing adds a contrasting mortar line to create the appearance of perfectly"
+}

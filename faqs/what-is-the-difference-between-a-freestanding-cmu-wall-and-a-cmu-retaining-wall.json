@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-is-the-difference-between-a-freestanding-cmu-wall-and-a-cmu-retaining-wall",
+  "name": "What is the difference between a freestanding CMU wall and a CMU retaining wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What is the difference between a freestanding CMU wall and a CMU retaining wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A standard freestanding CMU wall supports only its own weight and lateral wind loads, whereas a CMU retaining wall is engineered to hold back thousands of pounds of wet earth and hydrostatic pressure. Retaining designs require significantly wider and deeper footings, heavier internal rebar schedules, and continuous solid grout fill. Crucially, a retaining wall demands drainage systems—such as perforated drain pipes, gravel backfill, and weep holes—to keep water from pooling behind the blocks and causing pressure blowouts or structural failure.",
+        "@type": "Answer",
+        "description": "Retaining walls resist lateral soil and water pressure, requiring deeper footings, heavier steel reinforcement, solid-grouted cores, and dedicated drainage systems that freestanding walls do not need."
+      }
+    }
+  ],
+  "description": "Retaining walls resist lateral soil and water pressure, requiring deeper footings, heavier steel reinforcement, solid-grouted cores, and dedicated drainage syst"
+}

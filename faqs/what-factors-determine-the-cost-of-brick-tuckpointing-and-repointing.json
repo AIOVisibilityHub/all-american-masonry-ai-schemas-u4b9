@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-factors-determine-the-cost-of-brick-tuckpointing-and-repointing",
+  "name": "What factors determine the cost of brick tuckpointing and repointing?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What factors determine the cost of brick tuckpointing and repointing?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The cost of brick repointing depends on several project-specific variables rather than a flat rate. Total square footage, the height and accessibility of the wall, and whether scaffolding or ladder setups are required all influence the final estimate. The condition of the old mortar also matters: extremely hard mortar requires slower, careful cutting to avoid chipping surrounding bricks, whereas soft, failing mortar clears out more quickly. Chimneys, corners, and intricate historic brick patterns require more detailed hand labor, which increases the time needed compared to flat, ground-level exterior walls.",
+        "@type": "Answer",
+        "description": "Costs depend on square footage, wall height, accessibility, the hardness of the failing mortar, and whether scaffolding or specialized joint detailing is required."
+      }
+    }
+  ],
+  "description": "Costs depend on square footage, wall height, accessibility, the hardness of the failing mortar, and whether scaffolding or specialized joint detailing is requir"
+}

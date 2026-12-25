@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-is-the-step-by-step-process-of-repointing-brick-joints",
+  "name": "What is the step-by-step process of repointing brick joints?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What is the step-by-step process of repointing brick joints?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Professional repointing begins by carefully grinding or chiseling out failed mortar to a uniform depth, usually about 1/2 to 3/4 inch, without nicking the surrounding brick edges. Next, technicians clean all dust and loose debris out of the joints using brushes or water so the new material bonds securely. A custom mortar blend is then mixed to match the original strength, color, and aggregate texture. Using specialized tuckpointing trowels, masons press the fresh mortar firmly into the joints in layers, strike the surface to match the desired profile, and clean any residual haze from the brick faces.",
+        "@type": "Answer",
+        "description": "Masons clear out damaged mortar to a depth of 1/2 to 3/4 inch, clean the joints, press fresh matching mortar firmly into place in layers, and strike the joints smooth."
+      }
+    }
+  ],
+  "description": "Masons clear out damaged mortar to a depth of 1/2 to 3/4 inch, clean the joints, press fresh matching mortar firmly into place in layers, and strike the joints"
+}

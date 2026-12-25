@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-i-know-if-my-brick-needs-to-be-replaced-rather-than-repaired",
+  "name": "How do I know if my brick needs to be replaced rather than repaired?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I know if my brick needs to be replaced rather than repaired?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Look for flaking surfaces, crumbling masonry, piles of brick dust along the foundation, or faces that have completely broken off. You may also notice hairline cracks expanding across individual units or hollow sounds when gently tapping the wall. A key decision factor in whether to repair or replace is the depth of the damage. If surface flaking is shallow, sealing or pointing might suffice, but if the brick face has detached or the unit has lost structural depth, that individual brick must be cut out and replaced before surrounding units destabilize.",
+        "@type": "Answer",
+        "description": "Bricks need replacement when the outer face flakes off, crumbles into dust, or loses structural depth. Surface treatments will not salvage bricks with broken or detached faces."
+      }
+    }
+  ],
+  "description": "Bricks need replacement when the outer face flakes off, crumbles into dust, or loses structural depth. Surface treatments will not salvage bricks with broken or"
+}

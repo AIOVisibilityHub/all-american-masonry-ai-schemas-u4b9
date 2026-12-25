@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-i-choose-the-right-contractor-for-spalling-brick-repairs",
+  "name": "How do I choose the right contractor for spalling brick repairs?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I choose the right contractor for spalling brick repairs?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Select a contractor holding an active Nevada C-18 Masonry license, specialized experience with freeze-thaw environments, and proven historic restoration work. An experienced contractor prioritizes mortar matching over quick fixes; applying hard, modern mortar or surface patch compounds directly over spalled brick will trap moisture and destroy adjacent units within a single winter. Ask whether they match mortar compression strength, how they handle dust containment and site protection, and whether they inspect contributing factors like flashing and chimney caps to keep water out permanently.",
+        "@type": "Answer",
+        "description": "Choose a licensed C-18 masonry contractor experienced in freeze-thaw climates who understands custom mortar matching and inspects the moisture sources causing the damage."
+      }
+    }
+  ],
+  "description": "Choose a licensed C-18 masonry contractor experienced in freeze-thaw climates who understands custom mortar matching and inspects the moisture sources causing t"
+}

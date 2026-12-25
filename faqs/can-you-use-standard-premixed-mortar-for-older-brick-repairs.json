@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-you-use-standard-premixed-mortar-for-older-brick-repairs",
+  "name": "Can you use standard premixed mortar for older brick repairs?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can you use standard premixed mortar for older brick repairs?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Matching the mortar recipe is just as important as matching its visual color. Using modern Portland-heavy mortar on historic or older brick walls causes severe damage because modern mortar cures harder than vintage brick, forcing natural wall movement to crack the brick faces instead of the joints. Professional masons evaluate the hardness, sand grain size, and pigment of the original mortar to formulate a custom mix that breathes properly, handles thermal movement, and cures to the correct weathered shade.",
+        "@type": "Answer",
+        "description": "No. Standard modern mortar is often too hard for older brick, trapping moisture and causing bricks to crack. Custom mortar matching ensures proper flexibility and appearance."
+      }
+    }
+  ],
+  "description": "No. Standard modern mortar is often too hard for older brick, trapping moisture and causing bricks to crack. Custom mortar matching ensures proper flexibility a"
+}

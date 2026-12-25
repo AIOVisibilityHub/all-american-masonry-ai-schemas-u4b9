@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-i-know-if-my-brickwork-needs-tuckpointing-or-complete-replacement",
+  "name": "How do I know if my brickwork needs tuckpointing or complete replacement?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I know if my brickwork needs tuckpointing or complete replacement?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Tuckpointing is necessary when the mortar between your bricks begins to crack, crumble, flake, or recede more than a quarter-inch deep. If left unaddressed, degraded mortar allows water to penetrate the wall, which accelerates brick damage during Northern Nevada's freeze-thaw cycles. Testing your joints is straightforward: firmly drag a screwdriver or key along a mortar line. If it scratches away into a fine powder or falls out in chunks, the joints need raking out and fresh mortar. In historic districts like Old Southwest Reno or Midtown, addressing decaying joints early protects original, vintage brickwork from spalling and avoids the much higher cost of a full structural rebuild.",
+        "@type": "Answer",
+        "description": "You need tuckpointing when mortar is crumbling, cracked, or receding, but the bricks remain solid. Full replacement is only required if bricks are cracked through, crumbling, or loose."
+      }
+    }
+  ],
+  "description": "You need tuckpointing when mortar is crumbling, cracked, or receding, but the bricks remain solid. Full replacement is only required if bricks are cracked throu"
+}

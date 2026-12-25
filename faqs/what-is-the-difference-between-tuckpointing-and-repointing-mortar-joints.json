@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-is-the-difference-between-tuckpointing-and-repointing-mortar-joints",
+  "name": "What is the difference between tuckpointing and repointing mortar joints?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What is the difference between tuckpointing and repointing mortar joints?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Repointing is the corrective process of cutting out deteriorated mortar from between bricks or stone and packing in fresh mortar. Tuckpointing is a specialized cosmetic and functional finish where contrasting mortar ribbons are applied to give uneven or aging masonry the visual appearance of crisp, narrow joints. Both techniques restore joint integrity, but tuckpointing involves an extra stylistic step often used in historic brick restoration to enhance visual uniformity.",
+        "@type": "Answer",
+        "description": "Repointing removes and replaces failing mortar. Tuckpointing is a decorative technique that adds a contrasting, narrow bead of mortar over repointed joints for a crisp, refined look."
+      }
+    }
+  ],
+  "description": "Repointing removes and replaces failing mortar. Tuckpointing is a decorative technique that adds a contrasting, narrow bead of mortar over repointed joints for"
+}

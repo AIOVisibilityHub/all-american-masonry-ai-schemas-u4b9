@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-is-the-process-for-replacing-individual-freeze-damaged-bricks",
+  "name": "What is the process for replacing individual freeze-damaged bricks?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What is the process for replacing individual freeze-damaged bricks?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Replacing damaged bricks involves isolating the affected units, removing them, preparing the pocket, and laying matching units. A mason uses specialized tools to saw out the surrounding mortar joints without fracturing adjacent, healthy bricks. Once the deteriorated unit is extracted, the cavity is cleaned of old mortar, dust, and debris. A new brick selected to match the original size, absorption rate, and color is laid using mortar formulated to match the existing strength. Finally, the new joints are tooled to replicate the surrounding finish and allowed to cure.",
+        "@type": "Answer",
+        "description": "Masons carefully cut out old mortar, extract the damaged unit without harming surrounding bricks, clean the cavity, and install a matching brick with properly matched mortar."
+      }
+    }
+  ],
+  "description": "Masons carefully cut out old mortar, extract the damaged unit without harming surrounding bricks, clean the cavity, and install a matching brick with properly m"
+}

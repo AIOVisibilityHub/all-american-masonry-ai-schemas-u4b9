@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-i-prepare-before-getting-an-estimate-for-a-block-wall",
+  "name": "What should I prepare before getting an estimate for a block wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I prepare before getting an estimate for a block wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Before scheduling a perimeter wall installation, you should verify your legal property lines and check any applicable neighborhood HOA guidelines. Reviewing a boundary survey or locating original corner pins ensures you do not accidentally build across a property boundary or over recorded utility easements. You should also decide on your primary goals, such as maximum privacy, sound dampening, pet containment, or soil retention. If you share a boundary with a neighbor, discussing the project beforehand helps clarify property line placement and visual style. Finally, arrange clear access to the work area so excavation and masonry equipment can reach the site safely.",
+        "@type": "Answer",
+        "description": "Confirm your property boundary lines, review any HOA architectural rules, identify any buried utilities or easements, and ensure clear physical access for equipment to the job site."
+      }
+    }
+  ],
+  "description": "Confirm your property boundary lines, review any HOA architectural rules, identify any buried utilities or easements, and ensure clear physical access for equip"
+}

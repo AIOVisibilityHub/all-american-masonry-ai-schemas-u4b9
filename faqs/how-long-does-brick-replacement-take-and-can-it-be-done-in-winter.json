@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-long-does-brick-replacement-take-and-can-it-be-done-in-winter",
+  "name": "How long does brick replacement take, and can it be done in winter?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does brick replacement take, and can it be done in winter?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The actual masonry work for localized spalling generally takes one to two days, depending on the volume of brick being replaced and site setup. However, cold-weather conditions impact scheduling. Masonry mortars require temperatures above freezing—typically 40 degrees Fahrenheit and rising—to cure properly without crystalizing or weakening. In Washoe County winters, repairs may require heated enclosures or must be scheduled during stable weather windows. After installation, the mortar needs several days of undisturbed curing time before any sealants or wash treatments can be applied.",
+        "@type": "Answer",
+        "description": "Most localized replacements take one to two days, but repairs require temperatures above 40°F to cure properly. Winter work depends on mild weather windows or heated enclosures."
+      }
+    }
+  ],
+  "description": "Most localized replacements take one to two days, but repairs require temperatures above 40°F to cure properly. Winter work depends on mild weather windows or h"
+}

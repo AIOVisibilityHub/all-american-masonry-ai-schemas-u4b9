@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-brick-repair-and-mortar-work-be-performed-during-the-winter",
+  "name": "Can brick repair and mortar work be performed during the winter?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can brick repair and mortar work be performed during the winter?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, brickwork can be repaired during cold weather, but masons must take specific precautions once temperatures drop near freezing. Mortar contains water, and if it freezes before curing, it loses structural integrity and crumbles. In late fall and winter, contractors use heated mixing water, tent the work area, and utilize temporary heat sources to maintain temperatures above 40 degrees Fahrenheit during application and initial curing. Planning non-emergency repairs during milder seasons often simplifies site logistics.",
+        "@type": "Answer",
+        "description": "Yes, but cold-weather masonry requires heated water, heated enclosures, or insulated blankets to keep mortar above freezing while it cures properly."
+      }
+    }
+  ],
+  "description": "Yes, but cold-weather masonry requires heated water, heated enclosures, or insulated blankets to keep mortar above freezing while it cures properly."
+}

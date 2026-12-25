@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-factors-influence-the-cost-of-mortar-joint-repair-and-color-matching",
+  "name": "What factors influence the cost of mortar joint repair and color matching?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What factors influence the cost of mortar joint repair and color matching?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Pricing varies based on accessibility, joint deterioration, total wall area, and whether historic color matching is required. Working on high chimney stacks or multi-story elevations requires specialized scaffolding, which increases labor time compared to ground-level block or foundation repairs. Custom pigment trials and intricate stone joints also require more precision than straightforward straight-line brick joints, influencing overall project scope.",
+        "@type": "Answer",
+        "description": "Costs depend on wall height, accessibility, joint depth, and the complexity of matching historic pigments. Scaffolding for chimneys and tight stone joints increases labor hours."
+      }
+    }
+  ],
+  "description": "Costs depend on wall height, accessibility, joint depth, and the complexity of matching historic pigments. Scaffolding for chimneys and tight stone joints incre"
+}

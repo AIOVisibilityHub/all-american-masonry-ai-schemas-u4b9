@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-masons-match-historic-brick-and-mortar-during-additions-or-repairs-in-old",
+  "name": "How do masons match historic brick and mortar during additions or repairs in older neighborhoods?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do masons match historic brick and mortar during additions or repairs in older neighborhoods?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Matching vintage brick on older homes in neighborhoods like Old Southwest Reno requires sourcing salvaged units or custom-blending modern brick with similar clay density and firing texture. Mortar matching is equally critical; using modern, hard Portland cement on historic, soft brick traps moisture and shears brick faces off during cold snaps. Masons test original mortar composition to duplicate its lime content, color, and aggregate size. This careful matching preserves historic building integrity while preventing structural damage from incompatible materials.",
+        "@type": "Answer",
+        "description": "Masons analyze original mortar composition to blend appropriate lime-based mixes and source salvaged or specialty brick that matches vintage sizing and density."
+      }
+    }
+  ],
+  "description": "Masons analyze original mortar composition to blend appropriate lime-based mixes and source salvaged or specialty brick that matches vintage sizing and density."
+}

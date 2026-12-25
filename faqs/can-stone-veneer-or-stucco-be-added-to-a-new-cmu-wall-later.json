@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-stone-veneer-or-stucco-be-added-to-a-new-cmu-wall-later",
+  "name": "Can stone veneer or stucco be added to a new CMU wall later?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can stone veneer or stucco be added to a new CMU wall later?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, a standard gray CMU wall provides a strong, stable substrate for a variety of aesthetic masonry veneers. Homeowners frequently upgrade perimeter walls or courtyard boundaries by installing manufactured cultured stone, natural stone, brick, or traditional stucco directly over the block surface. If you plan to add heavy stone veneer, the block wall must be constructed plumb, structurally sound, and clean of bond-breaking contaminants. Factoring in veneer plans early ensures the footing and block ties are sized appropriately to support the additional dead load.",
+        "@type": "Answer",
+        "description": "Yes, properly reinforced CMU walls provide an ideal, rigid structural base for adding cultured stone, natural stone veneer, brick, or stucco finishes."
+      }
+    }
+  ],
+  "description": "Yes, properly reinforced CMU walls provide an ideal, rigid structural base for adding cultured stone, natural stone veneer, brick, or stucco finishes."
+}

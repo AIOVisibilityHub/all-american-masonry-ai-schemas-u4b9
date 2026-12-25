@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/do-i-need-a-building-permit-to-construct-a-cmu-block-wall-in-reno-or-sparks",
+  "name": "Do I need a building permit to construct a CMU block wall in Reno or Sparks?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need a building permit to construct a CMU block wall in Reno or Sparks?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "In most municipalities across Washoe County, Reno, and Sparks, building permits and engineering are typically required for freestanding fences over six feet tall and for retaining walls that support more than four feet of unbalanced fill. Corner lot visibility rules and subdivision setback requirements can also dictate height limits. Before construction begins, a qualified masonry contractor reviews property lines, helps clarify local building department criteria, and ensures the planned wall height and footing engineering comply with regional building codes.",
+        "@type": "Answer",
+        "description": "Yes, permits are generally required for walls exceeding local height thresholds—often over six feet for privacy walls or over four feet for retaining walls—and near property setbacks."
+      }
+    }
+  ],
+  "description": "Yes, permits are generally required for walls exceeding local height thresholds—often over six feet for privacy walls or over four feet for retaining walls—and"
+}

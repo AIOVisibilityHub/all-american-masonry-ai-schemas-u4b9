@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-i-choose-the-right-masonry-contractor-for-historic-or-older-brick-repoint",
+  "name": "How do I choose the right masonry contractor for historic or older brick repointing?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I choose the right masonry contractor for historic or older brick repointing?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "When hiring a masonry contractor, verify they hold an active C-18 masonry classification license, carry adequate liability insurance, and have documented experience with brick restoration rather than only new block construction. Ask how they extract old mortar; contractors should use controlled tools and steady hands to avoid chewing up the edges of your brick. It is also wise to ask how they approach mortar matching, surface cleanup, and site protection. A reputable contractor will provide a clear written scope detailing joint depth, cleanup procedures, and debris disposal before any work begins.",
+        "@type": "Answer",
+        "description": "Choose an insured, licensed masonry contractor experienced in restoration who uses careful joint-clearing methods and custom mixes mortar to protect your brick."
+      }
+    }
+  ],
+  "description": "Choose an insured, licensed masonry contractor experienced in restoration who uses careful joint-clearing methods and custom mixes mortar to protect your brick."
+}

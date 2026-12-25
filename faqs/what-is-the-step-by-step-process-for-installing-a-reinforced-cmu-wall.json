@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-is-the-step-by-step-process-for-installing-a-reinforced-cmu-wall",
+  "name": "What is the step-by-step process for installing a reinforced CMU wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What is the step-by-step process for installing a reinforced CMU wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The construction process begins with clearing the site, marking property boundaries, and excavating a trench for the foundation. Crews pour an engineered concrete footing tied with vertical steel rebar. Once the footing cures, masons lay the concrete masonry units course by course in staggered patterns using professional mortar. Workers place horizontal reinforcing wire and thread vertical rebar through hollow block cores, filling the cells with wet grout to form a solid, rigid structure. Finally, crews place wall caps, tool clean mortar joints, and prepare the surface for any specified coating or veneer.",
+        "@type": "Answer",
+        "description": "Crews excavate and pour an engineered concrete footing with rebar, lay blocks course by course with mortar, fill cores with structural grout, and finish with wall caps and detailing."
+      }
+    }
+  ],
+  "description": "Crews excavate and pour an engineered concrete footing with rebar, lay blocks course by course with mortar, fill cores with structural grout, and finish with wa"
+}

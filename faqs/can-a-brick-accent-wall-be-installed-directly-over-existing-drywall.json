@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-a-brick-accent-wall-be-installed-directly-over-existing-drywall",
+  "name": "Can a brick accent wall be installed directly over existing drywall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can a brick accent wall be installed directly over existing drywall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Installing a brick accent wall over standard drywall requires assessing the wall surface and using the correct substrate. If the existing drywall is painted, smooth, or weak, thin brick cannot be applied directly with thinset mortar because the bond will fail. The typical process involves either securing metal lath over the drywall with mechanical fasteners into the wall studs or replacing the surface with cement backer board. This ensures the mortar has a solid, textured surface to grip, preventing individual bricks from loosening or shifting over time.",
+        "@type": "Answer",
+        "description": "Not directly over bare or painted drywall; installers must secure metal lath into the wall studs or hang cement backer board to ensure the mortar bonds securely."
+      }
+    }
+  ],
+  "description": "Not directly over bare or painted drywall; installers must secure metal lath into the wall studs or hang cement backer board to ensure the mortar bonds securely"
+}

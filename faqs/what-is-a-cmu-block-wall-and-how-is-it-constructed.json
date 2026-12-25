@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-is-a-cmu-block-wall-and-how-is-it-constructed",
+  "name": "What is a CMU block wall and how is it constructed?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What is a CMU block wall and how is it constructed?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A concrete masonry unit (CMU) block wall is a structural or freestanding wall built from standardized precast concrete blocks, commonly called cinder blocks. During construction, the blocks are laid in overlapping courses using mortar, reinforced with vertical and horizontal steel rebar, and filled with concrete grout in critical cores. In Northern Nevada, CMU walls are widely used for security perimeter fencing, property boundaries, trash enclosures, and earth-retaining systems because they withstand severe freeze-thaw cycles, high desert winds, and ground movement far better than standard wood or vinyl installations.",
+        "@type": "Answer",
+        "description": "A CMU block wall is built from concrete blocks bonded with mortar, reinforced with steel rebar, and grouted to create a durable, weather-resistant barrier."
+      }
+    }
+  ],
+  "description": "A CMU block wall is built from concrete blocks bonded with mortar, reinforced with steel rebar, and grouted to create a durable, weather-resistant barrier."
+}

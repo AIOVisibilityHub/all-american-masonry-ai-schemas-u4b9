@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-brick-accent-walls-be-installed-in-kitchens-and-bathrooms",
+  "name": "Can brick accent walls be installed in kitchens and bathrooms?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can brick accent walls be installed in kitchens and bathrooms?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, brick accent walls can be installed in kitchens and bathrooms, provided the masonry is properly sealed to resist grease, water splashes, and food stains. Unglazed brick and standard mortar are porous and absorb liquids easily. In high-moisture zones or behind kitchen ranges, a breathable, matte masonry sealer must be applied across both the brick face and the mortar joints. This barrier prevents staining and allows you to wipe down surfaces with mild soap and water without altering the natural brick color.",
+        "@type": "Answer",
+        "description": "Yes, but they must be treated with a breathable masonry sealer to protect the porous brick and mortar joints from moisture, grease, and staining."
+      }
+    }
+  ],
+  "description": "Yes, but they must be treated with a breathable masonry sealer to protect the porous brick and mortar joints from moisture, grease, and staining."
+}

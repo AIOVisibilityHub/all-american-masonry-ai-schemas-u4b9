@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-is-the-difference-between-tuckpointing-and-brick-replacement",
+  "name": "What is the difference between tuckpointing and brick replacement?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What is the difference between tuckpointing and brick replacement?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Tuckpointing is a maintenance process that repairs failing mortar joints, while brick replacement addresses cracked, crushed, or spalling brick units. During tuckpointing, a mason grinds out the old, crumbly mortar to a uniform depth and packs fresh mortar tightly into the joints. It leaves the existing bricks in place. Brick replacement is more labor-intensive: the damaged brick must be chiseled out carefully without disturbing adjacent sound units, cleared of old mortar, and relaid with fresh mortar. Many repair jobs combine both methods.",
+        "@type": "Answer",
+        "description": "Tuckpointing only removes and replaces deteriorated mortar joints, while brick replacement physically cuts out damaged bricks and sets new ones in place."
+      }
+    }
+  ],
+  "description": "Tuckpointing only removes and replaces deteriorated mortar joints, while brick replacement physically cuts out damaged bricks and sets new ones in place."
+}

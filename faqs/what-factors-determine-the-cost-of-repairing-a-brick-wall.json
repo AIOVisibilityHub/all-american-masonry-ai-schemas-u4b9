@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-factors-determine-the-cost-of-repairing-a-brick-wall",
+  "name": "What factors determine the cost of repairing a brick wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What factors determine the cost of repairing a brick wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Brick wall repair pricing depends on the square footage of the damaged area, the height and accessibility of the wall, and the depth of the deterioration. Surface tuckpointing to grind out and replace failing mortar joints costs less than structural work, which requires shoring up the wall to remove and replace fractured bricks. Other cost factors include matching vintage or discontinued brick styles and custom-tinting mortar to blend seamlessly with surrounding weathered masonry. On-site evaluations are standard to give an accurate, written estimate.",
+        "@type": "Answer",
+        "description": "Cost depends on the extent of damage, access to the wall, whether individual bricks must be replaced or just repointed, and the need for custom mortar matching."
+      }
+    }
+  ],
+  "description": "Cost depends on the extent of damage, access to the wall, whether individual bricks must be replaced or just repointed, and the need for custom mortar matching."
+}

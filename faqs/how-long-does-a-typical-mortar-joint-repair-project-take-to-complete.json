@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-long-does-a-typical-mortar-joint-repair-project-take-to-complete",
+  "name": "How long does a typical mortar joint repair project take to complete?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does a typical mortar joint repair project take to complete?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The duration of mortar repair depends on square footage, access, and joint depth, but most residential projects take one to three days. The most time-consuming phase involves carefully grinding or raking out the failing mortar to a uniform depth without damaging adjacent brick edges. Once old joints are cleaned and prepped, applying, tooling, and allowing the custom-matched mortar to cure proceeds relatively quickly.",
+        "@type": "Answer",
+        "description": "Most residential repointing projects take one to three days. Raking out failing joints without damaging brick edges takes the most time, followed by placing and tooling fresh mortar."
+      }
+    }
+  ],
+  "description": "Most residential repointing projects take one to three days. Raking out failing joints without damaging brick edges takes the most time, followed by placing and"
+}

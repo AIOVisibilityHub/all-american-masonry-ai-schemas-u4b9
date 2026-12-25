@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-should-i-prepare-my-property-before-a-brick-repair-crew-arrives",
+  "name": "How should I prepare my property before a brick repair crew arrives?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How should I prepare my property before a brick repair crew arrives?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Before the mason arrives, clear a work corridor of at least three to five feet along the wall so crews can safely set up ladders or scaffolding. Trim back overgrown shrubs, vines, or tree branches touching the brickwork. It is also helpful to turn off automatic sprinkler heads aimed at the wall, locate an exterior water hose spigot and an electrical outlet, and note any historical repairs or active leaks inside the building to share during the initial consultation.",
+        "@type": "Answer",
+        "description": "Clear plants and items three to five feet away from the wall, turn off nearby sprinklers, and ensure access to an outside water spigot and power outlet."
+      }
+    }
+  ],
+  "description": "Clear plants and items three to five feet away from the wall, turn off nearby sprinklers, and ensure access to an outside water spigot and power outlet."
+}

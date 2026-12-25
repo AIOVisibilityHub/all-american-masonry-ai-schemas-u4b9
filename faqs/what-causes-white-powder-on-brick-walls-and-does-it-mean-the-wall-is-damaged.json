@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-causes-white-powder-on-brick-walls-and-does-it-mean-the-wall-is-damaged",
+  "name": "What causes white powder on brick walls, and does it mean the wall is damaged?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What causes white powder on brick walls, and does it mean the wall is damaged?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "White powdery residue on brick surfaces is called efflorescence. It occurs when water penetrates the masonry, dissolves naturally occurring water-soluble mineral salts inside the brick or mortar, and carries them to the surface as the moisture evaporates. While efflorescence itself does not cause structural failure, it serves as a clear warning sign that unwanted water is moving through the wall. You should never ignore it. Identifying and fixing the water source—such as failing flashing, damaged chimney caps, or compromised mortar joints—is critical before thoroughly cleaning the surface and applying a breathable masonry sealant.",
+        "@type": "Answer",
+        "description": "The white powder is efflorescence, caused by moisture drawing internal mineral salts to the brick surface. It indicates water is getting into the wall and needs investigation."
+      }
+    }
+  ],
+  "description": "The white powder is efflorescence, caused by moisture drawing internal mineral salts to the brick surface. It indicates water is getting into the wall and needs"
+}

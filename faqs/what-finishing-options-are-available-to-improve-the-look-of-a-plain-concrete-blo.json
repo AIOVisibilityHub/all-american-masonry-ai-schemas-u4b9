@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-finishing-options-are-available-to-improve-the-look-of-a-plain-concrete-blo",
+  "name": "What finishing options are available to improve the look of a plain concrete block wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What finishing options are available to improve the look of a plain concrete block wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Standard CMU blocks have a utilitarian, industrial appearance, but multiple finishes can adapt them to residential and commercial properties. A common approach is applying a textured exterior stucco coat painted to blend with home siding. Walls can also be faced with natural or cultured stone veneer for an upscale look, split-face architectural blocks can be laid from the start for a textured stone effect, or custom precast concrete caps can be installed along the top course. Proper capping also sheds water, protecting internal cores from rain and snow infiltration.",
+        "@type": "Answer",
+        "description": "CMU walls can be surfaced with exterior stucco, faced with natural or cultured stone veneer, built with textured split-face block, or topped with decorative concrete caps."
+      }
+    }
+  ],
+  "description": "CMU walls can be surfaced with exterior stucco, faced with natural or cultured stone veneer, built with textured split-face block, or topped with decorative con"
+}

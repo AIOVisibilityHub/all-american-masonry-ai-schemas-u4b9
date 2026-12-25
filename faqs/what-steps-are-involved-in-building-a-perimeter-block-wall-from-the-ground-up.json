@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-steps-are-involved-in-building-a-perimeter-block-wall-from-the-ground-up",
+  "name": "What steps are involved in building a perimeter block wall from the ground up?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What steps are involved in building a perimeter block wall from the ground up?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Building a CMU perimeter wall involves site evaluation, excavation, footing installation, block laying, and structural grouting. The crew first digs a trench along the surveyed boundary to the required depth and width. Wooden forms are set, steel rebar is tied, and a continuous concrete footing is poured and allowed to cure. Masons then lay the concrete blocks course by course using high-strength mortar, maintaining level and plumb lines. Vertical rebar ties into the footing, and specified cells are filled with structural concrete grout. Once the wall structure cures, decorative caps, wall sealants, or surface veneers like stucco or stone can be added.",
+        "@type": "Answer",
+        "description": "Construction involves trench excavation, pouring reinforced concrete footings below the frost line, laying CMU blocks with mortar, placing rebar, and filling block cores with grout."
+      }
+    }
+  ],
+  "description": "Construction involves trench excavation, pouring reinforced concrete footings below the frost line, laying CMU blocks with mortar, placing rebar, and filling bl"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-long-does-a-typical-brick-construction-or-veneer-project-take-to-complete",
+  "name": "How long does a typical brick construction or veneer project take to complete?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does a typical brick construction or veneer project take to complete?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A small residential feature, like a brick entryway or decorative retaining wall, often takes three to five days once footings are ready. Larger commercial facades or comprehensive residential additions typically take several weeks depending on square footage, wall height, and staging needs. Cold weather can extend timelines because masonry work must stop or use heated enclosures when temperatures fall below freezing to prevent mortar failure. Proper planning accounts for permit inspections and concrete footing cure times before bricklaying begins.",
+        "@type": "Answer",
+        "description": "Small projects usually take three to five days, while larger commercial facades or additions require several weeks based on scale and weather conditions."
+      }
+    }
+  ],
+  "description": "Small projects usually take three to five days, while larger commercial facades or additions require several weeks based on scale and weather conditions."
+}

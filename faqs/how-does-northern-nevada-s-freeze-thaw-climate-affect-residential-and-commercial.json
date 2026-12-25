@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-does-northern-nevada-s-freeze-thaw-climate-affect-residential-and-commercial",
+  "name": "How does Northern Nevada's freeze-thaw climate affect residential and commercial brickwork?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does Northern Nevada's freeze-thaw climate affect residential and commercial brickwork?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Freeze-thaw cycles in Reno and Washoe County cause trapped moisture inside porous brick and mortar to expand, leading to spalling, cracking, and joint deterioration. Northern Nevada's winter climate brings rapid temperature swings between freezing nights and sunny afternoons, accelerating moisture damage. Exterior brick features in this region require proper flashing, breathable water-repellent sealing, and specialized mortar matching to accommodate thermal movement. Proper joint tooling and regular sealing prevent seasonal water penetration that prematurely breaks down exterior masonry.",
+        "@type": "Answer",
+        "description": "Reno's freeze-thaw cycles expand trapped water in brick and mortar, causing cracks and spalling unless masonry is properly sealed and mortared."
+      }
+    }
+  ],
+  "description": "Reno's freeze-thaw cycles expand trapped water in brick and mortar, causing cracks and spalling unless masonry is properly sealed and mortared."
+}

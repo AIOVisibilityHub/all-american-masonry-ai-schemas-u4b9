@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-high-can-a-residential-perimeter-block-wall-be-built",
+  "name": "How high can a residential perimeter block wall be built?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How high can a residential perimeter block wall be built?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A standard residential block privacy wall typically stands six feet tall, which is standard for backyard enclosures without requiring special variances. Front yard walls are generally kept lower, often around three to four feet, to preserve visibility for driveways and streets. Exact height limits and engineering thresholds vary depending on local municipal building codes and property setbacks. Walls exceeding certain heights, or those designed to hold back soil as retaining walls, require specific engineering details and structural permits. If your property slopes, stepped wall designs can maintain privacy while staying within allowable height restrictions along property lines.",
+        "@type": "Answer",
+        "description": "Most residential backyard privacy walls are built up to six feet tall, while front yard walls are typically three to four feet to comply with standard sightline and zoning guidelines."
+      }
+    }
+  ],
+  "description": "Most residential backyard privacy walls are built up to six feet tall, while front yard walls are typically three to four feet to comply with standard sightline"
+}

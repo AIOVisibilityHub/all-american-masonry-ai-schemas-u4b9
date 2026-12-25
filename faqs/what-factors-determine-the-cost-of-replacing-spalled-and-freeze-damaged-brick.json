@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-factors-determine-the-cost-of-replacing-spalled-and-freeze-damaged-brick",
+  "name": "What factors determine the cost of replacing spalled and freeze-damaged brick?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What factors determine the cost of replacing spalled and freeze-damaged brick?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Cost depends on the total number of damaged units, the height and accessibility of the wall, and the difficulty of matching the brick. Replacing a handful of ground-level bricks incurs basic labor and material setup charges, while work on multi-story chimneys or historic facades requires scaffolding and detailed sourcing. Before requesting an estimate, measure the approximate square footage of the damaged area, count visibly flaking bricks, note if matching spares were left behind from original construction, and confirm if poor roof runoff or sprinkler spray is directly soaking the masonry.",
+        "@type": "Answer",
+        "description": "Costs depend on the number of damaged bricks, scaffolding requirements, and sourcing matches. Identifying the water source and counting affected units helps scope the repair."
+      }
+    }
+  ],
+  "description": "Costs depend on the number of damaged bricks, scaffolding requirements, and sourcing matches. Identifying the water source and counting affected units helps sco"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/when-does-a-crack-in-a-brick-wall-indicate-a-serious-structural-issue",
+  "name": "When does a crack in a brick wall indicate a serious structural issue?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "When does a crack in a brick wall indicate a serious structural issue?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Hairline cracks along mortar lines may only need monitoring or minor tuckpointing, but wide stair-step cracks that run through both mortar and bricks usually signal foundation movement or structural settlement. Other warning signs include horizontal cracking across multiple courses, walls that lean or bow outward, and bricks that flake apart into powder. If you notice doors or windows sticking near the brick wall, the issue may involve broader structural shifting that requires a licensed mason to evaluate support points and footings.",
+        "@type": "Answer",
+        "description": "Diagonal stair-step cracks, horizontal fractures, and outward bowing indicate structural movement rather than simple cosmetic surface wear."
+      }
+    }
+  ],
+  "description": "Diagonal stair-step cracks, horizontal fractures, and outward bowing indicate structural movement rather than simple cosmetic surface wear."
+}

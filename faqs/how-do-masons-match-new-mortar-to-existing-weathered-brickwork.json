@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-masons-match-new-mortar-to-existing-weathered-brickwork",
+  "name": "How do masons match new mortar to existing, weathered brickwork?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do masons match new mortar to existing, weathered brickwork?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Matching older mortar requires analyzing both the color and the composition of the existing joints. A skilled mason scrapes a sample of the original mortar and tests it against various sand grades, lime content, and pigment tints. Beyond aesthetics, matching the mortar strength is critical: using modern, rigid Portland-heavy mortar on softer vintage brick can cause the brick faces to crack and pop under seasonal stress. Using a compatible mortar mix ensures the repaired section expands, contracts, and breathes naturally alongside the original wall.",
+        "@type": "Answer",
+        "description": "Masons match mortar by sampling original joints for sand texture and color, and formulating a mix with compatible strength so it won't crack older brick."
+      }
+    }
+  ],
+  "description": "Masons match mortar by sampling original joints for sand texture and color, and formulating a mix with compatible strength so it won't crack older brick."
+}

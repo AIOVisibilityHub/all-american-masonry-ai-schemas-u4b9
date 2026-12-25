@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-masons-match-new-mortar-to-weathered-or-historic-brick",
+  "name": "How do masons match new mortar to weathered or historic brick?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do masons match new mortar to weathered or historic brick?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Matching new mortar to existing brickwork requires balancing both physical composition and visual color. In older structures, historic brick was set with softer lime-based mortars, whereas modern construction typically uses harder Portland cement blends. Using a modern, rigid mortar on historic brick creates internal stress that causes the softer vintage bricks to crack and spall. A proper restoration process involves analyzing the existing joint depth, sand grain texture, and weathered coloration, then preparing custom test batches that dry to the correct shade before repointing the entire wall. This step preserves both the structural flexibility and the uniform appearance of your home.",
+        "@type": "Answer",
+        "description": "Masons analyze the age, sand texture, and hardness of the original mortar, mixing custom blends so the repair matches the weathered color without damaging softer historic bricks."
+      }
+    }
+  ],
+  "description": "Masons analyze the age, sand texture, and hardness of the original mortar, mixing custom blends so the repair matches the weathered color without damaging softe"
+}

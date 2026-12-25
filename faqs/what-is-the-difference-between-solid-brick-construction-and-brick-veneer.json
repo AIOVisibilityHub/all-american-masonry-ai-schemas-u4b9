@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-is-the-difference-between-solid-brick-construction-and-brick-veneer",
+  "name": "What is the difference between solid brick construction and brick veneer?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What is the difference between solid brick construction and brick veneer?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Solid brick construction uses multiple wythes of structural, load-bearing brick tied together to form the entire wall. In contrast, brick veneer consists of a single non-structural layer of brick installed on the exterior of a wood or steel-framed building. Veneer relies on the home's framing for structural support, with metal wall ties holding the brick upright and an air gap behind it to manage drainage. The tradeoff is that veneer is less expensive and easier to insulate, while solid brick offers exceptional durability and fire resistance but requires substantial concrete footings and higher material investment. Most modern residential builds use veneer, whereas historic Reno homes often feature structural brick.",
+        "@type": "Answer",
+        "description": "Solid brick walls are load-bearing and multiple layers thick. Brick veneer is a single decorative layer anchored to an interior frame with a drainage gap between them."
+      }
+    }
+  ],
+  "description": "Solid brick walls are load-bearing and multiple layers thick. Brick veneer is a single decorative layer anchored to an interior frame with a drainage gap betwee"
+}

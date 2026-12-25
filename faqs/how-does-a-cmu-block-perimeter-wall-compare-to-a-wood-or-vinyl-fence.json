@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-does-a-cmu-block-perimeter-wall-compare-to-a-wood-or-vinyl-fence",
+  "name": "How does a CMU block perimeter wall compare to a wood or vinyl fence?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does a CMU block perimeter wall compare to a wood or vinyl fence?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "CMU block walls provide unmatched structural durability, wind resistance, and fire safety compared to wood, vinyl, or chain-link fencing. Unlike wood, concrete block never rots, warps, or requires periodic board replacement, and unlike vinyl, it does not become brittle from sun exposure. The primary tradeoff is higher upfront cost and a more labor-intensive installation requiring an excavated concrete footing. However, for property owners seeking zero ongoing maintenance, security against vehicle impact or high winds, and effective sound dampening, block provides a permanent solution with a much longer functional lifespan.",
+        "@type": "Answer",
+        "description": "CMU walls cost more initially but never rot, burn, or warp like wood and vinyl. They offer superior wind resistance, sound dampening, and security with virtually zero long-term maintenance."
+      }
+    }
+  ],
+  "description": "CMU walls cost more initially but never rot, burn, or warp like wood and vinyl. They offer superior wind resistance, sound dampening, and security with virtuall"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-long-does-it-take-to-construct-a-residential-cmu-block-wall",
+  "name": "How long does it take to construct a residential CMU block wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does it take to construct a residential CMU block wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A standard residential CMU block wall project generally takes between three to seven working days, depending on the wall's dimensions and site access. Preparation and trench excavation take one to two days, followed by pouring the concrete footing, which requires at least 24 to 48 hours of curing before supporting heavy masonry units. Stacking blocks, placing steel reinforcement, and pumping core grout take another one to three days. Complex jobs involving engineered retaining walls, deep terracing, or specialty stone veneer facing will extend the active timeline.",
+        "@type": "Answer",
+        "description": "Most residential CMU walls take three to seven working days, accounting for footing excavation, concrete curing, block laying, and grouting."
+      }
+    }
+  ],
+  "description": "Most residential CMU walls take three to seven working days, accounting for footing excavation, concrete curing, block laying, and grouting."
+}

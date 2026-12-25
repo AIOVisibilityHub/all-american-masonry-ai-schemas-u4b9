@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-is-the-difference-between-a-cmu-perimeter-wall-and-a-cmu-retaining-wall",
+  "name": "What is the difference between a CMU perimeter wall and a CMU retaining wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What is the difference between a CMU perimeter wall and a CMU retaining wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The primary difference comes down to lateral earth pressure and engineering requirements. A standard CMU boundary or privacy wall is designed to handle vertical gravity loads and lateral wind pressure, standing freely on a balanced concrete footing. A CMU retaining wall holds back tons of soil, requiring wider reinforced footings, specific rebar spacing, solid-grouted cells, and integrated drainage systems such as weep holes and gravel backfill to relieve hydrostatic water pressure. Without dedicated drainage and correct structural sizing, trapped moisture behind a retaining wall can cause cracking, shifting, or structural failure.",
+        "@type": "Answer",
+        "description": "Perimeter walls handle wind and privacy, while retaining walls require wider footings, rebar engineering, and drainage systems to hold back heavy soil."
+      }
+    }
+  ],
+  "description": "Perimeter walls handle wind and privacy, while retaining walls require wider footings, rebar engineering, and drainage systems to hold back heavy soil."
+}

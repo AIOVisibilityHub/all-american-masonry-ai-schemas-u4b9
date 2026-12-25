@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-i-prepare-before-scheduling-a-consultation-for-a-cmu-block-wall",
+  "name": "What should I prepare before scheduling a consultation for a CMU block wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I prepare before scheduling a consultation for a CMU block wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Before calling for an on-site estimate, locate your property pins or boundary survey to verify exactly where your fence line sits. Determine your functional goals—such as basic boundary demarcation, privacy, security, sound reduction, or retaining sloped soil. It is also helpful to check homeowner association (HOA) architectural guidelines regarding allowable wall heights and materials, ensure clear physical access to the work area for equipment and materials, and call 811 to map any buried utility lines running along the fence corridor.",
+        "@type": "Answer",
+        "description": "Locate your property boundaries, check HOA guidelines for height and finish restrictions, clear physical access to the site, and know whether the wall must retain soil or provide privacy."
+      }
+    }
+  ],
+  "description": "Locate your property boundaries, check HOA guidelines for height and finish restrictions, clear physical access to the site, and know whether the wall must reta"
+}

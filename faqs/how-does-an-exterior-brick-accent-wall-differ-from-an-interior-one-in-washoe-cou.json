@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-does-an-exterior-brick-accent-wall-differ-from-an-interior-one-in-washoe-cou",
+  "name": "How does an exterior brick accent wall differ from an interior one in Washoe County?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does an exterior brick accent wall differ from an interior one in Washoe County?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Exterior brick accent walls in Washoe County must endure significant winter freeze-thaw cycles that interior walls never face. Exterior masonry requires grade-SW (Severe Weathering) brick and exterior-rated mortar mixes designed to resist moisture absorption, which causes spalling when trapped water freezes. Interior brick accent walls are protected from weather and focus primarily on aesthetics, structural backing support, and low-dust joint tooling rather than freeze-thaw ratings and specialized exterior flashing systems.",
+        "@type": "Answer",
+        "description": "Exterior walls require severe-weather-rated brick and mortar to withstand freeze-thaw cracking, whereas interior walls focus on weight support and aesthetic joint tooling."
+      }
+    }
+  ],
+  "description": "Exterior walls require severe-weather-rated brick and mortar to withstand freeze-thaw cracking, whereas interior walls focus on weight support and aesthetic joi"
+}

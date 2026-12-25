@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-does-northern-nevada-s-freeze-thaw-climate-affect-brick-mortar-joints",
+  "name": "How does Northern Nevada's freeze-thaw climate affect brick mortar joints?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does Northern Nevada's freeze-thaw climate affect brick mortar joints?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Northern Nevada experiences intense freeze-thaw cycles and wide daily temperature swings, making sound mortar joints essential for preventing severe frost damage. In areas like Reno and Washoe County, water seeps into minor cracks in deteriorating mortar during winter afternoons; when temperatures drop below freezing at night, that trapped moisture expands, popping off brick faces (spalling) and breaking joint bonds. Repointing removes vulnerable, crumbling joints and seals the exterior before winter arrives. Proper mortar selection suited for local arid and freezing conditions ensures the masonry flexes and sheds moisture without premature breakdown.",
+        "@type": "Answer",
+        "description": "Frequent winter freezing and thawing expands moisture trapped inside cracked mortar, causing brick faces to pop off and joints to crumble if left unsealed."
+      }
+    }
+  ],
+  "description": "Frequent winter freezing and thawing expands moisture trapped inside cracked mortar, causing brick faces to pop off and joints to crumble if left unsealed."
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-does-northern-nevada-s-freeze-thaw-climate-affect-cmu-block-wall-constructio",
+  "name": "How does Northern Nevada’s freeze-thaw climate affect CMU block wall construction?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does Northern Nevada’s freeze-thaw climate affect CMU block wall construction?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Northern Nevada experiences intense seasonal freeze-thaw cycles and hot, arid summers, which demand proper footing depth and moisture management. If a block wall or its footing sits above the local frost line, winter freezing and thawing can heave the foundation, cracking the mortar joints and shifting the blocks. In areas across Reno, Sparks, and Washoe County, a CMU wall must be constructed on a poured concrete footing placed deep enough to clear frost levels, accompanied by proper drainage or backfill waterproofing when supporting earth.",
+        "@type": "Answer",
+        "description": "Freeze-thaw cycles can heave shallow foundations. In Northern Nevada, CMU walls require footings poured below the frost line and solid drainage to prevent winter ground shifting and mortar cracking."
+      }
+    }
+  ],
+  "description": "Freeze-thaw cycles can heave shallow foundations. In Northern Nevada, CMU walls require footings poured below the frost line and solid drainage to prevent winte"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-long-does-a-typical-brick-wall-repair-project-take",
+  "name": "How long does a typical brick wall repair project take?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does a typical brick wall repair project take?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Most minor to moderate brick wall repairs take between one and three days to finish. Tuckpointing a localized area or swapping out a handful of broken bricks can often be completed in a single day. Larger projects—such as rebuilding damaged corners, addressing extensive moisture damage, or fixing long structural cracks—take several days to allow for careful brick removal, rebuilding, and proper mortar curing. Cold or wet weather can also extend curing times, as fresh mortar requires specific temperature conditions to set with full strength.",
+        "@type": "Answer",
+        "description": "Most brick wall repairs take one to three days, though extensive rebuilds or cold-weather curing requirements can add time to the schedule."
+      }
+    }
+  ],
+  "description": "Most brick wall repairs take one to three days, though extensive rebuilds or cold-weather curing requirements can add time to the schedule."
+}

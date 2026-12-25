@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/when-do-brick-walls-need-structural-repairs-instead-of-standard-maintenance",
+  "name": "When do brick walls need structural repairs instead of standard maintenance?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "When do brick walls need structural repairs instead of standard maintenance?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "You should schedule repairs when you notice cracked bricks, crumbling mortar joints, white powdery efflorescence, or gaps between the brick and window frames. In areas like Sparks and Reno, hairline cracks can allow melting snow to enter walls, where refreezing widens gaps and displaces whole brick courses. Catching loose mortar early allows for tuckpointing, which costs significantly less than rebuilding bowed or shifting walls. Ignoring cracked lintels above doors or windows can eventually cause masonry loads to drop onto the frames below.",
+        "@type": "Answer",
+        "description": "Bowing walls, stepped cracks along mortar lines, spalling brick faces, and rusted, sagging lintels signal the need for structural intervention."
+      }
+    }
+  ],
+  "description": "Bowing walls, stepped cracks along mortar lines, spalling brick faces, and rusted, sagging lintels signal the need for structural intervention."
+}

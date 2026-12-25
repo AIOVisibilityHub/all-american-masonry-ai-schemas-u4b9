@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-i-know-if-my-brick-wall-needs-repair-or-a-complete-rebuild",
+  "name": "How do I know if my brick wall needs repair or a complete rebuild?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I know if my brick wall needs repair or a complete rebuild?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Repair is typically the right choice when damage is isolated to surface issues like crumbling mortar, hairline cracks, or a few spalled brick faces. In these cases, tuckpointing and replacing individual damaged units will restore structural integrity without a full teardown. However, if your wall shows significant outward bowing, wide stair-step cracks through both brick and mortar, or foundation settlement, rebuilding part or all of the wall is often necessary. A licensed masonry contractor can inspect the wall to determine whether the core masonry is compromised or if targeted repairs will suffice.",
+        "@type": "Answer",
+        "description": "Repair works well for crumbling mortar or a few cracked bricks. Rebuilding is necessary if the wall is leaning, bowing, or showing wide cracks from foundation settlement."
+      }
+    }
+  ],
+  "description": "Repair works well for crumbling mortar or a few cracked bricks. Rebuilding is necessary if the wall is leaning, bowing, or showing wide cracks from foundation s"
+}

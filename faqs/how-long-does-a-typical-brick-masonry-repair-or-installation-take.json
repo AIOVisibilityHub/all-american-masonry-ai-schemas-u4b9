@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-long-does-a-typical-brick-masonry-repair-or-installation-take",
+  "name": "How long does a typical brick masonry repair or installation take?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does a typical brick masonry repair or installation take?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Professional brick repairs typically take anywhere from a single day for minor repointing to several weeks for large-scale rebuilds or commercial facades. A straightforward project, like patching localized cracks or repointing a front entryway, often wraps up in one to two days. Rebuilding an exterior chimney or constructing a custom brick outdoor kitchen and patio usually takes three to five business days. Factors that extend timelines include custom material lead times, deep demolition requirements, permit approvals, and freezing winter temperatures, which require specialized curing protection to ensure mortar gains full structural strength without freezing.",
+        "@type": "Answer",
+        "description": "Small tuckpointing jobs usually take 1 to 2 days, while chimney rebuilds or custom outdoor brick features typically take 3 to 5 days, depending on scope and weather."
+      }
+    }
+  ],
+  "description": "Small tuckpointing jobs usually take 1 to 2 days, while chimney rebuilds or custom outdoor brick features typically take 3 to 5 days, depending on scope and wea"
+}

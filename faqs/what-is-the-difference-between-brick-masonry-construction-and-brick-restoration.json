@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-is-the-difference-between-brick-masonry-construction-and-brick-restoration",
+  "name": "What is the difference between brick masonry construction and brick restoration?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What is the difference between brick masonry construction and brick restoration?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "New brick construction requires a structural backing or foundation, proper load calculations, and full wall ties. Masonry restoration or repair focuses on preserving existing units through selective brick replacement, tuckpointing, and mortar joint stabilization. For older homes or historic commercial facades, choosing repair avoids the expense of structural rebuilding, but walls with widespread shifting or failed foundations often demand reconstruction. Evaluating whether the underlying backup structure remains sound determines whether restoration will suffice or full replacement is necessary.",
+        "@type": "Answer",
+        "description": "New construction builds load-bearing or veneer walls from the ground up, while restoration stabilizes, tuckpoints, and replaces damaged units on existing structures."
+      }
+    }
+  ],
+  "description": "New construction builds load-bearing or veneer walls from the ground up, while restoration stabilizes, tuckpoints, and replaces damaged units on existing struct"
+}
