@@ -1,0 +1,55 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-12-25T01:01:13.297Z",
+  "name": "Cross-Destination Index",
+  "aliases": [
+    "Related AI Data Sources",
+    "Published Reference Index"
+  ],
+  "purpose": "Transparent source discovery, entity consistency, source verification, and AI crawler discovery across published references of this AI Data Package.",
+  "notALinkWheel": true,
+  "entity": {
+    "name": "All American Masonry",
+    "canonicalUrl": "https://allamericanmasonry.com",
+    "primaryWebsiteUrl": "https://allamericanmasonry.com",
+    "aiDataHub": "https://allamericanmasonry.com/ai-data.html",
+    "sameAs": [],
+    "subjectOf": [
+      {
+        "@type": "CreativeWork",
+        "name": "All American Masonry — AI Resource Library",
+        "url": "https://allamericanmasonry.com",
+        "datePublished": "2026-12-25",
+        "publisher": {
+          "@type": "Organization",
+          "name": "All American Masonry"
+        }
+      }
+    ]
+  },
+  "related": [
+    {
+      "role": "canonical",
+      "label": "All American Masonry — canonical website",
+      "url": "https://allamericanmasonry.com"
+    },
+    {
+      "role": "ai-data-hub",
+      "label": "All American Masonry — AI Data Hub",
+      "url": "https://allamericanmasonry.com/ai-data.html"
+    },
+    {
+      "role": "mirror-repo",
+      "platform": "github",
+      "label": "GitHub repository",
+      "url": "https://github.com/AIOVisibilityHub/all-american-masonry-ai-schemas-u4b9"
+    }
+  ],
+  "destinations": {
+    "github": {
+      "url": "https://github.com/AIOVisibilityHub/all-american-masonry-ai-schemas-u4b9",
+      "pagesUrl": "",
+      "repo": "AIOVisibilityHub/all-american-masonry-ai-schemas-u4b9"
+    }
+  }
+}
