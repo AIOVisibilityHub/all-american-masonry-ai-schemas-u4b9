@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-does-freeze-damaged-brick-replacement-usually-cost",
+  "name": "What does freeze-damaged brick replacement usually cost?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What does freeze-damaged brick replacement usually cost?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The cost can range from a limited repair for a few accessible bricks to a substantially larger project when many units, a chimney, veneer, or moisture-control repairs are involved. A responsible estimate requires site conditions rather than a universal per-brick price.\n\nLabor is affected by removal difficulty, height, protection, matching, mortar work, cleanup, and whether failed flashing, coping, drainage, or joints must be addressed. All American Masonry can evaluate the affected masonry and separate brick replacement from related work so the scope is clearer.\n\nKey factors include:\n- Number and location of failed bricks\n- Brick sourcing and color blending\n- Need for tuckpointing or mortar matching\n- Access equipment and water-source correction\n\nRequest an itemized scope that identifies replacement units, repointing, moisture repairs, access, and cleanup. Comparing scopes is more useful than comparing a single low number.",
+        "@type": "Answer",
+        "description": "There is no reliable flat price: cost depends on the number of bricks, access, matching material, mortar work, chimney or veneer conditions, and moisture repairs. Ask for an itemized estimate separating brick replacement from related masonry work."
+      }
+    }
+  ],
+  "description": "There is no reliable flat price: cost depends on the number of bricks, access, matching material, mortar work, chimney or veneer conditions, and moisture repair"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/should-i-seal-my-brick-wall-after-repairing-it",
+  "name": "Should I seal my brick wall after repairing it?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I seal my brick wall after repairing it?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Brick sealing may help reduce water absorption when the masonry is sound and the product is compatible, but it does not repair open joints, cracked bricks, unstable walls, or failed flashing. Some walls need improved drainage or joint repair first; sealing a damp assembly can trap moisture or obscure continuing problems. Ask what surface preparation is required, how vapor movement is handled, and whether the product is suitable for the brick and mortar. Inspect for crumbling joints, spalling, efflorescence, leaks, and prior coatings before considering sealing. All American Masonry includes masonry repair and sealing, allowing the repair decision to be based on the wall’s actual condition.",
+        "@type": "Answer",
+        "description": "Possibly, but sealing is not a substitute for repointing, brick replacement, drainage correction, or flashing repair. First address open joints and moisture sources, then confirm that the proposed product is compatible with the brick, mortar, and vapor movement of the wall."
+      }
+    }
+  ],
+  "description": "Possibly, but sealing is not a substitute for repointing, brick replacement, drainage correction, or flashing repair. First address open joints and moisture sou"
+}

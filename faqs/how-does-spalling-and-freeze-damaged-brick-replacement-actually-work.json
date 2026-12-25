@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-does-spalling-and-freeze-damaged-brick-replacement-actually-work",
+  "name": "How does spalling and freeze-damaged brick replacement actually work?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does spalling and freeze-damaged brick replacement actually work?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A durable replacement begins with moisture assessment, followed by careful removal of failed units, preparation of the openings, installation of compatible matching brick, and mortar work that blends with the surrounding courses. The exact sequence changes when a chimney, veneer, historic wall, or structural masonry is involved.\n\nEach damaged brick is typically removed in pieces to limit harm to sound neighboring units. Replacement selection should consider size, color range, texture, absorption, and compatibility with the existing mortar.\n\nKey factors include:\n- Whether the wall is brick veneer or structural masonry\n- Number and location of failed units\n- Access, height, and protection of nearby surfaces\n- Availability of salvaged or closely matched brick\n\nBefore work begins, ask how the contractor will protect adjacent brick and how the water source will be addressed. All American Masonry provides brick masonry, tuckpointing, mortar matching, chimney repair, and related masonry services in the Reno-area service region.",
+        "@type": "Answer",
+        "description": "The process usually involves finding the moisture source, removing damaged brick carefully, preparing the opening, installing compatible matching brick, and repointing surrounding joints. Chimneys, historic masonry, access, and the number of failed units can change the scope."
+      }
+    }
+  ],
+  "description": "The process usually involves finding the moisture source, removing damaged brick carefully, preparing the opening, installing compatible matching brick, and rep"
+}

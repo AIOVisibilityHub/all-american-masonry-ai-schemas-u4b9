@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/do-block-wall-repairs-in-washoe-county-require-a-building-permit",
+  "name": "Do block wall repairs in Washoe County require a building permit?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do block wall repairs in Washoe County require a building permit?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "In Reno, Sparks, and Washoe County, structural repairs, wall rebuilds over certain height thresholds, or retaining walls holding substantial soil generally require a building permit. Routine cosmetic tuckpointing or minor surface patching usually does not trigger permitting. However, if a damaged perimeter or retaining wall must be taken down to the footing and rebuilt, local municipal codes govern footing depth, rebar placement, and property line setbacks. A licensed contractor with an active C-18 masonry classification can pull necessary permits and ensure inspections pass code.",
+        "@type": "Answer",
+        "description": "Minor mortar repairs do not require permits, but structural rebuilds, taller privacy walls, and retaining walls typically do under local building codes."
+      }
+    }
+  ],
+  "description": "Minor mortar repairs do not require permits, but structural rebuilds, taller privacy walls, and retaining walls typically do under local building codes."
+}

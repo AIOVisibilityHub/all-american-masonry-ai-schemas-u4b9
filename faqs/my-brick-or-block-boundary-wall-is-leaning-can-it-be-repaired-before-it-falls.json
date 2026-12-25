@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/my-brick-or-block-boundary-wall-is-leaning-can-it-be-repaired-before-it-falls",
+  "name": "My brick or block boundary wall is leaning—can it be repaired before it falls?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "My brick or block boundary wall is leaning—can it be repaired before it falls?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A loose or leaning perimeter wall should be treated as a safety concern, not ordinary cosmetic maintenance. Keep people, pets, and vehicles away from the affected area, avoid pushing or bracing it yourself, and request a prompt masonry assessment. Key factors include the amount of lean, loose caps or blocks, footing condition, drainage, nearby excavation, and whether the wall retains soil. Temporary measures may not make the wall safe if the base or foundation has shifted. All American Masonry works on CMU block and perimeter walls in Reno, Sparks, Spanish Springs, and surrounding Washoe County communities.",
+        "@type": "Answer",
+        "description": "Keep people and vehicles away and arrange a prompt inspection. A leaning wall may need sections removed and rebuilt rather than patched, particularly if drainage, footing movement, retained soil, or loose caps are involved. Do not push, brace, or dismantle it without professional guidance."
+      }
+    }
+  ],
+  "description": "Keep people and vehicles away and arrange a prompt inspection. A leaning wall may need sections removed and rebuilt rather than patched, particularly if drainag"
+}

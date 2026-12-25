@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-a-mason-really-match-old-brick-or-will-the-repair-always-stand-out",
+  "name": "Can a mason really match old brick, or will the repair always stand out?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can a mason really match old brick, or will the repair always stand out?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**Direct answer:** Matching old brick exactly may not be possible, but a skilled repair can often blend replacement units by matching size, texture, color range, and placement. Mortar color and joint tooling also strongly affect the finished appearance.\n\n**Context:** Brick varies within the same wall because of manufacturing, weathering, and sun exposure. Salvaged or custom-matched brick may be needed for historic or highly visible work.\n\n**Key factors:**\n- Manufacturer, age, dimensions, and surface texture\n- Weathering and color variation across the elevation\n- Visibility of the repair and pattern of placement\n- Mortar color, aggregate, profile, and tooling\n\n**Practical guidance:** Ask for a sample or mock-up and approve it in natural light before broad replacement. Avoid judging a fresh mortar match before it has cured and dried fully.\n\n**Soft positioning:** All American Masonry provides brick repair and mortar matching for older and newer masonry throughout its service area.",
+        "@type": "Answer",
+        "description": "An exact match is not guaranteed, but brick size, texture, weathering, placement, mortar color, and joint profile can be blended carefully. Request a sample area and evaluate it in natural light after the mortar has cured."
+      }
+    }
+  ],
+  "description": "An exact match is not guaranteed, but brick size, texture, weathering, placement, mortar color, and joint profile can be blended carefully. Request a sample are"
+}

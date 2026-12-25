@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-can-i-match-a-new-brick-accent-wall-to-the-old-brick-in-my-reno-home",
+  "name": "How can I match a new brick accent wall to the old brick in my Reno home?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How can I match a new brick accent wall to the old brick in my Reno home?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Color matching older brick requires more than choosing a similar red or brown. The match may involve size, surface texture, firing variation, weathering, mortar color, joint profile, and the pattern of surrounding masonry.\\n\\n**Context:** A replacement that looks close in a showroom may appear different beside sun-faded or historic brick. Mortar that is too hard, too dark, or too light can make the repair stand out.\\n\\n**Key factors:**\\n- Original brick dimensions and texture\\n- Weathering, staining, and sun exposure\\n- Mortar color, hardness, and joint profile\\n- Salvaged, custom, or standard replacement options\\n\\n**Practical guidance:** Provide close-up and full-wall photographs, and preserve a loose brick or mortar sample if available. Request a sample or test area before approving a large repair or new adjoining accent.\\n\\nAll American Masonry performs historic brick restoration and mortar matching in the Reno area.",
+        "@type": "Answer",
+        "description": "Match size, texture, color variation, weathering, mortar color, and joint profile—not just the brick’s dominant color. Save samples if possible, provide close and full-wall photos, and approve a test area before larger work, especially on older homes."
+      }
+    }
+  ],
+  "description": "Match size, texture, color variation, weathering, mortar color, and joint profile—not just the brick’s dominant color. Save samples if possible, provide close a"
+}

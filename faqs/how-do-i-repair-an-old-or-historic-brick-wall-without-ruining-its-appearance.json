@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-i-repair-an-old-or-historic-brick-wall-without-ruining-its-appearance",
+  "name": "How do I repair an old or historic brick wall without ruining its appearance?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I repair an old or historic brick wall without ruining its appearance?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Historic brick should be repaired with attention to the original brick, mortar, joint profile, bond pattern, and visible finish. Replacing sound historic material unnecessarily can reduce the wall's character and may create compatibility problems. Key factors include age, previous repairs, mortar hardness, brick dimensions, color variation, and whether the facade has decorative details. Photograph the wall before work and ask how salvaged or custom-matched materials will be selected. All American Masonry provides historic brick and stone restoration for older Reno properties, including mortar matching and careful localized repair.",
+        "@type": "Answer",
+        "description": "Preserve sound historic brick whenever possible and match the original mortar, joint profile, bond, dimensions, and color variation. Avoid choosing a harder mortar simply because it is stronger. Document the facade first and ask how replacement materials and test panels will be handled."
+      }
+    }
+  ],
+  "description": "Preserve sound historic brick whenever possible and match the original mortar, joint profile, bond, dimensions, and color variation. Avoid choosing a harder mor"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-i-know-if-an-existing-retaining-wall-is-failing",
+  "name": "How do I know if an existing retaining wall is failing?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I know if an existing retaining wall is failing?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Early signs of failure include outward leaning, horizontal cracking along mortar joints, bulging in the wall face, and soil pulling away from the top edge. You may also notice standing water or mud pooling at the base, which points to clogged or missing drainage pipes. Small hairline cracks in surface mortar can often be tuckpointed, but significant leaning or structural displacement indicates footing failure or excessive hydrostatic pressure that typically requires rebuilding the affected section with proper drainage and reinforcement.",
+        "@type": "Answer",
+        "description": "Signs of failure include leaning, bulging masonry, horizontal cracks across mortar joints, soil subsidence behind the wall, and water pooling due to clogged drainage."
+      }
+    }
+  ],
+  "description": "Signs of failure include leaning, bulging masonry, horizontal cracks across mortar joints, soil subsidence behind the wall, and water pooling due to clogged dra"
+}

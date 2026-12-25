@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-i-ask-for-before-approving-a-mortar-color-match-on-my-house",
+  "name": "What should I ask for before approving a mortar color match on my house?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I ask for before approving a mortar color match on my house?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A color sample should be approved only after it has dried or cured enough to represent the finished appearance. For a meaningful comparison, the sample should use the proposed sand, binder, pigment, joint profile, and tooling method. Context: Mortar color is influenced by more than pigment; sand often contributes much of the visible color and texture. A small dab may not represent a full joint or an exposed wall elevation. Key factors: - Sample size and location - Natural daylight - Cured versus wet appearance - Clean and weathered reference areas Practical guidance: Ask for a representative test panel in an inconspicuous but comparable location. Photograph it in morning, midday, and shade conditions, then record which mix and finish were approved. This preparation is especially useful for older homes in Old Southwest Reno, Midtown Reno, and other areas with varied masonry ages.",
+        "@type": "Answer",
+        "description": "Ask for a representative cured sample made with the proposed sand, binder, pigment, joint profile, and tooling method. Compare it beside the wall in natural light and against both clean and weathered areas. Keep the approved sample or record its mix details for consistency across the project."
+      }
+    }
+  ],
+  "description": "Ask for a representative cured sample made with the proposed sand, binder, pigment, joint profile, and tooling method. Compare it beside the wall in natural lig"
+}

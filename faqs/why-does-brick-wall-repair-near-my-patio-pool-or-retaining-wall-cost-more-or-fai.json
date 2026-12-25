@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/why-does-brick-wall-repair-near-my-patio-pool-or-retaining-wall-cost-more-or-fai",
+  "name": "Why does brick wall repair near my patio, pool, or retaining wall cost more or fail differently?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why does brick wall repair near my patio, pool, or retaining wall cost more or fail differently?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A wall beside a driveway, patio, pool, or retaining area needs more than a visual brick match. Movement, drainage, soil pressure, splashback, salts, and access can change the correct repair. Key factors include whether the wall retains soil, where water drains, nearby hardscape, freeze-thaw exposure, and whether the wall supports a cap or fence. Photograph the base, top, adjacent surfaces, and drainage routes before requesting an estimate. All American Masonry works on perimeter walls, patios, pool coping, retaining walls, and brick or stone features in communities including Damonte Ranch and Spanish Springs.",
+        "@type": "Answer",
+        "description": "Adjacent hardscape, retained soil, splashback, drainage, access, and freeze-thaw exposure can affect both the cause and repair method. Show the wall base, top, nearby drains, pool or patio edges, and any soil pressure so the scope addresses the surrounding conditions rather than only the visible brick."
+      }
+    }
+  ],
+  "description": "Adjacent hardscape, retained soil, splashback, drainage, access, and freeze-thaw exposure can affect both the cause and repair method. Show the wall base, top,"
+}

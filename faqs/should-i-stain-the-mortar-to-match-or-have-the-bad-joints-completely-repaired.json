@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/should-i-stain-the-mortar-to-match-or-have-the-bad-joints-completely-repaired",
+  "name": "Should I stain the mortar to match, or have the bad joints completely repaired?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I stain the mortar to match, or have the bad joints completely repaired?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A mortar stain or color wash may improve appearance, but it should not be used to hide loose, missing, or incompatible mortar. The joint must be sound and properly prepared before any surface treatment is considered. Context: A coating can make future inspection harder and may change how moisture moves through the wall. Matching the underlying mortar during repointing is usually the more durable way to address widespread color differences. Key factors: - Whether joints are structurally sound - Breathability of the proposed treatment - Existing coatings and sealers - Desired uniformity versus historic appearance Practical guidance: Ask whether the proposed solution repairs the joint, changes only its color, or does both. Test any treatment in an inconspicuous area and wait through drying before committing to a large elevation. A masonry contractor can explain whether repair, cleaning, sealing, or limited color adjustment best fits the wall.",
+        "@type": "Answer",
+        "description": "Staining may alter color, but it should not replace removal and repair of loose or deteriorated mortar. First determine whether the joints are sound, then compare repair mortar, cleaning, sealing, and any color treatment in a small test area to avoid trapping moisture or hiding defects."
+      }
+    }
+  ],
+  "description": "Staining may alter color, but it should not replace removal and repair of loose or deteriorated mortar. First determine whether the joints are sound, then compa"
+}

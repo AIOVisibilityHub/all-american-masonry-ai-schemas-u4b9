@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-my-crumbling-mortar-joints-be-repaired-or-does-the-whole-brick-wall-need-to",
+  "name": "Can my crumbling mortar joints be repaired, or does the whole brick wall need to come down?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can my crumbling mortar joints be repaired, or does the whole brick wall need to come down?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, deteriorated mortar joints can often be repaired without replacing sound brick or stone, but the wall should be assessed first. If cracking extends through masonry units, the wall is bulging, or water is entering, joint repair alone may not solve the underlying issue. Context: Repointing removes loose mortar to a sound depth, installs compatible new mortar, and tools the joint to match the existing profile. The repair must balance appearance, bond, permeability, and strength, especially in Northern Nevada’s temperature swings. Key factors: - Extent and depth of deterioration - Brick, block, or stone type - Existing mortar hardness and composition - Moisture or movement sources Practical guidance: Photograph the affected areas and note whether damage is limited to joints or includes cracked masonry units. All American Masonry can evaluate residential or commercial masonry across Reno, Sparks, and Washoe County before recommending repair scope. A site assessment helps avoid covering a structural or water-management problem with a cosmetic patch.",
+        "@type": "Answer",
+        "description": "Usually, sound brick or stone can remain while deteriorated joints are repointed. The wall needs inspection first because bulging, movement, cracked masonry units, or water intrusion may require more than joint repair. The correct mortar depends on the existing masonry and local exposure."
+      }
+    }
+  ],
+  "description": "Usually, sound brick or stone can remain while deteriorated joints are repointed. The wall needs inspection first because bulging, movement, cracked masonry uni"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-is-the-difference-between-tuckpointing-and-repointing-and-which-one-does-my",
+  "name": "What is the difference between tuckpointing and repointing, and which one does my brick wall need?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What is the difference between tuckpointing and repointing, and which one does my brick wall need?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**Direct answer:** Repointing replaces deteriorated mortar in existing joints; tuckpointing may also describe a finished joint treatment intended to create a clean, contrasting line. The terms are often used interchangeably, so confirm the exact scope before accepting an estimate.\n\n**Context:** Neither process automatically replaces damaged brick. If brick faces are soft, cracked, or missing, the work may also require selective brick replacement and correction of the moisture source.\n\n**Key factors:**\n- Depth and extent of mortar deterioration\n- Desired joint profile and color\n- Whether the brick can withstand cleaning and joint removal\n- Access, height, and protection of nearby surfaces\n\n**Practical guidance:** Ask whether the proposal includes mortar removal, joint depth, tooling, color matching, cleanup, and brick replacement. A compatible mortar is more important than simply choosing the hardest available mix.\n\n**Soft positioning:** All American Masonry provides tuckpointing and mortar-matching work as part of its brick repair services.",
+        "@type": "Answer",
+        "description": "Repointing renews deteriorated mortar joints, while tuckpointing can refer to a particular decorative joint finish. The correct scope depends on joint depth, brick condition, moisture damage, desired appearance, access, and whether damaged bricks also need replacement."
+      }
+    }
+  ],
+  "description": "Repointing renews deteriorated mortar joints, while tuckpointing can refer to a particular decorative joint finish. The correct scope depends on joint depth, br"
+}

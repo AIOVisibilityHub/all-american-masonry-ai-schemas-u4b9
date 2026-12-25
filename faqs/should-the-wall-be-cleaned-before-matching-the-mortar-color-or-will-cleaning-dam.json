@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/should-the-wall-be-cleaned-before-matching-the-mortar-color-or-will-cleaning-dam",
+  "name": "Should the wall be cleaned before matching the mortar color, or will cleaning damage the brick?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should the wall be cleaned before matching the mortar color, or will cleaning damage the brick?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Cleaning can reveal the original mortar color, but aggressive cleaning may damage soft brick, stone, or the joint surface. The cleaning method should be selected after identifying the masonry and whether the discoloration is dirt, efflorescence, paint, algae, or deteriorated mortar. Context: A dirty wall can make a correctly matched repair appear too light or too dark. Cleaning only part of an elevation may also create a new contrast. Key factors: - Type and age of masonry - Staining cause - Existing sealers or coatings - Need for a uniform elevation appearance Practical guidance: Test any cleaning method in a discreet area and let it dry before comparing colors. Do not pressure-wash fragile or historic masonry without professional guidance. Ask whether the proposed scope includes cleaning, mortar repair, sealing, or only color matching so each step is evaluated separately.",
+        "@type": "Answer",
+        "description": "Often, color assessment is more reliable after appropriate cleaning, but the method must suit the masonry. Test first because aggressive washing can damage soft brick, stone, or joints. Identify whether the discoloration is dirt, efflorescence, paint, or mortar deterioration before choosing cleaning or repair."
+      }
+    }
+  ],
+  "description": "Often, color assessment is more reliable after appropriate cleaning, but the method must suit the masonry. Test first because aggressive washing can damage soft"
+}

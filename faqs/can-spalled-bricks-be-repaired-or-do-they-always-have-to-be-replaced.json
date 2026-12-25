@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-spalled-bricks-be-repaired-or-do-they-always-have-to-be-replaced",
+  "name": "Can spalled bricks be repaired, or do they always have to be replaced?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can spalled bricks be repaired, or do they always have to be replaced?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Not every spalled brick must automatically be replaced, but a missing face, deep erosion, softness, cracking through the unit, or loose material usually means replacement is the durable option. Shallow, stable surface damage may sometimes be monitored after the moisture source is corrected.\n\nRepointing repairs mortar joints; it does not recreate a brick face that has broken away. All American Masonry can distinguish brick-unit failure from joint deterioration and determine whether the affected area needs isolated replacement, repointing, or broader rebuilding.\n\nKey factors include:\n- Depth and extent of material loss\n- Whether the brick sounds hollow or crumbles when examined\n- Moisture exposure and drainage conditions\n- The age, size, texture, and hardness of the existing masonry\n\nDo not cover severe damage with paint or a surface patch before inspection. A site review provides a better basis for choosing limited repair rather than unnecessary replacement.",
+        "@type": "Answer",
+        "description": "Shallow, stable surface damage may not require brick removal, but bricks with missing faces, deep erosion, cracks, softness, or crumbling usually need replacement. Repointing alone repairs mortar joints, not lost brick material."
+      }
+    }
+  ],
+  "description": "Shallow, stable surface damage may not require brick removal, but bricks with missing faces, deep erosion, cracks, softness, or crumbling usually need replaceme"
+}

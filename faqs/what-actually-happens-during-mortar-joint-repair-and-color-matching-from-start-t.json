@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-actually-happens-during-mortar-joint-repair-and-color-matching-from-start-t",
+  "name": "What actually happens during mortar joint repair and color matching from start to finish?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What actually happens during mortar joint repair and color matching from start to finish?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The work typically includes condition review, mortar and color assessment, sample approval, joint preparation, installation, tooling, curing protection, and cleanup. The duration depends on repair area, access, weather, and whether brick, block, stone, or chimney work is included. Context: A small patch may be completed quickly, while a large elevation or historic restoration requires staged work and more sample testing. Removing loose material carefully is essential so sound masonry is not damaged. Key factors: - Amount and depth of defective mortar - Number of colors or joint profiles - Access and staging - Weather during curing Practical guidance: Before approving an estimate, ask for the sequence of work and what must remain undisturbed. Confirm how the crew will control dust, protect adjacent surfaces, and handle color approval. All American Masonry’s full-service masonry background allows joint repair to be considered alongside related brick, stone, block, and sealing needs.",
+        "@type": "Answer",
+        "description": "The usual sequence is inspection, color and texture assessment, cured sample approval, removal of defective mortar, installation of compatible new mortar, tooling, curing protection, and cleanup. Project length depends on area, access, masonry type, weather, and whether related brick or stone repairs are needed."
+      }
+    }
+  ],
+  "description": "The usual sequence is inspection, color and texture assessment, cured sample approval, removal of defective mortar, installation of compatible new mortar, tooli"
+}

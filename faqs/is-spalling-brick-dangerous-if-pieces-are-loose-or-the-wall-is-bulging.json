@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/is-spalling-brick-dangerous-if-pieces-are-loose-or-the-wall-is-bulging",
+  "name": "Is spalling brick dangerous if pieces are loose or the wall is bulging?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is spalling brick dangerous if pieces are loose or the wall is bulging?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Loose or bulging masonry should be treated as a safety concern, not merely a cosmetic defect. Keep people, vehicles, and equipment away from the area and arrange an inspection before attempting to remove pieces or wash the wall.\n\nThe risk depends on the height, amount of loose material, wall alignment, and whether the masonry is part of a chimney, veneer, retaining wall, or other structure. All American Masonry works on residential and commercial masonry, including brick, block, stone, chimneys, retaining walls, patios, and related features.\n\nKey factors include:\n- Falling fragments or visibly loose units\n- Bulging, leaning, or stepped cracking\n- Damage above doors, walkways, or occupied areas\n- Weather forecast and continued water exposure\n\nUse photographs from a safe distance and describe any recent movement when requesting service. Do not rely on tape, adhesive, or surface patching to secure unstable masonry.",
+        "@type": "Answer",
+        "description": "It can be. Keep people and equipment away from loose or bulging areas, avoid removing material yourself, and request an inspection promptly. Height, wall movement, falling fragments, and whether the area is a chimney or veneer affect urgency."
+      }
+    }
+  ],
+  "description": "It can be. Keep people and equipment away from loose or bulging areas, avoid removing material yourself, and request an inspection promptly. Height, wall moveme"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/do-i-need-a-building-permit-for-a-retaining-wall-in-washoe-county",
+  "name": "Do I need a building permit for a retaining wall in Washoe County?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need a building permit for a retaining wall in Washoe County?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Most local building departments require an engineered permit for retaining walls that measure over four feet in total height, measured from the bottom of the footing to the top of the wall. In Reno, Sparks, and Washoe County, permits are also required if a shorter wall supports an extra load, such as a driveway, patio, or steep slope above it. Before building begins, you must determine whether plans require structural engineering calculations and formal permit submittals to ensure local code compliance and property safety.",
+        "@type": "Answer",
+        "description": "A permit is generally required in Washoe County for walls over four feet tall from the footing base, or shorter walls that support surcharges like slopes or driveways."
+      }
+    }
+  ],
+  "description": "A permit is generally required in Washoe County for walls over four feet tall from the footing base, or shorter walls that support surcharges like slopes or dri"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-i-know-if-an-old-block-wall-can-be-repaired-or-needs-to-be-replaced",
+  "name": "How do I know if an old block wall can be repaired or needs to be replaced?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I know if an old block wall can be repaired or needs to be replaced?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Whether a block wall can be repaired or needs replacement depends on the condition of its foundation and the extent of structural movement. Hairline mortar cracks or minor surface spalling can often be resolved through tuckpointing, selective block replacement, and application of a protective masonry sealer. However, if the wall leans noticeably, has wide stair-step cracks through the blocks, or separates from its footings, the concrete foundation has likely shifted or failed. In cases of significant foundation heaving from freeze-thaw cycles or tree root damage, dismantling the affected section and pouring a new, reinforced footing is necessary to restore structural safety.",
+        "@type": "Answer",
+        "description": "Minor mortar cracks and surface wear can be repaired with tuckpointing, but leaning walls, wide structural fractures, or shifting foundations typically require rebuilding."
+      }
+    }
+  ],
+  "description": "Minor mortar cracks and surface wear can be repaired with tuckpointing, but leaning walls, wide structural fractures, or shifting foundations typically require"
+}

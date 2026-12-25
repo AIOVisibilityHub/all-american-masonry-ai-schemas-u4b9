@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-i-keep-replacement-bricks-from-spalling-again-next-winter",
+  "name": "How do I keep replacement bricks from spalling again next winter?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I keep replacement bricks from spalling again next winter?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Spalling can recur when the wall remains exposed to the same moisture path, even if the replacement work itself is sound. Prevention focuses on keeping water from entering or remaining in the masonry, not on applying a universal coating to every brick.\n\nUseful checks include mortar joints, chimney crowns, caps, flashing, roof drainage, downspouts, grading, irrigation, and vegetation or soil against the wall. All American Masonry can address masonry-related items such as tuckpointing, sealing, chimney repairs, brick repair, and rebuilding when the inspection supports them.\n\nKey factors include:\n- Where water first contacts the wall\n- Whether joints shed water properly\n- Seasonal irrigation and roof runoff\n- The brick’s porosity and exposure\n\nAfter repair, keep gutters and downspouts clear, avoid directing sprinklers at masonry, and watch for new staining or flaking. Ask whether sealing is appropriate for the specific brick; an unsuitable coating can trap moisture.",
+        "@type": "Answer",
+        "description": "Correct the water source, maintain sound mortar joints, keep roof runoff and irrigation away from the wall, and monitor for staining or new flaking. Sealing is not universal; ask whether the particular brick can benefit without trapping moisture."
+      }
+    }
+  ],
+  "description": "Correct the water source, maintain sound mortar joints, keep roof runoff and irrigation away from the wall, and monitor for staining or new flaking. Sealing is"
+}

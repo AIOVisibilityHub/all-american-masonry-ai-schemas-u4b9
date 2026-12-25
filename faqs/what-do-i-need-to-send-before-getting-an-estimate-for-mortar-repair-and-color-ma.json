@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-do-i-need-to-send-before-getting-an-estimate-for-mortar-repair-and-color-ma",
+  "name": "What do I need to send before getting an estimate for mortar repair and color matching?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What do I need to send before getting an estimate for mortar repair and color matching?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The most useful information is the masonry type, approximate age, damaged-area dimensions, photographs, access conditions, and history of prior repairs. Details about water entry, seasonal changes, and desired appearance also help define the right scope. Context: A close-up photo shows joint condition, while wider photos reveal wall alignment, access, and how visible a color difference will be. Samples of loose original mortar can provide additional clues. Key factors: - Close and wide photographs in daylight - Approximate linear footage or wall dimensions - Brick, block, stone, veneer, or chimney identification - Previous coatings, sealers, and repairs Practical guidance: Take photos without filters and include a ruler or familiar object for scale. Note whether the wall is interior or exterior, shaded or sun-exposed, and reachable without special equipment. Providing this information to All American Masonry can make the initial consultation more productive without replacing an on-site evaluation.",
+        "@type": "Answer",
+        "description": "Send daylight photos from close and wide angles, approximate dimensions, masonry type, building age if known, access details, and any history of repairs, coatings, or water entry. A loose mortar fragment can help with matching. The information supports an initial discussion, but site conditions determine the final scope."
+      }
+    }
+  ],
+  "description": "Send daylight photos from close and wide angles, approximate dimensions, masonry type, building age if known, access details, and any history of repairs, coatin"
+}

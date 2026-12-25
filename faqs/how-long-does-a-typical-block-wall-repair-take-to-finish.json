@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-long-does-a-typical-block-wall-repair-take-to-finish",
+  "name": "How long does a typical block wall repair take to finish?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does a typical block wall repair take to finish?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Most residential block wall repairs take between one and three days to complete, depending on the scope of demolition, excavation, and curing time. Minor tuckpointing and surface block replacements can often wrap up in a single working day. Larger projects—such as excavating behind a leaning boundary wall, pouring a new concrete footing, and resetting reinforcement bars—require extra time for the concrete foundation to cure before masons lay the new block tiers. Weather conditions like freezing winter temperatures can also adjust the daily work schedule.",
+        "@type": "Answer",
+        "description": "Most residential repairs take one to three days, though foundation reconstruction and soil excavation can extend the timeline."
+      }
+    }
+  ],
+  "description": "Most residential repairs take one to three days, though foundation reconstruction and soil excavation can extend the timeline."
+}

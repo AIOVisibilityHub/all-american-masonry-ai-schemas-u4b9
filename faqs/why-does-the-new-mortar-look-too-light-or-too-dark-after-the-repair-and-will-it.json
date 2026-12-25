@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/why-does-the-new-mortar-look-too-light-or-too-dark-after-the-repair-and-will-it",
+  "name": "Why does the new mortar look too light or too dark after the repair, and will it blend in?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why does the new mortar look too light or too dark after the repair, and will it blend in?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "New mortar commonly looks different from the surrounding wall at first, so color should be evaluated after the sample has cured and dried. A close match can still appear brighter because old joints are weathered or stained. Context: Lighting, moisture, tooling pressure, sand distribution, and the age of adjacent joints all affect appearance. A contractor should not promise that fresh material will immediately look identical to decades-old mortar. Key factors: - Cure time and moisture content - Clean versus dirty reference areas - Daylight and viewing angle - Joint texture and profile Practical guidance: Approve a representative sample rather than a tiny dab hidden in shade. Compare it at different times of day and against the average condition of the wall. If the completed work remains noticeably inconsistent after curing, document the areas and discuss whether additional blending or a revised finish is appropriate.",
+        "@type": "Answer",
+        "description": "Fresh mortar often looks different while it cures, and older joints may be darker from weathering or dirt. Compare a cured sample in natural light against the wall’s average condition. If the contrast remains after curing, discuss the finish, tooling, and possible blending options with the contractor."
+      }
+    }
+  ],
+  "description": "Fresh mortar often looks different while it cures, and older joints may be darker from weathering or dirt. Compare a cured sample in natural light against the w"
+}

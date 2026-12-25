@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/does-a-brick-accent-wall-need-to-be-sealed-especially-outside-in-washoe-county",
+  "name": "Does a brick accent wall need to be sealed, especially outside in Washoe County?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Does a brick accent wall need to be sealed, especially outside in Washoe County?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Sealing is not automatically required, and it should not be used to hide moisture or defective joints. Whether a sealer makes sense depends on the brick product, exposure, porosity, desired appearance, and manufacturer instructions.\\n\\n**Context:** Exterior protection works best when water entry is addressed through sound joints, caps, drainage, and transitions. An unsuitable coating can alter color, trap moisture, or make future repairs harder.\\n\\n**Key factors:**\\n- Interior or exterior location\\n- Existing coatings and efflorescence\\n- Breathability and water-repellent performance\\n- Maintenance and appearance goals\\n\\n**Practical guidance:** Ask what product is proposed, what it changes visually, and how it will affect later tuckpointing or repairs. Never seal an actively damp wall before the source is corrected.\\n\\nAll American Masonry offers masonry sealing and repair assessments for brick and related masonry surfaces.",
+        "@type": "Answer",
+        "description": "Not always. Sealing depends on the brick, exposure, porosity, appearance, and product instructions. Correct moisture entry and failed joints first, then confirm that a breathable, compatible sealer will help rather than trap water or complicate future repairs."
+      }
+    }
+  ],
+  "description": "Not always. Sealing depends on the brick, exposure, porosity, appearance, and product instructions. Correct moisture entry and failed joints first, then confirm"
+}

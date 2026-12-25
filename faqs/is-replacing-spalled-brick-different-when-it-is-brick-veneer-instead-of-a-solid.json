@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/is-replacing-spalled-brick-different-when-it-is-brick-veneer-instead-of-a-solid",
+  "name": "Is replacing spalled brick different when it is brick veneer instead of a solid brick wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is replacing spalled brick different when it is brick veneer instead of a solid brick wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Brick veneer repairs require attention to the visible brick as well as the cavity, backing, flashing, and drainage details behind it. Replacing only the face may not solve water entry if the underlying assembly is allowing moisture to collect or reach the wall interior.\n\nThe scope depends on whether the damaged brick is a nonstructural veneer or part of structural masonry. All American Masonry handles brick masonry, mortar matching, tuckpointing, stone veneer, block work, and related repairs, allowing the assessment to account for the type of wall involved.\n\nKey factors include:\n- Veneer versus structural brick construction\n- Condition of joints, openings, and flashing\n- Signs of trapped moisture or staining inside\n- Extent of damage around windows, doors, or corners\n\nTell the contractor whether the wall is known to be veneer and disclose any interior dampness or prior exterior work. Ask how the proposed repair will address the drainage plane and surrounding details.",
+        "@type": "Answer",
+        "description": "Yes. Veneer repairs may require checking the cavity, backing, flashing, and drainage details behind the visible brick, while structural masonry also raises alignment and stability concerns. Identify the wall type and report any interior dampness before work begins."
+      }
+    }
+  ],
+  "description": "Yes. Veneer repairs may require checking the cavity, backing, flashing, and drainage details behind the visible brick, while structural masonry also raises alig"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/is-repairing-brick-veneer-different-from-repairing-a-solid-brick-wall",
+  "name": "Is repairing brick veneer different from repairing a solid brick wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is repairing brick veneer different from repairing a solid brick wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Brick veneer repair differs from repairing a freestanding or structural masonry wall. Veneer may have drainage, flashing, anchors, and a supporting wall behind it, so a visible crack or loose brick does not reveal the full problem. Key factors include bulging, gaps around openings, moisture stains, missing flashing, and movement at joints. Do not attach heavy features or seal over drainage openings without understanding the wall assembly. Provide interior and exterior photos, especially around windows and doors, so the repair plan accounts for water management. All American Masonry handles brick masonry and related repair work for residential and commercial properties.",
+        "@type": "Answer",
+        "description": "Yes. Veneer can depend on flashing, drainage, anchors, and the supporting wall behind it, so loose or cracked brick may be a symptom of a deeper issue. Inspect openings, drainage details, moisture stains, and bulging before choosing between joint repair, brick replacement, or rebuilding."
+      }
+    }
+  ],
+  "description": "Yes. Veneer can depend on flashing, drainage, anchors, and the supporting wall behind it, so loose or cracked brick may be a symptom of a deeper issue. Inspect"
+}

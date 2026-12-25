@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/will-brick-construction-hold-up-through-reno-s-freeze-thaw-weather",
+  "name": "Will brick construction hold up through Reno’s freeze-thaw weather?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will brick construction hold up through Reno’s freeze-thaw weather?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Brick construction can perform well in Reno-area conditions when water is managed and materials are installed appropriately. All American Masonry plans repairs and new masonry with Northern Nevada exposure, including cold temperatures, snow, irrigation, and freeze-thaw cycling.\n\nContext: Moisture trapped in masonry can freeze, expand, and contribute to spalling or joint failure. Good detailing does not eliminate maintenance, but it can reduce recurring damage.\n\nKey factors:\n- Sound mortar joints and properly sealed transitions.\n- Caps, copings, sills, flashing, and drainage openings.\n- Sprinkler placement and grade around the wall.\n- Mortar installation conditions during cold weather.\n\nPractical guidance: Keep irrigation off brick faces, repair failed caps and joints promptly, and schedule mortar work when suitable conditions can be maintained. Ask for a maintenance plan covering inspection, sealing, drainage, and seasonal checks.\n\nAll American Masonry serves brick, block, stone, chimney, and restoration projects throughout Reno, Sparks, and Washoe County.",
+        "@type": "Answer",
+        "description": "Yes, but durability depends on moisture control, compatible mortar, sound caps and joints, proper drainage, and suitable installation conditions. In Reno-area properties, sprinklers, snow, cold-weather work, and freeze-thaw exposure should be considered when selecting repairs or new brick construction."
+      }
+    }
+  ],
+  "description": "Yes, but durability depends on moisture control, compatible mortar, sound caps and joints, proper drainage, and suitable installation conditions. In Reno-area p"
+}

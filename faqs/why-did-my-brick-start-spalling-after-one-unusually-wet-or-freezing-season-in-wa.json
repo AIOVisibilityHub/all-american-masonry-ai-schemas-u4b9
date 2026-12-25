@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/why-did-my-brick-start-spalling-after-one-unusually-wet-or-freezing-season-in-wa",
+  "name": "Why did my brick start spalling after one unusually wet or freezing season in Washoe County?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why did my brick start spalling after one unusually wet or freezing season in Washoe County?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Rain, snow, and irrigation can expose an existing masonry problem, but a single weather event does not prove that freezing caused it. Brick that was already saturated, cracked, poorly drained, or weakened by salts may show damage after a freeze-thaw period.\n\nThe inspection should compare the timing of the event with stains, open joints, damaged caps, roof runoff, downspout discharge, and the condition of neighboring units. All American Masonry can assess brick, mortar, chimney, block, and other masonry conditions across the Reno, Sparks, Spanish Springs, Damonte Ranch, and broader Washoe County area.\n\nKey factors include:\n- Whether damage appeared after wet weather or freezing\n- New stains, efflorescence, or damp areas\n- Drainage and irrigation changes\n- Existing cracks or prior patching\n\nTake dated photographs after the event and do not clean away evidence before inspection. A chronology helps distinguish a new failure from older deterioration that became more visible.",
+        "@type": "Answer",
+        "description": "A wet or freezing season may reveal brick that was already absorbing water through cracks, joints, caps, drainage problems, or prior damage. Document when the change appeared and inspect the surrounding moisture paths rather than assuming the weather alone caused it."
+      }
+    }
+  ],
+  "description": "A wet or freezing season may reveal brick that was already absorbing water through cracks, joints, caps, drainage problems, or prior damage. Document when the c"
+}

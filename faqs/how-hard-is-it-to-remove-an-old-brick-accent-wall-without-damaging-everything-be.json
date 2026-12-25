@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-hard-is-it-to-remove-an-old-brick-accent-wall-without-damaging-everything-be",
+  "name": "How hard is it to remove an old brick accent wall without damaging everything behind it?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How hard is it to remove an old brick accent wall without damaging everything behind it?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Removing an old brick accent wall may reveal damaged drywall, adhesive residue, framing issues, or masonry that needs repair. The cost and disruption depend on how the material was attached and whether the backing can be restored cleanly.\\n\\n**Context:** Mortar-set veneer, adhesive-mounted thin brick, full brick, and panels each create different demolition conditions. A wall near plumbing, electrical devices, fireplaces, or built-ins needs extra planning.\\n\\n**Key factors:**\\n- Attachment method and material thickness\\n- Condition of drywall, sheathing, or masonry behind it\\n- Dust, debris, and access\\n- Trim, outlets, flooring, and adjacent finishes\\n\\n**Practical guidance:** Ask whether removal, disposal, wall repair, repainting, and trim restoration are included in the quote. Photograph adjoining floors and finishes before demolition so protection needs are clear.\\n\\nAll American Masonry can assess existing masonry and outline repair or replacement work before demolition begins.",
+        "@type": "Answer",
+        "description": "Removal can be straightforward or disruptive depending on whether the wall uses panels, adhesive, mortar-set veneer, or full brick. Ask about backing repair, dust protection, disposal, trim, outlets, flooring, and repainting before approving demolition."
+      }
+    }
+  ],
+  "description": "Removal can be straightforward or disruptive depending on whether the wall uses panels, adhesive, mortar-set veneer, or full brick. Ask about backing repair, du"
+}

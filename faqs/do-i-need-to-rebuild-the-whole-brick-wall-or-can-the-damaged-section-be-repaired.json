@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/do-i-need-to-rebuild-the-whole-brick-wall-or-can-the-damaged-section-be-repaired",
+  "name": "Do I need to rebuild the whole brick wall, or can the damaged section be repaired?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need to rebuild the whole brick wall, or can the damaged section be repaired?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "For most homes, brick wall repair does not require replacing the entire facade. Localized repointing, selective brick replacement, or a small rebuild can preserve sound masonry when the rest of the wall is stable. Full replacement becomes more plausible when deterioration is widespread, the wall has persistent movement, or previous repairs are incompatible and extensive. Key factors include percentage of damaged area, structural movement, water history, matching availability, and access. Ask for repair and replacement options with the expected tradeoffs, not just one predetermined scope. All American Masonry can evaluate both localized and larger residential or commercial masonry work.",
+        "@type": "Answer",
+        "description": "A full rebuild is not automatically necessary. Stable walls often respond to selective brick replacement, repointing, or a localized rebuild. Widespread deterioration, persistent movement, severe water damage, or incompatible prior work may justify a larger scope, which should be explained with repair alternatives."
+      }
+    }
+  ],
+  "description": "A full rebuild is not automatically necessary. Stable walls often respond to selective brick replacement, repointing, or a localized rebuild. Widespread deterio"
+}

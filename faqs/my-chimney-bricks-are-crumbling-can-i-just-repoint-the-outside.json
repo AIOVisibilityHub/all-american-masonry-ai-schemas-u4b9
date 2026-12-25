@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/my-chimney-bricks-are-crumbling-can-i-just-repoint-the-outside",
+  "name": "My chimney bricks are crumbling—can I just repoint the outside?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "My chimney bricks are crumbling—can I just repoint the outside?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A chimney should be inspected when mortar is crumbling, bricks are spalling, the cap is cracked, the chimney leans, the flue liner is questioned, or water appears around the fireplace. All American Masonry performs chimney repairs and rebuilds, but fuel-burning appliance safety may require coordination with an appropriately qualified inspection professional.\n\nContext: Chimney damage can involve the crown, flashing, masonry, flue, or interior liner. Exterior repointing alone may not resolve water entry or combustion-related concerns.\n\nKey factors:\n- Crown, cap, flashing, and roof intersection.\n- Brick and mortar loss above the roofline.\n- Leaning, open joints, or separated sections.\n- Fireplace type and any interior smoke or odor concerns.\n\nPractical guidance: Stop using the fireplace if masonry is falling, smoke enters the room, or a safety concern is suspected. Photograph the roofline from the ground and provide the chimney’s age, fuel type, and prior repair history.\n\nA focused evaluation helps separate masonry restoration from appliance or flue inspection needs.",
+        "@type": "Answer",
+        "description": "Not always. Crumbling bricks may accompany crown, flashing, flue, leaning, or water-entry problems. Arrange an inspection before repointing, and stop using the fireplace if masonry is falling or smoke enters the room. Exterior masonry work may need coordination with a separate flue specialist."
+      }
+    }
+  ],
+  "description": "Not always. Crumbling bricks may accompany crown, flashing, flue, leaning, or water-entry problems. Arrange an inspection before repointing, and stop using the"
+}

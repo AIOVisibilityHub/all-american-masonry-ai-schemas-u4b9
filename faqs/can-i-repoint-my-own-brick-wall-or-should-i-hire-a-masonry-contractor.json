@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-i-repoint-my-own-brick-wall-or-should-i-hire-a-masonry-contractor",
+  "name": "Can I repoint my own brick wall, or should I hire a masonry contractor?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I repoint my own brick wall, or should I hire a masonry contractor?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**Direct answer:** DIY brick repair is reasonable only for minor, accessible cosmetic work when the wall is stable and you understand the materials. Chimneys, retaining walls, tall façades, structural cracks, extensive repointing, and historic masonry are better assessed by an experienced mason.\n\n**Context:** Grinding or chiseling joints too deeply can damage brick edges, while using incompatible mortar can accelerate deterioration. Safety risks increase around roofs, lifts, unstable walls, and falling debris.\n\n**Key factors:**\n- Height and accessibility of the repair\n- Evidence of movement, water entry, or instability\n- Brick and mortar compatibility\n- Required tools, dust control, and surface protection\n\n**Practical guidance:** Do not fill structural cracks or coat spalling brick as a temporary fix without understanding the cause. If you request professional help, provide photos, dimensions, access details, and prior repair information.\n\n**Soft positioning:** All American Masonry can evaluate repairs that exceed practical homeowner work and handle residential or commercial masonry projects.",
+        "@type": "Answer",
+        "description": "DIY work may suit a small, stable, accessible area, but chimneys, tall walls, movement, water damage, historic brick, and extensive joint failure call for professional assessment. Incorrect joint removal or mortar selection can damage otherwise sound brick."
+      }
+    }
+  ],
+  "description": "DIY work may suit a small, stable, accessible area, but chimneys, tall walls, movement, water damage, historic brick, and extensive joint failure call for profe"
+}

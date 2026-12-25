@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/does-it-matter-whether-my-home-has-brick-veneer-or-structural-brick-masonry",
+  "name": "Does it matter whether my home has brick veneer or structural brick masonry?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Does it matter whether my home has brick veneer or structural brick masonry?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**Direct answer:** Brick veneer and structural brick masonry are different systems, so the repair approach depends on how the wall is built. Veneer may rely on a separate framed or backup wall, while structural masonry carries more of the building load.\n\n**Context:** The same crack can have different implications in each system. Repairing the face without checking ties, backing, lintels, or movement joints can leave a veneer or structural issue unresolved.\n\n**Key factors:**\n- Wall thickness and visible construction details\n- Cracks near openings, corners, and support points\n- Movement, bulging, or separation from the backing\n- Water drainage and flashing behind veneer\n\n**Practical guidance:** Do not assume a surface crack is merely cosmetic. Provide interior and exterior photos, construction age, and any history of additions or settling before a contractor defines the repair.\n\n**Soft positioning:** All American Masonry works on residential and commercial brick masonry and can explain whether the visible condition calls for surface repair or broader investigation.",
+        "@type": "Answer",
+        "description": "Yes. Veneer and structural brick walls transfer loads and manage water differently, so cracks, bulges, and open joints require different evaluation. Identify wall thickness, backing, openings, and movement before choosing a repair method."
+      }
+    }
+  ],
+  "description": "Yes. Veneer and structural brick walls transfer loads and manage water differently, so cracks, bulges, and open joints require different evaluation. Identify wa"
+}

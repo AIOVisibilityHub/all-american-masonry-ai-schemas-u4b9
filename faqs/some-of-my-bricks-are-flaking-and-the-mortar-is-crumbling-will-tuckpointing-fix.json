@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/some-of-my-bricks-are-flaking-and-the-mortar-is-crumbling-will-tuckpointing-fix",
+  "name": "Some of my bricks are flaking and the mortar is crumbling—will tuckpointing fix both problems?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Some of my bricks are flaking and the mortar is crumbling—will tuckpointing fix both problems?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Brick face flaking, called spalling, is not automatically solved by repointing. Spalling can result from moisture, freeze-thaw cycling, incompatible mortar, coatings, or other conditions that affect how water enters and leaves the wall.\n\nIf the brick surface is already separating, replacing joints alone may leave damaged units in place. The inspection should distinguish cosmetic surface wear from bricks that have lost meaningful face or structural capacity.\n\nKey factors:\n- Depth and spread of the brick-face loss\n- Moisture source and saturation pattern\n- Mortar hardness compared with the brick\n- Whether damaged units can be replaced to match\n\nDo not seal or paint spalling bricks before the cause is understood. Ask whether the scope includes brick replacement, moisture correction, and compatible repointing where needed.\n\nAll American Masonry handles brick masonry repair and historic restoration, which may be relevant when joint and brick deterioration occur together.",
+        "@type": "Answer",
+        "description": "Not necessarily. Repointing repairs mortar joints, while flaking brick may require moisture correction, brick replacement, or a different restoration approach. Ask the contractor to identify the cause of spalling and separate joint work from damaged-unit repairs."
+      }
+    }
+  ],
+  "description": "Not necessarily. Repointing repairs mortar joints, while flaking brick may require moisture correction, brick replacement, or a different restoration approach."
+}

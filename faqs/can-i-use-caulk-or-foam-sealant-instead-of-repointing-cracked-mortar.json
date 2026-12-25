@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-i-use-caulk-or-foam-sealant-instead-of-repointing-cracked-mortar",
+  "name": "Can I use caulk or foam sealant instead of repointing cracked mortar?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I use caulk or foam sealant instead of repointing cracked mortar?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Filling mortar cracks with silicone caulk or foam is a temporary fix that often causes worse long-term masonry damage. Caulking traps moisture behind the synthetic bead instead of allowing the masonry assembly to breathe and naturally shed water. When winter freezing hits, trapped moisture accelerates spalling and destroys adjacent blocks. While caulk offers quick, cheap application, the practical tradeoff is premature wall failure. Proper mortar removal and tuckpointing with compatible cement-lime blends preserve structural integrity and appearance.",
+        "@type": "Answer",
+        "description": "No. Caulk traps moisture inside the wall, which accelerates freeze-thaw damage. Proper tuckpointing with compatible mortar is required for lasting results."
+      }
+    }
+  ],
+  "description": "No. Caulk traps moisture inside the wall, which accelerates freeze-thaw damage. Proper tuckpointing with compatible mortar is required for lasting results."
+}

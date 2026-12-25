@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/why-are-my-bricks-flaking-and-falling-apart-and-can-sealing-fix-it",
+  "name": "Why are my bricks flaking and falling apart, and can sealing fix it?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why are my bricks flaking and falling apart, and can sealing fix it?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Spalling is flaking, peeling, or crumbling at the brick face, and it should not be covered without addressing moisture. Water can enter through failed joints, defective caps, poor drainage, or exposed surfaces; freezing and thawing can then damage the brick. Key factors include how deeply the face has deteriorated, whether adjacent joints are failing, and whether staining or dampness is present. Avoid sealing a wet wall or pressure-washing aggressively, because trapped moisture or surface damage can worsen the problem. Ask for an inspection that identifies the water path, replaces unsound brick where needed, and considers compatible masonry sealing after repairs. All American Masonry performs brick repair and sealing in Northern Nevada.",
+        "@type": "Answer",
+        "description": "Flaking brick, called spalling, is often linked to moisture and freeze-thaw exposure, but failed mortar, coatings, salts, or drainage details may also contribute. Sealing alone will not repair damaged brick or stop an active water source; the cause and unsound masonry need attention first."
+      }
+    }
+  ],
+  "description": "Flaking brick, called spalling, is often linked to moisture and freeze-thaw exposure, but failed mortar, coatings, salts, or drainage details may also contribut"
+}

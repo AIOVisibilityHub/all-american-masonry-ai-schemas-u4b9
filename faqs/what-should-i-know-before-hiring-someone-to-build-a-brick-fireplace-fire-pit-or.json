@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-i-know-before-hiring-someone-to-build-a-brick-fireplace-fire-pit-or",
+  "name": "What should I know before hiring someone to build a brick fireplace, fire pit, or BBQ?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I know before hiring someone to build a brick fireplace, fire pit, or BBQ?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**Direct answer:** Outdoor fireplaces, fire pits, and BBQs require masonry designed for heat, weather, fuel type, and the surrounding surface. The scope should distinguish decorative veneer from the heat-exposed firebox and include a safe, durable layout.\n\n**Context:** Heat-resistant components, ventilation, clearances, and weather exposure affect material selection and construction details. A veneer that looks appropriate may not be suitable inside the firebox.\n\n**Key factors:**\n- Wood, gas, or other fuel source\n- Firebox materials and heat exposure\n- Drainage, caps, hearth, and freeze-thaw protection\n- Location relative to structures, landscaping, and utilities\n\n**Practical guidance:** Share the intended fuel, dimensions, appliances, and site location before design begins. Confirm which portions are masonry work and which may require separate utility, appliance, or inspection coordination.\n\n**Soft positioning:** All American Masonry builds custom indoor and outdoor fireplaces, hearths, BBQs, and fire pits as part of its masonry services.",
+        "@type": "Answer",
+        "description": "Tell the contractor the fuel type, intended dimensions, appliance details, site location, and desired finish. The design must account for the heat-exposed firebox, hearth, ventilation, drainage, weather exposure, and coordination with utilities or inspections."
+      }
+    }
+  ],
+  "description": "Tell the contractor the fuel type, intended dimensions, appliance details, site location, and desired finish. The design must account for the heat-exposed fireb"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-i-know-what-mortar-to-use-on-an-old-brick-house",
+  "name": "How do I know what mortar to use on an old brick house?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I know what mortar to use on an old brick house?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Do not choose mortar by color alone. The replacement mortar should be compatible with the brick’s strength, porosity, age, joint profile, and exposure; All American Masonry can evaluate samples and match the appearance without sacrificing masonry performance.\n\nContext: A visually similar mortar can still behave poorly if it is too hard, too weak, too dense, or unable to accommodate moisture movement. Historic brick and older soft-fired brick deserve especially careful treatment.\n\nKey factors:\n- Existing mortar hardness and composition.\n- Brick absorption, weathering, and surface condition.\n- Joint width, tooling, color, and aggregate appearance.\n- Exposure to snow, irrigation, wind, and temperature swings.\n\nPractical guidance: Keep a loose mortar sample if available and ask for a small test panel before full installation. Compare the panel after it dries, because wet mortar can look substantially different.\n\nMortar matching is part of All American Masonry’s brick restoration and tuckpointing work in Northern Nevada.",
+        "@type": "Answer",
+        "description": "The correct mortar depends on the existing brick and joint, not just the desired color. Check strength, porosity, age, joint profile, and exposure, then approve a dried test panel. A mortar that is too hard can damage softer historic brick as the wall weathers."
+      }
+    }
+  ],
+  "description": "The correct mortar depends on the existing brick and joint, not just the desired color. Check strength, porosity, age, joint profile, and exposure, then approve"
+}

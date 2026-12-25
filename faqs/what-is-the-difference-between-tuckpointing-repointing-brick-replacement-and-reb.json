@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-is-the-difference-between-tuckpointing-repointing-brick-replacement-and-reb",
+  "name": "What is the difference between tuckpointing, repointing, brick replacement, and rebuilding?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What is the difference between tuckpointing, repointing, brick replacement, and rebuilding?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Tuckpointing and repointing both involve renewing deteriorated mortar joints, although contractors may use the terms differently. Brick replacement removes damaged units and installs compatible bricks; rebuilding removes and reconstructs a larger unstable section. Sealing may reduce water absorption but cannot replace missing mortar or correct structural movement. The right option depends on whether the brick itself, the joint, or the wall assembly is failing. Compare proposals by preparation depth, mortar compatibility, brick matching, water-source correction, curing, and cleanup—not just the label or price. All American Masonry can assess these alternatives within its brick masonry, restoration, and sealing scope.",
+        "@type": "Answer",
+        "description": "Tuckpointing or repointing renews failed mortar joints; brick replacement addresses individual damaged units; rebuilding reconstructs unstable sections; sealing helps manage absorption but does not replace failed masonry. The correct choice depends on the damage source, wall movement, brick condition, and moisture exposure."
+      }
+    }
+  ],
+  "description": "Tuckpointing or repointing renews failed mortar joints; brick replacement addresses individual damaged units; rebuilding reconstructs unstable sections; sealing"
+}

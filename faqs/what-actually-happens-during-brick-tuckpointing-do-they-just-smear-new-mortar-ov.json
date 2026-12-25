@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-actually-happens-during-brick-tuckpointing-do-they-just-smear-new-mortar-ov",
+  "name": "What actually happens during brick tuckpointing—do they just smear new mortar over the old joints?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What actually happens during brick tuckpointing—do they just smear new mortar over the old joints?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Repointing is usually more than applying mortar over the existing surface. Failed mortar is typically removed to sound material, the joint is cleaned, new mortar is packed in, and the surface is tooled to match the intended profile.\n\nSimply smearing new material over loose or shallow mortar can create a weak bond and an obvious patch. The finished color may also change as the mortar cures, so a sample or test section can be useful.\n\nKey factors:\n- Removal depth and method\n- Dust and debris containment\n- Joint cleaning and dampening requirements\n- Layering, tooling, and curing protection\n\nAsk the contractor to describe how much deteriorated mortar will be removed and how the crew will protect adjacent brick. A written scope should distinguish repointing from cosmetic mortar touch-up.\n\nAll American Masonry’s brick repair and mortar-matching services can be discussed in the context of the exact joint condition and desired finish.",
+        "@type": "Answer",
+        "description": "Quality repointing involves removing deteriorated mortar, cleaning the joint, packing compatible new mortar, tooling the profile, and protecting it while it cures. Mortar smeared over loose or shallow material is a cosmetic patch, not equivalent to properly prepared joint replacement."
+      }
+    }
+  ],
+  "description": "Quality repointing involves removing deteriorated mortar, cleaning the joint, packing compatible new mortar, tooling the profile, and protecting it while it cur"
+}

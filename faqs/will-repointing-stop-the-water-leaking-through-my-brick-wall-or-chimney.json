@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/will-repointing-stop-the-water-leaking-through-my-brick-wall-or-chimney",
+  "name": "Will repointing stop the water leaking through my brick wall or chimney?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will repointing stop the water leaking through my brick wall or chimney?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Mortar repair can help reduce water entry through deteriorated joints, but it does not replace a complete moisture investigation. Water may also enter through caps, flashing, coping, cracks, sealant failures, or adjacent roof and drainage details. Context: Repointing only addresses defective joints within the repaired area. If staining continues after the work, the source may be outside the mortar itself. Key factors: - Location of interior staining - Direction of runoff - Chimney and wall caps - Sealants, flashing, and nearby landscaping Practical guidance: Photograph indoor and outdoor staining after rain and identify whether it appears on one elevation or around an opening. Ask the contractor to distinguish joint repair from related sealing or masonry repairs in the proposal. All American Masonry also handles masonry repair and sealing, which may be relevant when joint deterioration and water entry occur together.",
+        "@type": "Answer",
+        "description": "It may reduce water entry when deteriorated joints are the source, but leaks can also come from caps, flashing, coping, cracks, sealants, or drainage. Have the full area assessed and ask the estimate to separate repointing from sealing or related masonry repairs."
+      }
+    }
+  ],
+  "description": "It may reduce water entry when deteriorated joints are the source, but leaks can also come from caps, flashing, coping, cracks, sealants, or drainage. Have the"
+}

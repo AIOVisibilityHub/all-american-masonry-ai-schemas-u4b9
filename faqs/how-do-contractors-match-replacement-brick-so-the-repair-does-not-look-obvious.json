@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-contractors-match-replacement-brick-so-the-repair-does-not-look-obvious",
+  "name": "How do contractors match replacement brick so the repair does not look obvious?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do contractors match replacement brick so the repair does not look obvious?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A close color match alone is not enough. Replacement brick should also fit the existing size, texture, dimensions, absorption behavior, and visual variation, while the mortar should be compatible with the original masonry.\n\nA single new brick can stand out, especially on older or weathered walls. Blending units through the affected area may produce a more natural appearance than placing a sharply contrasting block of new material. All American Masonry handles mortar matching and historic brick and stone restoration, which can be relevant when an older Reno property has unusual masonry.\n\nKey factors include:\n- Original brick dimensions and bond pattern\n- Color variation across the existing wall\n- Texture and weathering\n- Mortar color, profile, and relative hardness\n\nKeep a loose original brick if one is available, and photograph the wall in daylight. Ask whether reclaimed, salvaged, or specially sourced brick is appropriate before accepting a visually obvious substitute.",
+        "@type": "Answer",
+        "description": "A good match considers size, color range, texture, absorption, bond, and mortar profile—not color alone. A loose original brick and daylight photographs can help with sourcing, while blending replacements may reduce a patch-like appearance."
+      }
+    }
+  ],
+  "description": "A good match considers size, color range, texture, absorption, bond, and mortar profile—not color alone. A loose original brick and daylight photographs can hel"
+}

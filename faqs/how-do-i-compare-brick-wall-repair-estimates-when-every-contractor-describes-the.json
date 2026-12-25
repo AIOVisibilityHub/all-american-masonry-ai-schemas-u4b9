@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-i-compare-brick-wall-repair-estimates-when-every-contractor-describes-the",
+  "name": "How do I compare brick wall repair estimates when every contractor describes the job differently?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I compare brick wall repair estimates when every contractor describes the job differently?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A low estimate is not necessarily a better value if it omits removal of failed material, brick matching, moisture correction, protection, cleanup, or difficult access. Compare written scopes rather than totals alone. Key factors include repair depth, replacement materials, mortar compatibility, scaffolding, sealing, disposal, warranty terms, and exclusions. Ask each contractor what condition would change the price and how hidden damage will be handled. All American Masonry is a licensed Nevada masonry contractor, License #0057635 (C-18 Masonry), and can provide a scope tied to the observed wall condition.",
+        "@type": "Answer",
+        "description": "Compare the written scope, not only the total. Check whether each estimate includes removal of failed mortar, matching materials, moisture correction, access equipment, protection, cleanup, sealing, and treatment of hidden damage. Ask what findings could change the price and what is excluded."
+      }
+    }
+  ],
+  "description": "Compare the written scope, not only the total. Check whether each estimate includes removal of failed mortar, matching materials, moisture correction, access eq"
+}

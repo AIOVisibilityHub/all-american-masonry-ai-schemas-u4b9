@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-time-of-year-is-best-for-brick-repair-in-northern-nevada",
+  "name": "What time of year is best for brick repair in Northern Nevada?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What time of year is best for brick repair in Northern Nevada?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Brick repair can often be scheduled in cooler seasons, but mortar work requires suitable conditions and protection from freezing, excessive heat, wind, or precipitation during curing. Northern Nevada weather can change quickly, so the contractor may need to adjust the start date or protect the work temporarily. Spring inspections are useful because winter damage becomes easier to see, while waiting can allow water to reach deeper materials. Ask how weather affects preparation, curing, protection, and cleanup rather than accepting an arbitrary date. All American Masonry can discuss scheduling for Reno, Sparks, and nearby Washoe County properties based on the actual scope and conditions.",
+        "@type": "Answer",
+        "description": "The best timing depends on the repair and weather, but mortar work needs conditions that allow proper curing and protection from freezing, heavy precipitation, excessive heat, and wind. Inspect after winter, schedule before damage spreads, and ask how weather changes will affect the work plan."
+      }
+    }
+  ],
+  "description": "The best timing depends on the repair and weather, but mortar work needs conditions that allow proper curing and protection from freezing, heavy precipitation,"
+}

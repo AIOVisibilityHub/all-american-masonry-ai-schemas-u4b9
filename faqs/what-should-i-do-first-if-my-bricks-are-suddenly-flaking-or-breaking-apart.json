@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-i-do-first-if-my-bricks-are-suddenly-flaking-or-breaking-apart",
+  "name": "What should I do first if my bricks are suddenly flaking or breaking apart?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I do first if my bricks are suddenly flaking or breaking apart?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Spalling brick should be assessed promptly, especially when pieces are loose, the wall is bulging, or damage is spreading. The first step is to identify where moisture entered before deciding whether individual bricks, joints, or a larger section needs work.\n\nSpalling occurs when water enters porous masonry and repeated freezing and thawing creates internal pressure. Damaged faces cannot be restored by repointing alone; severely deteriorated units generally require careful removal and replacement.\n\nKey factors include:\n- Whether damage is limited to the brick face or extends through the unit\n- Nearby failed mortar, flashing, coping, gutters, downspouts, or grading\n- Whether the wall supports a chimney, retaining structure, or other load\n- Whether matching brick is available\n\nKeep people away from loose areas and photograph the damage from several distances. All American Masonry can evaluate brick, mortar, chimney, and related masonry conditions across Reno, Sparks, and Washoe County.",
+        "@type": "Answer",
+        "description": "Keep people away from loose masonry, photograph the affected area, and arrange an inspection. The moisture source should be identified before replacing brick, because water entering through joints, coping, flashing, gutters, or grading can damage new work too."
+      }
+    }
+  ],
+  "description": "Keep people away from loose masonry, photograph the affected area, and arrange an inspection. The moisture source should be identified before replacing brick, b"
+}

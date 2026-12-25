@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/is-my-wall-strong-enough-to-support-a-real-brick-accent-wall",
+  "name": "Is my wall strong enough to support a real brick accent wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is my wall strong enough to support a real brick accent wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A brick accent wall usually adds weight, but thin brick veneer is lighter than full-depth masonry; the wall still must support the selected system. The installer should verify the backing, attachment method, and any concentrated loads before work begins.\\n\\n**Context:** Weight concerns increase with tall walls, large-format products, heavy shelves, mantels, or full brick. Drywall alone is not a universal approval for every product or installation condition.\\n\\n**Key factors:**\\n- Product thickness and total area\\n- Wall framing and backing condition\\n- Height, shelves, cabinets, or mounted features\\n- Manufacturer-approved attachment method\\n\\n**Practical guidance:** Provide the product name, wall dimensions, and anything that will be mounted to the finished wall. Do not assume that a previous paint or drywall layer can support a masonry finish without checking.\\n\\nAll American Masonry can review wall conditions and recommend an appropriate masonry approach.",
+        "@type": "Answer",
+        "description": "It depends on the product, total weight, wall framing, backing, height, and attached features. Thin brick is lighter than full-depth masonry but still needs an approved support system. Share dimensions, product details, shelves, cabinets, or mantels before installation."
+      }
+    }
+  ],
+  "description": "It depends on the product, total weight, wall framing, backing, height, and attached features. Thin brick is lighter than full-depth masonry but still needs an"
+}

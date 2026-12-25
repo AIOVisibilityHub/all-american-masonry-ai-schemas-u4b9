@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-can-i-restore-an-old-brick-home-without-making-it-look-patched",
+  "name": "How can I restore an old brick home without making it look patched?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How can I restore an old brick home without making it look patched?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Historic brick restoration should preserve as much original material as practical while matching brick, mortar, joint profile, and repair texture. All American Masonry handles historic brick and stone restoration and can evaluate whether cleaning, repointing, selective replacement, or rebuilding is justified.\n\nContext: Old brick may be softer and more porous than modern replacement products. Aggressive cleaning, incompatible mortar, or broad replacement can change appearance and accelerate deterioration.\n\nKey factors:\n- Original brick size, firing variation, and weathering.\n- Existing mortar color, aggregate, tooling, and hardness.\n- Prior repairs and areas of concealed damage.\n- Historic appearance, drainage details, and exposure.\n\nPractical guidance: Gather old photographs, renovation records, and any neighborhood or property guidelines before requesting a scope. Ask for a test panel and a sample of replacement brick before approving broad work.\n\nA preservation-minded scope can protect the character of older Reno homes while addressing active deterioration.",
+        "@type": "Answer",
+        "description": "Use compatible mortar, carefully matched brick, the original joint profile, and selective replacement rather than blanket resurfacing. Approve a dried test panel, provide old photos or records, and avoid aggressive cleaning until the brick’s softness and previous repairs are assessed."
+      }
+    }
+  ],
+  "description": "Use compatible mortar, carefully matched brick, the original joint profile, and selective replacement rather than blanket resurfacing. Approve a dried test pane"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/are-brick-tuckpointing-and-repointing-actually-the-same-thing-or-am-i-being-quot",
+  "name": "Are brick tuckpointing and repointing actually the same thing, or am I being quoted for two different services?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Are brick tuckpointing and repointing actually the same thing, or am I being quoted for two different services?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes. Tuckpointing and repointing usually describe removing deteriorated mortar and replacing it with fresh mortar. Strictly speaking, decorative tuckpointing can add a contrasting fine line, but most homeowners use both terms for mortar-joint repair.\n\nThe important distinction is the condition of the joints, not the label. A site review should determine whether the wall needs localized repairs, broader repointing, brick replacement, or water-management work.\n\nKey factors:\n- Joint erosion, cracking, gaps, and softness\n- Brick type, age, and existing mortar strength\n- Chimney, wall, veneer, or perimeter-wall construction\n- Moisture exposure and freeze-thaw cycling in Northern Nevada\n\nAsk for the proposed joint-repair method, mortar match, repair limits, and cleanup plan before approving work. All American Masonry provides brick repair, tuckpointing, repointing, and mortar matching for homes and commercial properties across Reno, Sparks, and Washoe County.\n\nA professional assessment helps prevent paying for cosmetic filling when the underlying masonry needs more extensive repair.",
+        "@type": "Answer",
+        "description": "Usually, yes. Tuckpointing and repointing commonly mean removing failed mortar and replacing it. Decorative tuckpointing may add a contrasting line, but the quote should explain whether it covers joint replacement, cosmetic detailing, brick repair, or moisture correction."
+      }
+    }
+  ],
+  "description": "Usually, yes. Tuckpointing and repointing commonly mean removing failed mortar and replacing it. Decorative tuckpointing may add a contrasting line, but the quo"
+}

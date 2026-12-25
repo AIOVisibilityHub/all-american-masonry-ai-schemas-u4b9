@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/should-i-replace-the-bricks-or-just-repair-the-mortar",
+  "name": "Should I replace the bricks or just repair the mortar?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I replace the bricks or just repair the mortar?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Replacing a few damaged bricks may be sensible when the surrounding wall is stable and the damage is localized. Repointing is usually the better fit when the bricks remain sound but the joints are loose, recessed, or missing. A rebuild or broader repair may be needed when the wall leans, bulges, has widespread displacement, or keeps cracking after patching. Key factors include matching brick size, color, texture, bond pattern, and mortar profile, plus correcting water entry. Keep samples or photographs of the original work and ask whether replacement bricks will be reclaimed, custom matched, or visibly different. All American Masonry handles brick replacement, tuckpointing, and larger masonry repairs.",
+        "@type": "Answer",
+        "description": "Replace bricks that are broken, severely spalled, or displaced when the surrounding wall is stable. Repoint sound bricks when the main failure is loose or missing mortar. Leaning, bulging, widespread cracking, or recurring damage may require rebuilding or correction of the underlying moisture or movement problem."
+      }
+    }
+  ],
+  "description": "Replace bricks that are broken, severely spalled, or displaced when the surrounding wall is stable. Repoint sound bricks when the main failure is loose or missi"
+}

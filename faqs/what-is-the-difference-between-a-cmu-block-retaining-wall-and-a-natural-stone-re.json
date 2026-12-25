@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-is-the-difference-between-a-cmu-block-retaining-wall-and-a-natural-stone-re",
+  "name": "What is the difference between a CMU block retaining wall and a natural stone retaining wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What is the difference between a CMU block retaining wall and a natural stone retaining wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Concrete masonry unit (CMU) block and natural stone serve different functional and visual needs. A CMU block wall offers engineered strength, uniform dimensions, and cost efficiency, making it an excellent structural core that can also be faced with stone veneer. Natural stone walls provide unique textures and an organic appearance, but shaping and laying irregular stone requires intensive hand labor, which increases installation time and labor expense. When choosing between them, consider your budget, the visible aesthetic you want, and whether you prefer structural block concealed by veneer or a solid stone installation.",
+        "@type": "Answer",
+        "description": "CMU block walls provide uniform structural strength and cost efficiency, while natural stone offers an organic look that requires more intensive hand labor and higher investment."
+      }
+    }
+  ],
+  "description": "CMU block walls provide uniform structural strength and cost efficiency, while natural stone offers an organic look that requires more intensive hand labor and"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-are-the-signs-that-a-concrete-block-wall-needs-repair",
+  "name": "What are the signs that a concrete block wall needs repair?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What are the signs that a concrete block wall needs repair?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Horizontal cracks, leaning sections, stair-step cracks through mortar joints, and loose concrete blocks are key signs that a block wall needs professional evaluation. In Northern Nevada, repeated freeze-thaw cycles can allow moisture behind the blocks to expand, widening surface hairline cracks into structural issues. Cosmetic surface deterioration may only require re-grouting or tuckpointing. However, if you see wall deflection, bowing, or shifting along a retaining section, you likely face foundation movement or hydrostatic soil pressure that demands structural stabilization rather than a quick surface patch.",
+        "@type": "Answer",
+        "description": "Warning signs include horizontal cracks, stair-step mortar breaks, leaning or bowing sections, loose CMU blocks, and water damage caused by freeze-thaw cycles."
+      }
+    }
+  ],
+  "description": "Warning signs include horizontal cracks, stair-step mortar breaks, leaning or bowing sections, loose CMU blocks, and water damage caused by freeze-thaw cycles."
+}

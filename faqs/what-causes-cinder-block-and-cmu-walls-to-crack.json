@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-causes-cinder-block-and-cmu-walls-to-crack",
+  "name": "What causes cinder block and CMU walls to crack?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What causes cinder block and CMU walls to crack?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Cinder block and concrete masonry unit (CMU) walls crack primarily due to ground movement, soil settlement, poor water drainage, and moisture expansion. In Northern Nevada, local freeze-thaw cycles significantly accelerate this damage when water penetrates porous blocks or mortar joints and expands as it freezes. Minor hairline cracks often stem from normal settling or thermal contraction, while wider step-pattern cracks along mortar lines or horizontal fractures usually indicate structural shifting or lateral pressure from retained soil. Addressing water runoff around the base of the wall helps prevent future freeze-thaw cracking after repairs.",
+        "@type": "Answer",
+        "description": "Cinder block walls crack from ground settlement, moisture, and soil pressure. In Northern Nevada, freeze-thaw cycles worsen cracking when trapped water expands."
+      }
+    }
+  ],
+  "description": "Cinder block walls crack from ground settlement, moisture, and soil pressure. In Northern Nevada, freeze-thaw cycles worsen cracking when trapped water expands."
+}

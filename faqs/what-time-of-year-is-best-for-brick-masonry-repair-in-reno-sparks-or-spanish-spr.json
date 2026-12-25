@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-time-of-year-is-best-for-brick-masonry-repair-in-reno-sparks-or-spanish-spr",
+  "name": "What time of year is best for brick masonry repair in Reno, Sparks, or Spanish Springs?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What time of year is best for brick masonry repair in Reno, Sparks, or Spanish Springs?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**Direct answer:** Plan brick work around dry, moderate conditions and confirm the contractor’s weather plan before scheduling. Cold, wet, or freezing conditions can affect preparation, mortar placement, protection, and curing.\n\n**Context:** Northern Nevada weather can change quickly, particularly during winter and shoulder seasons. A rushed repair may be less reliable if surfaces are wet or temperatures fall during the work.\n\n**Key factors:**\n- Forecast temperature and precipitation\n- Surface moisture and overnight freezing risk\n- Temporary covers and protected curing\n- Access affected by snow, ice, or muddy ground\n\n**Practical guidance:** Ask what conditions would postpone the work and how fresh mortar will be protected. Keep gutters, downspouts, and irrigation from wetting the repair area during the agreed curing period.\n\n**Soft positioning:** All American Masonry schedules brick masonry work with Northern Nevada exposure and site conditions in mind.",
+        "@type": "Answer",
+        "description": "The best timing depends on dry weather, suitable temperatures, and protection from overnight freezing. Ask about the contractor’s weather thresholds, curing protection, and rescheduling policy before booking winter or shoulder-season work."
+      }
+    }
+  ],
+  "description": "The best timing depends on dry weather, suitable temperatures, and protection from overnight freezing. Ask about the contractor’s weather thresholds, curing pro"
+}

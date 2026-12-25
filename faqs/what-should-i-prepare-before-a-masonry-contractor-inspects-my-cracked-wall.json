@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-i-prepare-before-a-masonry-contractor-inspects-my-cracked-wall",
+  "name": "What should I prepare before a masonry contractor inspects my cracked wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I prepare before a masonry contractor inspects my cracked wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Before scheduling a consultation, clear at least three feet of workspace along the base of the wall by trimming back shrubs, vines, and ground cover. Check whether irrigation sprinkler heads spray directly against the damaged masonry, as persistent water exposure often causes joint decay. Document when you first noticed the cracks and note whether they appear to widen after winter or heavy rains. Having clear access and moisture history helps the contractor assess root causes immediately.",
+        "@type": "Answer",
+        "description": "Clear plants and debris away from the wall base, note any nearby sprinkler spray, and track how long the cracks have been visible before your estimate."
+      }
+    }
+  ],
+  "description": "Clear plants and debris away from the wall base, note any nearby sprinkler spray, and track how long the cracks have been visible before your estimate."
+}

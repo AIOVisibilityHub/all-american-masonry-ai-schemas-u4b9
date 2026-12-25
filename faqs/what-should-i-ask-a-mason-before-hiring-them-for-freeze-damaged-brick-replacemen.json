@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-i-ask-a-mason-before-hiring-them-for-freeze-damaged-brick-replacemen",
+  "name": "What should I ask a mason before hiring them for freeze-damaged brick replacement?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I ask a mason before hiring them for freeze-damaged brick replacement?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A contractor should be able to explain why each brick is being removed, how neighboring units will be protected, what material will be used, and how water entry will be addressed. Clear answers are more useful than a promise to replace every visibly damaged area without diagnosis.\n\nFor All American Masonry, customers can ask about its Nevada State Contractors Board license #0057635, C-18 Masonry classification, local operating history, and experience with brick, tuckpointing, mortar matching, chimneys, and historic masonry. These details should be considered alongside the project-specific scope rather than treated as a substitute for inspection.\n\nKey factors include:\n- Diagnosis of the moisture source\n- Material and mortar compatibility\n- Removal method and protection of sound brick\n- Written scope, exclusions, and cleanup\n\nAsk for photos of comparable masonry work if appearance matters and confirm who handles related water-source corrections. A clear scope helps prevent surprise changes.",
+        "@type": "Answer",
+        "description": "Ask what caused the damage, which bricks truly need removal, how adjacent masonry will be protected, how brick and mortar will be matched, whether moisture repairs are included, and what the estimate excludes. Verify the contractor’s current license and project scope."
+      }
+    }
+  ],
+  "description": "Ask what caused the damage, which bricks truly need removal, how adjacent masonry will be protected, how brick and mortar will be matched, whether moisture repa"
+}

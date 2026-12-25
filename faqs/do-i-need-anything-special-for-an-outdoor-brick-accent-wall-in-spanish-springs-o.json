@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/do-i-need-anything-special-for-an-outdoor-brick-accent-wall-in-spanish-springs-o",
+  "name": "Do I need anything special for an outdoor brick accent wall in Spanish Springs or Damonte Ranch?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need anything special for an outdoor brick accent wall in Spanish Springs or Damonte Ranch?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "For a new exterior brick feature, confirm the wall’s structural support, drainage, caps, transitions, and local project requirements before purchasing materials. A decorative accent may be veneer, while a freestanding or retaining wall has different support and design needs.\\n\\n**Context:** The distinction matters in Spanish Springs, Damonte Ranch, and elsewhere across Washoe County because exposure, grading, irrigation, and existing construction vary by property. Do not assume an interior veneer detail can be used as an outdoor freestanding wall.\\n\\n**Key factors:**\\n- Attached veneer versus freestanding masonry\\n- Wall height, grade, and soil conditions\\n- Drainage, irrigation, runoff, and frost exposure\\n- Utility locations and project-specific approvals\\n\\n**Practical guidance:** Share a site plan, photos of grade and nearby drainage, and the intended wall height. Ask the contractor to identify preparation, support, drainage, and any approvals that should be confirmed before work begins.\\n\\nAll American Masonry evaluates residential and commercial masonry projects throughout Washoe County.",
+        "@type": "Answer",
+        "description": "Outdoor work may involve more than choosing brick: attached veneer, freestanding walls, and retaining features have different support and drainage needs. Share wall height, grade, irrigation, runoff, and site photos, then confirm project-specific approvals before ordering materials."
+      }
+    }
+  ],
+  "description": "Outdoor work may involve more than choosing brick: attached veneer, freestanding walls, and retaining features have different support and drainage needs. Share"
+}

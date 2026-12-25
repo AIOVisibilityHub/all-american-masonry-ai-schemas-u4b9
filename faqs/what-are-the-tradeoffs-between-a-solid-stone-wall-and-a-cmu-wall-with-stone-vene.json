@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-are-the-tradeoffs-between-a-solid-stone-wall-and-a-cmu-wall-with-stone-vene",
+  "name": "What are the tradeoffs between a solid stone wall and a CMU wall with stone veneer?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What are the tradeoffs between a solid stone wall and a CMU wall with stone veneer?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Stone veneer over a concrete block wall and full-dimension stone walls provide different practical tradeoffs. A CMU block core faced with natural or cultured stone veneer offers predictable structural stability, internal rebar reinforcement, and consistent alignment, all while delivering an authentic stone exterior. A solid, full-dimension natural stone wall requires thick, dry-stacked or fully mortared stone boulders, which take up significantly more yard depth and demand heavy hand-tooling. For most residential grade changes requiring strict structural retention, a reinforced CMU core with stone veneer delivers optimal durability and space efficiency.",
+        "@type": "Answer",
+        "description": "Block with stone veneer offers reinforced structural stability with a slimmer profile, whereas solid stone requires wider footprints and more labor-intensive hand shaping."
+      }
+    }
+  ],
+  "description": "Block with stone veneer offers reinforced structural stability with a slimmer profile, whereas solid stone requires wider footprints and more labor-intensive ha"
+}

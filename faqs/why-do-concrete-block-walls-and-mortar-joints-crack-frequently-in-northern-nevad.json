@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/why-do-concrete-block-walls-and-mortar-joints-crack-frequently-in-northern-nevad",
+  "name": "Why do concrete block walls and mortar joints crack frequently in Northern Nevada?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why do concrete block walls and mortar joints crack frequently in Northern Nevada?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "In Northern Nevada, the primary driver of masonry cracking is the intense winter freeze-thaw cycle combined with ground movement. Moisture enters microscopic hairline voids in the mortar or porous CMU blocks. When nighttime temperatures drop below freezing, trapped water expands, breaking the bond between the mortar and the block. In areas like Reno and Sparks, expansive clay soils and seasonal temperature swings accelerate this wear. Proper sealing and prompt tuckpointing prevent this freeze-thaw expansion from destabilizing perimeter and retaining walls.",
+        "@type": "Answer",
+        "description": "Northern Nevada's severe freeze-thaw cycles cause trapped moisture to expand and contract, cracking mortar joints and splitting porous blocks over time."
+      }
+    }
+  ],
+  "description": "Northern Nevada's severe freeze-thaw cycles cause trapped moisture to expand and contract, cracking mortar joints and splitting porous blocks over time."
+}

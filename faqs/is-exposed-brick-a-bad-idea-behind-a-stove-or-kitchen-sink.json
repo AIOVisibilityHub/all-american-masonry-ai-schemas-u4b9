@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/is-exposed-brick-a-bad-idea-behind-a-stove-or-kitchen-sink",
+  "name": "Is exposed brick a bad idea behind a stove or kitchen sink?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is exposed brick a bad idea behind a stove or kitchen sink?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A brick accent wall can be installed in a kitchen, but the backsplash area must be evaluated for grease, water, heat, outlets, and cleaning needs. A decorative brick product is not automatically suitable directly behind a cooktop or in a constantly wet location.\\n\\n**Context:** Mortar joints and textured surfaces can be harder to wipe clean than tile or a smooth slab. The selected brick, coating, edge detail, and distance from heat should all be considered together.\\n\\n**Key factors:**\\n- Cooktop heat and manufacturer requirements\\n- Sink splash and moisture exposure\\n- Grease-cleaning expectations\\n- Outlet, cabinet, and countertop transitions\\n\\n**Practical guidance:** Identify the exact appliance locations and product before installation. Consider a more cleanable surface in high-splash or high-grease zones while using brick where its texture can be maintained safely.\\n\\nAll American Masonry can assess masonry finishes and transitions for residential kitchen projects.",
+        "@type": "Answer",
+        "description": "It can work in some kitchens, but heat, grease, splash, joints, and cleaning requirements must be addressed. Confirm the product’s suitability near appliances, plan outlet and cabinet transitions, and avoid using decorative material in locations where its rating or maintenance needs are uncertain."
+      }
+    }
+  ],
+  "description": "It can work in some kitchens, but heat, grease, splash, joints, and cleaning requirements must be addressed. Confirm the product’s suitability near appliances,"
+}

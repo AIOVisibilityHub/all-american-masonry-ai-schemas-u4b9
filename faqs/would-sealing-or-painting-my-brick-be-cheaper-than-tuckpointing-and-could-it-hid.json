@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/would-sealing-or-painting-my-brick-be-cheaper-than-tuckpointing-and-could-it-hid",
+  "name": "Would sealing or painting my brick be cheaper than tuckpointing, and could it hide the damage?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Would sealing or painting my brick be cheaper than tuckpointing, and could it hide the damage?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A surface coating is not automatically a substitute for repointing. Paint, masonry coatings, and sealers can change how moisture moves through the wall, while open or weak joints still need repair.\n\nThe appropriate choice depends on why the wall is deteriorating and whether it is intended to remain breathable. Coating a damp wall before correcting water entry can hide defects and complicate future inspection.\n\nKey factors:\n- Existing paint, sealer, or waterproofing\n- Brick porosity and historic construction\n- Open joints, cracks, and efflorescence\n- Desired appearance and future maintenance\n\nTell the contractor about every prior coating and provide product information if available. Ask whether joints should be repaired first and whether the proposed sealer is compatible with the masonry.\n\nA masonry-specific plan is safer than treating brick like a smooth, nonporous exterior surface.",
+        "@type": "Answer",
+        "description": "Sealing or painting does not replace repair of weak or missing mortar and may hide moisture problems. Before coating, identify open joints, water sources, brick porosity, prior products, and whether the proposed finish allows the masonry to manage moisture appropriately."
+      }
+    }
+  ],
+  "description": "Sealing or painting does not replace repair of weak or missing mortar and may hide moisture problems. Before coating, identify open joints, water sources, brick"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/should-i-seal-my-brick-wall-to-stop-water-from-getting-inside",
+  "name": "Should I seal my brick wall to stop water from getting inside?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I seal my brick wall to stop water from getting inside?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Sealing is not a substitute for repairing open joints, damaged brick, failed caps, or active drainage problems. All American Masonry can assess whether masonry repair, mortar work, selective replacement, or a compatible sealer is appropriate for the specific surface.\n\nContext: Some masonry needs to release moisture, and an unsuitable coating can trap water behind the face. The right treatment depends on brick porosity, exposure, surface condition, and the source of wetting.\n\nKey factors:\n- Whether water enters through joints, caps, flashing, grade, or sprinklers.\n- Brick absorption and previous coatings.\n- Historic or modern construction.\n- Desired appearance and maintenance expectations.\n\nPractical guidance: Fix open joints and drainage paths first, test any treatment on a small inconspicuous area, and observe it through wet and dry conditions. Keep records of product name, application date, and treated elevations.\n\nA repair-first approach helps avoid using sealant to conceal an unresolved masonry defect.",
+        "@type": "Answer",
+        "description": "Maybe, but sealing should follow diagnosis and repair of open joints, damaged caps, flashing, grade, or irrigation problems. Some brick walls need to release moisture, so test compatibility first and avoid coating deteriorated masonry or historic brick without professional assessment."
+      }
+    }
+  ],
+  "description": "Maybe, but sealing should follow diagnosis and repair of open joints, damaged caps, flashing, grade, or irrigation problems. Some brick walls need to release mo"
+}

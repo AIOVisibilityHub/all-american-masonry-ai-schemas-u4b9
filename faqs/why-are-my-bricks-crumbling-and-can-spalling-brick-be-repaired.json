@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/why-are-my-bricks-crumbling-and-can-spalling-brick-be-repaired",
+  "name": "Why are my bricks crumbling, and can spalling brick be repaired?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why are my bricks crumbling, and can spalling brick be repaired?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**Direct answer:** Repair spalling brick by first finding and correcting moisture entry, then replacing unsound brick and restoring compatible joints. Coating over crumbling faces without addressing water can conceal damage and shorten the repair’s life.\n\n**Context:** Freeze-thaw exposure can worsen masonry when water remains in porous brick or failed joints. Spalling may also relate to defective flashing, leaking caps, poor drainage, or an overly hard mortar repair.\n\n**Key factors:**\n- Whether damage is limited to a few bricks or widespread\n- Source and direction of water entry\n- Brick absorption and replacement match\n- Condition of surrounding mortar and wall movement\n\n**Practical guidance:** Do not pressure-wash fragile brick or apply a sealer before the substrate is assessed. Mark damaged areas and check whether deterioration increases after storms or winter weather.\n\n**Soft positioning:** All American Masonry can combine brick replacement, repointing, sealing, and related masonry repairs when the conditions call for a coordinated scope.",
+        "@type": "Answer",
+        "description": "Spalling brick can often be repaired, but the moisture source must be addressed first. The usual scope may include replacing unsound bricks, repointing surrounding joints, and correcting flashing, drainage, caps, or other conditions that keep water in the masonry."
+      }
+    }
+  ],
+  "description": "Spalling brick can often be repaired, but the moisture source must be addressed first. The usual scope may include replacing unsound bricks, repointing surround"
+}

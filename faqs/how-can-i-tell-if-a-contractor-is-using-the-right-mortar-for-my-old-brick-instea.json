@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-can-i-tell-if-a-contractor-is-using-the-right-mortar-for-my-old-brick-instea",
+  "name": "How can I tell if a contractor is using the right mortar for my old brick instead of just the strongest mix?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How can I tell if a contractor is using the right mortar for my old brick instead of just the strongest mix?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The mortar should be compatible with the brick and existing masonry, not simply the hardest available mix. A mortar that is too strong or too rigid can transfer stress to softer brick and contribute to cracking or face damage.\n\nMatching involves more than color. The mason may assess joint profile, texture, hardness, aggregate, existing mortar, exposure, and the age or style of the brickwork.\n\nKey factors:\n- Original mortar composition and strength\n- Softness and porosity of the brick\n- Exterior exposure and water saturation\n- Historic appearance or decorative requirements\n\nAsk whether a sample panel will be prepared and whether the proposed mortar is intended to remain compatible with the brick. For older Reno homes or historic masonry, mention the building’s age and any prior restoration before work begins.\n\nAll American Masonry lists mortar matching and historic brick and stone restoration among its masonry services, which can be relevant when appearance and compatibility both matter.",
+        "@type": "Answer",
+        "description": "The right mortar is compatible with the brick and original joint, not automatically the strongest. Ask about mortar strength, brick porosity, color, aggregate, joint profile, and whether a sample panel will be reviewed before broad repointing begins."
+      }
+    }
+  ],
+  "description": "The right mortar is compatible with the brick and original joint, not automatically the strongest. Ask about mortar strength, brick porosity, color, aggregate,"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-can-i-repair-old-or-historic-brick-without-ruining-its-appearance",
+  "name": "How can I repair old or historic brick without ruining its appearance?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How can I repair old or historic brick without ruining its appearance?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Historic brickwork should not be treated like a modern replacement wall without first identifying its original brick, joint profile, tooling, color, and mortar characteristics. Overly hard or incompatible mortar can damage softer historic brick as the wall expands, contracts, or absorbs moisture. A careful project may include sample mortar matching, selective repointing, salvaging sound units, and preserving visual details rather than replacing an entire face. Gather photographs, construction age, prior restoration records, and any preservation requirements before work begins. All American Masonry specifically handles historic brick and stone restoration and can evaluate the balance between appearance, compatibility, and durability.",
+        "@type": "Answer",
+        "description": "Start with material and mortar matching, joint-profile matching, and an assessment of which original bricks can remain. Historic masonry may require gentler preparation, sample areas, selective repointing, and compatible mortar rather than hard modern material or broad replacement."
+      }
+    }
+  ],
+  "description": "Start with material and mortar matching, joint-profile matching, and an assessment of which original bricks can remain. Historic masonry may require gentler pre"
+}

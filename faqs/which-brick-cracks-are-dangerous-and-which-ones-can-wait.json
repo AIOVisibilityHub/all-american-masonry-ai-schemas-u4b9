@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/which-brick-cracks-are-dangerous-and-which-ones-can-wait",
+  "name": "Which brick cracks are dangerous, and which ones can wait?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Which brick cracks are dangerous, and which ones can wait?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A crack is more concerning when it is widening, diagonal or stair-step shaped, accompanied by bulging or displaced masonry, or paired with water intrusion and loose bricks. Hairline cracking limited to a small mortar area may be less urgent, but appearance alone cannot confirm the cause. Avoid grinding or filling a significant crack yourself before its movement and surrounding wall are evaluated. Key factors include crack location, direction, width, change over time, and whether doors, windows, foundations, or adjacent walls show related symptoms. Photograph and mark the ends so changes can be monitored safely. If masonry is unstable, have All American Masonry inspect the wall and determine whether repair, rebuilding, or additional evaluation is appropriate.",
+        "@type": "Answer",
+        "description": "Widening, stair-step or diagonal cracks, bulging walls, displaced bricks, and water intrusion deserve prompt evaluation. A small stable mortar crack may be less urgent, but do not assume it is cosmetic without checking the surrounding wall and monitoring whether it changes."
+      }
+    }
+  ],
+  "description": "Widening, stair-step or diagonal cracks, bulging walls, displaced bricks, and water intrusion deserve prompt evaluation. A small stable mortar crack may be less"
+}

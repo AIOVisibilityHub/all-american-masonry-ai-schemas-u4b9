@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/is-spalling-on-a-chimney-more-urgent-than-spalling-on-a-regular-brick-wall",
+  "name": "Is spalling on a chimney more urgent than spalling on a regular brick wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is spalling on a chimney more urgent than spalling on a regular brick wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Chimney spalling deserves prompt attention because water can enter through the crown, cap, flashing, open joints, or damaged flue-area masonry. Individual brick replacement may be enough for limited damage, while a deteriorated section may require rebuilding or related chimney repairs.\n\nThe inspection should look above and below the visible spall, including the crown, cap, flashing, joints, and surrounding roof interface. All American Masonry performs chimney repairs and rebuilds in addition to brick masonry and mortar matching.\n\nKey factors include:\n- Loose brick or falling fragments\n- Cracked crown, cap, or open joints\n- Damage near the roofline\n- Whether deterioration extends through multiple courses\n\nKeep people and outdoor equipment away from falling debris and avoid assuming that repointing alone solves chimney spalling. Request a scope that identifies both the damaged units and the water-entry point.",
+        "@type": "Answer",
+        "description": "It can be, because chimney damage may involve falling masonry, water entry at the crown or flashing, and deterioration across hidden areas. Keep clear of loose material and have the chimney and related moisture points evaluated together."
+      }
+    }
+  ],
+  "description": "It can be, because chimney damage may involve falling masonry, water entry at the crown or flashing, and deterioration across hidden areas. Keep clear of loose"
+}

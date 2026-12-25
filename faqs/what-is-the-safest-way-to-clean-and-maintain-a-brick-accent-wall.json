@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-is-the-safest-way-to-clean-and-maintain-a-brick-accent-wall",
+  "name": "What is the safest way to clean and maintain a brick accent wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What is the safest way to clean and maintain a brick accent wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Interior brick accents are usually easier to keep clean than heavily used exterior masonry, but texture collects dust and mortar joints may require gentle attention. Avoid harsh acids, aggressive pressure washing, or untested chemicals that can damage brick, mortar, or finishes.\\n\\n**Context:** Kitchens, fireplaces, and entryways may collect grease, soot, or fingerprints differently from a dry living-room wall. The cleaning method should match the brick and any coating applied.\\n\\n**Key factors:**\\n- Indoor or outdoor exposure\\n- Smooth versus deeply textured surface\\n- Presence of paint, limewash, or sealer\\n- Grease, soot, irrigation, and mineral deposits\\n\\n**Practical guidance:** Start with dry dusting or a soft brush and a mild, compatible cleaner on a test area. Ask for maintenance instructions when the product and joint finish are selected.\\n\\nAll American Masonry can identify masonry conditions that should be repaired before cleaning or coating.",
+        "@type": "Answer",
+        "description": "Use gentle dusting or a soft brush first, then test a mild compatible cleaner in an inconspicuous area. Avoid harsh acids and aggressive pressure washing. Maintenance depends on texture, coatings, soot, grease, mineral deposits, and whether the wall is indoors or outdoors."
+      }
+    }
+  ],
+  "description": "Use gentle dusting or a soft brush first, then test a mild compatible cleaner in an inconspicuous area. Avoid harsh acids and aggressive pressure washing. Maint"
+}

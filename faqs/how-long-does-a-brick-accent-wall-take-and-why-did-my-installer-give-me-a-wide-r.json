@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-long-does-a-brick-accent-wall-take-and-why-did-my-installer-give-me-a-wide-r",
+  "name": "How long does a brick accent wall take, and why did my installer give me a wide range?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does a brick accent wall take, and why did my installer give me a wide range?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A straightforward interior wall can be completed relatively quickly, but there is no reliable single timeline without seeing the wall and product. Preparation, layout, mortar or adhesive curing, joint finishing, cleanup, and repairs can extend the work beyond the installation itself.\\n\\n**Context:** Exterior projects may take longer because of weather, access, moisture detailing, and staged work. Fireplaces and walls with many corners or openings also require more careful fitting.\\n\\n**Key factors:**\\n- Wall size and access\\n- Substrate repairs and demolition\\n- Product, joint style, and number of cuts\\n- Drying or curing conditions\\n\\n**Practical guidance:** Ask for a written sequence: preparation, installation, joint work, finishing, and cleanup. Avoid scheduling painting, cabinetry, or furniture delivery until the masonry contractor confirms the wall is ready.\\n\\nAll American Masonry can provide a project-specific schedule after reviewing the site and scope.",
+        "@type": "Answer",
+        "description": "Timing depends on size, access, preparation, product, corners, openings, curing, and cleanup. Exterior walls and fireplaces often take longer than simple interior walls. Request a sequence showing preparation, installation, joint work, finishing, and final cleanup."
+      }
+    }
+  ],
+  "description": "Timing depends on size, access, preparation, product, corners, openings, curing, and cleanup. Exterior walls and fireplaces often take longer than simple interi"
+}

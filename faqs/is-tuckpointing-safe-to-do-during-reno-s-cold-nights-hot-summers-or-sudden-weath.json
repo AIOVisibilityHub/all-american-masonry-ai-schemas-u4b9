@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/is-tuckpointing-safe-to-do-during-reno-s-cold-nights-hot-summers-or-sudden-weath",
+  "name": "Is tuckpointing safe to do during Reno’s cold nights, hot summers, or sudden weather changes?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is tuckpointing safe to do during Reno’s cold nights, hot summers, or sudden weather changes?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Northern Nevada’s temperature swings make timing and curing protection part of the repair plan. Fresh mortar can be harmed by freezing, excessive heat, rapid drying, rain, or strong wind, so the crew should select workable conditions and protect new joints as needed.\n\nThe exact schedule depends on the wall’s exposure, seasonal weather, and project size. A winter or summer estimate should explain how conditions will be monitored rather than promising the same process year-round.\n\nKey factors:\n- Day and night temperatures at the wall\n- Wind and direct-sun exposure\n- Moisture saturation and recent precipitation\n- Ability to cover or shade fresh work\n\nAsk what weather thresholds would pause work and how long protection remains in place. Plan flexibility into the schedule, especially for exposed chimneys, parapets, and upper elevations.\n\nAll American Masonry’s focus on Northern Nevada masonry makes local exposure and freeze-thaw conditions relevant to the planning conversation.",
+        "@type": "Answer",
+        "description": "It can be done only when placement and curing conditions are suitable. Freezing temperatures, excessive heat, rain, wind, and rapid drying can reduce durability, so ask how the crew will monitor conditions, protect fresh joints, and postpone work when necessary."
+      }
+    }
+  ],
+  "description": "It can be done only when placement and curing conditions are suitable. Freezing temperatures, excessive heat, rain, wind, and rapid drying can reduce durability"
+}

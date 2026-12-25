@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-brick-wall-repair-be-done-during-winter-in-reno-or-sparks",
+  "name": "Can brick wall repair be done during winter in Reno or Sparks?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can brick wall repair be done during winter in Reno or Sparks?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Cold, wet conditions can affect mortar work, but the correct schedule depends on the forecast, exposure, materials, and protection available. Fresh mortar needs suitable curing conditions; freezing it before it gains strength can compromise the repair. Key factors include overnight temperatures, wind, sunlight, wall orientation, moisture, and the size of the repair. Ask how the work area will be protected, whether the crew will postpone unsuitable days, and how fresh joints will be cared for. For Northern Nevada homes, All American Masonry plans masonry repairs around local exposure and freeze-thaw conditions rather than treating every season the same.",
+        "@type": "Answer",
+        "description": "Winter repair may be possible when conditions and protection are suitable, but fresh mortar must be protected from freezing and excessive drying while it cures. Weather, wall exposure, repair size, and overnight temperatures can change the schedule, so ask how the work will be protected before booking."
+      }
+    }
+  ],
+  "description": "Winter repair may be possible when conditions and protection are suitable, but fresh mortar must be protected from freezing and excessive drying while it cures."
+}

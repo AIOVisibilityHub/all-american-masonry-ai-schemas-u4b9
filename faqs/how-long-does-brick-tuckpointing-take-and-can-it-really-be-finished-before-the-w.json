@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-long-does-brick-tuckpointing-take-and-can-it-really-be-finished-before-the-w",
+  "name": "How long does brick tuckpointing take, and can it really be finished before the weather changes?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does brick tuckpointing take, and can it really be finished before the weather changes?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A realistic schedule depends on the repair area, access, joint depth, weather, and whether bricks or flashing also need attention. Small accessible repairs may be completed quickly, while a chimney, multi-story facade, or commercial elevation can require several work stages.\n\nMortar also needs suitable conditions for placement and curing. Freezing conditions, excessive heat, rapid drying, rain, and strong wind can affect the result, so the calendar may change even after work starts.\n\nKey factors:\n- Scaffold, lift, or roof-access requirements\n- Amount of mortar removal and debris control\n- Temperature and exposure during curing\n- Additional brick, chimney, or water-management repairs\n\nRequest a written sequence that separates preparation, joint replacement, curing protection, cleanup, and final inspection. For Northern Nevada work, ask how the crew will protect fresh mortar during temperature swings.\n\nA flexible schedule is preferable to rushing mortar work into unsuitable conditions.",
+        "@type": "Answer",
+        "description": "The timeline depends on wall size, access, joint deterioration, added brick repairs, and weather. Repointing should be scheduled for suitable curing conditions, with protection from freezing, excessive heat, rain, and rapid drying rather than rushed to meet an arbitrary date."
+      }
+    }
+  ],
+  "description": "The timeline depends on wall size, access, joint deterioration, added brick repairs, and weather. Repointing should be scheduled for suitable curing conditions,"
+}

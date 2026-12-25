@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/will-a-brick-accent-wall-actually-add-value-to-my-reno-area-home",
+  "name": "Will a brick accent wall actually add value to my Reno-area home?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will a brick accent wall actually add value to my Reno-area home?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A brick accent wall may improve a room’s visual character, but it should not be chosen solely as a promised resale upgrade. The strongest long-term result usually comes from durable installation, appropriate materials, good proportions, and a style that fits the property.\\n\\n**Context:** Prospective buyers may respond differently to bold colors, permanent finishes, or difficult-to-remove masonry. A well-executed neutral or historically appropriate design may age more gracefully than a highly specific trend.\\n\\n**Key factors:**\\n- Quality of installation and condition of backing\\n- Consistency with the home’s architecture\\n- Permanence and future removal cost\\n- Maintenance, damage, and moisture history\\n\\n**Practical guidance:** Choose a finish you would keep even without an immediate resale benefit. Retain product information and photographs of concealed preparation for future repairs or remodeling.\\n\\nAll American Masonry can help scope a durable masonry feature without treating resale value as guaranteed.",
+        "@type": "Answer",
+        "description": "It may improve appearance and buyer appeal, but no resale gain is guaranteed. Choose durable materials, sound preparation, and a style that fits the home rather than chasing a trend. Keep product details and installation photos for future maintenance."
+      }
+    }
+  ],
+  "description": "It may improve appearance and buyer appeal, but no resale gain is guaranteed. Choose durable materials, sound preparation, and a style that fits the home rather"
+}

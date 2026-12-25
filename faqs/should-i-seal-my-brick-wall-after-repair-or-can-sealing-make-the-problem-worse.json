@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/should-i-seal-my-brick-wall-after-repair-or-can-sealing-make-the-problem-worse",
+  "name": "Should I seal my brick wall after repair, or can sealing make the problem worse?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I seal my brick wall after repair, or can sealing make the problem worse?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**Direct answer:** Sealing can reduce water absorption in some masonry, but it is not a substitute for repairing open joints, cracked brick, defective flashing, or poor drainage. The product and timing should be selected for the specific brick and moisture condition.\n\n**Context:** Some walls need to release interior moisture, so an unsuitable film-forming coating can trap water. Sealing a dirty or damp surface may also lock in staining or conceal defects.\n\n**Key factors:**\n- Porosity and condition of the brick and mortar\n- Whether water is entering from above, behind, or through joints\n- Breathability of the proposed product\n- Surface preparation and curing conditions\n\n**Practical guidance:** Ask what problem the sealer is intended to solve, how long the surface must remain dry, and whether a test patch is planned. Repair and clean the masonry before deciding whether sealing adds value.\n\n**Soft positioning:** All American Masonry includes masonry repair and sealing among its services for Northern Nevada properties.",
+        "@type": "Answer",
+        "description": "Sealing may help some brickwork resist water, but it cannot replace joint, flashing, drainage, or brick repairs. Ask whether the product is breathable, what preparation is required, and whether a test patch will confirm compatibility."
+      }
+    }
+  ],
+  "description": "Sealing may help some brickwork resist water, but it cannot replace joint, flashing, drainage, or brick repairs. Ask whether the product is breathable, what pre"
+}

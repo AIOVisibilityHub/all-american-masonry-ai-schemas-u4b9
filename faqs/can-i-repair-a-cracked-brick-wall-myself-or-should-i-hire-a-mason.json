@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-i-repair-a-cracked-brick-wall-myself-or-should-i-hire-a-mason",
+  "name": "Can I repair a cracked brick wall myself, or should I hire a mason?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I repair a cracked brick wall myself, or should I hire a mason?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, but only for a small, stable area with sound surrounding masonry and no signs of movement or water intrusion. DIY work often fails when the new mortar is harder than the brick, the joint is not cleaned deeply enough, or moisture continues entering the wall. Key factors include wall height, age, brick softness, crack pattern, access, and whether the wall supports anything. Gather close-up and wide photos, note when the problem began, and identify any recent leaks, landscaping changes, or nearby construction. For historic brick, extensive deterioration, loose sections, or a wall in Reno's freeze-thaw climate, a masonry contractor can reduce the risk of making the damage worse.",
+        "@type": "Answer",
+        "description": "DIY may suit a few stable mortar joints, but hire a professional for bulging, leaning, stair-step, horizontal, spreading, or water-related damage. Mortar must be compatible with the brick, and the moisture source must be corrected or the repair may fail."
+      }
+    }
+  ],
+  "description": "DIY may suit a few stable mortar joints, but hire a professional for bulging, leaning, stair-step, horizontal, spreading, or water-related damage. Mortar must b"
+}

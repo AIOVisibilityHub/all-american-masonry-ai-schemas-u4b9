@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-is-commercial-brick-construction-different-from-a-residential-masonry-projec",
+  "name": "How is commercial brick construction different from a residential masonry project?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How is commercial brick construction different from a residential masonry project?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Commercial and residential projects should both begin with a written scope, but commercial work usually requires more documentation, phasing, access planning, and coordination. All American Masonry handles both property types and can tailor the consultation to a homeowner, facility manager, general contractor, or property owner.\n\nContext: Residential decisions often center on appearance, access, budget, and household disruption. Commercial work may add tenant communication, safety barriers, delivery windows, records, multiple approvals, and compatibility with existing construction documents.\n\nKey factors:\n- Decision-makers and approval process.\n- Site access, operating hours, and public exposure.\n- Drawings, specifications, inspections, and documentation.\n- Phasing, protection, and coordination with other contractors.\n\nPractical guidance: Commercial clients should gather site rules, drawings, prior reports, insurance requirements, and a single point of contact. Homeowners should gather photos, dimensions, repair history, and any deadline before requesting an estimate.\n\nEarly information helps All American Masonry prepare a scope suited to the project’s actual complexity.",
+        "@type": "Answer",
+        "description": "Both need compatible materials and sound installation, but commercial work commonly adds phasing, tenant or public protection, access planning, drawings, inspections, documentation, and multiple approvals. Share site rules and a decision-maker early; homeowners should provide photos, dimensions, history, and deadlines."
+      }
+    }
+  ],
+  "description": "Both need compatible materials and sound installation, but commercial work commonly adds phasing, tenant or public protection, access planning, drawings, inspec"
+}

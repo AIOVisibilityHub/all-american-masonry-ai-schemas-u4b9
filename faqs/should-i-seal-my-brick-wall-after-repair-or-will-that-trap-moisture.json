@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/should-i-seal-my-brick-wall-after-repair-or-will-that-trap-moisture",
+  "name": "Should I seal my brick wall after repair, or will that trap moisture?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I seal my brick wall after repair, or will that trap moisture?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A sealant can help in some masonry applications, but it is not a substitute for repairing open joints, damaged brick, poor drainage, or active leaks. Some walls need to remain able to release moisture, so the product and application method matter. Key factors include brick porosity, wall exposure, existing coatings, water source, and whether the wall is historic. Ask for a written explanation of what the sealer is intended to do, what preparation is required, and how it affects future repointing. All American Masonry can include masonry sealing as part of a broader repair plan when conditions support it.",
+        "@type": "Answer",
+        "description": "Sealing is not automatically appropriate. Repair open joints and moisture sources first, then choose a compatible product based on brick porosity, exposure, existing coatings, and the wall's ability to release moisture. Ask what the sealer will accomplish and how future repairs will be handled."
+      }
+    }
+  ],
+  "description": "Sealing is not automatically appropriate. Repair open joints and moisture sources first, then choose a compatible product based on brick porosity, exposure, exi"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-i-know-if-my-brick-wall-needs-repair-or-just-a-little-maintenance",
+  "name": "How do I know if my brick wall needs repair or just a little maintenance?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I know if my brick wall needs repair or just a little maintenance?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Brick repair is usually appropriate when mortar is crumbling, joints are recessed, individual bricks are cracked or loose, or water is entering through the masonry. A small isolated defect may need repointing or brick replacement, while widespread deterioration, bowing, or recurring cracks can require rebuilding or investigation of movement. In Northern Nevada, repeated wet-freezing cycles can accelerate damage, especially where water reaches chimneys, parapets, caps, or exposed walls. Key factors are the extent of deterioration, brick condition, moisture source, wall alignment, and compatibility with existing materials. Have the area inspected before choosing between tuckpointing, replacement, sealing, or reconstruction. All American Masonry handles residential and commercial brick masonry, tuckpointing, mortar matching, and restoration across Reno, Sparks, and Washoe County.",
+        "@type": "Answer",
+        "description": "Repair is warranted when mortar crumbles, joints recede, bricks crack or loosen, or water enters. Widespread damage, bowing, recurring cracks, or winter-related deterioration may call for more than tuckpointing, so have the wall assessed before selecting a patch, replacement, sealing, or rebuild."
+      }
+    }
+  ],
+  "description": "Repair is warranted when mortar crumbles, joints recede, bricks crack or loosen, or water enters. Widespread damage, bowing, recurring cracks, or winter-related"
+}

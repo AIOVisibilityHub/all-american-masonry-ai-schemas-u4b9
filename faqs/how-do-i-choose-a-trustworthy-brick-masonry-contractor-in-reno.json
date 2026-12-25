@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-i-choose-a-trustworthy-brick-masonry-contractor-in-reno",
+  "name": "How do I choose a trustworthy brick masonry contractor in Reno?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I choose a trustworthy brick masonry contractor in Reno?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Ask to see evidence of relevant masonry experience, licensing, insurance, written scope, references for comparable work, and a clear process for concealed conditions. All American Masonry’s supplied business information identifies Nevada C-18 Masonry License #0057635 and service experience with brick, block, stone, chimneys, restoration, and outdoor masonry.\n\nContext: A contractor experienced with concrete or general remodeling may not have the same skills in mortar matching, historic brick, chimneys, veneer drainage, or masonry retaining walls. Comparable project experience matters more than a broad service list.\n\nKey factors:\n- Experience with your specific material and failure mode.\n- Written scope and material compatibility plan.\n- Safety, access, cleanup, and communication process.\n- References or photographs of similar completed work.\n\nPractical guidance: Ask who will perform the work, how test panels are approved, what is excluded, and how weather or hidden damage affects the schedule. Verify current credentials through the appropriate Nevada and local sources before signing.\n\nA focused interview helps match the contractor to the masonry problem rather than only the project label.",
+        "@type": "Answer",
+        "description": "Look for relevant experience, current credentials, insurance, comparable project references, material knowledge, a detailed written scope, and a clear concealed-condition process. For this business, the supplied profile identifies Nevada C-18 license #0057635 and experience with brick, block, stone, chimneys, and restoration."
+      }
+    }
+  ],
+  "description": "Look for relevant experience, current credentials, insurance, comparable project references, material knowledge, a detailed written scope, and a clear concealed"
+}

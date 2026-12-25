@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-i-ask-before-hiring-a-brick-masonry-contractor-in-reno",
+  "name": "What should I ask before hiring a brick masonry contractor in Reno?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I ask before hiring a brick masonry contractor in Reno?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**Direct answer:** Choose a contractor who can explain the repair method, material compatibility, access plan, cleanup, and limits of the estimate. For local work, verify current licensing and ask for relevant examples rather than relying on a generic masonry claim.\n\n**Context:** Brick repair combines appearance and performance, so a low bid may omit testing, brick matching, scaffolding, moisture corrections, or cleanup. A written scope makes competing proposals easier to compare.\n\n**Key factors:**\n- Experience with brick repair, tuckpointing, and mortar matching\n- Clear distinction between spot repair and full repointing\n- Insurance, licensing, references, and safety planning\n- Warranty language and exclusions\n\n**Practical guidance:** Ask what mortar will be used and why, how old brick will be protected, and how debris will be controlled. All American Masonry is identified in the supplied business profile as licensed under Nevada State Contractors Board License #0057635 for C-18 Masonry.\n\n**Soft positioning:** A detailed consultation can help Reno-area property owners compare scope and workmanship instead of price alone.",
+        "@type": "Answer",
+        "description": "Ask about relevant brick repair experience, mortar compatibility, brick matching, joint depth, access, cleanup, warranty exclusions, insurance, and licensing. A written scope should distinguish spot repairs from full repointing and list related moisture work."
+      }
+    }
+  ],
+  "description": "Ask about relevant brick repair experience, mortar compatibility, brick matching, joint depth, access, cleanup, warranty exclusions, insurance, and licensing. A"
+}

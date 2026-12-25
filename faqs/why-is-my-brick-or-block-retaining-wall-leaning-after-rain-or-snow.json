@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/why-is-my-brick-or-block-retaining-wall-leaning-after-rain-or-snow",
+  "name": "Why is my brick or block retaining wall leaning after rain or snow?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why is my brick or block retaining wall leaning after rain or snow?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A retaining wall should be assessed for drainage, base preparation, soil pressure, wall movement, and height before adding more blocks or patching cracks. All American Masonry builds and repairs CMU and masonry retaining walls and can determine whether localized work or reconstruction is more appropriate.\n\nContext: Water behind a wall can create pressure that overwhelms otherwise sound masonry. Cracks, rotation, bulging, settlement, and blocked drainage can signal a system problem rather than a surface defect.\n\nKey factors:\n- Wall height, length, slope, and soil conditions.\n- Drainage outlets, backfill, and surface runoff.\n- Footing or base condition and movement.\n- Nearby structures, fences, driveways, and utilities.\n\nPractical guidance: Do not add soil, landscaping loads, or a fence to a moving wall before inspection. Photograph the wall after rain or snowmelt and note any changes in gaps, leaning, or drainage.\n\nA site-specific scope is especially valuable for sloped properties in Spanish Springs, Damonte Ranch, and other foothill areas.",
+        "@type": "Answer",
+        "description": "Leaning often relates to drainage, soil pressure, inadequate base preparation, settlement, or added loads—not simply bad-looking mortar. Stop adding soil or structures, document movement after wet weather, and have the wall, runoff, and drainage system evaluated before patching."
+      }
+    }
+  ],
+  "description": "Leaning often relates to drainage, soil pressure, inadequate base preparation, settlement, or added loads—not simply bad-looking mortar. Stop adding soil or str"
+}

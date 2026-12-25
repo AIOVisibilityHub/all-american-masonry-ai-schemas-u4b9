@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/when-is-a-cracked-brick-wall-an-emergency-instead-of-a-normal-repair",
+  "name": "When is a cracked brick wall an emergency instead of a normal repair?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "When is a cracked brick wall an emergency instead of a normal repair?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A masonry inspection should be scheduled promptly when cracks are widening, bricks are loose, a wall is bulging, a chimney leans, or water is entering the building. All American Masonry can assess whether temporary protection, selective repair, rebuilding, or a larger structural review is appropriate.\n\nContext: A small surface crack may not be urgent, but movement and falling masonry can create safety and property risks. Commercial owners should also consider people, vehicles, tenants, and equipment below or beside the affected area.\n\nKey factors:\n- Loose units, falling fragments, or unstable caps.\n- Stair-step cracks crossing several courses.\n- Bulging, leaning, or separated veneer.\n- Interior water damage or chimney deterioration.\n\nPractical guidance: Keep people away from the area, avoid climbing or removing brick yourself, and use temporary barriers where falling material is possible. Photograph conditions from a safe distance and report recent weather, impact, or construction activity.\n\nPrompt evaluation helps define a controlled repair instead of allowing a localized defect to spread.",
+        "@type": "Answer",
+        "description": "Treat loose or falling masonry, bulging or leaning walls, rapidly widening cracks, damaged chimney sections, and active water entry as urgent. Keep people away, avoid DIY removal, use temporary barriers where appropriate, and arrange a qualified inspection from a safe location."
+      }
+    }
+  ],
+  "description": "Treat loose or falling masonry, bulging or leaning walls, rapidly widening cracks, damaged chimney sections, and active water entry as urgent. Keep people away,"
+}

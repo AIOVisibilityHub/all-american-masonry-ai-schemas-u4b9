@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/my-brick-wall-is-cracking-what-should-i-do-first-before-it-gets-worse",
+  "name": "My brick wall is cracking—what should I do first before it gets worse?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "My brick wall is cracking—what should I do first before it gets worse?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Start by having the wall, joints, drainage details, and surrounding grade inspected rather than filling visible cracks immediately. All American Masonry can assess whether the issue involves mortar deterioration, displaced brick, moisture entry, settlement, or freeze-thaw damage and then recommend repair, rebuilding, or monitoring.\n\nContext: A crack may be cosmetic, but stair-step cracking, loose masonry, bulging, spalling, or water inside the building deserves prompt attention. Repointing can help reduce water entry when deteriorated mortar is the primary problem, while damaged bricks or unstable sections may require replacement or rebuilding.\n\nKey factors:\n- Crack width, direction, length, and whether it is changing.\n- Condition of bricks, mortar, flashing, coping, and drainage openings.\n- Moisture exposure and Northern Nevada freeze-thaw cycles.\n- Whether the wall is structural, a veneer, a chimney, or a landscape wall.\n\nPractical guidance: Photograph each elevation, mark crack ends with dates, and avoid using hard patching material before compatibility is evaluated. Keep vehicles, sprinklers, and stored materials away from the affected area until the inspection is complete.\n\nAll American Masonry provides brick repair, tuckpointing, mortar matching, rebuilding, and related masonry work across Reno, Sparks, and Washoe County.",
+        "@type": "Answer",
+        "description": "Document the cracks and arrange a masonry inspection before filling them. The right repair depends on whether the cause is deteriorated mortar, moisture, freeze-thaw damage, movement, or a displaced wall section. Avoid hard patching products until the existing brick and mortar are evaluated."
+      }
+    }
+  ],
+  "description": "Document the cracks and arrange a masonry inspection before filling them. The right repair depends on whether the cause is deteriorated mortar, moisture, freeze"
+}

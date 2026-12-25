@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/my-chimney-mortar-is-falling-out-can-it-wait-and-does-matching-the-color-matter",
+  "name": "My chimney mortar is falling out—can it wait, and does matching the color matter?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "My chimney mortar is falling out—can it wait, and does matching the color matter?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Chimney mortar repairs should be evaluated promptly when joints are missing, the crown is cracked, bricks are spalling, or water is entering the attic or living space. Repointing may be only one part of the repair if the crown, flashing, liner, or masonry units are damaged. Context: Chimneys receive repeated moisture and temperature exposure, and defects can worsen during freezing weather. Cosmetic color matching should not take priority over keeping the chimney weather-resistant and stable. Key factors: - Height and access - Crown, flashing, and cap condition - Spalling or loose brick - Interior moisture signs Practical guidance: Photograph the chimney from ground level and note any fallen debris or staining. Keep people away from loose masonry and request a scope that separates joint repair from crown, brick replacement, sealing, or rebuilding. All American Masonry provides chimney repairs and rebuilds along with mortar matching.",
+        "@type": "Answer",
+        "description": "Do not delay assessment when chimney joints are missing, masonry is loose, the crown is cracked, or water is entering. Color matching matters for appearance, but stability and weather resistance come first. The repair may also involve the crown, flashing, cap, brick replacement, or sealing."
+      }
+    }
+  ],
+  "description": "Do not delay assessment when chimney joints are missing, masonry is loose, the crown is cracked, or water is entering. Color matching matters for appearance, bu"
+}

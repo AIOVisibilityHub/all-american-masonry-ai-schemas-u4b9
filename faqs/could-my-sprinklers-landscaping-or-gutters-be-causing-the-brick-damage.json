@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/could-my-sprinklers-landscaping-or-gutters-be-causing-the-brick-damage",
+  "name": "Could my sprinklers, landscaping, or gutters be causing the brick damage?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Could my sprinklers, landscaping, or gutters be causing the brick damage?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Repairing the visible brick may not resolve damage caused by landscaping, irrigation, soil contact, roof runoff, or poor drainage. Water can reach masonry from above, behind, below, or through adjacent construction, so the inspection should consider the whole exposure rather than only the face. Keep sprinklers from spraying directly onto the wall and note whether damage is concentrated near grade, downspouts, corners, or plant beds. Record recent changes to irrigation, grading, roofing, or landscaping before the estimate. All American Masonry can assess masonry repair and sealing, while the proposal should clearly identify any outside drainage work that is not included.",
+        "@type": "Answer",
+        "description": "Yes. Irrigation spray, roof runoff, soil contact, poor grading, and blocked drainage can keep masonry wet and accelerate joint or brick deterioration. Note where damage clusters and what changed nearby, then make sure the estimate identifies both masonry work and any drainage corrections needed."
+      }
+    }
+  ],
+  "description": "Yes. Irrigation spray, roof runoff, soil contact, poor grading, and blocked drainage can keep masonry wet and accelerate joint or brick deterioration. Note wher"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-long-does-it-take-to-build-a-residential-retaining-wall",
+  "name": "How long does it take to build a residential retaining wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does it take to build a residential retaining wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Most residential retaining wall projects take anywhere from three days to two weeks to construct, depending on project scale, site access, and wall height. The process starts with site excavation and digging a level footing trench below the frost line. After pouring reinforced concrete footings, crews lay courses of block or stone with steel rebar and grout. Additional time is needed for installing backfill gravel, filter fabric, and perforated drain pipes behind the wall. Limited backyard access that prevents machinery entry can extend manual labor time.",
+        "@type": "Answer",
+        "description": "Construction typically takes three days to two weeks depending on wall height, excavation depth, site accessibility, and the curing time required for concrete footings."
+      }
+    }
+  ],
+  "description": "Construction typically takes three days to two weeks depending on wall height, excavation depth, site accessibility, and the curing time required for concrete f"
+}

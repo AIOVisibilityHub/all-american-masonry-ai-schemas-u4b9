@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-is-the-difference-between-repairing-brick-veneer-and-a-structural-brick-wal",
+  "name": "What is the difference between repairing brick veneer and a structural brick wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What is the difference between repairing brick veneer and a structural brick wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Brick veneer is not the same as a structural brick wall, so the repair begins by identifying the wall system. All American Masonry can inspect ties, ledges, joints, flashing, drainage openings, and movement before selecting repair materials.\n\nContext: Veneer normally relies on an underlying framed or backup wall, while structural masonry may carry loads differently. Cracks, bulging, open joints, missing drainage details, or water stains can indicate a problem beyond the visible face.\n\nKey factors:\n- Wall thickness and construction history.\n- Presence and condition of anchors or ties.\n- Flashing, weep openings, caps, and sill details.\n- Interior staining, soft drywall, or recurring moisture.\n\nPractical guidance: Do not anchor heavy fixtures or apply waterproof coatings until the wall assembly is understood. Provide interior and exterior photographs, construction dates if known, and any records of remodeling or water intrusion.\n\nA system-level inspection helps All American Masonry distinguish surface maintenance from veneer repair or reconstruction.",
+        "@type": "Answer",
+        "description": "Brick veneer is typically a facing attached to a backup wall, while structural brick may carry loads differently. Repair decisions require checking ties, flashing, drainage, wall movement, and interior moisture—not just replacing visible mortar or bricks."
+      }
+    }
+  ],
+  "description": "Brick veneer is typically a facing attached to a backup wall, while structural brick may carry loads differently. Repair decisions require checking ties, flashi"
+}

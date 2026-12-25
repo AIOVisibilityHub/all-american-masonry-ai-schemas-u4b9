@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/why-is-drainage-critical-in-retaining-wall-construction-and-how-is-it-installed",
+  "name": "Why is drainage critical in retaining wall construction, and how is it installed?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why is drainage critical in retaining wall construction, and how is it installed?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Proper drainage is essential because trapped water creates hydrostatic pressure, which is the leading cause of retaining wall failure. To prevent soil saturation against the structure, construction includes backfilling the area directly behind the wall with free-draining crushed rock rather than native dirt. A perforated drainage pipe wrapped in filter fabric sits at the base of the gravel zone to collect and redirect runoff away from the property, while weep holes through the block or stone allow any incidental moisture to escape freely.",
+        "@type": "Answer",
+        "description": "Trapped water exerts massive hydrostatic pressure that can collapse masonry. Walls use gravel backfill, perforated drain pipe, and weep holes to relieve this pressure."
+      }
+    }
+  ],
+  "description": "Trapped water exerts massive hydrostatic pressure that can collapse masonry. Walls use gravel backfill, perforated drain pipe, and weep holes to relieve this pr"
+}

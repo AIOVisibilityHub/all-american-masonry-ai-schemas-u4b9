@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-i-choose-the-right-masonry-contractor-for-cinder-block-wall-repairs",
+  "name": "How do I choose the right masonry contractor for cinder block wall repairs?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I choose the right masonry contractor for cinder block wall repairs?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Choose a contractor holding an active Nevada State Contractors Board license in masonry (Classification C-18), substantial hands-on trade experience, and clear proof of liability insurance. Verify their track record with local organizations like the Better Business Bureau and ask whether their quotes include structural reinforcement, debris removal, and site cleanup. An experienced local contractor understands how Northern Nevada soils and freeze-thaw cycles impact block walls and will address underlying drainage issues rather than simply applying cosmetic surface patches.",
+        "@type": "Answer",
+        "description": "Look for an active Nevada C-18 masonry license, strong local experience with freeze-thaw conditions, proper insurance, and a focus on structural root causes."
+      }
+    }
+  ],
+  "description": "Look for an active Nevada C-18 masonry license, strong local experience with freeze-thaw conditions, proper insurance, and a focus on structural root causes."
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/my-chimney-mortar-is-crumbling-does-it-only-need-tuckpointing-or-could-the-chimn",
+  "name": "My chimney mortar is crumbling—does it only need tuckpointing, or could the chimney need rebuilding?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "My chimney mortar is crumbling—does it only need tuckpointing, or could the chimney need rebuilding?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Repointing may be appropriate for a chimney when mortar joints are recessed, cracked, missing, or visibly eroded, but chimney work deserves a broader inspection. The cap, crown, flashing, brick faces, flue system, and surrounding roof transition may also contribute to deterioration.\n\nA chimney exposed to weather can deteriorate faster than a protected wall. Loose bricks or failing joints can create falling-masonry concerns and may allow water into the structure.\n\nKey factors:\n- Condition and height of the chimney\n- Roof access and safe work setup\n- Cap, crown, flashing, and brick condition\n- Whether the damage is exterior or connected to the flue\n\nDo not climb onto a questionable chimney to inspect it yourself. Photograph what is visible from the ground and ask for a written scope identifying repointing versus rebuild or brick replacement.\n\nAll American Masonry provides chimney repairs and rebuilds in addition to tuckpointing, which helps keep the scope from being limited to cosmetic joint work.",
+        "@type": "Answer",
+        "description": "It may need repointing, but crumbling chimney mortar should be evaluated with the cap, crown, flashing, brick faces, and overall stability in mind. Loose bricks, bulging areas, widespread deterioration, or damaged upper courses may require brick repair or partial rebuilding."
+      }
+    }
+  ],
+  "description": "It may need repointing, but crumbling chimney mortar should be evaluated with the cap, crown, flashing, brick faces, and overall stability in mind. Loose bricks"
+}

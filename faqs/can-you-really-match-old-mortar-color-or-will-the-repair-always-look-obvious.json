@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-you-really-match-old-mortar-color-or-will-the-repair-always-look-obvious",
+  "name": "Can you really match old mortar color, or will the repair always look obvious?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can you really match old mortar color, or will the repair always look obvious?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Mortar color matching is possible, but an exact match is not always realistic on older masonry. New mortar can differ because the original has weathered, accumulated dirt, and changed in color over time. Context: A proper match considers sand color, grain size, cement or lime content, pigment, joint texture, and tooling. Wet mortar also looks different from cured mortar, so a sample should be allowed to dry before approval. Key factors: - Natural daylight versus shade - Weathering and staining of the original joint - Existing joint profile and tooling - Whether the repair is a small patch or a larger elevation Practical guidance: Ask for sample areas rather than judging color from a wet batch or catalog chip. Compare cured samples beside both clean and weathered portions of the wall before work proceeds. All American Masonry’s mortar-matching service is relevant when preserving the appearance of older Reno and Sparks masonry.",
+        "@type": "Answer",
+        "description": "A close match is often achievable, but a perfect match is not guaranteed because old mortar has weathered and accumulated staining. The best process uses the existing sand and joint texture as references, then compares cured test samples in natural light before the repair is completed."
+      }
+    }
+  ],
+  "description": "A close match is often achievable, but a perfect match is not guaranteed because old mortar has weathered and accumulated staining. The best process uses the ex"
+}

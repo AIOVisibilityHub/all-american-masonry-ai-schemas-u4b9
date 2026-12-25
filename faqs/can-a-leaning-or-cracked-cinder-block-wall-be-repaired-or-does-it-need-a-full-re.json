@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-a-leaning-or-cracked-cinder-block-wall-be-repaired-or-does-it-need-a-full-re",
+  "name": "Can a leaning or cracked cinder block wall be repaired, or does it need a full rebuild?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can a leaning or cracked cinder block wall be repaired, or does it need a full rebuild?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Cinder block walls can often be repaired without a complete rebuild if the concrete footing remains level and the damage is localized. If less than twenty to thirty percent of the wall is cracked or displaced, replacing the damaged blocks, tuckpointing joints, and installing reinforcement is usually the most cost-effective path. However, if the foundational footing has cracked or shifted unevenly, or if the entire wall leans significantly from earth pressure, rebuilding from the footing up is the safer, more durable long-term choice.",
+        "@type": "Answer",
+        "description": "Isolated cracking and minor shifting can be repaired, but widespread structural leaning or a broken concrete footing often requires a full rebuild."
+      }
+    }
+  ],
+  "description": "Isolated cracking and minor shifting can be repaired, but widespread structural leaning or a broken concrete footing often requires a full rebuild."
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-cracked-mortar-joints-be-repaired-during-the-winter-in-the-reno-sparks-area",
+  "name": "Can cracked mortar joints be repaired during the winter in the Reno-Sparks area?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can cracked mortar joints be repaired during the winter in the Reno-Sparks area?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, but work must be carefully scheduled around freezing nighttime temperatures. In Washoe County and surrounding high-desert communities, fresh mortar must be protected from freezing while it hydrates and cures, typically requiring temperatures to stay above 40 degrees Fahrenheit. Masons often utilize cold-weather procedures, heated water, or protective insulating tarps during early spring and late fall. Planning non-emergency repairs during moderate weather ensures the strongest bond and prevents uncured mortar from crumbling.",
+        "@type": "Answer",
+        "description": "Yes, but repairs require temperatures above 40 degrees Fahrenheit or specialized cold-weather curing protection to prevent fresh mortar from freezing and failing."
+      }
+    }
+  ],
+  "description": "Yes, but repairs require temperatures above 40 degrees Fahrenheit or specialized cold-weather curing protection to prevent fresh mortar from freezing and failin"
+}

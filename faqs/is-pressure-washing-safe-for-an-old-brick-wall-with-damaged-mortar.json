@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/is-pressure-washing-safe-for-an-old-brick-wall-with-damaged-mortar",
+  "name": "Is pressure washing safe for an old brick wall with damaged mortar?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is pressure washing safe for an old brick wall with damaged mortar?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Cleaning can be useful when staining hides the masonry condition, but aggressive cleaning may erode soft brick and mortar. The safest method depends on the stain, brick type, joint condition, and whether the wall is historic or already weakened. Key factors include pressure, water volume, chemical selection, test areas, and runoff control. Ask the contractor to test a small inconspicuous section and protect adjacent finishes before full cleaning. All American Masonry's restoration and repair work can address the masonry condition instead of treating cleaning as a replacement for repairs.",
+        "@type": "Answer",
+        "description": "Not automatically. High pressure or harsh chemicals can remove the brick face and weaken mortar, especially on older masonry. Test a small area first, identify the stain and brick type, and repair failing joints before cleaning or sealing the wall."
+      }
+    }
+  ],
+  "description": "Not automatically. High pressure or harsh chemicals can remove the brick face and weaken mortar, especially on older masonry. Test a small area first, identify"
+}

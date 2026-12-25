@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-is-commercial-brick-repair-different-from-fixing-a-residential-wall",
+  "name": "How is commercial brick repair different from fixing a residential wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How is commercial brick repair different from fixing a residential wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A commercial brick repair assessment should consider public access, tenant activity, delivery routes, wall height, business hours, and protection of adjacent surfaces. The contractor may need a phased work plan, controlled debris handling, temporary barriers, and clear expectations for noise and access. Masonry defects around entrances, parapets, retaining walls, or occupied areas deserve prompt attention because loose material creates operational concerns. Provide site photos, access restrictions, required scheduling windows, and any property-management approval process before the estimate. Compare proposals for safety planning, cleanup, sequencing, and communication—not merely labor cost. All American Masonry serves commercial properties as well as homeowners across Reno, Sparks, and Washoe County.",
+        "@type": "Answer",
+        "description": "Commercial work often requires tighter scheduling, access controls, tenant coordination, debris management, phased repairs, and protection around entrances or occupied areas. Share site restrictions and preferred work windows early, then compare bids for sequencing, cleanup, communication, and the repair method."
+      }
+    }
+  ],
+  "description": "Commercial work often requires tighter scheduling, access controls, tenant coordination, debris management, phased repairs, and protection around entrances or o"
+}

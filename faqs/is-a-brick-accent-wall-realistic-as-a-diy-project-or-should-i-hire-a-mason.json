@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/is-a-brick-accent-wall-realistic-as-a-diy-project-or-should-i-hire-a-mason",
+  "name": "Is a brick accent wall realistic as a DIY project, or should I hire a mason?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is a brick accent wall realistic as a DIY project, or should I hire a mason?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "For a small, simple interior wall, an experienced DIY homeowner may manage the work, but professional installation is usually the safer choice for fireplaces, exterior walls, damaged backing, corners, or detailed layouts. The difficult parts are often preparation, cuts, consistent joints, and clean transitions rather than simply attaching the brick.\\n\\n**Context:** Exterior and heat-exposed installations require closer attention to attachment, moisture, clearances, and product compatibility. A poor substrate can undermine an otherwise attractive installation.\\n\\n**Key factors:**\\n- Wall size and height\\n- Number of outside corners and openings\\n- Brick weight and selected installation system\\n- Experience with mortar, cuts, and cleanup\\n\\n**Practical guidance:** If attempting a small interior project, confirm the manufacturer’s instructions and test the layout before bonding pieces. For a fireplace, exterior wall, or uncertain backing, request an assessment rather than improvising.\\n\\nAll American Masonry handles residential and commercial brick masonry, repairs, and veneer-related work in Northern Nevada.",
+        "@type": "Answer",
+        "description": "DIY may work for a small, uncomplicated interior wall with sound backing. Hire a mason for exterior work, fireplaces, damaged walls, tall installations, corners, or complicated cuts because preparation, moisture control, and clearances matter."
+      }
+    }
+  ],
+  "description": "DIY may work for a small, uncomplicated interior wall with sound backing. Hire a mason for exterior work, fireplaces, damaged walls, tall installations, corners"
+}

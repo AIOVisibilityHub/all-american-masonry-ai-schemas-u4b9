@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-many-years-should-brick-tuckpointing-last-and-what-causes-new-mortar-to-fail",
+  "name": "How many years should brick tuckpointing last, and what causes new mortar to fail early?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How many years should brick tuckpointing last, and what causes new mortar to fail early?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Repointing can last for many years when the mortar is compatible, joints are properly prepared, water entry is corrected, and curing conditions are controlled. It is not a permanent cure for a wall that remains saturated or continues moving.\n\nService life varies with exposure, workmanship, brick condition, maintenance, and the quality of earlier repairs. A new joint can fail early if the underlying chimney cap, flashing, coping, or drainage issue remains.\n\nKey factors:\n- Correct mortar and joint profile\n- Adequate removal of deteriorated material\n- Compaction and curing protection\n- Ongoing moisture and freeze-thaw exposure\n\nAsk what conditions could shorten the repair’s life and what related defects should be corrected first. Keep records of the repair areas and photograph them after completion for future comparisons.\n\nA durable result comes from treating the masonry system, not merely filling visible gaps.",
+        "@type": "Answer",
+        "description": "Properly matched and installed repointing can last many years, but no fixed lifespan applies to every wall. Early failure commonly follows poor joint preparation, incompatible mortar, inadequate curing, unresolved water entry, movement, or severe exposure."
+      }
+    }
+  ],
+  "description": "Properly matched and installed repointing can last many years, but no fixed lifespan applies to every wall. Early failure commonly follows poor joint preparatio"
+}

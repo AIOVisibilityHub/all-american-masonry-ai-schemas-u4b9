@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/is-it-better-to-build-one-tall-retaining-wall-or-multiple-terraced-walls",
+  "name": "Is it better to build one tall retaining wall or multiple terraced walls?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is it better to build one tall retaining wall or multiple terraced walls?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Terracing a steep slope into two or more shorter retaining walls is often superior to building a single massive wall. A practical tradeoff is usable space versus structural complexity: terraced walls distribute soil pressure across multiple levels, reducing the need for deep commercial-grade footings and heavy engineering. They also create attractive tiers for landscaping and outdoor steps. However, terraces consume more horizontal yard depth than a single tall vertical wall. Proper engineering ensures upper walls are spaced far enough back to avoid loading weight onto lower walls.",
+        "@type": "Answer",
+        "description": "Terracing into multiple shorter walls reduces soil pressure, often avoids complex engineering, and adds planting tiers, though it requires more horizontal yard depth."
+      }
+    }
+  ],
+  "description": "Terracing into multiple shorter walls reduces soil pressure, often avoids complex engineering, and adds planting tiers, though it requires more horizontal yard"
+}

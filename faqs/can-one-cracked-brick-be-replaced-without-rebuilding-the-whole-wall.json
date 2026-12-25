@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-one-cracked-brick-be-replaced-without-rebuilding-the-whole-wall",
+  "name": "Can one cracked brick be replaced without rebuilding the whole wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can one cracked brick be replaced without rebuilding the whole wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Individual brick replacement is suitable when the surrounding wall is stable but one or more units are cracked, spalled, or severely damaged. The replacement must fit the opening, tolerate the exposure, and visually and mechanically suit the existing brick; removing sound neighboring units unnecessarily can expand the project. If damage repeats in the same area, investigate water entry, incompatible mortar, movement, or freeze-thaw exposure rather than replacing bricks indefinitely. Save any loose fragments and provide photos of adjacent courses, color variation, and joint profile. All American Masonry can combine replacement with mortar matching and sealing when the wider masonry condition calls for it.",
+        "@type": "Answer",
+        "description": "Often, yes, when the surrounding wall is stable and the damage is localized. The replacement must match the opening, exposure, appearance, and joint profile. Repeated failure in the same spot signals a moisture, mortar, or movement problem that should be corrected instead of repeatedly swapping bricks."
+      }
+    }
+  ],
+  "description": "Often, yes, when the surrounding wall is stable and the damage is localized. The replacement must match the opening, exposure, appearance, and joint profile. Re"
+}

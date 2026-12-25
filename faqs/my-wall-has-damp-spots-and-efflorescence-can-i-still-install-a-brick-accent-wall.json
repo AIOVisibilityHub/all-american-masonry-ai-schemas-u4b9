@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/my-wall-has-damp-spots-and-efflorescence-can-i-still-install-a-brick-accent-wall",
+  "name": "My wall has damp spots and efflorescence—can I still install a brick accent wall over it?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "My wall has damp spots and efflorescence—can I still install a brick accent wall over it?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Fix the moisture source before installing brick. Staining, musty odors, efflorescence, peeling paint, soft drywall, or recurring dampness can indicate a problem that veneer will hide temporarily but not solve.\\n\\n**Context:** Exterior masonry needs appropriate water management, while interior walls may be affected by leaks, condensation, or below-grade moisture. Covering a wet wall can trap problems and contribute to debonding or deterioration.\\n\\n**Key factors:**\\n- Source and location of water entry\\n- Cracks, failed joints, and damaged flashing\\n- Wall ventilation and drainage conditions\\n- Whether the backing can dry completely\\n\\n**Practical guidance:** Document when the staining appears and whether it follows rain, snow, or plumbing use. Ask for masonry repair, tuckpointing, sealing, or substrate correction before discussing the decorative finish.\\n\\nAll American Masonry provides masonry repair, sealing, tuckpointing, and mortar matching for Northern Nevada properties.",
+        "@type": "Answer",
+        "description": "Not until the moisture source is corrected. Staining, efflorescence, soft drywall, or recurring dampness can cause veneer to loosen or conceal ongoing damage. Identify and repair leaks, failed joints, drainage, or condensation issues before installing brick."
+      }
+    }
+  ],
+  "description": "Not until the moisture source is corrected. Staining, efflorescence, soft drywall, or recurring dampness can cause veneer to loosen or conceal ongoing damage. I"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-long-does-brick-wall-repair-usually-take-from-inspection-to-completion",
+  "name": "How long does brick wall repair usually take from inspection to completion?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does brick wall repair usually take from inspection to completion?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Repair duration depends on whether the job is localized repointing, brick replacement, water correction, or rebuilding. Preparation and curing can matter as much as the hands-on installation, and difficult access or extensive matching can extend the schedule. Key factors include square footage, wall height, number of damaged units, weather, material availability, and any underlying movement. Provide dimensions and photos early, and ask what work is included on the first visit versus a later phase. All American Masonry can clarify the proposed sequence for brick, block, stone, or related chimney masonry work.",
+        "@type": "Answer",
+        "description": "Small localized repairs may be completed quickly, while extensive repointing, brick matching, water correction, or rebuilding takes longer. Access, weather, material availability, wall height, and curing conditions affect the schedule. Ask for the expected work sequence and any weather-related contingencies."
+      }
+    }
+  ],
+  "description": "Small localized repairs may be completed quickly, while extensive repointing, brick matching, water correction, or rebuilding takes longer. Access, weather, mat"
+}

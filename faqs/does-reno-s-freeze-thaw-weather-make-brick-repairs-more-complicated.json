@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/does-reno-s-freeze-thaw-weather-make-brick-repairs-more-complicated",
+  "name": "Does Reno’s freeze-thaw weather make brick repairs more complicated?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Does Reno’s freeze-thaw weather make brick repairs more complicated?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A Reno-area brick repair should account for cold winters, temperature swings, sun exposure, and water that can enter porous brick or open joints before freezing. The exact repair still depends on the property and masonry type; climate alone does not determine the method. Check exposed walls, chimneys, caps, parapets, and retaining features after winter for crumbling joints, flaking brick faces, displaced units, and damp areas. Do not use a hard or mismatched mortar simply because it appears stronger, since compatibility with existing brick matters. Share the building’s age and any prior mortar work with All American Masonry so its assessment can include local freeze-thaw exposure and mortar matching.",
+        "@type": "Answer",
+        "description": "Yes, winter moisture and freezing can worsen open joints, porous brick, chimney damage, and flaking surfaces. A durable repair should consider water entry, compatible mortar, curing conditions, and exposed features such as caps and parapets—not just the visible crack."
+      }
+    }
+  ],
+  "description": "Yes, winter moisture and freezing can worsen open joints, porous brick, chimney damage, and flaking surfaces. A durable repair should consider water entry, comp"
+}

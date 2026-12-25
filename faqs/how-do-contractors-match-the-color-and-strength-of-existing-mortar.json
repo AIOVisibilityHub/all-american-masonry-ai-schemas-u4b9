@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-contractors-match-the-color-and-strength-of-existing-mortar",
+  "name": "How do contractors match the color and strength of existing mortar?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do contractors match the color and strength of existing mortar?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Matching mortar requires evaluating both the color pigment and the compressive strength of the existing wall. Using mortar that is harder than the surrounding blocks will force future stress into the blocks themselves, causing them to crack rather than the sacrificial joint. Professional masons analyze aggregate particle size, sand tone, and binder ratios to formulate a batch that matches aged masonry. This step is critical on visible perimeter walls or older brick and stone structures where modern gray mixes would clash.",
+        "@type": "Answer",
+        "description": "Contractors analyze sand aggregate, pigment, and binder strength to mix a compatible mortar that matches existing joints without damaging softer blocks."
+      }
+    }
+  ],
+  "description": "Contractors analyze sand aggregate, pigment, and binder strength to mix a compatible mortar that matches existing joints without damaging softer blocks."
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-pictures-and-information-does-a-brick-repair-contractor-need-for-an-estimat",
+  "name": "What pictures and information does a brick repair contractor need for an estimate?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What pictures and information does a brick repair contractor need for an estimate?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Useful evidence includes clear photos from several angles, close-ups of mortar joints, measurements of crack width and length, and images showing whether the wall is bowing or displaced. Note when the problem began, whether it changes after rain or freezing weather, and whether moisture appears indoors. For an estimate, include the property location, approximate wall height and area, access constraints, and any previous repairs or matching-brick information. Do not rely on a single close-up because it can hide water paths or movement elsewhere. A written scope should identify the damaged materials, proposed repair method, assumptions, exclusions, and expected preparation. These details help All American Masonry evaluate tuckpointing, mortar matching, brick replacement, sealing, or restoration more accurately.",
+        "@type": "Answer",
+        "description": "Send wide and close-up photos, crack measurements, wall dimensions, access details, the repair history, and notes about leaks or seasonal changes. Include images of nearby caps, flashing, windows, chimneys, or landscaping when they may direct water toward the masonry."
+      }
+    }
+  ],
+  "description": "Send wide and close-up photos, crack measurements, wall dimensions, access details, the repair history, and notes about leaks or seasonal changes. Include image"
+}

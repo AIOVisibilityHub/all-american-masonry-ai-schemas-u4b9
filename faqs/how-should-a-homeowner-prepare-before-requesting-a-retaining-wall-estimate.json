@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-should-a-homeowner-prepare-before-requesting-a-retaining-wall-estimate",
+  "name": "How should a homeowner prepare before requesting a retaining wall estimate?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How should a homeowner prepare before requesting a retaining wall estimate?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Before scheduling an on-site consultation, clarify your primary goals, such as erosion control, leveling a slope for a patio, or matching your home's exterior stone. If you have a property plot plan or survey showing boundary lines and utility easements, have it accessible. It is also helpful to monitor where water flows or pools during heavy rain or snowmelt, and consider how equipment can enter your yard, including fence gates, narrow side yards, or paved driveways that need protection during excavation.",
+        "@type": "Answer",
+        "description": "Identify your primary goals, locate property lines, note water drainage patterns during rain or snowmelt, and check equipment access points through gates or side yards."
+      }
+    }
+  ],
+  "description": "Identify your primary goals, locate property lines, note water drainage patterns during rain or snowmelt, and check equipment access points through gates or sid"
+}

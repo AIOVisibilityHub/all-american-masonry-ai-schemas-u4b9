@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/will-repointing-stop-my-brick-wall-from-cracking-again",
+  "name": "Will repointing stop my brick wall from cracking again?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will repointing stop my brick wall from cracking again?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A durable repair should address why the brick failed, not merely hide the visible defect. Repointing can restore deteriorated joints, but it will not solve water entry from a failed cap, flashing, coping, or drainage problem. Damaged bricks may need replacement, while extensive movement or unstable sections may require rebuilding. In Northern Nevada, freeze-thaw exposure makes moisture control and compatible mortar especially important for exposed masonry. Ask whether the proposal includes substrate preparation, mortar matching, water-management corrections, curing protection, and cleanup. All American Masonry’s services include masonry repair and sealing, tuckpointing, mortar matching, chimney repairs, and historic brick and stone restoration.",
+        "@type": "Answer",
+        "description": "It can help when deteriorated mortar is the primary problem, but repointing alone will not correct wall movement, failed caps or flashing, drainage problems, or incompatible prior repairs. A lasting result requires identifying the moisture or movement source and matching the repair materials to the existing masonry."
+      }
+    }
+  ],
+  "description": "It can help when deteriorated mortar is the primary problem, but repointing alone will not correct wall movement, failed caps or flashing, drainage problems, or"
+}

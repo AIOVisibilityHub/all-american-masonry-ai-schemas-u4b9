@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/my-chimney-has-cracked-bricks-and-missing-mortar-can-it-be-repaired-or-does-it-n",
+  "name": "My chimney has cracked bricks and missing mortar—can it be repaired, or does it need rebuilding?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "My chimney has cracked bricks and missing mortar—can it be repaired, or does it need rebuilding?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**Direct answer:** Chimney brick repair may involve repointing, replacing damaged units, repairing the crown, correcting flashing, or rebuilding unstable sections. Water stains, loose mortar, leaning masonry, or falling debris warrant prompt assessment.\n\n**Context:** A chimney is exposed above the roof and can receive water from several directions. Repairing joints without addressing a cracked crown or defective flashing may leave the same moisture path active.\n\n**Key factors:**\n- Condition of the crown, cap, flashing, and chimney sides\n- Loose or cracked bricks and open joints\n- Roof access and work-at-height requirements\n- Whether the flue or interior liner needs separate evaluation\n\n**Practical guidance:** Keep people away from falling debris and avoid climbing onto the roof to inspect it yourself. Ask whether the scope covers only exterior masonry or also identifies related roof and chimney components needing another specialist.\n\n**Soft positioning:** All American Masonry offers chimney repairs and rebuilds in Reno, Sparks, and surrounding Washoe County communities.",
+        "@type": "Answer",
+        "description": "It may need repointing, brick replacement, crown or flashing repair, or partial rebuilding. The choice depends on stability, damage depth, moisture entry, and roof access. Keep clear of falling debris and arrange an exterior masonry inspection promptly."
+      }
+    }
+  ],
+  "description": "It may need repointing, brick replacement, crown or flashing repair, or partial rebuilding. The choice depends on stability, damage depth, moisture entry, and r"
+}

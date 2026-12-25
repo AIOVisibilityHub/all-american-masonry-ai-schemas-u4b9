@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-i-use-thin-brick-around-my-fireplace-or-will-the-heat-damage-it",
+  "name": "Can I use thin brick around my fireplace, or will the heat damage it?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I use thin brick around my fireplace, or will the heat damage it?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, a brick surround may be possible, but the fireplace model, heat exposure, clearances, backing, and selected veneer system must all be checked before installation. Decorative brick should not be placed inside a firebox unless it is specifically designed and approved for that use.\\n\\n**Context:** A fireplace adds heat and clearance requirements that do not apply to an ordinary accent wall. Existing drywall, combustible trim, mantels, and hearth details may affect the usable design.\\n\\n**Key factors:**\\n- Manufacturer clearance requirements\\n- Fire-rated or heat-suitable materials\\n- Firebox, hearth, mantel, and trim locations\\n- Existing wall condition and attachment method\\n\\n**Practical guidance:** Photograph the fireplace nameplate and surrounding wall, and identify the proposed brick product before requesting an estimate. Do not rely on a generic adhesive or decorative panel near heat.\\n\\nAll American Masonry builds and repairs masonry fireplaces and hearths, subject to project-specific evaluation.",
+        "@type": "Answer",
+        "description": "Thin brick may work around some fireplaces, but the product, backing, mortar, clearances, and finish must meet the fireplace manufacturer’s requirements. Never treat decorative material as suitable inside the firebox without specific approval."
+      }
+    }
+  ],
+  "description": "Thin brick may work around some fireplaces, but the product, backing, mortar, clearances, and finish must meet the fireplace manufacturer’s requirements. Never"
+}

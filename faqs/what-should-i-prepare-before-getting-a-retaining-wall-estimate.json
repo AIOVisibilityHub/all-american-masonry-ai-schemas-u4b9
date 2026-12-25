@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-i-prepare-before-getting-a-retaining-wall-estimate",
+  "name": "What should I prepare before getting a retaining wall estimate?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I prepare before getting a retaining wall estimate?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Before requesting an estimate, measure the approximate length of the planned wall, photograph the slope, note any drainage problems, and identify utility lines or property lines. You should also decide on your primary goal: are you maximizing usable yard space, controlling active dirt washouts, or creating decorative planting tiers? Consider site access for construction equipment, as narrow gates or steep stairs can affect building methods. Having a clear idea of desired materials, such as raw block or decorative stone, also streamlines planning.",
+        "@type": "Answer",
+        "description": "Identify property boundaries, rough wall dimensions, and primary goals like erosion control or yard expansion. Also evaluate equipment access to the planned building site."
+      }
+    }
+  ],
+  "description": "Identify property boundaries, rough wall dimensions, and primary goals like erosion control or yard expansion. Also evaluate equipment access to the planned bui"
+}

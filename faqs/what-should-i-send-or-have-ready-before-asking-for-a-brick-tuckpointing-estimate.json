@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-i-send-or-have-ready-before-asking-for-a-brick-tuckpointing-estimate",
+  "name": "What should I send or have ready before asking for a brick tuckpointing estimate?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I send or have ready before asking for a brick tuckpointing estimate?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Prepare photographs, approximate dimensions, access information, age of the building, prior repair details, and the locations of leaks or recurring stains. Mention whether the masonry is a chimney, fireplace, facade, veneer, retaining wall, perimeter wall, or commercial elevation.\n\nOld invoices, product labels, renovation records, and samples of loose mortar can help explain previous work. Do not remove large areas before the inspection because the original joint and brick evidence may be useful.\n\nKey factors:\n- Areas that are missing, cracked, soft, or recessed\n- Recent weather when symptoms appear\n- Prior sealing, painting, washing, or repointing\n- Roof, window, cap, flashing, or drainage conditions\n\nClear access and move fragile items away from the work zone before the visit. Ask what the estimate includes and whether a sample panel or mortar-matching review is recommended.\n\nGood preparation helps All American Masonry distinguish a localized repair from a broader masonry scope.",
+        "@type": "Answer",
+        "description": "Prepare photos, approximate dimensions, building age, access details, prior repair or coating information, and notes about leaks or seasonal changes. Identify the masonry feature involved and keep loose-mortar samples or old invoices if available."
+      }
+    }
+  ],
+  "description": "Prepare photos, approximate dimensions, building age, access details, prior repair or coating information, and notes about leaks or seasonal changes. Identify t"
+}

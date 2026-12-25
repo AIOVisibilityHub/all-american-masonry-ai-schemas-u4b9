@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-happens-if-the-contractor-starts-tuckpointing-and-finds-worse-brick-damage",
+  "name": "What happens if the contractor starts tuckpointing and finds worse brick damage behind the old mortar?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What happens if the contractor starts tuckpointing and finds worse brick damage behind the old mortar?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, but an estimate may change after loose mortar is removed and concealed conditions become visible. The written proposal should explain how unexpected brick damage, unstable masonry, hidden water defects, or access changes will be handled.\n\nA vague allowance can make bids difficult to compare. A clear process usually includes documentation, a pause for approval when practical, and a description of unit pricing or revised scope.\n\nKey factors:\n- What areas were visible during the inspection\n- Whether brick removal or probing is included\n- Access behind walls, roofs, or landscaping\n- How added work affects schedule and protection\n\nAsk for photos of concealed deterioration and a written change description before authorizing extra work. Keep the original estimate and approved changes together for project records.\n\nTransparent scope management helps protect a limited budget without forcing a crew to ignore newly discovered masonry damage.",
+        "@type": "Answer",
+        "description": "The scope may need to change if removal reveals damaged bricks, unstable masonry, hidden water defects, or difficult access. Ask for photographs, a written explanation, pricing for the added work, and approval before proceeding whenever the condition is not urgent."
+      }
+    }
+  ],
+  "description": "The scope may need to change if removal reveals damaged bricks, unstable masonry, hidden water defects, or difficult access. Ask for photographs, a written expl"
+}

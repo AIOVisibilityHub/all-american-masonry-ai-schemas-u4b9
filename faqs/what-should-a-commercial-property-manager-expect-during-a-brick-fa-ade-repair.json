@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-a-commercial-property-manager-expect-during-a-brick-fa-ade-repair",
+  "name": "What should a commercial property manager expect during a brick façade repair?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should a commercial property manager expect during a brick façade repair?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Commercial brick repair usually requires more planning than a small residential repair because access, occupants, public safety, deliveries, and business continuity affect the work. All American Masonry can develop a scope around phasing, staging, cleanup, and coordination with the property manager.\n\nContext: A commercial façade may need controlled access, lift or scaffold planning, protected entrances, and work windows that minimize disruption. Repair specifications may also require matching an existing architectural appearance across a large elevation.\n\nKey factors:\n- Tenant and customer traffic.\n- Work-at-height access and site protection.\n- Material delivery and storage restrictions.\n- Phasing, inspections, documentation, and cleanup.\n\nPractical guidance: Provide site rules, operating hours, access constraints, drawings, previous reports, and a contact who can approve field decisions. Ask for a written sequence showing what areas will be isolated and how weather delays or concealed damage are handled.\n\nClear preconstruction planning helps keep a commercial masonry repair orderly and usable during the project.",
+        "@type": "Answer",
+        "description": "Expect site review, access and safety planning, material matching, work phasing, protected entrances, controlled deliveries, cleanup, and possible inspection coordination. Share tenant hours, site rules, drawings, and access restrictions early so the scope can address business continuity."
+      }
+    }
+  ],
+  "description": "Expect site review, access and safety planning, material matching, work phasing, protected entrances, controlled deliveries, cleanup, and possible inspection co"
+}

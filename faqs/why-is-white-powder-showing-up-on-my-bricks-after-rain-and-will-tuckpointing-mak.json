@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/why-is-white-powder-showing-up-on-my-bricks-after-rain-and-will-tuckpointing-mak",
+  "name": "Why is white powder showing up on my bricks after rain, and will tuckpointing make it go away?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why is white powder showing up on my bricks after rain, and will tuckpointing make it go away?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Visible white powder can be efflorescence, but the appearance alone does not identify the source. It may indicate water moving through masonry and depositing salts as it dries, so cleaning without correcting moisture can lead to recurrence.\n\nThe wall should be checked for open joints, flashing or cap problems, drainage issues, recent washing, and trapped moisture. Aggressive cleaning can damage brick faces or drive water deeper into the assembly.\n\nKey factors:\n- Location and recurrence of the deposits\n- Recent rain, snowmelt, irrigation, or washing\n- Condition of joints, caps, flashing, and sealants\n- Brick softness and prior coatings\n\nPhotograph the deposits before cleaning and note when they appear. Ask whether the proposed work addresses water entry and whether any cleaning method is safe for the specific brick.\n\nAll American Masonry can evaluate masonry repair and sealing alongside mortar work when the symptoms involve more than joint appearance.",
+        "@type": "Answer",
+        "description": "White powder may be efflorescence from moisture moving through the masonry, but the cause must be checked. Repointing can help when open joints contribute, yet recurring deposits may require attention to caps, flashing, drainage, sealants, or trapped moisture."
+      }
+    }
+  ],
+  "description": "White powder may be efflorescence from moisture moving through the masonry, but the cause must be checked. Repointing can help when open joints contribute, yet"
+}

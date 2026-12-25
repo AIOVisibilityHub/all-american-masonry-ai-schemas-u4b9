@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/will-repointing-stop-water-from-getting-through-my-brick-wall-or-do-i-need-more",
+  "name": "Will repointing stop water from getting through my brick wall, or do I need more than tuckpointing?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will repointing stop water from getting through my brick wall, or do I need more than tuckpointing?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Repointing can improve water resistance when open or eroded joints are allowing moisture through, but it does not make every wall waterproof. Water may still enter through cracked bricks, failed flashing, chimney caps, parapets, sealants, coping, or poorly detailed openings.\n\nA complete assessment should trace the moisture path instead of treating the most visible stain. Sealing a wall without resolving trapped moisture or incompatible materials can create additional problems.\n\nKey factors:\n- Location of staining, efflorescence, or dampness\n- Roof-wall, window, chimney, and cap transitions\n- Brick cracks or spalling\n- Drainage and exposure to wind-driven rain or snow\n\nTell the contractor when the leak occurs, such as after snowmelt, wind-driven rain, or freeze-thaw periods. Ask whether the proposal includes moisture-source investigation or only joint repair.\n\nAll American Masonry also performs masonry repair and sealing, allowing related conditions to be considered within the masonry scope.",
+        "@type": "Answer",
+        "description": "Repointing can reduce water entry through failed joints, but it will not fix cracked bricks, bad flashing, chimney-cap defects, failed sealants, or drainage problems. Ask whether the estimate includes identifying the moisture source rather than repairing only visible mortar gaps."
+      }
+    }
+  ],
+  "description": "Repointing can reduce water entry through failed joints, but it will not fix cracked bricks, bad flashing, chimney-cap defects, failed sealants, or drainage pro"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-should-i-prepare-my-property-before-a-cinder-block-wall-repair-project",
+  "name": "How should I prepare my property before a cinder block wall repair project?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How should I prepare my property before a cinder block wall repair project?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Before the contractor arrives, clear at least three to four feet of working space on both sides of the damaged wall section. Trim back shrubs, remove decorative rocks, and move patio furniture, hoses, or stored materials away from the work zone. If the wall functions as a retaining barrier holding back soil, let the contractor know in advance so they can evaluate whether digging equipment will be necessary. It is also helpful to confirm property boundary lines if the work involves a shared perimeter fence wall.",
+        "@type": "Answer",
+        "description": "Clear a three- to four-foot buffer along the wall, trim back vegetation, relocate personal items, and verify property lines for perimeter shared walls."
+      }
+    }
+  ],
+  "description": "Clear a three- to four-foot buffer along the wall, trim back vegetation, relocate personal items, and verify property lines for perimeter shared walls."
+}

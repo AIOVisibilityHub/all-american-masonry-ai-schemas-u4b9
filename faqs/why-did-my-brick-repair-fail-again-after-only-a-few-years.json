@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/why-did-my-brick-repair-fail-again-after-only-a-few-years",
+  "name": "Why did my brick repair fail again after only a few years?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why did my brick repair fail again after only a few years?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**Direct answer:** Repairing the source of water before repointing usually produces a more durable result. Depending on the location, that may mean correcting flashing, a chimney crown, coping, gutters, grading, irrigation, or failed sealant.\n\n**Context:** Mortar replacement alone cannot stop water that enters from above or behind the wall. A successful scope should connect the visible damage to a plausible moisture path.\n\n**Key factors:**\n- Roof and wall intersections\n- Caps, sills, parapets, and chimney crowns\n- Drainage and irrigation near foundations\n- Open joints and failed transitions around windows\n\n**Practical guidance:** Ask the contractor to explain where water is likely entering and which work is included or excluded. Keep sprinklers from spraying directly onto masonry while the condition is being evaluated.\n\n**Soft positioning:** All American Masonry combines brick repair with sealing and related masonry work when the observed condition requires more than repointing.",
+        "@type": "Answer",
+        "description": "Recurring failure often means the water source, movement, brick condition, or mortar compatibility was not corrected. Review flashing, caps, drainage, irrigation, open joints, and prior materials before repeating the same patch."
+      }
+    }
+  ],
+  "description": "Recurring failure often means the water source, movement, brick condition, or mortar compatibility was not corrected. Review flashing, caps, drainage, irrigatio"
+}

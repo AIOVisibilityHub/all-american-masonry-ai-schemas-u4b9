@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-i-repair-the-worst-spalled-bricks-now-and-postpone-the-rest-because-of-budge",
+  "name": "Can I repair the worst spalled bricks now and postpone the rest because of budget?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I repair the worst spalled bricks now and postpone the rest because of budget?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A property owner does not always need to replace every visibly weathered brick at once. The practical choice may be phased work when damage is localized, access is limited, or budget requires prioritizing areas with active deterioration or safety concerns.\n\nPhasing should not leave a known moisture source untreated or allow unstable masonry to remain over occupied areas. All American Masonry can help separate brick replacement from tuckpointing, chimney work, wall rebuilding, or other masonry items so priorities are clearer.\n\nKey factors include:\n- Active versus stable deterioration\n- Safety and location of loose material\n- Whether one moisture source affects multiple areas\n- Material availability and access costs\n\nAsk for a priority-based scope showing urgent, recommended, and monitor-only areas. Document untouched sections so future changes can be compared accurately.",
+        "@type": "Answer",
+        "description": "Often, limited or phased work is possible when damage is stable and the moisture source is addressed. Prioritize loose, spreading, elevated, or actively wet areas, and request a scope that separates urgent repairs from sections suitable for monitoring."
+      }
+    }
+  ],
+  "description": "Often, limited or phased work is possible when damage is stable and the moisture source is addressed. Prioritize loose, spreading, elevated, or actively wet are"
+}

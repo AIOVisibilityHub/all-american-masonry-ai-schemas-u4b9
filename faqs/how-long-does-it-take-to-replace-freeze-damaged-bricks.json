@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-long-does-it-take-to-replace-freeze-damaged-bricks",
+  "name": "How long does it take to replace freeze-damaged bricks?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does it take to replace freeze-damaged bricks?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Small isolated replacements may be completed faster than widespread wall or chimney damage, but a reliable schedule depends on inspection findings, brick availability, access, weather, and whether moisture repairs are needed first. The masonry must also be suitable for mortar installation and curing conditions.\n\nA project can take longer when replacement brick must be sourced or blended, when the wall has concealed deterioration, or when work includes chimney rebuilding, flashing-related repairs, or extensive tuckpointing. All American Masonry should confirm the expected sequence after seeing the property.\n\nKey factors include:\n- Quantity and height of damaged areas\n- Custom or discontinued brick matching\n- Cold, wet, or rapidly changing conditions\n- Additional repairs uncovered during removal\n\nWhen timing matters, provide photographs, dimensions, and access details before requesting an estimate. Avoid rushing work during unsuitable conditions simply to meet a preferred date.",
+        "@type": "Answer",
+        "description": "A few accessible bricks may be a relatively small repair, while widespread damage can take longer because of brick sourcing, access, weather, moisture correction, and related mortar or chimney work. The schedule should be set after an on-site assessment."
+      }
+    }
+  ],
+  "description": "A few accessible bricks may be a relatively small repair, while widespread damage can take longer because of brick sourcing, access, weather, moisture correctio"
+}

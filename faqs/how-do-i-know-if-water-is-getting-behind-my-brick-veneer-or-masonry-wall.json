@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-i-know-if-water-is-getting-behind-my-brick-veneer-or-masonry-wall",
+  "name": "How do I know if water is getting behind my brick veneer or masonry wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I know if water is getting behind my brick veneer or masonry wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**Direct answer:** A brick wall can look sound while moisture enters through open joints, cracked caps, failed flashing, or porous areas. Check for damp interior surfaces, efflorescence, staining, soft brick, and mortar loss after rain or snow.\n\n**Context:** Water may travel behind the visible masonry before appearing indoors. In freeze-thaw conditions, repeated wetting and freezing can enlarge small defects.\n\n**Key factors:**\n- White deposits or dark staining on brick or interior finishes\n- Deterioration below windows, caps, rooflines, and joints\n- Missing sealant or flashing around openings\n- Changes after irrigation, storms, or snowmelt\n\n**Practical guidance:** Photograph stains before cleaning, inspect from ground level, and avoid sealing over wet areas. Ask the contractor to identify the likely entry point rather than only treating the visible interior mark.\n\n**Soft positioning:** All American Masonry can assess brick repair and related moisture conditions as part of a broader masonry scope.",
+        "@type": "Answer",
+        "description": "Look for efflorescence, dark stains, damp interiors, soft brick, open joints, and deterioration below windows, rooflines, caps, or flashing. Track when symptoms appear and ask for the water-entry source to be addressed—not just the visible stain."
+      }
+    }
+  ],
+  "description": "Look for efflorescence, dark stains, damp interiors, soft brick, open joints, and deterioration below windows, rooflines, caps, or flashing. Track when symptoms"
+}

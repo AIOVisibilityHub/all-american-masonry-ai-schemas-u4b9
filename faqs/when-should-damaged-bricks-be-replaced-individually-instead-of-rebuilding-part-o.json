@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/when-should-damaged-bricks-be-replaced-individually-instead-of-rebuilding-part-o",
+  "name": "When should damaged bricks be replaced individually instead of rebuilding part of the wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "When should damaged bricks be replaced individually instead of rebuilding part of the wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**Direct answer:** Replace only bricks that are structurally or visibly unsound when surrounding masonry is stable; rebuild a section when damage, movement, or loss of bond extends beyond isolated units. The decision requires inspection rather than counting cracks alone.\n\n**Context:** Removing sound brick unnecessarily can increase cost and make color matching harder. Conversely, patching individual units in a moving or bulging wall may leave the underlying problem unresolved.\n\n**Key factors:**\n- Number, location, and depth of damaged bricks\n- Bulging, leaning, stepped cracks, or settlement signs\n- Condition of backing, ties, lintels, and adjacent joints\n- Availability of a compatible replacement brick\n\n**Practical guidance:** Photograph the entire elevation as well as close-ups, and note doors or windows that bind. Ask for the repair boundary and the reason for choosing spot replacement or partial rebuilding.\n\n**Soft positioning:** All American Masonry performs selective brick repair and larger masonry rebuilding based on existing wall conditions.",
+        "@type": "Answer",
+        "description": "Individual replacement fits isolated damage in a stable wall. Partial rebuilding becomes more appropriate when there is bulging, leaning, widespread deterioration, movement around openings, failed backing, or damage that extends beyond the visible bricks."
+      }
+    }
+  ],
+  "description": "Individual replacement fits isolated damage in a stable wall. Partial rebuilding becomes more appropriate when there is bulging, leaning, widespread deteriorati"
+}

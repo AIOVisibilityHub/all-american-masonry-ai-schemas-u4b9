@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-can-i-do-tonight-if-rain-is-getting-through-my-cracked-brick-wall",
+  "name": "What can I do tonight if rain is getting through my cracked brick wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What can I do tonight if rain is getting through my cracked brick wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A temporary patch may reduce water entry briefly, but it is not a dependable repair for a crack caused by movement, failed flashing, or displaced masonry. Use a temporary cover only to limit exposure while arranging an assessment, and do not seal in visibly wet masonry. Key factors include whether the crack is growing, whether water reaches the interior, and whether bricks or joints are loose. Photograph the patch and the surrounding wall so the contractor can see what changed. All American Masonry can help distinguish a maintenance repair from a problem that needs brick replacement, repointing, sealing, or rebuilding.",
+        "@type": "Answer",
+        "description": "Limit water exposure temporarily without trapping moisture, keep clear of loose masonry, and document the leak and crack with photos. Do not rely on caulk or paint over a growing crack. Arrange an assessment to identify whether failed joints, flashing, drainage, or displaced brickwork is allowing water inside."
+      }
+    }
+  ],
+  "description": "Limit water exposure temporarily without trapping moisture, keep clear of loose masonry, and document the leak and crack with photos. Do not rely on caulk or pa"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-much-does-cinder-block-wall-repair-typically-cost",
+  "name": "How much does cinder block wall repair typically cost?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much does cinder block wall repair typically cost?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Cost depends on the extent of structural damage, total wall length, access to the site, and whether excavation is needed behind the wall. Simple surface tuckpointing or minor crack injections cost considerably less than excavating soil, replacing broken CMU blocks, and re-grouting structural rebar cores. If a retaining wall is failing due to poor drainage, adding gravel backfill and weep holes adds upfront cost but prevents the new masonry from failing again. Obtaining an on-site estimate ensures all subsurface issues are factored in.",
+        "@type": "Answer",
+        "description": "Costs vary based on crack severity, the number of blocks requiring replacement, site accessibility, and whether excavation or drainage correction is required."
+      }
+    }
+  ],
+  "description": "Costs vary based on crack severity, the number of blocks requiring replacement, site accessibility, and whether excavation or drainage correction is required."
+}

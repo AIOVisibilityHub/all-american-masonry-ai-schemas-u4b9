@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-i-prevent-new-tuckpointing-from-looking-like-obvious-bright-patches-on-my",
+  "name": "How do I prevent new tuckpointing from looking like obvious bright patches on my old brick?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I prevent new tuckpointing from looking like obvious bright patches on my old brick?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A visible color mismatch can result from different sand, pigment, moisture, curing, age, or cleaning conditions. Mortar can also appear different while it is fresh and change as it cures, so a sample panel is useful before committing to a large elevation.\n\nMatching should consider the joint’s texture and profile as well as color. On older masonry, a visually bright or overly smooth repair can stand out even when the basic hue seems close.\n\nKey factors:\n- Existing mortar weathering and color variation\n- Aggregate size, texture, and tooling\n- Sun exposure and moisture during curing\n- Whether the repair spans one batch or multiple phases\n\nAsk to approve a sample in the actual location or a representative panel. Document the approved appearance and ask how later phases will be matched to it.\n\nAll American Masonry includes mortar matching in its masonry capabilities, making sample review a sensible preparation step for visible work.",
+        "@type": "Answer",
+        "description": "Request a sample panel and assess color, aggregate, texture, joint profile, and tooling—not just the wet mortar color. Existing weathering and different curing conditions can affect appearance, so document the approved sample before broad work or future phases."
+      }
+    }
+  ],
+  "description": "Request a sample panel and assess color, aggregate, texture, joint profile, and tooling—not just the wet mortar color. Existing weathering and different curing"
+}

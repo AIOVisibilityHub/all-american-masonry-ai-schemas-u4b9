@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/why-is-my-brick-wall-still-leaking-after-it-was-repaired",
+  "name": "Why is my brick wall still leaking after it was repaired?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why is my brick wall still leaking after it was repaired?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A brick wall may look repaired while still admitting water if open joints, damaged caps, failed flashing, porous replacement units, or poor drainage remain. Interior stains, damp odors, efflorescence, peeling finishes, and recurring cracks can indicate that the moisture path was not corrected. Do not assume a new coating has solved the problem without checking the upper edges, penetrations, roof connections, and adjacent grade. Document where and when water appears, especially after wind-driven rain or snowmelt, and include those observations in the estimate request. All American Masonry can evaluate masonry repair and sealing in relation to water entry rather than treating only the interior symptom.",
+        "@type": "Answer",
+        "description": "The original repair may not have addressed open joints, failed caps or flashing, porous materials, penetrations, or drainage. Track when and where water appears, then inspect the entire moisture path instead of adding another surface coating over an unresolved source."
+      }
+    }
+  ],
+  "description": "The original repair may not have addressed open joints, failed caps or flashing, porous materials, penetrations, or drainage. Track when and where water appears"
+}

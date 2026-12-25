@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-changes-when-repairing-brick-on-a-commercial-building-instead-of-a-house",
+  "name": "What changes when repairing brick on a commercial building instead of a house?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What changes when repairing brick on a commercial building instead of a house?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A commercial brick facade should be assessed as part of the building envelope, with attention to occupant safety, public access, moisture, openings, and work scheduling. Loose units or falling fragments require prompt control of the affected area while the repair plan is prepared. Key factors include wall height, lifts or scaffolding, business hours, tenant access, signage, delivery areas, and matching existing materials. Gather maintenance records, previous leak reports, facade photos, and any access restrictions. All American Masonry provides commercial masonry repair, tuckpointing, brick replacement, and related work across the Reno-Sparks area.",
+        "@type": "Answer",
+        "description": "Commercial work must account for public safety, wall height, access equipment, business operations, tenants, deliveries, moisture, and facade matching. Secure areas with loose masonry, gather prior leak and maintenance records, and request a scope that explains work hours, access, protection, and cleanup."
+      }
+    }
+  ],
+  "description": "Commercial work must account for public safety, wall height, access equipment, business operations, tenants, deliveries, moisture, and facade matching. Secure a"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/why-can-t-i-get-an-accurate-brick-repair-price-from-a-photo-alone",
+  "name": "Why can’t I get an accurate brick repair price from a photo alone?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why can’t I get an accurate brick repair price from a photo alone?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A reliable estimate requires more than a wall measurement. All American Masonry should review access, height, brick and mortar matching, removal depth, flashing or drainage concerns, cleanup, and whether hidden damage may be present.\n\nContext: Small repointing work and extensive rebuilding are priced differently, and a visible crack may be only one part of the problem. Commercial work can also involve phasing, pedestrian protection, tenant access, deliveries, and coordination with other trades.\n\nKey factors:\n- Total square footage and joint depth.\n- Number of bricks requiring replacement.\n- Scaffolding, lift, staging, or difficult access.\n- Demolition, disposal, water management, and finish matching.\n\nPractical guidance: Send the property address, dimensions, close-up and full-wall photographs, preferred timing, and any prior reports. Ask whether the proposal identifies assumptions, excluded concealed conditions, cleanup, warranty terms, and payment milestones.\n\nA site consultation gives All American Masonry the information needed to separate repair, replacement, and reconstruction options.",
+        "@type": "Answer",
+        "description": "Photos help screen the problem, but accurate pricing often requires checking joint depth, brick damage, access, drainage, height, demolition, and hidden conditions. Provide dimensions and multiple photos, then request a written scope showing repairs, exclusions, cleanup, and any allowance for concealed damage."
+      }
+    }
+  ],
+  "description": "Photos help screen the problem, but accurate pricing often requires checking joint depth, brick damage, access, drainage, height, demolition, and hidden conditi"
+}

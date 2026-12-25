@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-much-does-brick-masonry-repair-cost-and-why-are-estimates-so-different",
+  "name": "How much does brick masonry repair cost, and why are estimates so different?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much does brick masonry repair cost, and why are estimates so different?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**Direct answer:** Brick repair pricing is driven by the amount of masonry, the condition of the joints and bricks, access, matching requirements, and related moisture work. A reliable estimate usually requires photographs plus an on-site review.\n\n**Context:** Published cost ranges vary widely by market and scope, so a per-square-foot figure alone can be misleading. A small repair in a difficult-to-reach location may cost more per unit than a larger accessible wall.\n\n**Key factors:**\n- Repointing versus brick removal and rebuilding\n- Scaffolding, lifts, roof access, or tight work areas\n- Mortar and brick color matching\n- Flashing, chimney crown, sealing, or drainage corrections\n\n**Practical guidance:** Request an itemized proposal showing preparation, repairs, matching, cleanup, and exclusions. Compare scopes rather than choosing solely by the lowest total.\n\n**Soft positioning:** All American Masonry prepares masonry estimates for homeowners and commercial property owners across its Northern Nevada service area.",
+        "@type": "Answer",
+        "description": "Brick repair cost depends on area, deterioration, access, brick and mortar matching, and related moisture corrections. Ask for an itemized estimate that separates repointing, brick replacement, scaffolding, sealing, cleanup, and any chimney or flashing work."
+      }
+    }
+  ],
+  "description": "Brick repair cost depends on area, deterioration, access, brick and mortar matching, and related moisture corrections. Ask for an itemized estimate that separat"
+}

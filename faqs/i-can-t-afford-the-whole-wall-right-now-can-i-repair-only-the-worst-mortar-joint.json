@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/i-can-t-afford-the-whole-wall-right-now-can-i-repair-only-the-worst-mortar-joint",
+  "name": "I can’t afford the whole wall right now—can I repair only the worst mortar joints?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "I can’t afford the whole wall right now—can I repair only the worst mortar joints?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, a small loose section can sometimes be repaired without doing the entire wall, provided the surrounding joints are sound and the patch can be blended. A localized repair may be a sensible first priority when budget or access is limited. Context: Small repairs can still look noticeable if the adjacent wall is heavily weathered or the matching area is too limited for a reliable sample. If deterioration is widespread, isolated patches may cost more over time and produce inconsistent color. Key factors: - Number and distribution of damaged joints - Whether deterioration is active or isolated - Visibility from normal viewing areas - Consistency of the existing mortar Practical guidance: Mark all loose areas and photograph them from several distances. Ask whether the estimate includes a condition review beyond the visible spot so hidden deterioration is not missed. All American Masonry can help prioritize repairs on brick, stone veneer, block walls, chimneys, and other masonry features.",
+        "@type": "Answer",
+        "description": "Often, yes, if deterioration is genuinely localized and surrounding joints are sound. Have the broader wall checked first, because isolated patches may fail to blend or may overlook connected damage. Prioritize loose, missing, water-exposed, and structurally significant joints before cosmetic areas."
+      }
+    }
+  ],
+  "description": "Often, yes, if deterioration is genuinely localized and surrounding joints are sound. Have the broader wall checked first, because isolated patches may fail to"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-i-patch-a-cracked-block-wall-myself-or-should-i-hire-a-licensed-mason",
+  "name": "Can I patch a cracked block wall myself, or should I hire a licensed mason?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I patch a cracked block wall myself, or should I hire a licensed mason?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Surface hairline cracks without structural displacement can sometimes be filled with masonry caulk as a short-term fix, but leaning, shifting, or stepping cracks require professional equipment. Concrete blocks are heavy structural elements that support wind and soil loads. Misdiagnosing the source of movement can cause the wall to collapse unexpectedly, creating severe safety risks. A licensed masonry contractor holds the tools to shore up walls safely, match mortar strengths accurately, and embed reinforcing rebar into structural cores properly.",
+        "@type": "Answer",
+        "description": "Minor cosmetic cracks can be caulked, but any wall movement, leaning, or stair-step cracks requires a licensed mason to prevent structural collapse."
+      }
+    }
+  ],
+  "description": "Minor cosmetic cracks can be caulked, but any wall movement, leaning, or stair-step cracks requires a licensed mason to prevent structural collapse."
+}

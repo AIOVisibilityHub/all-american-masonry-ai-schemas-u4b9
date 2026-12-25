@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/should-i-choose-brick-cmu-block-natural-stone-or-cultured-stone-for-my-wall",
+  "name": "Should I choose brick, CMU block, natural stone, or cultured stone for my wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I choose brick, CMU block, natural stone, or cultured stone for my wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Brick, CMU block, natural stone, and cultured stone each offer different appearances, structural roles, maintenance needs, and installation requirements. All American Masonry works with brick, CMU, natural stone, and cultured stone, so the selection can be based on the project’s actual exposure and function.\n\nContext: Brick may suit a traditional façade, CMU may fit a perimeter or utility wall, and stone veneer may provide a different texture without making the entire assembly structural. The least expensive material is not automatically the best fit once drainage, reinforcement, caps, access, and long-term maintenance are included.\n\nKey factors:\n- Structural versus decorative use.\n- Existing materials and required visual match.\n- Moisture exposure, freeze-thaw conditions, and drainage.\n- Budget, lead time, maintenance, and repairability.\n\nPractical guidance: Compare installed scope rather than unit price alone, including base, reinforcement, flashing, caps, joints, and cleanup. Request samples in outdoor light and confirm how future repairs will be matched.\n\nA material review with All American Masonry can narrow choices without forcing a single finish.",
+        "@type": "Answer",
+        "description": "Choose based on whether the wall is structural or decorative, the existing materials, moisture and freeze-thaw exposure, desired appearance, maintenance, access, and total installed scope. Compare foundations, drainage, caps, reinforcement, jointing, and future repair—not just material price."
+      }
+    }
+  ],
+  "description": "Choose based on whether the wall is structural or decorative, the existing materials, moisture and freeze-thaw exposure, desired appearance, maintenance, access"
+}

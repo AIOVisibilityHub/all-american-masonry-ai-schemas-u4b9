@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/why-is-white-powder-showing-up-on-my-brick-wall-and-is-it-dangerous",
+  "name": "Why is white powder showing up on my brick wall, and is it dangerous?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why is white powder showing up on my brick wall, and is it dangerous?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Efflorescence is a powdery white deposit left when moisture carries salts through masonry and evaporates. Cleaning the surface may improve appearance, but recurring deposits usually require finding and correcting the moisture path. Key factors include recent weather, sprinklers, grading, roof or coping details, open joints, and interior dampness. Do not aggressively pressure-wash or apply an impermeable coating before the wall is dry and the source is understood. Ask whether the proposed work includes moisture diagnosis, gentle cleaning, joint repair, and a compatible sealing recommendation. All American Masonry handles masonry repair and sealing for brick and related surfaces.",
+        "@type": "Answer",
+        "description": "White powder is often efflorescence, caused by salts carried to the surface by moving moisture. It is usually a symptom rather than the root problem. Check drainage, sprinklers, open joints, caps, and leaks before cleaning or sealing, especially if the deposit keeps returning."
+      }
+    }
+  ],
+  "description": "White powder is often efflorescence, caused by salts carried to the surface by moving moisture. It is usually a symptom rather than the root problem. Check drai"
+}

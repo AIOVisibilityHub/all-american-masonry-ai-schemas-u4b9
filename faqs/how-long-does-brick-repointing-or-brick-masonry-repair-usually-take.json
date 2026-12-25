@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-long-does-brick-repointing-or-brick-masonry-repair-usually-take",
+  "name": "How long does brick repointing or brick masonry repair usually take?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does brick repointing or brick masonry repair usually take?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**Direct answer:** Small repointing jobs may take less time than a full wall restoration, but the schedule depends on weather, access, joint depth, brick replacement, and cleanup. A contractor should give a project-specific timeframe after seeing the masonry.\n\n**Context:** Mortar work generally needs suitable conditions for installation and curing. Chimneys, high walls, historic details, and commercial properties can require additional preparation or staged work.\n\n**Key factors:**\n- Square footage and number of joints\n- Scaffolding or lift requirements\n- Brick matching and custom mortar blending\n- Rain, freezing temperatures, and surface moisture\n\n**Practical guidance:** Ask what conditions could pause the work and whether protection is included. Before scheduling, clear furniture, vehicles, planters, or stored materials away from the work zone.\n\n**Soft positioning:** All American Masonry can review the masonry and provide a practical scope before setting expectations for timing.",
+        "@type": "Answer",
+        "description": "Timing varies with wall size, joint depth, access, brick replacement, weather, and curing conditions. A small repair may be brief, while a chimney, historic façade, or large commercial wall may require staged work and additional setup."
+      }
+    }
+  ],
+  "description": "Timing varies with wall size, joint depth, access, brick replacement, weather, and curing conditions. A small repair may be brief, while a chimney, historic faç"
+}

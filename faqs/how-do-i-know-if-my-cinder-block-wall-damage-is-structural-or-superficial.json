@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-i-know-if-my-cinder-block-wall-damage-is-structural-or-superficial",
+  "name": "How do I know if my cinder block wall damage is structural or superficial?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I know if my cinder block wall damage is structural or superficial?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "You need professional repair when cracks exceed one-quarter inch in width, follow a stair-step pattern across block joints, or cause the wall to visibly bow or lean. Hairline surface cracks can often be sealed simply, but horizontal cracks along mortar lines often signal significant lateral soil pressure or compromised footing stability. Leaving bowing or wide-displacement cracks unaddressed risks total wall collapse, especially if internal steel rebar has rusted from water infiltration. A licensed masonry contractor evaluates whether the wall requires localized block replacement or structural reinforcement.",
+        "@type": "Answer",
+        "description": "Hairline cracks are usually superficial, while cracks wider than a quarter-inch, stair-step separations, or visible wall bowing indicate serious structural movement."
+      }
+    }
+  ],
+  "description": "Hairline cracks are usually superficial, while cracks wider than a quarter-inch, stair-step separations, or visible wall bowing indicate serious structural move"
+}

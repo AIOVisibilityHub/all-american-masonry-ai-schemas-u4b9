@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/will-sealing-my-brick-stop-freeze-damage-or-do-i-still-need-replacement",
+  "name": "Will sealing my brick stop freeze damage, or do I still need replacement?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will sealing my brick stop freeze damage, or do I still need replacement?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A masonry sealer is not automatically the right answer for freeze-damaged brick. It may help in some exposure conditions, but sealing cannot repair missing brick, and an unsuitable or poorly applied product may interfere with drying.\n\nThe first priority is identifying and correcting water entry, then determining whether the particular brick and wall assembly are suitable for treatment. All American Masonry offers masonry repair and sealing, so the decision can be considered alongside replacement, tuckpointing, and related repairs.\n\nKey factors include:\n- Brick porosity and existing coatings\n- Whether moisture enters from behind or above\n- Vapor movement and drying needs\n- Condition of joints, caps, and drainage\n\nAsk what problem the sealer is intended to solve and how the wall will continue to dry. Do not use a generic waterproofing product as a substitute for repairing open joints or leaks.",
+        "@type": "Answer",
+        "description": "Sealing may help in selected conditions, but it cannot restore missing brick or fix every moisture path. The wall should be assessed first, including brick porosity, joints, caps, drainage, existing coatings, and how moisture can exit."
+      }
+    }
+  ],
+  "description": "Sealing may help in selected conditions, but it cannot restore missing brick or fix every moisture path. The wall should be assessed first, including brick poro"
+}

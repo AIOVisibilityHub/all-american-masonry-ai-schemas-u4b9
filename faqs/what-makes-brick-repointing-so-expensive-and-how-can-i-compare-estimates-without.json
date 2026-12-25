@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-makes-brick-repointing-so-expensive-and-how-can-i-compare-estimates-without",
+  "name": "What makes brick repointing so expensive, and how can I compare estimates without choosing the wrong contractor?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What makes brick repointing so expensive, and how can I compare estimates without choosing the wrong contractor?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "There is no reliable flat price without inspecting the masonry. Cost commonly changes with the amount of joint removal, repair depth, access, height, brick replacement, mortar matching, containment, and cleanup.\n\nA small chimney or isolated wall section may have a very different scope from a full facade or commercial building. A low quote can also omit water-source repairs, difficult access, protection, or finish matching.\n\nKey factors:\n- Measured square footage and joint density\n- Scaffolding, lifts, roof access, or tight work areas\n- Mortar testing or sample-panel requirements\n- Brick, chimney, flashing, sealant, or cap repairs\n\nRequest an itemized estimate showing preparation, removal, new mortar, repairs outside the joints, protection, cleanup, and exclusions. Compare scopes rather than comparing one total number.\n\nAll American Masonry offers consultations and estimates for residential and commercial masonry projects in its Northern Nevada service area.",
+        "@type": "Answer",
+        "description": "Price depends on joint quantity, removal depth, access, height, mortar matching, brick replacement, weather protection, and cleanup. Compare itemized scopes, repair limits, exclusions, and curing plans—not just the final total."
+      }
+    }
+  ],
+  "description": "Price depends on joint quantity, removal depth, access, height, mortar matching, brick replacement, weather protection, and cleanup. Compare itemized scopes, re"
+}

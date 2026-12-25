@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-factors-determine-the-cost-of-concrete-block-wall-repair",
+  "name": "What factors determine the cost of concrete block wall repair?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What factors determine the cost of concrete block wall repair?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The cost to repair a block wall depends on accessibility, the linear footage affected, whether the wall holds back earth, and the underlying cause of failure. Patching localized hairline cracks or tuckpointing eroded joints is relatively straightforward. Costs increase when heavy machinery must access the yard to excavate behind a retaining wall, replace subterranean footings, or install new steel rebar and core-filled concrete. Getting an on-site evaluation provides an accurate breakdown based on structural scope rather than rough square-foot guesses.",
+        "@type": "Answer",
+        "description": "Costs depend on the damage severity, accessibility, foundation condition, reinforcement requirements, and whether soil excavation or drainage work is needed."
+      }
+    }
+  ],
+  "description": "Costs depend on the damage severity, accessibility, foundation condition, reinforcement requirements, and whether soil excavation or drainage work is needed."
+}

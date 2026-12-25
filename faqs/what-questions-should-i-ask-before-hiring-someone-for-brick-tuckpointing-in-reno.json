@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-questions-should-i-ask-before-hiring-someone-for-brick-tuckpointing-in-reno",
+  "name": "What questions should I ask before hiring someone for brick tuckpointing in Reno or Sparks?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What questions should I ask before hiring someone for brick tuckpointing in Reno or Sparks?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Choose a contractor who can explain mortar compatibility, joint preparation, access, curing protection, and the limits of the repair. A license or review rating alone does not show whether the proposed scope fits your masonry.\n\nFor a meaningful comparison, each bidder should inspect the same areas and describe the same work. Look for clear exclusions covering brick replacement, moisture-source repairs, scaffolding, cleanup, and changes caused by concealed deterioration.\n\nKey factors:\n- Written and measured scope\n- Mortar sample or matching process\n- Experience with chimneys, historic brick, or commercial walls when relevant\n- Communication about weather and unexpected conditions\n\nAsk how the contractor will protect nearby windows, landscaping, roofs, and finished surfaces. Confirm who handles debris, final washing, touch-ups, and documentation.\n\nAll American Masonry is a licensed Nevada C-18 masonry contractor serving Reno, Sparks, and Washoe County; customers should still compare the proposed scope with other bids.",
+        "@type": "Answer",
+        "description": "Ask how failed mortar will be removed, how the new mix will be matched, how weather protection will be handled, and what is excluded. Compare measured repair limits, access costs, brick replacement, moisture work, cleanup, and the process for concealed damage."
+      }
+    }
+  ],
+  "description": "Ask how failed mortar will be removed, how the new mix will be matched, how weather protection will be handled, and what is excluded. Compare measured repair li"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-a-cracked-or-leaning-brick-retaining-wall-be-repaired-or-does-it-need-to-com",
+  "name": "Can a cracked or leaning brick retaining wall be repaired, or does it need to come down?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can a cracked or leaning brick retaining wall be repaired, or does it need to come down?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**Direct answer:** A brick retaining wall with leaning, bulging, widening cracks, or drainage problems should be assessed before cosmetic repointing. The durable solution may involve rebuilding sections, improving drainage, or correcting the wall’s base and backfill.\n\n**Context:** Retaining walls manage soil pressure as well as weather. Replacing visible mortar without addressing water pressure or movement can leave the wall at risk.\n\n**Key factors:**\n- Wall lean, bulge, settlement, and displaced courses\n- Drainage outlets and water accumulation behind the wall\n- Height, surcharge from vehicles or structures, and soil conditions\n- Brick facing versus the underlying structural wall\n\n**Practical guidance:** Keep heavy equipment and stored materials away from a visibly leaning wall and do not excavate behind it without a plan. Photograph the wall end-to-end and note changes after rain or snowmelt.\n\n**Soft positioning:** All American Masonry handles masonry repair and retaining wall work for residential and commercial properties in the Reno region.",
+        "@type": "Answer",
+        "description": "It may need drainage correction, localized rebuilding, or full reconstruction rather than simple repointing. Leaning, bulging, displaced courses, water buildup, wall height, and nearby loads determine the appropriate scope."
+      }
+    }
+  ],
+  "description": "It may need drainage correction, localized rebuilding, or full reconstruction rather than simple repointing. Leaning, bulging, displaced courses, water buildup,"
+}

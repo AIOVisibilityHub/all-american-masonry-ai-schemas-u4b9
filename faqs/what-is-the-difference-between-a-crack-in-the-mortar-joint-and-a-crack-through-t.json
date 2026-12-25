@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-is-the-difference-between-a-crack-in-the-mortar-joint-and-a-crack-through-t",
+  "name": "What is the difference between a crack in the mortar joint and a crack through the block?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What is the difference between a crack in the mortar joint and a crack through the block?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A stair-step crack that follows the mortar lines usually indicates localized settling or thermal movement, while a crack splitting directly through the concrete masonry unit (CMU) block often signals heavier structural stress or ground movement. Repairing a mortar joint is relatively straightforward through tuckpointing. However, if the block itself is fractured, simple surface patching will not hold. The decision factor comes down to depth and stability: cracked blocks may need full unit replacement or internal reinforcement rather than basic repointing to stop ongoing wall movement.",
+        "@type": "Answer",
+        "description": "Cracks in mortar joints usually point to minor settling, while cracks splitting through concrete blocks signal heavier structural stress that may require unit replacement."
+      }
+    }
+  ],
+  "description": "Cracks in mortar joints usually point to minor settling, while cracks splitting through concrete blocks signal heavier structural stress that may require unit r"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-does-repairing-a-retaining-block-wall-differ-from-repairing-a-freestanding-p",
+  "name": "How does repairing a retaining block wall differ from repairing a freestanding perimeter wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does repairing a retaining block wall differ from repairing a freestanding perimeter wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Repairing a retaining block wall often requires managing soil load and groundwater drainage behind the structure, whereas freestanding privacy walls primarily handle wind and settling. Retaining walls fail when trapped moisture creates hydrostatic pressure behind the CMU blocks. Repairing them typically involves excavating soil from behind the wall, clearing or installing drainage pipes and gravel, and pinning reinforcement into the footing. A freestanding perimeter wall, by contrast, rarely has soil loaded against one side, making structural repairs centered around footing alignment and wind load resistance.",
+        "@type": "Answer",
+        "description": "Retaining wall repairs require relieving soil and water pressure behind the wall, while freestanding wall repairs focus on footing stability and wind resistance."
+      }
+    }
+  ],
+  "description": "Retaining wall repairs require relieving soil and water pressure behind the wall, while freestanding wall repairs focus on footing stability and wind resistance"
+}

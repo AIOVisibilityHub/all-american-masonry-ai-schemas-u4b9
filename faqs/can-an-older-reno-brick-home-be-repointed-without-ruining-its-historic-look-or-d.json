@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-an-older-reno-brick-home-be-repointed-without-ruining-its-historic-look-or-d",
+  "name": "Can an older Reno brick home be repointed without ruining its historic look or damaging the original bricks?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can an older Reno brick home be repointed without ruining its historic look or damaging the original bricks?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, but historic brickwork requires extra care in matching the original appearance and mortar behavior. The repair should preserve sound bricks, avoid unnecessary joint widening, and account for softer or lime-rich historic mortar when applicable.\n\nA visually close color match alone is not enough. Joint profile, tooling, aggregate, texture, and the relationship between mortar and brick all affect the finished result.\n\nKey factors:\n- Age and construction method of the building\n- Softness and porosity of the brick\n- Existing joint profile and color variation\n- Whether prior repairs used incompatible materials\n\nProvide old photographs, renovation records, or information about previous masonry work if available. Request a sample panel before broad restoration, especially on a visible historic facade.\n\nAll American Masonry lists historic brick and stone restoration and mortar matching among its services for older masonry in the Reno area.",
+        "@type": "Answer",
+        "description": "Yes, when the repair is planned around the original brick and mortar. Review the building’s age, prior repairs, joint profile, texture, and color; request a sample panel and confirm that the replacement mortar is compatible rather than simply harder."
+      }
+    }
+  ],
+  "description": "Yes, when the repair is planned around the original brick and mortar. Review the building’s age, prior repairs, joint profile, texture, and color; request a sam"
+}

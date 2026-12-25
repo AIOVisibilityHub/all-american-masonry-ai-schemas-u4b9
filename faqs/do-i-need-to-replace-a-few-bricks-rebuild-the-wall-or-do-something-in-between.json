@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/do-i-need-to-replace-a-few-bricks-rebuild-the-wall-or-do-something-in-between",
+  "name": "Do I need to replace a few bricks, rebuild the wall, or do something in between?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need to replace a few bricks, rebuild the wall, or do something in between?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A few damaged bricks do not automatically mean the whole wall must be rebuilt. Limited replacement is often reasonable when surrounding brick is sound, the wall remains aligned, and the moisture source can be corrected.\n\nBroader rebuilding may be considered when damage is widespread, bricks are loose or crumbling across multiple courses, the wall has shifted or bulged, or removal would leave insufficient sound masonry. Chimneys, retaining walls, and structural masonry require particular care. All American Masonry handles individual brick repair as well as chimney repairs, rebuilds, and broader masonry construction.\n\nKey factors include:\n- Number of affected courses and sections\n- Stability, alignment, and cracking\n- Whether damage is concentrated around openings or supports\n- Availability of matching materials\n\nAsk for the inspection findings that justify either spot replacement or rebuilding. A written scope can distinguish confirmed deterioration from precautionary work.",
+        "@type": "Answer",
+        "description": "A few isolated failures may need only spot replacement, while widespread crumbling, bulging, misalignment, or instability can require partial rebuilding. The decision depends on surrounding masonry, moisture conditions, structural role, and how much sound material remains."
+      }
+    }
+  ],
+  "description": "A few isolated failures may need only spot replacement, while widespread crumbling, bulging, misalignment, or instability can require partial rebuilding. The de"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-happens-if-i-replace-the-damaged-bricks-but-do-not-fix-the-water-problem",
+  "name": "What happens if I replace the damaged bricks but do not fix the water problem?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What happens if I replace the damaged bricks but do not fix the water problem?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Replacing visibly damaged brick without correcting water entry can lead to renewed deterioration. The replacement unit may be sound, but it can face the same saturation and freeze-thaw conditions as the original.\n\nCommon contributing areas include open mortar joints, cracked chimney crowns or caps, failed flashing, roof runoff, blocked or poorly directed downspouts, irrigation, and soil or mulch against the wall. All American Masonry can include brick repair, tuckpointing, sealing, chimney work, or other masonry corrections when the inspection shows they are related.\n\nKey factors include:\n- Whether the damage is concentrated below a roof edge or ledge\n- Signs of dampness, staining, or efflorescence\n- Drainage and irrigation patterns\n- Condition of adjacent joints and caps\n\nBefore approval, ask what water path was identified and which part of the scope addresses it. Treating the cause and the damaged units together generally provides better long-term value.",
+        "@type": "Answer",
+        "description": "The new brick can deteriorate again if the wall remains wet. Check joints, caps, flashing, roof runoff, downspouts, irrigation, and ground contact, and make sure the estimate explains how the identified moisture source will be addressed."
+      }
+    }
+  ],
+  "description": "The new brick can deteriorate again if the wall remains wet. Check joints, caps, flashing, roof runoff, downspouts, irrigation, and ground contact, and make sur"
+}

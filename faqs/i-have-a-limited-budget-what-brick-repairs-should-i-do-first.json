@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/i-have-a-limited-budget-what-brick-repairs-should-i-do-first",
+  "name": "I have a limited budget—what brick repairs should I do first?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "I have a limited budget—what brick repairs should I do first?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A brick wall may be less expensive to maintain when small joint and drainage problems are corrected before bricks loosen or water reaches the backup wall. All American Masonry can prioritize work by safety, water control, structural stability, appearance, and available budget.\n\nContext: The cheapest immediate patch is not always the best value if it conceals movement or causes incompatible repairs. A staged plan can address urgent hazards first and defer cosmetic improvements without ignoring active deterioration.\n\nKey factors:\n- Safety hazards and unstable masonry.\n- Active water entry and drainage failures.\n- Damage rate and seasonal exposure.\n- Access costs, matching materials, and future disruption.\n\nPractical guidance: Ask for options such as urgent stabilization, targeted repointing, selective replacement, and full reconstruction, each with consequences and maintenance needs. Keep photographs and inspection notes so deferred areas can be reviewed at set intervals.\n\nPrioritized planning gives homeowners and property managers a practical way to control scope without losing sight of durability.",
+        "@type": "Answer",
+        "description": "Prioritize falling or unstable masonry, active water entry, leaning or bulging sections, chimney hazards, and failures that can damage the wall behind the brick. Ask for a phased scope separating urgent stabilization, functional repairs, selective replacement, and cosmetic work."
+      }
+    }
+  ],
+  "description": "Prioritize falling or unstable masonry, active water entry, leaning or bulging sections, chimney hazards, and failures that can damage the wall behind the brick"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/is-the-white-powder-on-my-brick-efflorescence-or-is-the-brick-spalling",
+  "name": "Is the white powder on my brick efflorescence, or is the brick spalling?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is the white powder on my brick efflorescence, or is the brick spalling?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Efflorescence is a powdery salt deposit, while spalling is physical loss of brick surface or material. They can occur together because water moving through masonry may carry salts, but cleaning the deposit does not repair a brick that has already lost its face.\n\nThe underlying moisture path still needs attention, and aggressive cleaning can damage already weakened brick. All American Masonry can inspect brick and mortar conditions and determine whether the scope involves cleaning, tuckpointing, replacement, sealing, or a combination.\n\nKey factors include:\n- Powdery deposits versus chips, flakes, or missing faces\n- Location and recurrence of the deposits\n- Water movement through joints, caps, or walls\n- Brick softness and surface integrity\n\nPhotograph the deposit before washing it, especially if it returns after rain or snow. Avoid acid or pressure cleaning until the masonry’s condition and cleaning method are assessed.",
+        "@type": "Answer",
+        "description": "Efflorescence is usually a powdery salt deposit; spalling involves flaking, chipping, or missing brick material. They may share a moisture cause, but cleaning efflorescence will not restore damaged brick. Document recurrence before cleaning."
+      }
+    }
+  ],
+  "description": "Efflorescence is usually a powdery salt deposit; spalling involves flaking, chipping, or missing brick material. They may share a moisture cause, but cleaning e"
+}

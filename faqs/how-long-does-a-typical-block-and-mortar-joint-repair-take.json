@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-long-does-a-typical-block-and-mortar-joint-repair-take",
+  "name": "How long does a typical block and mortar joint repair take?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does a typical block and mortar joint repair take?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Most residential mortar joint and block repair projects take between one and three days to complete. The timeline depends on the extent of joint grinding required, weather conditions, and whether replacement blocks must cure before final tooling. Cold weather or extreme summer heat can affect how quickly mortar cures, as fresh cement-lime mixtures require controlled hydration to achieve full strength. Contractors manage the work in sections to keep surrounding structures stable while repairs set.",
+        "@type": "Answer",
+        "description": "Most residential mortar repairs take one to three days, depending on wall length, extent of block damage, and necessary mortar curing times."
+      }
+    }
+  ],
+  "description": "Most residential mortar repairs take one to three days, depending on wall length, extent of block damage, and necessary mortar curing times."
+}

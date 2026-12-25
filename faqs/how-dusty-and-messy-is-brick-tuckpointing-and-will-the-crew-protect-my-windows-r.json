@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-dusty-and-messy-is-brick-tuckpointing-and-will-the-crew-protect-my-windows-r",
+  "name": "How dusty and messy is brick tuckpointing, and will the crew protect my windows, roof, and landscaping?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How dusty and messy is brick tuckpointing, and will the crew protect my windows, roof, and landscaping?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A clean job should include reasonable protection for nearby surfaces and removal of mortar dust and debris, but the exact cleanup level belongs in the estimate. Repointing can create dust, chips, wash water, and access impacts around windows, roofs, landscaping, vehicles, and occupied spaces.\n\nCleanup should not substitute for proper containment or careless dry cutting. The crew should explain how dust will be controlled and how finished masonry will be cleaned without damaging brick or joints.\n\nKey factors:\n- Indoor versus exterior work\n- Windows, HVAC intakes, landscaping, and vehicles nearby\n- Scaffold or lift placement\n- Final washing, debris removal, and touch-up expectations\n\nBefore work, move fragile items and identify protected surfaces. Ask who supplies coverings, where debris goes, whether final cleaning is included, and what happens if mortar splashes on adjacent finishes.\n\nAll American Masonry emphasizes clean job sites, so cleanup expectations should still be written into the project scope.",
+        "@type": "Answer",
+        "description": "Repointing can create dust, chips, debris, and access impacts. Confirm the estimate includes containment, protection for windows and landscaping, safe work around roofs and HVAC equipment, debris removal, final cleaning, and touch-ups to adjacent surfaces."
+      }
+    }
+  ],
+  "description": "Repointing can create dust, chips, debris, and access impacts. Confirm the estimate includes containment, protection for windows and landscaping, safe work arou"
+}

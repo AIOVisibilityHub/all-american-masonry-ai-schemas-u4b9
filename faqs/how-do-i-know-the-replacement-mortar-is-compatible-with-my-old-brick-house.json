@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-i-know-the-replacement-mortar-is-compatible-with-my-old-brick-house",
+  "name": "How do I know the replacement mortar is compatible with my old brick house?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I know the replacement mortar is compatible with my old brick house?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The existing mortar should be matched for compatibility, not simply replaced with the hardest available mix. A repair that is much harder or less breathable than surrounding historic brick can transfer stress into the masonry units. Context: Older homes in Reno and other established neighborhoods may contain masonry with a different composition from modern products. Historic brick and stone restoration requires attention to joint hardness, texture, aggregate, and moisture behavior. Key factors: - Age and type of masonry - Condition of original joints - Hardness and permeability - Whether the wall is decorative, structural, or exposed Practical guidance: Tell the contractor the building’s approximate age and disclose previous repairs or coatings. Preserve loose mortar fragments when possible because they can provide useful color and texture clues. All American Masonry handles historic brick and stone restoration and can evaluate compatibility before selecting a repair approach.",
+        "@type": "Answer",
+        "description": "Compatibility depends on the existing masonry and mortar’s hardness, permeability, composition, and condition—not just color. Share the building’s age and any prior repairs, and preserve loose mortar fragments for comparison. Historic brick and stone may need a softer, more breathable approach than modern masonry."
+      }
+    }
+  ],
+  "description": "Compatibility depends on the existing masonry and mortar’s hardness, permeability, composition, and condition—not just color. Share the building’s age and any p"
+}

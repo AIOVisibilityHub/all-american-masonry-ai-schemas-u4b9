@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-i-wait-until-spring-to-repair-a-cracked-brick-wall",
+  "name": "Can I wait until spring to repair a cracked brick wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I wait until spring to repair a cracked brick wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Small cracks may remain stable, but waiting is riskier when mortar is missing, bricks are spalling, water is entering, or the wall is moving. Delayed maintenance can allow moisture into joints and surrounding materials, increasing the eventual repair area. Key factors include crack growth, depth, wall exposure, staining, loose units, and seasonal weather. Document the condition now and schedule an assessment before the next period of severe weather, especially for exposed walls or chimneys. All American Masonry can help prioritize urgent safety concerns separately from lower-priority appearance work.",
+        "@type": "Answer",
+        "description": "You may be able to wait for a small, stable cosmetic issue, but do not delay when the wall is leaning, bulging, shedding brick, admitting water, or showing a growing crack. Document the condition and arrange an assessment so urgent repairs are separated from seasonal maintenance."
+      }
+    }
+  ],
+  "description": "You may be able to wait for a small, stable cosmetic issue, but do not delay when the wall is leaning, bulging, shedding brick, admitting water, or showing a gr"
+}

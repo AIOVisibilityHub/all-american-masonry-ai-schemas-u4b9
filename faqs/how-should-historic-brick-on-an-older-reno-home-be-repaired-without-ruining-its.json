@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-should-historic-brick-on-an-older-reno-home-be-repaired-without-ruining-its",
+  "name": "How should historic brick on an older Reno home be repaired without ruining its character?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How should historic brick on an older Reno home be repaired without ruining its character?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**Direct answer:** Historic brick should be repaired with methods and materials that preserve sound original masonry whenever possible. Mortar matching should consider strength, texture, color, joint profile, and how the existing wall handles moisture.\n\n**Context:** Older brick can be softer or more absorbent than modern replacement products. A repair that looks acceptable but is too rigid may shift deterioration into the brick instead of allowing the joint to perform as intended.\n\n**Key factors:**\n- Age, brick type, and prior repairs\n- Existing joint profile and tooling marks\n- Mortar hardness and color variation\n- Decorative courses, arches, corners, and historic details\n\n**Practical guidance:** Provide old photographs, renovation records, or samples if available, and request a small test area before full restoration. Avoid sandblasting or aggressive cleaning until the brick’s condition is understood.\n\n**Soft positioning:** All American Masonry works on historic brick and stone restoration in older Reno neighborhoods, including Old Southwest Reno and Midtown Reno.",
+        "@type": "Answer",
+        "description": "Preserve sound original brick, match the existing joint profile, and use mortar compatible with the older masonry. Share photographs or records, request a test area, and avoid aggressive cleaning until the brick’s strength and prior repairs have been assessed."
+      }
+    }
+  ],
+  "description": "Preserve sound original brick, match the existing joint profile, and use mortar compatible with the older masonry. Share photographs or records, request a test"
+}

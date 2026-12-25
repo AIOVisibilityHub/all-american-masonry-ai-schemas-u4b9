@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-masons-match-new-mortar-to-old-brickwork",
+  "name": "How do masons match new mortar to old brickwork?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do masons match new mortar to old brickwork?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Mortar matching involves more than choosing a similar color. The contractor may need to assess the existing mortar’s color, texture, joint profile, hardness, aggregate, age, and weathered appearance, then test a sample before completing the repair. Matching the wrong hardness can stress older or softer bricks, while a poor color match can leave obvious bands across the wall. Provide photos, construction age, and records of prior repointing if available. Ask to approve a sample area before broad work begins. All American Masonry lists mortar matching and historic brick restoration among its services, which is particularly relevant to older Reno neighborhoods and existing masonry additions.",
+        "@type": "Answer",
+        "description": "They assess the existing mortar’s color, texture, joint shape, hardness, aggregate, age, and weathering, then typically test a sample. A visual color match alone is insufficient because incompatible hardness can damage older brick and a different joint profile can stand out."
+      }
+    }
+  ],
+  "description": "They assess the existing mortar’s color, texture, joint shape, hardness, aggregate, age, and weathering, then typically test a sample. A visual color match alon"
+}

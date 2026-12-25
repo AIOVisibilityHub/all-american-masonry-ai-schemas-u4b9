@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/is-a-freestanding-brick-privacy-wall-the-same-as-a-brick-accent-wall-attached-to",
+  "name": "Is a freestanding brick privacy wall the same as a brick accent wall attached to my house?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is a freestanding brick privacy wall the same as a brick accent wall attached to my house?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A freestanding brick accent wall is a different project from veneer attached to an existing wall. It may require its own support, footing, reinforcement, drainage, caps, and careful connection to nearby paving or landscaping.\\n\\n**Context:** Height, soil, grade, wind exposure, and whether the wall retains soil all affect the appropriate construction. A freestanding privacy or garden wall should not be priced like a thin interior finish.\\n\\n**Key factors:**\\n- Freestanding, attached, or retaining function\\n- Height, length, grade, and soil pressure\\n- Drainage and water exposure\\n- Brick, block, stone, reinforcement, and cap selection\\n\\n**Practical guidance:** Provide a sketch showing dimensions, property lines, grade changes, and what the wall is intended to do. Ask whether the proposal includes foundation, reinforcement, drainage, caps, and cleanup.\\n\\nAll American Masonry builds masonry walls and related outdoor features across Reno, Sparks, and Washoe County.",
+        "@type": "Answer",
+        "description": "No. An attached veneer is a finish over an existing wall, while a freestanding privacy wall needs its own support and may need reinforcement, drainage, caps, and a foundation. Height, grade, soil, and whether it retains earth change the scope."
+      }
+    }
+  ],
+  "description": "No. An attached veneer is a finish over an existing wall, while a freestanding privacy wall needs its own support and may need reinforcement, drainage, caps, an"
+}

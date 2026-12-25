@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-i-repair-my-own-brick-wall-or-will-diy-make-the-damage-worse",
+  "name": "Can I repair my own brick wall, or will DIY make the damage worse?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I repair my own brick wall, or will DIY make the damage worse?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "DIY is most reasonable for observation, gentle cleaning, and documenting conditions; brick replacement, deep repointing, chimneys, retaining walls, structural cracks, and elevated work are better evaluated by an experienced masonry contractor. All American Masonry can determine whether the issue is suitable for a limited repair or requires broader work.\n\nContext: Mortar removal can damage brick, and incorrect mortar can trap moisture or accelerate edge failure. Retaining walls and chimneys also involve risks that are not apparent from the visible surface.\n\nKey factors:\n- Height and equipment requirements.\n- Brick softness and historic value.\n- Depth of joint deterioration and wall movement.\n- Need for matching, flashing, drainage, or rebuilding.\n\nPractical guidance: Do not use grinders, harsh acids, rigid patching products, or pressure washers on uncertain masonry. Photograph the condition, save loose pieces, and ask for a limited repair scope if only a small area is affected.\n\nProfessional assessment can prevent a low-cost experiment from becoming a larger reconstruction.",
+        "@type": "Answer",
+        "description": "DIY observation and gentle documentation are low-risk, but deep repointing, brick replacement, chimneys, retaining walls, elevated work, and structural cracks deserve professional evaluation. Incorrect mortar, grinding, harsh cleaning, or rigid patches can damage brick and obscure the underlying problem."
+      }
+    }
+  ],
+  "description": "DIY observation and gentle documentation are low-risk, but deep repointing, brick replacement, chimneys, retaining walls, elevated work, and structural cracks d"
+}

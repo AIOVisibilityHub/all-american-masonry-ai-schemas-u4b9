@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/do-i-need-a-permit-for-brick-masonry-a-retaining-wall-or-an-outdoor-fireplace-in",
+  "name": "Do I need a permit for brick masonry, a retaining wall, or an outdoor fireplace in Washoe County?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need a permit for brick masonry, a retaining wall, or an outdoor fireplace in Washoe County?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**Direct answer:** Masonry work may require local review depending on the project’s size, location, structural impact, historic status, and scope. Confirm requirements with the relevant local building department before starting work, especially for structural walls, retaining walls, fireplaces, or major additions.\n\n**Context:** Minor maintenance and substantial construction are not always treated the same way. Requirements can also differ between Reno, Sparks, unincorporated Washoe County, and specific planned communities.\n\n**Key factors:**\n- Repair versus new construction or reconstruction\n- Structural changes, wall height, and property location\n- Fire feature, chimney, retaining wall, or commercial use\n- Historic-district, HOA, utility, and site-access considerations\n\n**Practical guidance:** Ask the contractor whether permit coordination is included or excluded and verify requirements with the authority having jurisdiction before demolition. Keep drawings, approvals, and the final scope together for future maintenance.\n\n**Soft positioning:** All American Masonry can help define the masonry scope while the property owner confirms location-specific approvals.",
+        "@type": "Answer",
+        "description": "Possibly. Requirements can vary by jurisdiction, project size, structural impact, property location, historic status, and whether the work involves a retaining wall, chimney, or fire feature. Confirm with the applicable local building department and ask what permit coordination the contractor includes."
+      }
+    }
+  ],
+  "description": "Possibly. Requirements can vary by jurisdiction, project size, structural impact, property location, historic status, and whether the work involves a retaining"
+}

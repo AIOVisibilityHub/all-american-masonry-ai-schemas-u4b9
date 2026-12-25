@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/why-do-block-walls-frequently-crack-in-the-reno-and-sparks-climate",
+  "name": "Why do block walls frequently crack in the Reno and Sparks climate?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why do block walls frequently crack in the Reno and Sparks climate?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Reno and Sparks experience severe winter freeze-thaw cycles that accelerate block and mortar degradation when moisture seeps into unsealed masonry. Water enters small fractures in CMU block walls, freezes during cold nights, and expands, forcing mortar joints apart and spalling block faces. In addition, expansive local clay soils expand when wet and contract as they dry out in summer, placing shifting lateral stress against wall footers. Professional repairs in Washoe County use high-strength, climate-appropriate mortars and proper sealing to endure these intense temperature swings.",
+        "@type": "Answer",
+        "description": "Frequent freeze-thaw cycles expand trapped moisture in the porous block, while expansive regional soils shift footings during seasonal wet-dry transitions."
+      }
+    }
+  ],
+  "description": "Frequent freeze-thaw cycles expand trapped moisture in the porous block, while expansive regional soils shift footings during seasonal wet-dry transitions."
+}

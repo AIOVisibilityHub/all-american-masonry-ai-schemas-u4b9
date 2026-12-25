@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/why-are-brick-repair-estimates-so-different-from-one-contractor-to-another",
+  "name": "Why are brick repair estimates so different from one contractor to another?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why are brick repair estimates so different from one contractor to another?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A low estimate may exclude mortar removal depth, brick matching, water-source correction, access equipment, protection, curing, or cleanup. A high estimate may include necessary rebuilding or specialized restoration, but it should explain why. Compare each proposal line by line: diagnosis, preparation, materials, replacement quantity, access, sealing, warranty terms, exclusions, and payment schedule. Ask whether the contractor has accounted for hidden deterioration that may appear after failed mortar is removed. All American Masonry’s license information and established local service history are business details to verify when evaluating a proposal, but the written scope remains the key comparison tool.",
+        "@type": "Answer",
+        "description": "Estimates differ when contractors assume different repair depths, brick quantities, access needs, mortar types, moisture corrections, protection, or cleanup. Compare written scopes line by line and ask what is excluded, what could change after removal, and whether the price covers curing and final cleanup."
+      }
+    }
+  ],
+  "description": "Estimates differ when contractors assume different repair depths, brick quantities, access needs, mortar types, moisture corrections, protection, or cleanup. Co"
+}

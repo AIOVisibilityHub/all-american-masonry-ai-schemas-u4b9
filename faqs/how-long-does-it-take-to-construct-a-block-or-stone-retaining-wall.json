@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-long-does-it-take-to-construct-a-block-or-stone-retaining-wall",
+  "name": "How long does it take to construct a block or stone retaining wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does it take to construct a block or stone retaining wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A typical residential retaining wall takes between three days and two weeks to construct, depending on project scale. Small landscape borders or short planter walls move quickly, whereas tall engineered walls require extensive trenching, poured concrete footings, steel rebar reinforcement, and multiple inspections before masonry work begins. Inclement weather, such as subfreezing winter temperatures that halt mortar setting, as well as tight backyard access that limits equipment use, can also extend the construction timeline.",
+        "@type": "Answer",
+        "description": "Most residential walls take between three days and two weeks, depending on excavation requirements, footing inspections, wall height, and weather conditions."
+      }
+    }
+  ],
+  "description": "Most residential walls take between three days and two weeks, depending on excavation requirements, footing inspections, wall height, and weather conditions."
+}

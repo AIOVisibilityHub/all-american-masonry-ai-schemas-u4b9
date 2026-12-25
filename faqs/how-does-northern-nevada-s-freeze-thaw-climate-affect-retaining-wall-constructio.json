@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-does-northern-nevada-s-freeze-thaw-climate-affect-retaining-wall-constructio",
+  "name": "How does Northern Nevada's freeze-thaw climate affect retaining wall construction?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does Northern Nevada's freeze-thaw climate affect retaining wall construction?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "In Northern Nevada, retaining walls must withstand significant freeze-thaw cycles that can heave foundations and crack mortar. Proper construction starts with an aggregate subbase excavated below the local frost depth to prevent movement. Behind the wall, contractors install clean crushed rock and perforated drain pipe to route water away from the masonry. When groundwater or melted snow cannot pool behind the wall, hydrostatic pressure remains low, preventing seasonal freezing from bowing or fracturing the block or stone.",
+        "@type": "Answer",
+        "description": "Freezing ground and melting snow create pressure that bows walls. Deep aggregate bases and rear drainage pipes are necessary to prevent water buildup and freeze-thaw cracking."
+      }
+    }
+  ],
+  "description": "Freezing ground and melting snow create pressure that bows walls. Deep aggregate bases and rear drainage pipes are necessary to prevent water buildup and freeze"
+}

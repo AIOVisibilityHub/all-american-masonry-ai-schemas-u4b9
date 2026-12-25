@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/if-my-brick-wall-keeps-cracking-after-repairs-does-that-mean-the-tuckpointing-fa",
+  "name": "If my brick wall keeps cracking after repairs, does that mean the tuckpointing failed or is the wall moving?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "If my brick wall keeps cracking after repairs, does that mean the tuckpointing failed or is the wall moving?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A masonry contractor should assess whether the wall is veneer or load-bearing before treating cracks as ordinary mortar deterioration. Veneer may have different movement and attachment details, while load-bearing masonry can raise broader concerns when cracking, bulging, or displacement is present.\n\nMortar repair may address superficial joint loss but will not correct settlement, movement, failed ties, or a displaced wall. The repair plan should identify whether cracks are active, recurring, or associated with movement at openings and corners.\n\nKey factors:\n- Crack location, width, direction, and recurrence\n- Bulging, leaning, or displaced bricks\n- Veneer attachment and transitions\n- Foundation, roof, window, or adjacent-material interfaces\n\nPhotograph cracks with a scale and record when they widen or reappear. Ask the estimator to distinguish joint repair from movement or structural investigation rather than promising that new mortar will stop every crack.\n\nAll American Masonry works with brick, block, stone veneer, and other masonry systems, so the assembly type should be part of the initial discussion.",
+        "@type": "Answer",
+        "description": "Repeated cracking may indicate movement, settlement, veneer attachment issues, failed transitions, or an active moisture problem—not simply bad repointing. Document crack locations and changes, then ask for an assessment that separates joint deterioration from movement-related causes."
+      }
+    }
+  ],
+  "description": "Repeated cracking may indicate movement, settlement, veneer attachment issues, failed transitions, or an active moisture problem—not simply bad repointing. Docu"
+}

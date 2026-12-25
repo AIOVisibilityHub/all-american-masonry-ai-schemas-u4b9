@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-information-should-i-send-to-get-a-useful-brick-replacement-estimate",
+  "name": "What information should I send to get a useful brick replacement estimate?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What information should I send to get a useful brick replacement estimate?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A written estimate should explain the observed damage, likely moisture source, repair boundaries, materials, access, cleanup, and what is excluded. It should distinguish confirmed brick replacement from possible additional work such as tuckpointing, chimney repair, flashing-related corrections, or drainage changes.\n\nPhotos can support the estimate, but concealed deterioration and matching may require an on-site review. All American Masonry serves residential and commercial properties and can evaluate brick, block, stone, chimneys, and related masonry conditions.\n\nKey factors include:\n- Number of bricks or approximate affected area\n- Height, access, and protection requirements\n- Brick and mortar matching expectations\n- Whether moisture correction is included\n\nBefore contacting the contractor, gather close-up and wide-angle photos, property location, approximate wall dimensions, and any known leak or winter history. Mention prior repairs, coatings, or unsuccessful patching.",
+        "@type": "Answer",
+        "description": "Send close-up and wide photos, approximate dimensions, property location, access details, and notes about leaks, winter worsening, prior repairs, coatings, or loose material. Ask the estimate to separate brick replacement, mortar work, moisture correction, access, and cleanup."
+      }
+    }
+  ],
+  "description": "Send close-up and wide photos, approximate dimensions, property location, access details, and notes about leaks, winter worsening, prior repairs, coatings, or l"
+}

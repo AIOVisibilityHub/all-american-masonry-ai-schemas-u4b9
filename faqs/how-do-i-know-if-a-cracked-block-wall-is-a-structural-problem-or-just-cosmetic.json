@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-i-know-if-a-cracked-block-wall-is-a-structural-problem-or-just-cosmetic",
+  "name": "How do I know if a cracked block wall is a structural problem or just cosmetic?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I know if a cracked block wall is a structural problem or just cosmetic?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Cosmetic cracks are hairline fractures along mortar joints that do not widen or show horizontal bulging. Structural cracks typically measure wider than one-quarter of an inch, run diagonally through multiple blocks, or involve a wall that is leaning, bowing, or shearing at the base. A key decision factor is monitoring whether the gap changes with the seasons. If the wall is a structural retaining wall holding back soil, any through-block fracture requires professional evaluation rather than simple cosmetic caulking.",
+        "@type": "Answer",
+        "description": "Hairline mortar cracks are usually cosmetic, but gaps wider than a quarter-inch, bowing walls, or cracks cutting straight through blocks indicate structural issues."
+      }
+    }
+  ],
+  "description": "Hairline mortar cracks are usually cosmetic, but gaps wider than a quarter-inch, bowing walls, or cracks cutting straight through blocks indicate structural iss"
+}

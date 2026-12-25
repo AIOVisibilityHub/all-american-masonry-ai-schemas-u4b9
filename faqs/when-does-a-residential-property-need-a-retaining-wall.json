@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/when-does-a-residential-property-need-a-retaining-wall",
+  "name": "When does a residential property need a retaining wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "When does a residential property need a retaining wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "You should consider a retaining wall if your property exhibits soil erosion, exposed tree roots, uneven slopes that limit usable outdoor space, or water pooling near your home's foundation. A retaining wall stabilizes shifting soil banks and redirects surface runoff safely around landscaping. Beyond structural stabilization, retaining walls create level plateaus on sloped yards, turning unusable hillsides into functional outdoor living spaces, patios, or tiered garden terraces.",
+        "@type": "Answer",
+        "description": "You need a retaining wall to control soil erosion, manage water drainage away from foundations, or create usable, level terraces on sloped terrain."
+      }
+    }
+  ],
+  "description": "You need a retaining wall to control soil erosion, manage water drainage away from foundations, or create usable, level terraces on sloped terrain."
+}

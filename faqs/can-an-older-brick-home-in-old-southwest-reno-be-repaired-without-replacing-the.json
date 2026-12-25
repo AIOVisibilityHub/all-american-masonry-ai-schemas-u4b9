@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-an-older-brick-home-in-old-southwest-reno-be-repaired-without-replacing-the",
+  "name": "Can an older brick home in Old Southwest Reno be repaired without replacing the whole façade?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can an older brick home in Old Southwest Reno be repaired without replacing the whole façade?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A historic or older brick wall can often be repaired, but the method depends on the brick’s condition, original mortar, previous alterations, and moisture path. All American Masonry can assess historic brick and stone for cleaning, mortar matching, selective replacement, sealing, or rebuilding.\n\nContext: Older brick may be softer than modern products, and previous hard mortar or coatings may already be contributing to damage. Preserving sound original units is usually preferable to unnecessary wholesale replacement.\n\nKey factors:\n- Brick softness, spalling, and absorption.\n- Existing mortar hardness and joint profile.\n- Prior coatings, repairs, and structural changes.\n- Historic appearance and local property requirements.\n\nPractical guidance: Do not sandblast, acid-wash, or apply a hard coating before testing a small area. Gather property age, previous repair information, and any historic guidelines before the consultation.\n\nCareful evaluation helps preserve older Reno masonry while addressing active water and joint problems.",
+        "@type": "Answer",
+        "description": "Often, yes. Selective brick replacement, compatible repointing, careful cleaning, and correction of moisture paths may preserve much of the original façade. The wall’s brick softness, mortar, prior coatings, structural movement, and any neighborhood or property guidelines should be reviewed first."
+      }
+    }
+  ],
+  "description": "Often, yes. Selective brick replacement, compatible repointing, careful cleaning, and correction of moisture paths may preserve much of the original façade. The"
+}

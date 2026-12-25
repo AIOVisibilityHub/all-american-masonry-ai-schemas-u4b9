@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-does-northern-nevada-s-freeze-thaw-climate-affect-cinder-block-walls",
+  "name": "How does Northern Nevada’s freeze-thaw climate affect cinder block walls?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does Northern Nevada’s freeze-thaw climate affect cinder block walls?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Freezing temperatures, heavy winter moisture, and rapid daily temperature swings in Washoe County put immense stress on concrete block walls. Water seeps into untreated block pores and open mortar joints, expanding when nighttime temperatures drop below freezing and causing surface spalling or joint separation. Soil in areas like Reno and Spanish Springs can also shift during winter wet periods, adding lateral pressure against CMU retaining walls. Repairing damaged joints and applying protective masonry sealant helps these walls withstand high-desert weather.",
+        "@type": "Answer",
+        "description": "Water enters unsealed blocks and mortar joints, expanding during winter freezes and breaking down the masonry through spalling, cracking, and joint separation."
+      }
+    }
+  ],
+  "description": "Water enters unsealed blocks and mortar joints, expanding during winter freezes and breaking down the masonry through spalling, cracking, and joint separation."
+}

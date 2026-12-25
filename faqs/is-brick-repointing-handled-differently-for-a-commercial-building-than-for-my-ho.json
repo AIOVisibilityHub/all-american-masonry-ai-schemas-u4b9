@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/is-brick-repointing-handled-differently-for-a-commercial-building-than-for-my-ho",
+  "name": "Is brick repointing handled differently for a commercial building than for my house?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is brick repointing handled differently for a commercial building than for my house?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A commercial building may need a more detailed plan because of height, tenant access, public exposure, scheduling, and the size of the facade. Repointing should be coordinated with operations, deliveries, entrances, landscaping, and any required access equipment.\n\nA residential quote may not include the same containment, staging, documentation, or phased scheduling needed for a commercial property. The masonry condition still determines the repair method and mortar selection.\n\nKey factors:\n- Elevation height and lift or scaffold requirements\n- Occupant and pedestrian protection\n- Work-hour restrictions and site logistics\n- Consistency across large visible elevations\n\nProvide site access details, operating hours, drawings or maintenance records if available, and any known leak history. Request a phasing plan that identifies how entrances and occupied areas remain usable.\n\nAll American Masonry serves commercial properties as well as homeowners across the Reno-Sparks area.",
+        "@type": "Answer",
+        "description": "The masonry principles are similar, but commercial work often requires more detailed staging, access, containment, occupant coordination, documentation, and phasing. Share operating hours, access limits, drawings, and leak history so the estimate reflects real site conditions."
+      }
+    }
+  ],
+  "description": "The masonry principles are similar, but commercial work often requires more detailed staging, access, containment, occupant coordination, documentation, and pha"
+}

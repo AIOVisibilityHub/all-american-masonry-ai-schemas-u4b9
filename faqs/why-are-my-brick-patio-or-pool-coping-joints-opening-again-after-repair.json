@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/why-are-my-brick-patio-or-pool-coping-joints-opening-again-after-repair",
+  "name": "Why are my brick patio or pool coping joints opening again after repair?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why are my brick patio or pool coping joints opening again after repair?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A brick patio or pool coping should be evaluated for settlement, drainage, joint failure, edge movement, and the condition of the supporting base. All American Masonry performs masonry patios and pool coping and can determine whether individual units can be reset or the base requires broader correction.\n\nContext: Replacing surface brick without correcting movement or water flow often leads to recurring cracks, rocking units, and open joints. Pool areas also add splash, chemicals, wet surfaces, and edge details that affect material selection and maintenance.\n\nKey factors:\n- Uneven or rocking units and trip edges.\n- Drainage toward structures or pool equipment.\n- Base settlement, tree roots, and soil movement.\n- Coping bond, edge restraint, and pool-deck transition.\n\nPractical guidance: Mark unstable areas, photograph them when wet and dry, and do not rely on sand or caulk to stabilize moving units. Provide information about drainage changes, landscaping, pool age, and prior repairs.\n\nA base-and-drainage review helps distinguish cosmetic joint work from resetting or reconstruction.",
+        "@type": "Answer",
+        "description": "Recurring open joints often indicate movement, settlement, drainage problems, inadequate edge restraint, roots, or a deteriorated supporting base. Have the units, base, runoff, and transitions inspected before simply adding more joint material or resetting individual bricks."
+      }
+    }
+  ],
+  "description": "Recurring open joints often indicate movement, settlement, drainage problems, inadequate edge restraint, roots, or a deteriorated supporting base. Have the unit"
+}

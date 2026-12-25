@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/will-a-brick-accent-wall-make-my-living-room-look-dark-dated-or-too-small",
+  "name": "Will a brick accent wall make my living room look dark, dated, or too small?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will a brick accent wall make my living room look dark, dated, or too small?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A brick accent wall does not necessarily make a room feel smaller, but dark colors, deep texture, poor lighting, and covering too many walls can make the space feel heavier. One carefully placed wall often creates more visual focus than wrapping the entire room.\\n\\n**Context:** Ceiling height, window light, furniture scale, joint color, and brick thickness all influence the result. A sample board can reveal how the material looks at different times of day.\\n\\n**Key factors:**\\n- Natural and artificial light\\n- Brick color and joint contrast\\n- Wall width, ceiling height, and nearby finishes\\n- Furniture, artwork, and built-ins\\n\\n**Practical guidance:** Test full-size samples near the floor, trim, and lighting before committing. Plan outlet covers, baseboards, and adjacent painted walls so the accent looks intentional.\\n\\nAll American Masonry can discuss brick, stone, and finish combinations for interior masonry features.",
+        "@type": "Answer",
+        "description": "Not necessarily, but dark brick, high-contrast joints, heavy texture, poor lighting, and covering multiple walls can make a room feel smaller. Test full-size samples near trim and lighting, and plan the wall as one intentional focal point."
+      }
+    }
+  ],
+  "description": "Not necessarily, but dark brick, high-contrast joints, heavy texture, poor lighting, and covering multiple walls can make a room feel smaller. Test full-size sa"
+}

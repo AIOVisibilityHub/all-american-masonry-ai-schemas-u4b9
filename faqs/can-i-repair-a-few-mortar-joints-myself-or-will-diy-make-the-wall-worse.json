@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-i-repair-a-few-mortar-joints-myself-or-will-diy-make-the-wall-worse",
+  "name": "Can I repair a few mortar joints myself, or will DIY make the wall worse?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I repair a few mortar joints myself, or will DIY make the wall worse?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A professional repair may be worthwhile when matching appearance, preserving older masonry, or preventing recurring damage matters. DIY work can be reasonable only for a very small, accessible area when the homeowner understands mortar compatibility and curing requirements. Context: Mortar that is too hard for the surrounding brick or stone can create future damage, and poor preparation can leave a shallow patch that fails early. Color also changes with sand selection, pigment, moisture, and tooling. Key factors: - Age and fragility of the masonry - Height and access difficulty - Amount of joint deterioration - Confidence in mixing and curing control Practical guidance: Avoid using a generic high-strength mix without checking the existing masonry. If the project involves a chimney, historic wall, extensive elevation, or freeze exposure, obtain a professional assessment first. All American Masonry’s experience with brick, stone, block, and restoration work can help define whether limited DIY work is sensible or risky.",
+        "@type": "Answer",
+        "description": "A tiny, accessible repair may be manageable for an experienced homeowner, but mortar compatibility, joint preparation, color, and curing are easy to get wrong. Professional help is safer for historic masonry, chimneys, elevated walls, extensive deterioration, or repairs exposed to Northern Nevada’s freeze-thaw conditions."
+      }
+    }
+  ],
+  "description": "A tiny, accessible repair may be manageable for an experienced homeowner, but mortar compatibility, joint preparation, color, and curing are easy to get wrong."
+}

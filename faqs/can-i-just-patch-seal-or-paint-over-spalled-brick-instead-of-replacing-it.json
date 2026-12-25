@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-i-just-patch-seal-or-paint-over-spalled-brick-instead-of-replacing-it",
+  "name": "Can I just patch, seal, or paint over spalled brick instead of replacing it?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I just patch, seal, or paint over spalled brick instead of replacing it?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A damaged brick face usually cannot be permanently glued or coated back onto the unit. Surface fillers may hide the appearance temporarily, but they do not restore the brick’s original body or resolve moisture entering the wall.\n\nIf the brick is only lightly weathered and stable, the appropriate response may be monitoring and moisture correction. If the face is missing, the unit is soft, or deterioration is active, careful removal and replacement is generally more dependable. All American Masonry can assess whether brick replacement, tuckpointing, sealing, or another masonry repair fits the condition.\n\nKey factors include:\n- Whether the loss is cosmetic or deep\n- Continued water exposure\n- Brick softness, cracking, or hollow areas\n- Appearance expectations and location on the wall\n\nAvoid painting over active spalling before the cause is understood. Ask for an explanation of why a surface repair is expected to last in the specific exposure.",
+        "@type": "Answer",
+        "description": "A coating or patch may hide minor appearance issues but generally does not restore deeply damaged brick or stop water entry. Stable shallow wear may be monitored; missing faces, softness, cracking, and active deterioration usually call for masonry repair or replacement."
+      }
+    }
+  ],
+  "description": "A coating or patch may hide minor appearance issues but generally does not restore deeply damaged brick or stop water entry. Stable shallow wear may be monitore"
+}

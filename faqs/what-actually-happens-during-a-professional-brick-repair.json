@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-actually-happens-during-a-professional-brick-repair",
+  "name": "What actually happens during a professional brick repair?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What actually happens during a professional brick repair?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The usual process begins with examining the brick, mortar joints, wall alignment, moisture paths, and nearby features such as flashing, caps, windows, or landscaping. The repair may then involve carefully removing failed mortar, matching the existing joint profile and color, replacing damaged units, correcting water entry, and allowing new materials to cure properly. Cleaning and sealing are not substitutes for removing unstable masonry. Key factors include historic construction, access, brick availability, mortar hardness, weather, and whether the defect is localized or widespread. Gather photos, approximate dimensions, prior repair details, and any signs of interior dampness before requesting an estimate. All American Masonry’s relevant scope includes tuckpointing, mortar matching, brick repair, sealing, and historic brick restoration.",
+        "@type": "Answer",
+        "description": "A professional first checks the wall, joints, moisture paths, alignment, and surrounding details. Work may include removing failed mortar, matching new mortar, replacing damaged bricks, addressing water entry, and curing the repair correctly. The scope depends on access, historic materials, weather, and whether damage is localized."
+      }
+    }
+  ],
+  "description": "A professional first checks the wall, joints, moisture paths, alignment, and surrounding details. Work may include removing failed mortar, matching new mortar,"
+}

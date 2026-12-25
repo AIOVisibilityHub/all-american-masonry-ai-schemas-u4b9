@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-a-leaning-or-bulging-brick-retaining-wall-be-repaired-or-must-it-be-rebuilt",
+  "name": "Can a leaning or bulging brick retaining wall be repaired, or must it be rebuilt?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can a leaning or bulging brick retaining wall be repaired, or must it be rebuilt?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A retaining wall made of brick-faced masonry, block, or stone can fail from water pressure, poor drainage, settlement, displaced units, or deteriorated joints—not just from surface wear. Bulging, leaning, separated sections, blocked drainage, and soil movement deserve prompt assessment because patching the face may not restore stability. Keep heavy loads and people away from visibly unstable areas until the condition is reviewed. Photograph the full wall, top surface, ends, drainage outlets, adjacent slopes, and any new separation. All American Masonry handles CMU block, perimeter walls, retaining walls, brick, and stone work, so the assessment can address the actual assembly rather than only the brick face.",
+        "@type": "Answer",
+        "description": "It depends on the cause and extent of movement. Bulging, leaning, separated sections, blocked drainage, settlement, and soil pressure can indicate a wall-system problem that surface repointing will not solve. Document the full wall and keep clear of visibly unstable areas until assessed."
+      }
+    }
+  ],
+  "description": "It depends on the cause and extent of movement. Bulging, leaning, separated sections, blocked drainage, settlement, and soil pressure can indicate a wall-system"
+}

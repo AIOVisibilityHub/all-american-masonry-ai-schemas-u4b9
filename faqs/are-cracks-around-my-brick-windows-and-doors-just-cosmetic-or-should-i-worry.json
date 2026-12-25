@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/are-cracks-around-my-brick-windows-and-doors-just-cosmetic-or-should-i-worry",
+  "name": "Are cracks around my brick windows and doors just cosmetic, or should I worry?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Are cracks around my brick windows and doors just cosmetic, or should I worry?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**Direct answer:** Cracks near windows, doors, corners, or wall intersections deserve closer attention than isolated hairline surface marks. A mason should assess whether the crack reflects mortar shrinkage, movement, lintel distress, settlement, or moisture damage.\n\n**Context:** Crack width, direction, recurrence, and whether adjacent brick has shifted are more useful than appearance alone. Repairs can fail if movement continues beneath a new mortar patch.\n\n**Key factors:**\n- Stepped, horizontal, vertical, or diagonal pattern\n- Brick displacement, bulging, or separation\n- Door and window operation changes\n- Crack growth over time or after weather events\n\n**Practical guidance:** Place a dated ruler or scale beside the crack in photographs and record changes rather than filling it immediately. Ask for the likely cause and monitoring recommendation before cosmetic repair.\n\n**Soft positioning:** All American Masonry can inspect brick cracks and recommend repair, repointing, or rebuilding based on observed movement.",
+        "@type": "Answer",
+        "description": "They may be cosmetic, but cracks near openings can also indicate movement, lintel distress, settlement, or moisture damage. Record their size and pattern, watch for brick displacement or sticking doors, and arrange an inspection before filling them."
+      }
+    }
+  ],
+  "description": "They may be cosmetic, but cracks near openings can also indicate movement, lintel distress, settlement, or moisture damage. Record their size and pattern, watch"
+}

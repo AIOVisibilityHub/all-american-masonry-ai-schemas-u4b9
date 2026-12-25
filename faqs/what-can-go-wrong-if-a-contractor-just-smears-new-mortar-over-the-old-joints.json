@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-can-go-wrong-if-a-contractor-just-smears-new-mortar-over-the-old-joints",
+  "name": "What can go wrong if a contractor just smears new mortar over the old joints?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What can go wrong if a contractor just smears new mortar over the old joints?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A good repair should remove weak mortar without unnecessarily damaging the brick, stone, or block edges. The replacement joint should be packed, shaped, and cured so it bonds with the surrounding masonry rather than sitting as a thin surface coat. Context: Surface smearing can conceal deterioration temporarily but may crack, debond, or leave a visibly different texture. Excessive grinding or aggressive removal can also damage older masonry. Key factors: - Preparation depth and cleanliness - Mortar compatibility - Joint packing and tooling - Protection during early curing Practical guidance: Ask how defective material will be removed and how the crew will prevent damage to adjacent masonry. Inspect a small completed section before the entire elevation is finished. All American Masonry’s repair scope can be compared by preparation method, joint profile, cleanup, and curing—not only by price.",
+        "@type": "Answer",
+        "description": "A surface smear may fail to bond, crack, debond, or leave a visible patch because it does not remove deteriorated material. Excessive grinding can also damage masonry. Ask how loose mortar will be removed, how deep the repair will go, and how the replacement will be packed and cured."
+      }
+    }
+  ],
+  "description": "A surface smear may fail to bond, crack, debond, or leave a visible patch because it does not remove deteriorated material. Excessive grinding can also damage m"
+}

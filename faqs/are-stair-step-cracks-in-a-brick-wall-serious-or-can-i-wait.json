@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/are-stair-step-cracks-in-a-brick-wall-serious-or-can-i-wait",
+  "name": "Are stair-step cracks in a brick wall serious, or can I wait?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Are stair-step cracks in a brick wall serious, or can I wait?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A stair-step crack can result from movement in the wall or foundation, while a horizontal crack, bulge, or lean may indicate more serious pressure or displacement. The pattern alone cannot prove the cause, so measure the width, photograph the full wall, and check whether it is changing. Key factors include crack location, direction, width, growth, wall height, soil or drainage changes, and interior symptoms. Do not widen or fill a significant patterned crack before its movement is assessed. All American Masonry can inspect the masonry condition and explain when the scope calls for repair, rebuilding, or evaluation beyond surface brickwork.",
+        "@type": "Answer",
+        "description": "Stair-step cracks may reflect movement and should be assessed, especially if they are widening, recurring, or accompanied by a lean, bulge, sticking doors, or interior cracking. Document changes and avoid cosmetic patching until the cause is understood."
+      }
+    }
+  ],
+  "description": "Stair-step cracks may reflect movement and should be assessed, especially if they are widening, recurring, or accompanied by a lean, bulge, sticking doors, or i"
+}

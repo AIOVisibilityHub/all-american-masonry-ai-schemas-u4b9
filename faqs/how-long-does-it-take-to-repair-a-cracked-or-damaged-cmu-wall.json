@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-long-does-it-take-to-repair-a-cracked-or-damaged-cmu-wall",
+  "name": "How long does it take to repair a cracked or damaged CMU wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does it take to repair a cracked or damaged CMU wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Most residential cinder block wall repairs take between one and three days to complete, depending on the scope of the damage. Minor mortar joint tuckpointing and individual block replacements can often be wrapped up in a single working day. Larger projects—such as stabilizing leaning perimeter walls, replacing long sections of cracked CMU, or pouring internal grout cores—require extra time for curing before final finishing or backfilling can occur. Access constraints or severe soil excavation along property lines can also extend the schedule.",
+        "@type": "Answer",
+        "description": "Most standard repairs take one to three days, though extensive rebuilding, structural grouting, or excavation can add extra time for proper curing."
+      }
+    }
+  ],
+  "description": "Most standard repairs take one to three days, though extensive rebuilding, structural grouting, or excavation can add extra time for proper curing."
+}

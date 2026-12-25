@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-i-know-if-my-mortar-joints-need-repair-now-or-can-wait-until-next-year",
+  "name": "How do I know if my mortar joints need repair now or can wait until next year?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I know if my mortar joints need repair now or can wait until next year?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Repair before the damage spreads when joints are soft, missing, deeply eroded, or allowing water behind the masonry. Waiting can increase moisture entry, freeze-related deterioration, and the number of joints requiring replacement. Context: A wall does not need to be repointed merely because it is old; the condition of the joints matters more than age alone. Surface discoloration may be dirt or efflorescence rather than structural deterioration. Key factors: - Mortar loss depth - Softness when gently probed - Water entry or interior staining - Spalling brick, stone, or block Practical guidance: Inspect after wet weather and document areas where joints are missing or powdery. Keep sprinklers and downspouts from soaking the wall while deciding on repairs. A targeted evaluation by All American Masonry can help prioritize urgent chimney, wall, veneer, or perimeter-wall repairs over sound areas.",
+        "@type": "Answer",
+        "description": "Repair sooner if joints are missing, deeply eroded, soft, or associated with water entry, spalling, or interior staining. Older age alone does not require repointing. Photograph damaged areas after wet weather and have the most exposed or deteriorated sections assessed first."
+      }
+    }
+  ],
+  "description": "Repair sooner if joints are missing, deeply eroded, soft, or associated with water entry, spalling, or interior staining. Older age alone does not require repoi"
+}

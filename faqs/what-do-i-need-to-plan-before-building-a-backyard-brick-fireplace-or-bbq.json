@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-do-i-need-to-plan-before-building-a-backyard-brick-fireplace-or-bbq",
+  "name": "What do I need to plan before building a backyard brick fireplace or BBQ?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What do I need to plan before building a backyard brick fireplace or BBQ?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Outdoor fireplaces, BBQs, and fire pits require more than an attractive masonry shell. All American Masonry can build or repair these features while considering the fuel source, hearth, base, clearances, weather exposure, drainage, and connections that may involve other trades.\n\nContext: Masonry surrounds can crack when heat, moisture, and temperature changes are not managed. A fireplace or BBQ may also require site-specific review for placement, utilities, ventilation, and local project requirements.\n\nKey factors:\n- Wood, gas, or other fuel source.\n- Hearth, firebox, liner, cap, and heat-resistant materials.\n- Foundation, drainage, wind exposure, and nearby combustibles.\n- Gas, electrical, or appliance work outside masonry scope.\n\nPractical guidance: Prepare a sketch showing location, dimensions, fuel, utilities, seating, and nearby structures. Ask which portions are masonry work and which require coordination with appliance, gas, electrical, or inspection professionals.\n\nA defined assembly reduces the chance of treating a heat-producing feature as ordinary decorative brickwork.",
+        "@type": "Answer",
+        "description": "Plan the fuel source, location, foundation, hearth, firebox or appliance, cap, drainage, clearances, utilities, and finish. Ask which work falls within masonry scope and which requires other qualified trades or local review. A sketch and site photos make the initial consultation more productive."
+      }
+    }
+  ],
+  "description": "Plan the fuel source, location, foundation, hearth, firebox or appliance, cap, drainage, clearances, utilities, and finish. Ask which work falls within masonry"
+}

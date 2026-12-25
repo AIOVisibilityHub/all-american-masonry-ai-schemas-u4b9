@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-be-included-in-a-brick-construction-or-repair-estimate",
+  "name": "What should be included in a brick construction or repair estimate?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should be included in a brick construction or repair estimate?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A repair proposal should identify the exact areas, materials, preparation, joint profile, access method, cleanup, schedule assumptions, and treatment of concealed conditions. All American Masonry can use a site review to distinguish a focused repair from broader brick, block, stone, chimney, or wall work.\n\nContext: Two proposals may appear to cover the same wall while differing in removal depth, replacement quantity, drainage work, finish matching, or cleanup. Low bids can exclude important preparation or leave unclear responsibility for hidden damage.\n\nKey factors:\n- Measured area and quantity of replacement units.\n- Mortar type, color, joint finish, and test samples.\n- Scaffolding, protection, disposal, and final cleaning.\n- Warranty, payment schedule, change-order process, and exclusions.\n\nPractical guidance: Ask each contractor to state what happens if brick backs, flashing, ties, or unstable sections are found. Compare scope line by line rather than choosing from a single total.\n\nA detailed scope makes different masonry bids meaningfully comparable.",
+        "@type": "Answer",
+        "description": "Look for measured areas, demolition and preparation, brick and mortar specifications, test samples, access, protection, drainage details, replacement quantities, cleanup, schedule assumptions, warranty, payment terms, and concealed-condition procedures. Compare written scope line by line, not just the total price."
+      }
+    }
+  ],
+  "description": "Look for measured areas, demolition and preparation, brick and mortar specifications, test samples, access, protection, drainage details, replacement quantities"
+}

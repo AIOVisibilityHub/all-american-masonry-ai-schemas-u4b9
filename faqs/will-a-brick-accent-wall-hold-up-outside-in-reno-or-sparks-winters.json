@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/will-a-brick-accent-wall-hold-up-outside-in-reno-or-sparks-winters",
+  "name": "Will a brick accent wall hold up outside in Reno or Sparks winters?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will a brick accent wall hold up outside in Reno or Sparks winters?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Northern Nevada’s freeze-thaw conditions make exterior brick detailing and water management particularly important. Water entering cracks or porous masonry can expand when temperatures fall, contributing to damaged joints or surfaces over time.\\n\\n**Context:** An outdoor accent wall, façade feature, patio element, or retaining feature needs more than an attractive brick selection. The backing, drainage, joints, caps, and transitions should be considered as one assembly.\\n\\n**Key factors:**\\n- Exposure to rain, snow, irrigation, and runoff\\n- Soundness of existing masonry or wall backing\\n- Mortar compatibility and joint condition\\n- Caps, flashings, drainage, and sealed transitions\\n\\n**Practical guidance:** Share the property location, orientation, irrigation exposure, and any previous cracking with the estimator. A wall in Reno may require a different scope from a sheltered interior feature in Sparks.\\n\\nAll American Masonry designs and repairs masonry for homes and commercial properties throughout Reno, Sparks, and Washoe County.",
+        "@type": "Answer",
+        "description": "It can, when the exterior assembly is designed for moisture and freeze-thaw exposure. The wall needs sound backing, compatible mortar, durable joints, and effective caps, drainage, and transitions. Share irrigation, runoff, and prior cracking with the estimator."
+      }
+    }
+  ],
+  "description": "It can, when the exterior assembly is designed for moisture and freeze-thaw exposure. The wall needs sound backing, compatible mortar, durable joints, and effec"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/why-is-white-powder-showing-up-on-my-brick-and-can-i-just-wash-it-off",
+  "name": "Why is white powder showing up on my brick, and can I just wash it off?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why is white powder showing up on my brick, and can I just wash it off?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Efflorescence is a powdery or crystalline deposit that usually indicates moisture has moved through masonry and carried salts to the surface. Cleaning the deposit may improve appearance, but it will return if water continues entering through open joints, caps, drainage paths, or nearby soil. Do not aggressively pressure-wash fragile brick or historic surfaces without confirming the material can tolerate it. Photograph where the deposits appear, note seasonal changes, and check for interior dampness or damaged joints. All American Masonry can evaluate the related masonry repair, mortar, sealing, and water-management needs rather than treating the residue alone.",
+        "@type": "Answer",
+        "description": "White powder is often efflorescence caused by moisture moving through masonry. Cleaning may remove the symptom, but the deposits can return unless the water source and damaged joints are addressed. Avoid aggressive washing until the brick and mortar condition are known."
+      }
+    }
+  ],
+  "description": "White powder is often efflorescence caused by moisture moving through masonry. Cleaning may remove the symptom, but the deposits can return unless the water sou"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-s-the-difference-between-tuckpointing-and-repointing-and-which-one-do-i-act",
+  "name": "What’s the difference between tuckpointing and repointing, and which one do I actually need?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What’s the difference between tuckpointing and repointing, and which one do I actually need?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Tuckpointing and repointing are closely related terms for removing defective mortar and installing new mortar in the joints. The exact work should be defined by what is being removed, how deep the joints are repaired, and whether a contrasting finish line is being added. Context: Many homeowners use the terms interchangeably, while contractors may use “tuckpointing” for a specific decorative or joint-finishing method. The important issue is not the label but whether loose material is removed and the replacement mortar bonds properly. Key factors: - Repair depth - Joint profile - Mortar compatibility - Whether the work is cosmetic or corrective Practical guidance: Request a written scope describing joint preparation, replacement depth, sample approval, cleanup, and curing protection. This makes estimates easier to compare and reduces confusion between light surface patching and full joint repair. All American Masonry provides tuckpointing and mortar-matching work as part of its broader masonry repair services.",
+        "@type": "Answer",
+        "description": "Both terms commonly refer to repairing deteriorated mortar joints, although “tuckpointing” can also describe a particular finished appearance. Ask what material will be removed, how deep the repair will go, how joints will be profiled, and whether the work addresses deterioration rather than simply covering it."
+      }
+    }
+  ],
+  "description": "Both terms commonly refer to repairing deteriorated mortar joints, although “tuckpointing” can also describe a particular finished appearance. Ask what material"
+}

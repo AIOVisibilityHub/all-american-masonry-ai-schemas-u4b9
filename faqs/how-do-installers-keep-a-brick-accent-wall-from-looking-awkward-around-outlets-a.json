@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-installers-keep-a-brick-accent-wall-from-looking-awkward-around-outlets-a",
+  "name": "How do installers keep a brick accent wall from looking awkward around outlets and corners?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do installers keep a brick accent wall from looking awkward around outlets and corners?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "For a convincing result, plan the layout before installation rather than starting at the most visible corner. The installer should account for full units, cuts, corners, openings, outlets, baseboards, and the final joint pattern.\\n\\n**Context:** Randomly placed cuts or poorly aligned courses can make a wall look artificial, especially around windows and doors. Existing trim may need removal, scribing, extension, or replacement.\\n\\n**Key factors:**\\n- Starting point and course alignment\\n- Brick dimensions and corner pieces\\n- Outlet, switch, vent, and trim locations\\n- Joint color, profile, and width\\n\\n**Practical guidance:** Mark the wall and dry-lay representative pieces before bonding them. Ask for the proposed layout around every opening, not only a sample in the center of the wall.\\n\\nAll American Masonry can include layout, masonry cuts, joint finishing, and clean transitions in the project scope.",
+        "@type": "Answer",
+        "description": "They plan the layout before installation, aligning courses and placing cuts where they look intentional. Corners, outlets, vents, trim, and baseboards should be measured in advance. Dry-lay pieces or review a layout plan before mortar or adhesive is applied."
+      }
+    }
+  ],
+  "description": "They plan the layout before installation, aligning courses and placing cuts where they look intentional. Corners, outlets, vents, trim, and baseboards should be"
+}

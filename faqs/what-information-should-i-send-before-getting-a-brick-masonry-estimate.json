@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-information-should-i-send-before-getting-a-brick-masonry-estimate",
+  "name": "What information should I send before getting a brick masonry estimate?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What information should I send before getting a brick masonry estimate?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**Direct answer:** An estimate is more useful when you provide clear photos, dimensions, access information, and the repair history before the visit. The contractor can then focus the inspection on the actual problem rather than starting with incomplete details.\n\n**Context:** Brick work may involve hidden conditions behind veneer, around chimneys, or at wall openings. Prior sealers, patches, additions, and paint can affect both diagnosis and pricing.\n\n**Key factors:**\n- Overall elevation and close-up images\n- Approximate height, length, and damaged area\n- Date the problem appeared and whether it is spreading\n- Access, parking, gates, roof conditions, and nearby landscaping\n\n**Practical guidance:** Gather photos after rain if staining is involved, note any interior symptoms, and identify previous contractors or products used. Keep pets, vehicles, and fragile items away from the proposed work zone before the appointment.\n\n**Soft positioning:** All American Masonry can use the consultation to define a practical scope for homes and commercial properties across its service area.",
+        "@type": "Answer",
+        "description": "Send overall and close-up photos, approximate dimensions, access details, when the damage appeared, interior symptoms, and any prior repairs or sealers. Mention chimneys, roofs, gates, landscaping, parking limits, and other conditions that affect access."
+      }
+    }
+  ],
+  "description": "Send overall and close-up photos, approximate dimensions, access details, when the damage appeared, interior symptoms, and any prior repairs or sealers. Mention"
+}

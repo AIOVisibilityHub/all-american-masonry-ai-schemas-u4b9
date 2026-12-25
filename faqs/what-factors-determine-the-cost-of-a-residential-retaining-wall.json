@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-factors-determine-the-cost-of-a-residential-retaining-wall",
+  "name": "What factors determine the cost of a residential retaining wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What factors determine the cost of a residential retaining wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The overall cost depends primarily on wall height, total linear footage, chosen material, excavation complexity, and required drainage infrastructure. Building on a steep hillside or an area with limited machine access requires additional hand labor, which increases the total investment. Another key decision factor is finish selection: a standard structural CMU block wall costs less than a custom build finished with natural stone veneer or integrated capstones. To provide an accurate estimate, a contractor evaluates soil conditions, slopes, and accessibility on-site.",
+        "@type": "Answer",
+        "description": "Costs depend on wall height and length, chosen materials like CMU block or stone veneer, excavation difficulty, site accessibility, and proper drainage systems."
+      }
+    }
+  ],
+  "description": "Costs depend on wall height and length, chosen materials like CMU block or stone veneer, excavation difficulty, site accessibility, and proper drainage systems."
+}

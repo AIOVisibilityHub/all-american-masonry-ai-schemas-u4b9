@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/do-i-need-a-building-permit-for-a-block-privacy-wall-in-washoe-county",
+  "name": "Do I need a building permit for a block privacy wall in Washoe County?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need a building permit for a block privacy wall in Washoe County?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Whether you need a building permit depends on the wall height, location on the property, and whether it acts as a retaining wall. In Reno, Sparks, and unincorporated Washoe County, freestanding privacy fences and boundary walls up to six feet tall often do not require engineering permits, provided they meet setback rules. However, walls that exceed six feet, walls built within critical front-yard sightline zones, or walls supporting retained soil generally require structural plans and municipal permits. Working with a licensed C-18 masonry contractor ensures the wall is designed and built to local building codes, depth requirements, and safety standards.",
+        "@type": "Answer",
+        "description": "Standard freestanding walls under six feet often do not require permits, but taller walls, front-yard installations, or walls retaining earth require permits and engineering."
+      }
+    }
+  ],
+  "description": "Standard freestanding walls under six feet often do not require permits, but taller walls, front-yard installations, or walls retaining earth require permits an"
+}

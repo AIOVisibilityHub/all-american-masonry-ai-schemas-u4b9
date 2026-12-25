@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-i-figure-out-first-before-adding-a-brick-accent-wall",
+  "name": "What should I figure out first before adding a brick accent wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I figure out first before adding a brick accent wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Start by deciding whether the wall is an interior decorative feature, an exterior veneer, or part of a fireplace. The correct brick product, backing, mortar, moisture detailing, and heat clearances depend on that choice.\\n\\n**Context:** Thin brick is not structural; it relies on a sound supporting wall and an approved installation system. Exterior work also needs reliable water management, while fireplace work has additional manufacturer requirements.\\n\\n**Key factors:**\\n- Wall condition, flatness, and existing moisture\\n- Full brick versus thin brick veneer\\n- Corners, outlets, windows, and trim\\n- Interior, exterior, or heat-exposed location\\n\\n**Practical guidance:** Photograph the full wall, corners, nearby openings, and any cracking or staining before requesting an estimate. All American Masonry can assess the substrate and discuss brick masonry or veneer options for homes and commercial properties across Reno, Sparks, and Washoe County.\\n\\nA site review is especially useful when the wall condition or product choice is uncertain.",
+        "@type": "Answer",
+        "description": "First determine whether the project is interior, exterior, or near a fireplace. That choice affects the brick type, substrate, mortar, moisture protection, and heat clearances. Photograph the wall, corners, openings, and any damage before requesting an estimate."
+      }
+    }
+  ],
+  "description": "First determine whether the project is interior, exterior, or near a fireplace. That choice affects the brick type, substrate, mortar, moisture protection, and"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/i-can-t-afford-to-repoint-the-entire-house-right-now-what-brick-areas-should-be",
+  "name": "I can’t afford to repoint the entire house right now—what brick areas should be repaired first?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "I can’t afford to repoint the entire house right now—what brick areas should be repaired first?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, a carefully defined repair can often be staged, but the sequence should follow the areas most exposed to water or most likely to worsen. Phasing can reduce the immediate payment while adding mobilization, access, color-matching, and temporary-protection considerations.\n\nDelaying less urgent areas may be reasonable if they are stable and dry, but missing mortar around chimneys, parapets, openings, or visibly wet walls deserves higher priority. The contractor should document what remains unrepaired.\n\nKey factors:\n- Active water entry or loose masonry\n- Height and access costs for each phase\n- Consistency of mortar color and joint profile\n- Seasonal timing for each work area\n\nAsk for a priority map, estimated consequences of delay, and whether later phases can match the first phase. Photograph completed areas before covering or moving to the next section.\n\nA phased plan is most useful when it is based on condition and exposure rather than arbitrary wall sections.",
+        "@type": "Answer",
+        "description": "Prioritize active water entry, loose or missing mortar, chimney and parapet deterioration, bulging areas, and joints that are rapidly eroding. Request a written priority map and confirm how delaying lower-risk areas may affect access, color matching, and future cost."
+      }
+    }
+  ],
+  "description": "Prioritize active water entry, loose or missing mortar, chimney and parapet deterioration, bulging areas, and joints that are rapidly eroding. Request a written"
+}

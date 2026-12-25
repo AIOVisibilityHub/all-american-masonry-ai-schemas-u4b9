@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-much-does-it-cost-to-repair-cracked-block-and-mortar-joints",
+  "name": "How much does it cost to repair cracked block and mortar joints?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much does it cost to repair cracked block and mortar joints?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The cost depends on the total linear footage, access to the wall, and whether the damage is limited to surface mortar or requires replacing split CMU blocks. Simple tuckpointing on an accessible perimeter wall involves labor-intensive joint preparation and custom mortar blending. If an unstable retaining wall requires replacing cracked blocks, installing steel rebar, or addressing drainage issues behind the wall, the scope and cost increase accordingly. An on-site evaluation confirms whether basic repointing or structural rebuilding is necessary.",
+        "@type": "Answer",
+        "description": "Costs vary based on linear footage, accessibility, and whether the repair is basic mortar tuckpointing or full structural block replacement."
+      }
+    }
+  ],
+  "description": "Costs vary based on linear footage, accessibility, and whether the repair is basic mortar tuckpointing or full structural block replacement."
+}

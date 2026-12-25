@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-steps-are-involved-in-repairing-a-cmu-block-wall",
+  "name": "What steps are involved in repairing a CMU block wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What steps are involved in repairing a CMU block wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The repair process begins with an on-site inspection to identify whether soil pressure, moisture, or settling caused the failure. Masons support unstable sections, then cut away damaged mortar joints and carefully remove cracked or spalled concrete masonry units (CMU) without jarring neighboring blocks. New blocks are laid with fresh, climate-appropriate mortar, reinforced with rebar or grout where specified, and struck to match the existing joint profile. Once the masonry cures, applying an exterior masonry sealer helps protect porous block surfaces against future water penetration.",
+        "@type": "Answer",
+        "description": "Repairs involve diagnosing the cause of failure, removing damaged blocks and mortar, installing replacement units with reinforced mortar, and sealing the joints."
+      }
+    }
+  ],
+  "description": "Repairs involve diagnosing the cause of failure, removing damaged blocks and mortar, installing replacement units with reinforced mortar, and sealing the joints"
+}

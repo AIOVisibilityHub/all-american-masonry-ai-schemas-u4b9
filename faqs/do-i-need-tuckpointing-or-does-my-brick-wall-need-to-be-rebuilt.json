@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/do-i-need-tuckpointing-or-does-my-brick-wall-need-to-be-rebuilt",
+  "name": "Do I need tuckpointing or does my brick wall need to be rebuilt?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need tuckpointing or does my brick wall need to be rebuilt?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Usually, mortar-only deterioration can be repaired with tuckpointing or repointing, while cracked, spalled, loose, or displaced bricks may need selective replacement. All American Masonry can compare the existing brick and mortar before recommending the least disruptive suitable repair.\n\nContext: Mortar joints are intended to weather and may fail before the brick. Removing too little failed mortar leaves weak material behind; using mortar that is much harder than the historic brick can increase damage during temperature changes.\n\nKey factors:\n- Whether deterioration is limited to joint faces or extends behind them.\n- Brick hardness, age, color, size, and surface condition.\n- Existing mortar strength, texture, joint profile, and color.\n- Water sources such as failed caps, clogged drainage openings, or sprinklers.\n\nPractical guidance: Do not seal over crumbling joints or pressure-wash fragile brick. Save loose fragments and provide photographs of the whole wall plus close-ups so matching and repair scope can be planned.\n\nA professional comparison helps prevent a visually neat repair that creates later compatibility problems.",
+        "@type": "Answer",
+        "description": "Tuckpointing is generally for deteriorated mortar joints; rebuilding or brick replacement is more appropriate for loose, displaced, cracked, or badly spalled masonry. The decision depends on the depth of damage, wall movement, moisture path, brick condition, and compatibility of the replacement mortar."
+      }
+    }
+  ],
+  "description": "Tuckpointing is generally for deteriorated mortar joints; rebuilding or brick replacement is more appropriate for loose, displaced, cracked, or badly spalled ma"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-does-northern-nevada-s-climate-affect-retaining-wall-design",
+  "name": "How does Northern Nevada's climate affect retaining wall design?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does Northern Nevada's climate affect retaining wall design?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "In Northern Nevada, retaining walls must be engineered specifically to withstand repeated winter freeze-thaw cycles. When moisture penetrates porous masonry or pools behind a wall and freezes, the expanding ice exerts severe lateral pressure that can heave foundations or crack mortar joints. Masonry work in Reno and Sparks requires deep footings set below the regional frost depth, high-strength mortar blends, premium aggregate backfill, and quality sealants to keep water from penetrating the stone or block surfaces during rapid temperature swings.",
+        "@type": "Answer",
+        "description": "Northern Nevada's freeze-thaw cycles cause water to freeze and expand behind walls, requiring deep footings below frost depth, robust gravel drainage, and weather-resistant mortar."
+      }
+    }
+  ],
+  "description": "Northern Nevada's freeze-thaw cycles cause water to freeze and expand behind walls, requiring deep footings below frost depth, robust gravel drainage, and weath"
+}

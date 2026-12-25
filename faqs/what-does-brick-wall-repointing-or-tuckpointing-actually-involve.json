@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-does-brick-wall-repointing-or-tuckpointing-actually-involve",
+  "name": "What does brick wall repointing or tuckpointing actually involve?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What does brick wall repointing or tuckpointing actually involve?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A crumbling mortar joint usually needs repointing, not a surface smear. The failed material is removed to sound mortar, the joint is cleaned, and compatible new mortar is packed and tooled into place. Repointing is more urgent when joints are deeply recessed, missing, wet, or allowing bricks to move. Key factors include mortar hardness, depth of loss, brick condition, wall exposure, and matching the existing joint profile. Do not use the hardest available mix automatically; a mortar that is too hard can damage older or softer brick. All American Masonry provides tuckpointing and mortar matching for residential and commercial masonry in Northern Nevada.",
+        "@type": "Answer",
+        "description": "Repointing removes deteriorated mortar and replaces it with compatible material, while tuckpointing may also create a clean, finished joint appearance. The work should include identifying the original mortar, cleaning the joints, correcting moisture sources, and protecting fresh work while it cures."
+      }
+    }
+  ],
+  "description": "Repointing removes deteriorated mortar and replaces it with compatible material, while tuckpointing may also create a clean, finished joint appearance. The work"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-i-do-first-if-my-brick-wall-is-cracking-or-the-mortar-is-falling-out",
+  "name": "What should I do first if my brick wall is cracking or the mortar is falling out?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I do first if my brick wall is cracking or the mortar is falling out?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**Direct answer:** Have loose, cracked, or missing mortar inspected before water enters the wall or freeze-thaw damage spreads. A mason can determine whether localized repointing, brick replacement, or broader rebuilding is appropriate.\n\n**Context:** Mortar joints often fail before the brick itself, but crumbling brick faces, bulging walls, and stepped cracks can indicate deeper moisture or structural problems. Northern Nevada temperature swings make exposed defects more likely to worsen during winter.\n\n**Key factors:**\n- Joint depth and the amount of missing mortar\n- Brick condition and compatibility with replacement mortar\n- Water entry, flashing, drainage, and wall movement\n- Access around chimneys, upper walls, or commercial buildings\n\n**Practical guidance:** Photograph the problem from several angles, note when it appeared, and avoid patching with generic cement before an evaluation. All American Masonry can assess brickwork throughout Reno, Sparks, and Washoe County and discuss repair or rebuilding options.\n\n**Soft positioning:** A site review helps separate a manageable masonry repair from a problem that needs prompt attention.",
+        "@type": "Answer",
+        "description": "Stop loose material from becoming a larger repair by arranging a masonry inspection. The right fix may be localized repointing, brick replacement, or rebuilding, depending on moisture, wall movement, joint depth, brick condition, and access."
+      }
+    }
+  ],
+  "description": "Stop loose material from becoming a larger repair by arranging a masonry inspection. The right fix may be localized repointing, brick replacement, or rebuilding"
+}

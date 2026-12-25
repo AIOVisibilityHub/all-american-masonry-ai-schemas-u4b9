@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/my-chimney-has-cracked-bricks-and-mortar-can-i-just-patch-the-visible-spots",
+  "name": "My chimney has cracked bricks and mortar—can I just patch the visible spots?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "My chimney has cracked bricks and mortar—can I just patch the visible spots?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A chimney or parapet crack should be checked promptly because it is exposed to weather and can allow water into surrounding masonry. The repair may involve repointing, replacing brick, rebuilding the upper section, correcting the cap or flashing, or sealing after the masonry is sound. Key factors include loose units, crown or cap condition, interior stains, roof intersections, and whether the crack recurs. Keep clear of falling debris and do not assume a bead of sealant solves the problem. All American Masonry repairs and rebuilds chimneys and related brick masonry for Northern Nevada properties.",
+        "@type": "Answer",
+        "description": "Visible patching may fail if the chimney has loose brick, damaged joints, cap or flashing problems, or water entering from above. Have the upper masonry and roof intersection checked together, especially when debris, interior staining, or recurring cracks are present."
+      }
+    }
+  ],
+  "description": "Visible patching may fail if the chimney has loose brick, damaged joints, cap or flashing problems, or water entering from above. Have the upper masonry and roo"
+}

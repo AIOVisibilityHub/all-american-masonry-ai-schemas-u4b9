@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-long-does-brick-repair-usually-take-and-will-it-be-done-in-one-day",
+  "name": "How long does brick repair usually take, and will it be done in one day?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does brick repair usually take, and will it be done in one day?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Many small brick repairs can be completed in a day or two, but the schedule depends on the number of bricks, access, mortar removal, material matching, weather, and whether hidden damage appears. Larger walls, chimneys, historic work, or repairs requiring special brick sourcing take longer. Mortar should not be rushed in cold or unsuitable conditions because curing affects durability. For a useful schedule, provide wall dimensions, photos, access information, and whether the work is indoors, elevated, or near utilities. Ask what preparation, curing protection, cleanup, and follow-up are included. All American Masonry serves projects Monday through Saturday and can assess whether a Reno-area repair is small maintenance or a larger masonry project.",
+        "@type": "Answer",
+        "description": "Small repairs may take a day or two, while large walls, chimneys, historic masonry, difficult access, special brick sourcing, or weather can extend the schedule. Ask about preparation, curing protection, cleanup, and any follow-up before booking a start date."
+      }
+    }
+  ],
+  "description": "Small repairs may take a day or two, while large walls, chimneys, historic masonry, difficult access, special brick sourcing, or weather can extend the schedule"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-i-replace-a-few-spalled-bricks-myself-or-should-i-hire-a-mason",
+  "name": "Can I replace a few spalled bricks myself, or should I hire a mason?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I replace a few spalled bricks myself, or should I hire a mason?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "DIY replacement is possible only for a straightforward, low-access area where the owner can safely remove failed material and match the existing masonry. It becomes a poor choice when bricks are loose, elevated, part of a chimney, part of a veneer system, or connected to structural masonry.\n\nThe difficult parts are often not the visible brick: identifying water entry, protecting adjacent units, matching mortar, maintaining course alignment, and avoiding damage behind the face. All American Masonry works on residential and commercial masonry, including brick repair, tuckpointing, chimneys, and stone or block features.\n\nKey factors include:\n- Height and safe access\n- Stability of the wall or chimney\n- Number of bricks and depth of deterioration\n- Need for specialized matching or moisture correction\n\nIf attempting a minor repair, do not work around loose masonry or use a cosmetic patch as a substitute for inspection. Professional evaluation is more appropriate when the failure is spreading or the wall has any movement.",
+        "@type": "Answer",
+        "description": "DIY may be reasonable only for a simple, low-access, stable area. Hire a mason when damage is elevated, spreading, part of a chimney or veneer, connected to structural masonry, or difficult to match and remove without harming neighboring brick."
+      }
+    }
+  ],
+  "description": "DIY may be reasonable only for a simple, low-access, stable area. Hire a mason when damage is elevated, spreading, part of a chimney or veneer, connected to str"
+}

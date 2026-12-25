@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-long-does-residential-or-commercial-brick-construction-usually-take",
+  "name": "How long does residential or commercial brick construction usually take?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does residential or commercial brick construction usually take?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Construction time depends on size, access, demolition, material availability, weather, inspections, and whether hidden damage is found. All American Masonry can give a more useful schedule after reviewing the site and defining whether the work is repair, veneer replacement, new construction, or rebuilding.\n\nContext: Mortar work may be delayed by unsuitable temperature or moisture conditions, and commercial projects often require phased access. A small visible repair can expand if brick backs, flashing, or wall movement are discovered.\n\nKey factors:\n- Square footage and number of replacement units.\n- Height, staging, and site access.\n- Brick or stone matching and material lead time.\n- Permit, inspection, weather, and curing requirements.\n\nPractical guidance: If timing is urgent, state the deadline, occupancy constraints, and any event or sale date at the consultation. Ask which milestones are firm, what could delay the work, and how the site will be protected between phases.\n\nA defined scope is the best basis for a realistic start window and completion estimate.",
+        "@type": "Answer",
+        "description": "There is no reliable single timeline. Duration depends on wall size, access, demolition, material matching, weather, permits, inspections, and concealed damage. Share any deadline early and request a written sequence identifying milestones, possible delays, curing conditions, and site protection."
+      }
+    }
+  ],
+  "description": "There is no reliable single timeline. Duration depends on wall size, access, demolition, material matching, weather, permits, inspections, and concealed damage."
+}

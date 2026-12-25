@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/when-is-color-matching-the-wrong-first-step-for-a-damaged-masonry-wall",
+  "name": "When is color matching the wrong first step for a damaged masonry wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "When is color matching the wrong first step for a damaged masonry wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Mortar-matching work may be inappropriate as the first step if the wall has widespread spalling, active movement, severe moisture entry, or failed previous repairs. In those cases, the underlying masonry condition should be identified before choosing color or joint finish. Context: Matching a defective repair can preserve the wrong material or conceal a more serious problem. A proper sequence may include removing incompatible material, replacing damaged units, correcting drainage, and then matching new joints. Key factors: - Extent of previous patching - Masonry-unit damage - Moisture and drainage - Evidence of movement Practical guidance: Tell the contractor about every prior repair, coating, sealer, or failed patch. Ask which conditions must be corrected before color matching and which areas can safely be handled later. All American Masonry can review brick, stone, block, veneer, chimney, and historic masonry as part of a broader repair plan.",
+        "@type": "Answer",
+        "description": "Color matching should wait when the wall has active movement, widespread spalling, serious water entry, incompatible old repairs, or damaged masonry units. Correct the underlying condition first, then match the replacement mortar. Otherwise, a visually improved repair may conceal deterioration or fail prematurely."
+      }
+    }
+  ],
+  "description": "Color matching should wait when the wall has active movement, widespread spalling, serious water entry, incompatible old repairs, or damaged masonry units. Corr"
+}

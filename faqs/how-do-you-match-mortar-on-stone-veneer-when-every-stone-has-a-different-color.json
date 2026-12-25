@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-you-match-mortar-on-stone-veneer-when-every-stone-has-a-different-color",
+  "name": "How do you match mortar on stone veneer when every stone has a different color?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do you match mortar on stone veneer when every stone has a different color?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Matching mortar color on stone veneer is possible, but the joint must be judged alongside the stone’s changing colors, shadow lines, and surface texture. A standard gray mix may stand out even when the stone itself varies widely. Context: Veneer joints can be recessed, flush, tooled, or weathered, and each finish changes how color is perceived. The correct match may require comparing cured samples directly on the elevation. Key factors: - Stone type and color variation - Joint width and profile - Existing mortar texture - Lighting and viewing distance Practical guidance: Save a clean piece of loose mortar if available and photograph the wall in natural light. Request a test area that includes several adjacent stones rather than a sample on a flat board alone. All American Masonry works with cultured and natural stone veneer as well as masonry repair and sealing.",
+        "@type": "Answer",
+        "description": "Match the mortar’s average color and texture to the existing joints, not to one individual stone. The sample should include several stones and the proposed joint profile because shadows and stone variation change the result. Compare a cured test area in natural light before approving the repair."
+      }
+    }
+  ],
+  "description": "Match the mortar’s average color and texture to the existing joints, not to one individual stone. The sample should include several stones and the proposed join"
+}

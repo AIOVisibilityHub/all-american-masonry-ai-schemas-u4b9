@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-i-do-if-the-new-mortar-cracks-or-looks-patchy-a-few-weeks-after-repa",
+  "name": "What should I do if the new mortar cracks or looks patchy a few weeks after repair?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I do if the new mortar cracks or looks patchy a few weeks after repair?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Recent mortar repairs can show hairline changes while curing, but open cracks, powdering, debonding, or repeated separation deserve inspection. The cause may be unsuitable mortar, poor preparation, movement, moisture, or unfavorable curing conditions. Context: Not every visible line means the same thing, and color variation alone does not prove failure. A repair should be judged after appropriate curing while considering weather and wall exposure. Key factors: - Crack width and pattern - Whether joints are hollow or loose - Time since installation - Temperature and moisture during curing Practical guidance: Photograph defects with a ruler and record when they appeared. Avoid filling or painting over them before the installer reviews the work. Ask All American Masonry to explain whether the issue is cosmetic, curing-related, or evidence that the repair scope needs correction.",
+        "@type": "Answer",
+        "description": "Document the cracks or patchiness with dated photos and contact the installer before applying paint, caulk, or sealer. Hairline color changes can occur during curing, but open cracks, loose material, powdering, or debonding should be inspected for preparation, compatibility, movement, moisture, and weather-related causes."
+      }
+    }
+  ],
+  "description": "Document the cracks or patchiness with dated photos and contact the installer before applying paint, caulk, or sealer. Hairline color changes can occur during c"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-the-same-brick-repair-method-be-used-for-a-patio-fireplace-and-exterior-wall",
+  "name": "Can the same brick repair method be used for a patio, fireplace, and exterior wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can the same brick repair method be used for a patio, fireplace, and exterior wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Brick patios, pool coping, fireplaces, and fire pits need repair methods suited to their exposure, heat, moisture, and use. A loose patio brick may involve bedding or drainage, while cracked coping can allow water into surrounding materials; fireplace and fire-pit work also requires attention to heat-exposed components and surrounding clearances. Do not assume the same mortar or sealer is appropriate for every feature. Provide photos of the entire installation, drainage, joints, and any heat or water exposure. All American Masonry’s scope includes outdoor BBQs and fire pits, patios, pool coping, and custom fireplaces and hearths, so the repair can be matched to the specific feature.",
+        "@type": "Answer",
+        "description": "No. Patios, pool coping, fireplaces, fire pits, and vertical walls face different loads, moisture, heat, and drainage conditions. The repair should match the feature and materials; share full-installation photos so the contractor can assess joints, bedding, water paths, and heat exposure."
+      }
+    }
+  ],
+  "description": "No. Patios, pool coping, fireplaces, fire pits, and vertical walls face different loads, moisture, heat, and drainage conditions. The repair should match the fe"
+}

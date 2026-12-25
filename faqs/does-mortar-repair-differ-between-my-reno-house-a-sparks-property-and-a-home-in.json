@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/does-mortar-repair-differ-between-my-reno-house-a-sparks-property-and-a-home-in",
+  "name": "Does mortar repair differ between my Reno house, a Sparks property, and a home in Spanish Springs or Damonte Ranch?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Does mortar repair differ between my Reno house, a Sparks property, and a home in Spanish Springs or Damonte Ranch?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A location-specific estimate should account for the building’s exposure, access, masonry age, and local temperature swings rather than assuming every Reno-area property is the same. Homes in exposed foothill settings, older neighborhoods, and newer developments may have different masonry materials and repair histories. Context: Reno, Sparks, Spanish Springs, Damonte Ranch, and surrounding Washoe County properties can vary in sun, wind, shade, elevation, and construction age. Those conditions can affect deterioration and curing logistics. Key factors: - Wall orientation and exposure - Freeze-thaw and overnight temperature changes - Neighborhood age and masonry type - Access for equipment and material delivery Practical guidance: Include the exact property location, wall orientation, photos, and whether the work is brick, stone, block, veneer, chimney, or retaining-wall masonry. Ask the contractor to inspect the actual site rather than relying only on a neighborhood label. All American Masonry serves Reno, Sparks, Washoe County, Spanish Springs, and Damonte Ranch.",
+        "@type": "Answer",
+        "description": "The repair principles are similar, but exposure, wall orientation, access, construction age, and local temperature swings can change the scope and curing plan. Provide the property location, photos, masonry type, and access details, then request an on-site assessment rather than a neighborhood-based assumption."
+      }
+    }
+  ],
+  "description": "The repair principles are similar, but exposure, wall orientation, access, construction age, and local temperature swings can change the scope and curing plan."
+}

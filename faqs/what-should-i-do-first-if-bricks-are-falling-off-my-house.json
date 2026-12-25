@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-i-do-first-if-bricks-are-falling-off-my-house",
+  "name": "What should I do first if bricks are falling off my house?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I do first if bricks are falling off my house?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "If brick is loose, falling, bulging, or allowing water inside, keep people away from the area and arrange an inspection promptly. Do not cover an active leak or pack a moving crack with surface filler before its cause is understood. Older Reno and Sparks masonry can need mortar matching, brick replacement, sealing, or broader rebuilding rather than a cosmetic patch. Key factors include crack size and direction, loose material, moisture entry, wall movement, and whether damage worsens after winter. Photograph the area, mark crack ends, and note recent weather or water exposure before contacting All American Masonry. A site assessment helps separate maintenance from work requiring immediate attention.",
+        "@type": "Answer",
+        "description": "Keep people away from loose or falling masonry, protect the area from further water entry, and arrange a prompt inspection. Photograph the damage and avoid surface-patching a crack until the cause—such as failed mortar, moisture, freeze-thaw damage, or wall movement—is identified."
+      }
+    }
+  ],
+  "description": "Keep people away from loose or falling masonry, protect the area from further water entry, and arrange a prompt inspection. Photograph the damage and avoid surf"
+}

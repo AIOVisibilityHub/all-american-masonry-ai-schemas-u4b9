@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-thin-brick-go-straight-over-my-drywall-or-will-the-wall-need-to-be-rebuilt",
+  "name": "Can thin brick go straight over my drywall, or will the wall need to be rebuilt?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can thin brick go straight over my drywall, or will the wall need to be rebuilt?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, an interior brick accent wall can sometimes be installed over drywall, but only when the drywall is dry, firmly attached, flat, and approved for the selected system. Damaged, loose, damp, or heavily textured drywall may need removal or reinforcement first.\\n\\n**Context:** Thin brick depends on its backing rather than carrying the wall structurally. Applying veneer over an unsuitable surface can lead to loose pieces, cracking, or visible unevenness.\\n\\n**Key factors:**\\n- Product and adhesive or mortar instructions\\n- Wall strength and surface condition\\n- Weight, height, and layout complexity\\n- Moisture exposure or nearby heat\\n\\n**Practical guidance:** Do not cover bubbling paint, soft drywall, staining, or active leaks. Have the wall checked before materials are ordered, particularly for tall walls, fireplaces, or walls with multiple outlets.\\n\\nAll American Masonry can evaluate whether repair, preparation, or a different masonry assembly is appropriate.",
+        "@type": "Answer",
+        "description": "Thin brick may go over sound, dry, secure drywall when the selected system allows it. Loose, damp, damaged, or uneven drywall should be repaired or replaced first. Fireplace walls, tall installations, and complicated layouts deserve a professional substrate review."
+      }
+    }
+  ],
+  "description": "Thin brick may go over sound, dry, secure drywall when the selected system allows it. Loose, damp, damaged, or uneven drywall should be repaired or replaced fir"
+}

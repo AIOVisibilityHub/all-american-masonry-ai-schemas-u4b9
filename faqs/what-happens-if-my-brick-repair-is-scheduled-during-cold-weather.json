@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-happens-if-my-brick-repair-is-scheduled-during-cold-weather",
+  "name": "What happens if my brick repair is scheduled during cold weather?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What happens if my brick repair is scheduled during cold weather?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Mortar repairs should not be rushed during unsuitable cold, wet, or rapidly changing conditions. All American Masonry can schedule work around local weather and explain what protection, enclosure, curing, or postponement is needed for the selected materials.\n\nContext: Mortar performance depends on temperature, moisture, and protection while it cures. Industry specifications commonly set temperature limits and may require heat or enclosure in cold conditions, but the applicable requirements depend on the product and project.\n\nKey factors:\n- Forecast temperature and overnight lows.\n- Wind, precipitation, wall moisture, and shade.\n- Mortar type, joint depth, and repair size.\n- Enclosure, heating, protection, and curing plan.\n\nPractical guidance: Ask how the contractor will protect fresh work and what weather event triggers a delay. Keep sprinklers off the work area and do not cover fresh mortar with plastic directly against the joints unless the installer specifies the method.\n\nWeather planning protects the appearance and bond of tuckpointing and new brickwork.",
+        "@type": "Answer",
+        "description": "Cold, wet, windy, or rapidly changing conditions can affect mortar curing and may require postponement, enclosure, heating, or added protection. Ask for the contractor’s temperature and curing plan, keep irrigation away, and confirm what conditions trigger a schedule change."
+      }
+    }
+  ],
+  "description": "Cold, wet, windy, or rapidly changing conditions can affect mortar curing and may require postponement, enclosure, heating, or added protection. Ask for the con"
+}

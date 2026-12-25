@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/is-brick-masonry-a-good-choice-for-a-home-in-reno-or-sparks-with-freezing-winter",
+  "name": "Is brick masonry a good choice for a home in Reno or Sparks with freezing winters?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is brick masonry a good choice for a home in Reno or Sparks with freezing winters?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**Direct answer:** Brick masonry can be a good fit for Northern Nevada when the design, mortar, drainage, and installation suit local freeze-thaw exposure. The wall should shed water rather than trap it behind the brick.\n\n**Context:** Brick is durable, but it is not maintenance-free. Failed joints, poor flashing, blocked drainage, or incompatible repairs can allow moisture to remain in the assembly and contribute to cracking or spalling.\n\n**Key factors:**\n- Exposure to snow, irrigation, wind, and direct sun\n- Existing wall construction and drainage details\n- Brick absorption and mortar compatibility\n- Whether the work is new construction or restoration\n\n**Practical guidance:** Ask how water will drain, how openings will be protected, and which mortar is appropriate for the selected brick. For an older Reno property, preserve sound original material rather than automatically replacing an entire wall.\n\n**Soft positioning:** All American Masonry handles new and restorative brick masonry for residential and commercial properties across the Reno area.",
+        "@type": "Answer",
+        "description": "Yes, brick can perform well in Reno and Sparks when installation includes suitable mortar, drainage, flashing, and protection at openings. Existing conditions, moisture exposure, and whether the project is new construction or historic restoration determine the best approach."
+      }
+    }
+  ],
+  "description": "Yes, brick can perform well in Reno and Sparks when installation includes suitable mortar, drainage, flashing, and protection at openings. Existing conditions,"
+}

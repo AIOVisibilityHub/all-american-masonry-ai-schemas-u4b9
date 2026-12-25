@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-i-repair-my-brick-wall-myself-or-do-i-need-a-mason",
+  "name": "Can I repair my brick wall myself, or do I need a mason?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I repair my brick wall myself, or do I need a mason?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "DIY work is most reasonable for very minor, nonstructural cosmetic maintenance when the bricks are sound, the wall is stable, and the repairer understands masonry preparation and curing. It becomes risky when bricks are loose, joints are deeply eroded, cracks widen, the wall is elevated, a chimney is involved, or water is entering. Incorrect mortar, aggressive grinding, or sealing a wet wall can make future repairs harder and worsen damage. If attempting a small repair, document the existing joint and test a discreet area before expanding the work. For broader masonry, chimney, historic, or elevated repairs, request an assessment from All American Masonry rather than guessing at the cause.",
+        "@type": "Answer",
+        "description": "DIY may suit a tiny, stable cosmetic defect, but loose bricks, widening cracks, deep joint loss, chimneys, elevated work, water entry, and historic masonry are poor candidates for guesswork. Wrong mortar or aggressive removal can worsen damage, so have larger problems assessed professionally."
+      }
+    }
+  ],
+  "description": "DIY may suit a tiny, stable cosmetic defect, but loose bricks, widening cracks, deep joint loss, chimneys, elevated work, water entry, and historic masonry are"
+}

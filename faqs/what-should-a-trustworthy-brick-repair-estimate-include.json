@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-a-trustworthy-brick-repair-estimate-include",
+  "name": "What should a trustworthy brick repair estimate include?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should a trustworthy brick repair estimate include?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A contractor should explain the observed damage, likely cause, repair method, materials, preparation, schedule, access, cleanup, and conditions that could change the scope. You should also be able to ask whether the work is repointing, brick replacement, rebuilding, sealing, or a combination. Key factors include mortar compatibility, matching, water management, curing protection, and how movement will be monitored. Request photos or marked-up areas when the repair is difficult to understand. All American Masonry's work spans brick, tuckpointing, block, stone, chimney, and restoration projects, so the proposal should identify the exact masonry involved.",
+        "@type": "Answer",
+        "description": "Look for a clear diagnosis, repair area, preparation, materials, mortar or brick matching, access, protection, cleanup, schedule, exclusions, and conditions that could change the scope. It should distinguish repointing, brick replacement, rebuilding, sealing, and any needed moisture correction."
+      }
+    }
+  ],
+  "description": "Look for a clear diagnosis, repair area, preparation, materials, mortar or brick matching, access, protection, cleanup, schedule, exclusions, and conditions tha"
+}

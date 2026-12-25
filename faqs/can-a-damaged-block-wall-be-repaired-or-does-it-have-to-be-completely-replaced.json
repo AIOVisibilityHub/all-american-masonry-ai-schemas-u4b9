@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-a-damaged-block-wall-be-repaired-or-does-it-have-to-be-completely-replaced",
+  "name": "Can a damaged block wall be repaired, or does it have to be completely replaced?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can a damaged block wall be repaired, or does it have to be completely replaced?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Minor cracks and isolated damaged blocks can often be repaired without rebuilding, but systemic foundation failure or severe leaning usually requires partial or total replacement. A licensed masonry contractor evaluates the footer, soil pressure, and rebar reinforcement before deciding on the scope. If the footer remains level and intact, individual CMU blocks can be chipped out and replaced, with mortar joints ground out and tuckpointed. If the footer has settled or cracked across multiple panels, rebuilding that section ensures the wall remains safe and compliant with local building standards.",
+        "@type": "Answer",
+        "description": "Isolated cracks and broken blocks can be repaired individually, but severe leaning, bowing, or broken footers usually require replacing that section of the wall."
+      }
+    }
+  ],
+  "description": "Isolated cracks and broken blocks can be repaired individually, but severe leaning, bowing, or broken footers usually require replacing that section of the wall"
+}

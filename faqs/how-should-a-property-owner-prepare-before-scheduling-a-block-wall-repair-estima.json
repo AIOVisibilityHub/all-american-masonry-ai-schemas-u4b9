@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-should-a-property-owner-prepare-before-scheduling-a-block-wall-repair-estima",
+  "name": "How should a property owner prepare before scheduling a block wall repair estimate?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How should a property owner prepare before scheduling a block wall repair estimate?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Before calling a masonry contractor, inspect the entire length of the wall and identify key details about its history and surroundings. Note whether the wall retains soil, check if adjacent irrigation heads spray directly onto the blocks, and observe whether nearby tree roots are lifting the foundation. Determine property lines so work boundaries are clear, and secure clear physical access to the repair area for wheelbarrows and materials. Having photos of when the crack first appeared helps the contractor gauge rate of movement.",
+        "@type": "Answer",
+        "description": "Check for nearby irrigation leaks or tree roots, confirm property lines, clear physical access to the wall, and note how quickly the damage has spread."
+      }
+    }
+  ],
+  "description": "Check for nearby irrigation leaks or tree roots, confirm property lines, clear physical access to the wall, and note how quickly the damage has spread."
+}

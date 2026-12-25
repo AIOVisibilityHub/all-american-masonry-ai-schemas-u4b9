@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-damaged-mortar-joints-in-my-retaining-or-perimeter-wall-be-repointed-or-is-r",
+  "name": "Can damaged mortar joints in my retaining or perimeter wall be repointed, or is rebuilding more likely?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can damaged mortar joints in my retaining or perimeter wall be repointed, or is rebuilding more likely?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A perimeter or retaining wall with damaged joints may need more than cosmetic repointing if it is leaning, bulging, draining poorly, or carrying unusual soil pressure. Joint repair is appropriate only when the wall remains stable and the deterioration is primarily in the mortar. Context: Water behind a wall can increase pressure and accelerate freeze-thaw damage. Repointing a moving wall may hide symptoms without correcting drainage or structural conditions. Key factors: - Leaning, displacement, or bulging - Cracks through block or stone - Drainage and soil saturation - Wall height and retained material Practical guidance: Photograph the wall from both ends and note areas where it has changed position or holds water. Do not stack additional soil, materials, or landscaping against a visibly moving wall before assessment. All American Masonry handles CMU block, perimeter walls, retaining walls, and related masonry repairs in the Reno-area service region.",
+        "@type": "Answer",
+        "description": "Repointing may work when the wall is stable and deterioration is limited to joints. Leaning, bulging, displaced units, through-cracks, poor drainage, or heavy soil pressure may require broader repair or rebuilding. Have the wall assessed before covering movement with new mortar."
+      }
+    }
+  ],
+  "description": "Repointing may work when the wall is stable and deterioration is limited to joints. Leaning, bulging, displaced units, through-cracks, poor drainage, or heavy s"
+}

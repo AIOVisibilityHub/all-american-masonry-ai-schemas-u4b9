@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-can-i-tell-whether-freezing-water-caused-my-brick-to-spall",
+  "name": "How can I tell whether freezing water caused my brick to spall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How can I tell whether freezing water caused my brick to spall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Freeze damage is commonly linked to water absorbed into brick before freezing, but moisture can also carry salts that contribute to surface loss. The visible spall is often a symptom of water entering through nearby joints, chimney caps, coping, flashing, roof edges, gutters, downspouts, or ground contact.\n\nNorthern Nevada’s winter temperature swings can make moisture management particularly relevant, including around exposed chimneys and older masonry. All American Masonry’s assessment should consider the whole assembly rather than treating only the most visible brick.\n\nKey factors include:\n- Repeated wetting and drying around the affected wall\n- Cracked or open mortar joints\n- Water shedding from roofs, caps, and ledges\n- Soil, mulch, or irrigation contacting the masonry\n\nBefore scheduling replacement, note when the damage appeared and whether it worsens after storms or winter weather. Correcting the entry path is usually as important as installing replacement brick.",
+        "@type": "Answer",
+        "description": "Look for flaking or popped faces combined with water exposure, open joints, cracked caps, poor drainage, or repeated winter wetting. An inspection is needed because salts, leaks, and other moisture paths can create similar damage."
+      }
+    }
+  ],
+  "description": "Look for flaking or popped faces combined with water exposure, open joints, cracked caps, poor drainage, or repeated winter wetting. An inspection is needed bec"
+}

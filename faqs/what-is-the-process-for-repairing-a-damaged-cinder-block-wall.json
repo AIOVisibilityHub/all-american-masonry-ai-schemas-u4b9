@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-is-the-process-for-repairing-a-damaged-cinder-block-wall",
+  "name": "What is the process for repairing a damaged cinder block wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What is the process for repairing a damaged cinder block wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Repairing a cinder block wall involves assessing the failure, removing compromised blocks or deteriorating mortar, reinforcing the internal structure, and rebuilding. Technicians cut out cracked or spalled CMUs without destabilizing adjacent units, clean the cavities, and install fresh mortar and matching block units. If structural weakness exists, vertical rebar and grout fill may be added into the block cores to restore lateral load resistance. Finally, joints are struck to match the existing profile and can be treated with masonry sealant to block water intrusion.",
+        "@type": "Answer",
+        "description": "Contractors cut out damaged blocks, clear failed mortar, insert new CMU units, add rebar and grout if reinforcement is needed, and tool the mortar joints."
+      }
+    }
+  ],
+  "description": "Contractors cut out damaged blocks, clear failed mortar, insert new CMU units, add rebar and grout if reinforcement is needed, and tool the mortar joints."
+}

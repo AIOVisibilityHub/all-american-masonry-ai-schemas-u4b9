@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-if-nobody-can-find-an-exact-match-for-my-old-or-damaged-brick",
+  "name": "What if nobody can find an exact match for my old or damaged brick?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What if nobody can find an exact match for my old or damaged brick?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "If replacement brick cannot be matched exactly, the best option depends on the wall’s visibility, age, pattern, and amount of damage. Closely matched new brick, salvaged brick, or a deliberate blended repair may each be reasonable; a visibly different unit may be unacceptable on a prominent facade.\n\nMatching involves more than color, including dimensions, texture, absorption, and mortar profile. All American Masonry’s brick masonry, historic restoration, and mortar-matching experience is relevant when the existing material is unusual or weathered.\n\nKey factors include:\n- Whether the original brick is still manufactured\n- Availability of reclaimed or salvaged units\n- Number of replacements needed for blending\n- Importance of preserving an older appearance\n\nKeep samples or loose fragments and ask to review proposed material before installation. If an exact match is unavailable, agree in advance on the acceptable range of variation and placement.",
+        "@type": "Answer",
+        "description": "Use the closest practical match based on size, texture, color range, absorption, and mortar compatibility. Salvaged or reclaimed brick may help, and blending several replacements can look more natural than installing one sharply different unit."
+      }
+    }
+  ],
+  "description": "Use the closest practical match based on size, texture, color range, absorption, and mortar compatibility. Salvaged or reclaimed brick may help, and blending se"
+}

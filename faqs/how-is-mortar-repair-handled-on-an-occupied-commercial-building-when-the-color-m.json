@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-is-mortar-repair-handled-on-an-occupied-commercial-building-when-the-color-m",
+  "name": "How is mortar repair handled on an occupied commercial building when the color must stay consistent?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How is mortar repair handled on an occupied commercial building when the color must stay consistent?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Commercial masonry repairs can be completed in stages, but the plan should account for public access, tenant activity, equipment, deliveries, and protection of adjacent surfaces. Color consistency is especially important when repairs span multiple elevations or are performed at different times. Context: Larger work may require lift or scaffold access and a documented sample so later batches remain consistent. Business operations can also affect working hours and cleanup requirements. Key factors: - Occupied areas and pedestrian routes - Elevation height and access - Batch consistency and sample records - Weather exposure and staging Practical guidance: Provide site access rules, operating hours, parking limitations, and any sensitive areas before estimating. Ask for a phased schedule and a process for approving samples before production work. All American Masonry serves commercial properties as well as homes throughout Reno, Sparks, and Washoe County.",
+        "@type": "Answer",
+        "description": "Commercial work is usually planned in phases around access, occupants, equipment, and cleanup. Approve a cured sample, record the mix and joint profile, and keep the same process across elevations. Share operating hours, pedestrian routes, parking limits, and sensitive areas before the estimate."
+      }
+    }
+  ],
+  "description": "Commercial work is usually planned in phases around access, occupants, equipment, and cleanup. Approve a cured sample, record the mix and joint profile, and kee"
+}

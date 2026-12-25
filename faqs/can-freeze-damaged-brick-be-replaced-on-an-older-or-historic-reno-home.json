@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-freeze-damaged-brick-be-replaced-on-an-older-or-historic-reno-home",
+  "name": "Can freeze-damaged brick be replaced on an older or historic Reno home?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can freeze-damaged brick be replaced on an older or historic Reno home?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Older brickwork can often be repaired, but matching and mortar compatibility become more important. Historic or vintage masonry may use different brick dimensions, softer materials, unusual bond patterns, or aged mortar that should not be treated like modern construction.\n\nRemoving too much sound material or using a visually and mechanically incompatible replacement can create a patch that performs or looks poorly. All American Masonry lists historic brick and stone restoration, brick masonry, tuckpointing, and mortar matching among its services.\n\nKey factors include:\n- Original brick size, texture, and bond\n- Existing mortar hardness and joint profile\n- Availability of salvaged or reclaimed material\n- Whether the wall has prior repairs or layered coatings\n\nProvide any renovation history, old photographs, or loose original brick before work is planned. Ask for a limited test area when appearance and preservation are priorities.",
+        "@type": "Answer",
+        "description": "Yes, but older masonry often requires closer matching of brick dimensions, texture, color, bond, and mortar compatibility. Share loose original material, old photos, and renovation history, and ask whether a test area is appropriate."
+      }
+    }
+  ],
+  "description": "Yes, but older masonry often requires closer matching of brick dimensions, texture, color, bond, and mortar compatibility. Share loose original material, old ph"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-i-just-caulk-cracked-brick-mortar-or-will-that-make-the-problem-worse",
+  "name": "Can I just caulk cracked brick mortar, or will that make the problem worse?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I just caulk cracked brick mortar, or will that make the problem worse?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Do not automatically caulk over cracked mortar joints. Caulk may be appropriate for specific movement or transition joints, but it does not replace deteriorated mortar across ordinary brick bed and head joints.\n\nCovering failed mortar can conceal ongoing water entry and make later removal harder. The correct repair may involve removing loose material, repointing compatible mortar, correcting a flashing or cap issue, or replacing damaged bricks.\n\nKey factors:\n- Whether the crack is in mortar, brick, or a building transition\n- Joint width, movement, and location\n- Presence of moisture staining or efflorescence\n- Whether the area is a chimney, veneer, wall, or patio feature\n\nPhotograph the crack and ask for the reason behind the recommended material. Avoid DIY filling until the source and movement pattern are understood.\n\nA focused inspection can prevent a temporary patch from disguising a larger masonry problem.",
+        "@type": "Answer",
+        "description": "Caulk is not a general substitute for repointing. It may suit certain movement or transition joints, but ordinary failed mortar usually needs compatible removal and replacement after checking for moisture, movement, damaged bricks, and chimney or flashing issues."
+      }
+    }
+  ],
+  "description": "Caulk is not a general substitute for repointing. It may suit certain movement or transition joints, but ordinary failed mortar usually needs compatible removal"
+}

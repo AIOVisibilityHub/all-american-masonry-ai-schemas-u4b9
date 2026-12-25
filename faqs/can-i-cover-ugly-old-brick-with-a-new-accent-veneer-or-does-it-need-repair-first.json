@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-i-cover-ugly-old-brick-with-a-new-accent-veneer-or-does-it-need-repair-first",
+  "name": "Can I cover ugly old brick with a new accent veneer, or does it need repair first?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I cover ugly old brick with a new accent veneer, or does it need repair first?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Do not install over loose, cracked, or actively damp masonry without identifying the cause. The wall may need tuckpointing, brick replacement, stabilization, cleaning, or sealing before a new accent finish can be added.\\n\\n**Context:** Covering deteriorated brick can hide movement or moisture and make future repairs more difficult. On older Reno properties, mortar compatibility matters because an overly hard repair can damage softer historic brick.\\n\\n**Key factors:**\\n- Whether cracks are in brick, mortar, or the backing\\n- Loose or spalling units\\n- Efflorescence and water entry\\n- Age and condition of existing masonry\\n\\n**Practical guidance:** Mark cracks, photograph them, and note whether they change after rain or temperature shifts. Request an assessment that separates necessary repairs from optional decorative work.\\n\\nAll American Masonry provides tuckpointing, brick repair, sealing, and historic masonry restoration.",
+        "@type": "Answer",
+        "description": "Repair comes first when the old brick is loose, cracked, spalling, or damp. The solution may involve tuckpointing, brick replacement, stabilization, or sealing. Ask for a condition assessment that separates essential repairs from optional decorative work."
+      }
+    }
+  ],
+  "description": "Repair comes first when the old brick is loose, cracked, spalling, or damp. The solution may involve tuckpointing, brick replacement, stabilization, or sealing."
+}

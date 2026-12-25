@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/does-my-whole-brick-house-need-repointing-or-can-i-repair-only-the-bad-sections",
+  "name": "Does my whole brick house need repointing, or can I repair only the bad sections to save money?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Does my whole brick house need repointing, or can I repair only the bad sections to save money?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A mason should examine the full wall before recommending a repair area. Mortar that looks damaged in one spot may reflect water entry, settlement, incompatible prior repairs, or deterioration along adjacent joints.\n\nLocalized repointing can be appropriate when failure is limited and surrounding masonry remains sound. Repointing an entire elevation may be more consistent when erosion is widespread or patchwork would leave mixed joint profiles and colors.\n\nKey factors:\n- Percentage and distribution of failed joints\n- Matching new mortar to the existing masonry\n- Whether damaged bricks also need replacement\n- Access, height, and nearby landscaping or features\n\nAsk the estimator to mark the proposed repair limits and explain why those limits were selected. All American Masonry can evaluate brick masonry, chimneys, historic brickwork, and other masonry features rather than assuming every project requires full-wall work.\n\nA clearly defined scope makes phased budgeting easier without hiding related deterioration.",
+        "@type": "Answer",
+        "description": "You may be able to repair only failed sections, but the right scope depends on how widespread the erosion is and whether moisture or incompatible mortar affects nearby joints. Have the repair limits marked and ask what deterioration could remain if work is phased."
+      }
+    }
+  ],
+  "description": "You may be able to repair only failed sections, but the right scope depends on how widespread the erosion is and whether moisture or incompatible mortar affects"
+}

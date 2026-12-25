@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/does-a-cracked-chimney-need-repointing-brick-replacement-or-a-full-rebuild",
+  "name": "Does a cracked chimney need repointing, brick replacement, or a full rebuild?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Does a cracked chimney need repointing, brick replacement, or a full rebuild?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Chimney brick repair often requires checking more than the visible face: the crown or cap, flashing, mortar joints, liner-related conditions, surrounding roof connection, and signs of water entry may all matter. Repointing may be enough for limited joint deterioration, while spalled bricks, displaced courses, or a failing top section can require partial rebuilding. Because chimneys are elevated and exposed, loose material should not be ignored or reached from an unsafe position. Photograph the chimney from ground level, note interior staining or odors, and explain any prior repairs. All American Masonry handles chimney repairs and rebuilds in addition to brick masonry and mortar matching.",
+        "@type": "Answer",
+        "description": "The answer depends on whether damage is limited to joints or includes spalled bricks, displaced courses, a failing cap, or water entry. A chimney assessment should examine the visible masonry and related top and roof connections. Do not climb or disturb loose elevated brick yourself."
+      }
+    }
+  ],
+  "description": "The answer depends on whether damage is limited to joints or includes spalled bricks, displaced courses, a failing cap, or water entry. A chimney assessment sho"
+}

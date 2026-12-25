@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-time-of-year-is-safest-for-mortar-repairs-in-reno-and-what-happens-if-the-t",
+  "name": "What time of year is safest for mortar repairs in Reno, and what happens if the temperature drops?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What time of year is safest for mortar repairs in Reno, and what happens if the temperature drops?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Mortar joint repair should be scheduled during weather that allows the new material to cure without freezing, drying too quickly, or becoming saturated. Exact timing depends on forecast, wall exposure, shade, temperature, and the contractor’s protection methods. Context: Northern Nevada’s cold seasons and temperature swings can make curing conditions important, particularly on exposed walls, chimneys, and retaining structures. Fresh mortar may need protection from freezing and excessive drying during the early cure period. Key factors: - Overnight temperatures - Direct sun and wind exposure - Wall moisture - Covers, insulation, and curing procedures Practical guidance: Ask how the crew will protect fresh joints if temperatures change and whether work will be postponed after a cold snap or storm. Do not judge final color while mortar is wet or before the sample has cured. All American Masonry can help plan masonry repairs around site conditions in Reno, Sparks, and nearby communities.",
+        "@type": "Answer",
+        "description": "Choose a period with stable curing conditions rather than relying only on the calendar. Cold nights, wind, sun, and wall moisture can affect the repair, so ask how fresh joints will be protected from freezing or rapid drying. Final color should be judged only after curing."
+      }
+    }
+  ],
+  "description": "Choose a period with stable curing conditions rather than relying only on the calendar. Cold nights, wind, sun, and wall moisture can affect the repair, so ask"
+}

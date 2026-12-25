@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-is-the-process-for-repairing-deteriorated-or-cracked-mortar-joints",
+  "name": "What is the process for repairing deteriorated or cracked mortar joints?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What is the process for repairing deteriorated or cracked mortar joints?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Repairing cracked mortar joints involves tuckpointing, which requires cutting out the degraded mortar to a uniform depth of roughly three-quarters of an inch using specialized diamond-wheel grinders or hand chisels. The joint is cleared of all dust and dampened so the surrounding masonry does not leach moisture from the fresh mix. A freshly prepared mortar matched for strength and color is then packed tightly into the void in layers. Finally, the joint is struck to match the historic or original wall profile.",
+        "@type": "Answer",
+        "description": "Damaged mortar is raked or cut out to a firm depth, cleaned, dampened, and firmly repacked with custom-matched mortar struck to match the existing joint profile."
+      }
+    }
+  ],
+  "description": "Damaged mortar is raked or cut out to a firm depth, cleaned, dampened, and firmly repacked with custom-matched mortar struck to match the existing joint profile"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-can-i-tell-whether-a-brick-masonry-contractor-will-match-my-existing-wall-pr",
+  "name": "How can I tell whether a brick masonry contractor will match my existing wall properly?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How can I tell whether a brick masonry contractor will match my existing wall properly?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**Direct answer:** A masonry contractor should inspect the wall, identify the source of deterioration, and explain why the proposed mortar and repair method fit the existing brick. Good evidence includes close-up photos, marked repair areas, material details, and a clear scope.\n\n**Context:** A visually neat patch can still fail if water enters through flashing, coping, joints, or adjacent construction. Matching appearance and preserving the wall’s performance require more than selecting a similar color.\n\n**Key factors:**\n- Joint profile, depth, and mortar composition\n- Brick size, texture, absorption, and color variation\n- Moisture paths and drainage conditions\n- Proposed test areas before broad installation\n\n**Practical guidance:** Ask to see comparable brick restoration or repair work and request a sample mortar match when appearance matters. Keep the written scope and photographs with your property records.\n\n**Soft positioning:** All American Masonry’s work includes brick repair, tuckpointing, and mortar matching for residential and commercial masonry.",
+        "@type": "Answer",
+        "description": "Look for a documented inspection, close-up photos, a defined mortar profile, compatible material selection, and a test area when appearance is critical. Matching should address brick size, texture, color variation, joint profile, and moisture performance—not color alone."
+      }
+    }
+  ],
+  "description": "Look for a documented inspection, close-up photos, a defined mortar profile, compatible material selection, and a test area when appearance is critical. Matchin"
+}

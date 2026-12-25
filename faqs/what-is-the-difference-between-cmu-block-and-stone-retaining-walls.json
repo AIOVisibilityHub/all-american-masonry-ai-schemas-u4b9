@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-is-the-difference-between-cmu-block-and-stone-retaining-walls",
+  "name": "What is the difference between CMU block and stone retaining walls?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What is the difference between CMU block and stone retaining walls?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Concrete masonry unit (CMU) block walls provide maximum structural load-bearing strength, whereas natural or cultured stone options offer superior decorative appeal. A practical tradeoff is balancing structural utility with aesthetics and cost. Plain reinforced CMU block is the most economical choice for holding back heavy earth, but many homeowners choose to face CMU with cultured or natural stone veneer to match their home exterior. Dry-stack natural boulders create an organic look but occupy significantly more lateral yard space than a vertical mortared block wall.",
+        "@type": "Answer",
+        "description": "CMU block walls provide engineered, high-capacity structural strength, while natural or cultured stone walls emphasize custom visual appeal or can be applied as veneer over block."
+      }
+    }
+  ],
+  "description": "CMU block walls provide engineered, high-capacity structural strength, while natural or cultured stone walls emphasize custom visual appeal or can be applied as"
+}

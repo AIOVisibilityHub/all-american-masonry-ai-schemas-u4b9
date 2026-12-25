@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-spalled-brick-be-replaced-during-winter-in-reno-or-sparks",
+  "name": "Can spalled brick be replaced during winter in Reno or Sparks?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can spalled brick be replaced during winter in Reno or Sparks?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Winter work is not automatically impossible, but cold, wet, or freezing conditions can affect mortar installation, curing, access, and moisture assessment. The contractor should determine whether the specific weather and site conditions permit reliable work.\n\nA wall that is still saturated or exposed to repeated freezing may need moisture correction or drying time before replacement. Timing can also depend on brick sourcing and whether related chimney, gutter, flashing, or drainage work is included.\n\nKey factors include:\n- Current and forecast temperatures\n- Moisture in the wall and surrounding joints\n- Protection needed for fresh mortar\n- Safe access during snow, ice, or storms\n\nIf the repair is urgent, ask what temporary measures can reduce falling debris or additional water entry until permanent work is suitable. All American Masonry can review seasonal conditions for properties across Reno, Sparks, and nearby Washoe County communities.",
+        "@type": "Answer",
+        "description": "Possibly, but cold, wet, and freezing conditions can affect mortar, curing, access, and the wall’s moisture condition. The contractor should evaluate weather and protection needs before setting a winter schedule; temporary safety measures may be needed meanwhile."
+      }
+    }
+  ],
+  "description": "Possibly, but cold, wet, and freezing conditions can affect mortar, curing, access, and the wall’s moisture condition. The contractor should evaluate weather an"
+}

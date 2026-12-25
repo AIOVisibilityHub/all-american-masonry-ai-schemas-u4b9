@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/does-a-crack-in-my-brick-wall-mean-my-foundation-is-failing",
+  "name": "Does a crack in my brick wall mean my foundation is failing?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Does a crack in my brick wall mean my foundation is failing?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Do not assume a crack is caused by foundation settlement. Masonry movement can also result from thermal expansion, moisture, corrosion, poor joints, inadequate support, impact, veneer movement, or a retaining wall’s soil pressure. All American Masonry can evaluate the masonry symptoms and identify when another specialist or broader inspection may be appropriate.\n\nContext: Crack direction and location provide clues, but no single pattern proves a cause. A patch can hide movement while leaving the source active.\n\nKey factors:\n- Stair-step, vertical, horizontal, or stepped cracking.\n- Whether the crack crosses brick, mortar, or both.\n- Changes in level, plumb, bulging, or separation.\n- Water, drainage, construction, or landscaping changes.\n\nPractical guidance: Photograph the same area over time with a scale, record dates, and avoid cosmetic repair until movement is understood. Provide information about additions, grading, nearby excavation, irrigation, and unusual weather.\n\nA symptom-based assessment can prevent unnecessary foundation work or an ineffective surface patch.",
+        "@type": "Answer",
+        "description": "Not necessarily. Cracks can result from mortar deterioration, thermal movement, moisture, veneer movement, impact, drainage, retaining-wall pressure, or settlement. Document the pattern and changes, then have the masonry and surrounding conditions assessed before assuming a foundation problem."
+      }
+    }
+  ],
+  "description": "Not necessarily. Cracks can result from mortar deterioration, thermal movement, moisture, veneer movement, impact, drainage, retaining-wall pressure, or settlem"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-i-repoint-my-own-brick-wall-or-is-tuckpointing-one-of-those-jobs-where-diy-r",
+  "name": "Can I repoint my own brick wall, or is tuckpointing one of those jobs where DIY repairs usually backfire?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I repoint my own brick wall, or is tuckpointing one of those jobs where DIY repairs usually backfire?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "DIY repointing is possible for a small, accessible area when the homeowner understands the masonry and can work carefully, but widespread, elevated, historic, or chimney work is better assessed by a qualified masonry contractor. Incorrect removal can damage brick edges and an incompatible mortar can shorten the repair’s life.\n\nThe work requires controlled joint removal, thorough cleaning, correct mortar selection, tooling, curing, and protection. Roofs, ladders, chimneys, and loose masonry add hazards beyond the mortar itself.\n\nKey factors:\n- Height and access conditions\n- Brick softness and historic construction\n- Amount of missing or failed mortar\n- Ability to protect fresh joints from weather\n\nFor DIY consideration, begin with a small noncritical test area only after identifying the existing mortar and documenting the method. Hire a professional for chimney repairs, structural concerns, extensive walls, or uncertain mortar compatibility.\n\nAll American Masonry handles residential and commercial masonry repairs, including chimneys and historic brick restoration.",
+        "@type": "Answer",
+        "description": "Small, accessible repairs may be manageable for an experienced homeowner, but extensive, elevated, historic, or chimney work carries higher risks. Incorrect joint removal and overly hard mortar can damage brick, so professional assessment is prudent when the scope or masonry is uncertain."
+      }
+    }
+  ],
+  "description": "Small, accessible repairs may be manageable for an experienced homeowner, but extensive, elevated, historic, or chimney work carries higher risks. Incorrect joi"
+}

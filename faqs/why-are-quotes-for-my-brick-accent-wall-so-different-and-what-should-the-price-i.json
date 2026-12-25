@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/why-are-quotes-for-my-brick-accent-wall-so-different-and-what-should-the-price-i",
+  "name": "Why are quotes for my brick accent wall so different, and what should the price include?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why are quotes for my brick accent wall so different, and what should the price include?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The total price depends on wall size, the brick or veneer selected, substrate preparation, corners, openings, mortar joints, access, and cleanup. An estimate based only on square footage can be misleading if the wall needs repair or has many interruptions.\\n\\n**Context:** Thin brick may reduce weight and installation complexity compared with full-depth masonry, but labor can increase around outlets, windows, corners, mantels, and uneven surfaces. Exterior assemblies may also require additional moisture-related work.\\n\\n**Key factors:**\\n- Square footage and wall height\\n- Full brick, thin brick, or manufactured panel\\n- Repairs, backing, and surface preparation\\n- Corners, edge finishing, and joint style\\n\\n**Practical guidance:** Provide measurements, photos, product preferences, access details, and the intended location when requesting estimates. Ask whether demolition, substrate repair, sealing, trim, and cleanup are included.\\n\\nAll American Masonry can scope brick masonry and related repair work for Reno-area homes and commercial properties.",
+        "@type": "Answer",
+        "description": "Quotes vary with wall size, brick type, preparation, corners, openings, access, mortar joints, and cleanup. Ask whether demolition, substrate repair, edge finishing, sealing, and debris removal are included instead of comparing square-foot prices alone."
+      }
+    }
+  ],
+  "description": "Quotes vary with wall size, brick type, preparation, corners, openings, access, mortar joints, and cleanup. Ask whether demolition, substrate repair, edge finis"
+}

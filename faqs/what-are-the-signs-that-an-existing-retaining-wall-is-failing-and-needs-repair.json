@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-are-the-signs-that-an-existing-retaining-wall-is-failing-and-needs-repair",
+  "name": "What are the signs that an existing retaining wall is failing and needs repair?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What are the signs that an existing retaining wall is failing and needs repair?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Common signs of distress include noticeable outward leaning, horizontal cracking along mortar joints, bulging sections, and separated corners. You might also notice sinkholes or soil depression forming directly behind the top of the wall, or soil washing through the front face. These symptoms generally point to inadequate drainage, excessive hydrostatic pressure, or an undersized footing. Early intervention by a licensed masonry contractor can often stabilize or reinforce the structure before complete collapse requires full demolition and rebuilding.",
+        "@type": "Answer",
+        "description": "Watch for outward leaning, horizontal mortar cracks, bulging stone or block, and sinking soil behind the wall, which indicate drainage failure or foundation movement."
+      }
+    }
+  ],
+  "description": "Watch for outward leaning, horizontal mortar cracks, bulging stone or block, and sinking soil behind the wall, which indicate drainage failure or foundation mov"
+}

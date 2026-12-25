@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-information-should-i-send-when-asking-for-a-brick-wall-repair-estimate",
+  "name": "What information should I send when asking for a brick wall repair estimate?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What information should I send when asking for a brick wall repair estimate?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "You can request a useful estimate without perfect documentation, but photos and dimensions make the initial scope more accurate. Send wide views, close-ups, wall length and height, crack locations, access constraints, and any interior stains or prior repairs. Key factors include whether the wall is freestanding, veneer, retaining, historic, or attached to a chimney or structure. Mention the age of the property, recent weather or landscaping changes, and your desired timing. All American Masonry serves Reno, Sparks, Washoe County, Spanish Springs, Damonte Ranch, and nearby communities, so include the property's area and access details.",
+        "@type": "Answer",
+        "description": "Send wide and close photos, approximate length and height, crack locations, wall type, access limitations, interior moisture signs, prior repairs, and your preferred timing. Note recent leaks, landscaping changes, construction, or severe weather. Better details help separate a small repair from a larger masonry problem."
+      }
+    }
+  ],
+  "description": "Send wide and close photos, approximate length and height, crack locations, wall type, access limitations, interior moisture signs, prior repairs, and your pref"
+}

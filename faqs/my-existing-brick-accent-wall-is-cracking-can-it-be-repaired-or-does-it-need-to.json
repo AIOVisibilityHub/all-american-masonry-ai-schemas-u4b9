@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/my-existing-brick-accent-wall-is-cracking-can-it-be-repaired-or-does-it-need-to",
+  "name": "My existing brick accent wall is cracking—can it be repaired or does it need to come down?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "My existing brick accent wall is cracking—can it be repaired or does it need to come down?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A brick accent wall can often be repaired, but the correct method depends on whether the problem is loose veneer, cracked mortar, movement in the backing, moisture entry, or damaged full-depth brick. Replacing only the visible piece may not solve the underlying cause.\\n\\n**Context:** Cracks that return, widen, or continue through the wall deserve closer evaluation. Matching older brick and mortar can also require careful selection of color, texture, joint profile, and hardness.\\n\\n**Key factors:**\\n- Location and pattern of cracking\\n- Loose, spalled, or displaced units\\n- Moisture and drainage conditions\\n- Age and composition of existing mortar\\n\\n**Practical guidance:** Photograph cracks with a ruler for scale and note when they appeared. Avoid painting or sealing over damaged areas before an assessment, especially on older Reno homes.\\n\\nAll American Masonry performs brick repair, historic restoration, tuckpointing, and mortar matching.",
+        "@type": "Answer",
+        "description": "It may be repairable, but the cause matters. Cracks can result from failed mortar, loose units, moisture, movement, or backing problems. Photograph the damage and avoid covering it before inspection; matching older brick and mortar may require specialized restoration work."
+      }
+    }
+  ],
+  "description": "It may be repairable, but the cause matters. Cracks can result from failed mortar, loose units, moisture, movement, or backing problems. Photograph the damage a"
+}

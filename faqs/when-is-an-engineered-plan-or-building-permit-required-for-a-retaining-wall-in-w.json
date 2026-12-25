@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/when-is-an-engineered-plan-or-building-permit-required-for-a-retaining-wall-in-w",
+  "name": "When is an engineered plan or building permit required for a retaining wall in Washoe County?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "When is an engineered plan or building permit required for a retaining wall in Washoe County?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "In Washoe County and surrounding municipalities like Reno and Sparks, building codes generally require an engineered plan and a building permit for retaining walls over 4 feet in total height, measured from the bottom of the footing to the top of the wall. Terraced walls placed closely together or walls that support additional surcharges, such as a driveway, patio, or steep slope, can also trigger engineering and permit requirements regardless of overall height. Before construction begins, property lines, utility easements, and slope grades must be verified to determine exact permitting needs.",
+        "@type": "Answer",
+        "description": "Permits and engineering are typically required for walls over 4 feet tall or shorter walls supporting sloped ground, driveways, or terraced loads."
+      }
+    }
+  ],
+  "description": "Permits and engineering are typically required for walls over 4 feet tall or shorter walls supporting sloped ground, driveways, or terraced loads."
+}

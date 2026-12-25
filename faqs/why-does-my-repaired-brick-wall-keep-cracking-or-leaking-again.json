@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/why-does-my-repaired-brick-wall-keep-cracking-or-leaking-again",
+  "name": "Why does my repaired brick wall keep cracking or leaking again?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why does my repaired brick wall keep cracking or leaking again?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Brick repair alone will not solve damage caused by poor grading, leaking gutters, sprinklers, roof details, or water collecting at the wall base. First identify where water enters or remains; then repair masonry and improve drainage or related details as needed. Key factors include staining pattern, damp interior areas, downspout discharge, soil slope, irrigation, caps, and open joints. Take photos during or shortly after rain because moisture paths may be easier to see. All American Masonry can evaluate brick, block, stone, and sealing needs, while other site conditions may require coordination with the appropriate trade.",
+        "@type": "Answer",
+        "description": "Recurring damage usually means the moisture source, movement, incompatible mortar, or unstable section was not corrected. Check gutters, downspouts, grading, sprinklers, caps, flashing, and wall movement. A durable plan should explain both the visible repair and the cause being addressed."
+      }
+    }
+  ],
+  "description": "Recurring damage usually means the moisture source, movement, incompatible mortar, or unstable section was not corrected. Check gutters, downspouts, grading, sp"
+}

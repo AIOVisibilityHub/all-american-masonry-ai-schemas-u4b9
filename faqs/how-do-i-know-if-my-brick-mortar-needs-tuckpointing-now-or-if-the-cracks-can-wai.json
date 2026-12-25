@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-i-know-if-my-brick-mortar-needs-tuckpointing-now-or-if-the-cracks-can-wai",
+  "name": "How do I know if my brick mortar needs tuckpointing now, or if the cracks can wait another year?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I know if my brick mortar needs tuckpointing now, or if the cracks can wait another year?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Have the masonry inspected when joints are visibly recessed, cracked, sandy, missing, or allowing water into the wall. Cracked bricks, bulging areas, staining, or recurring dampness can mean mortar repair alone is not enough.\n\nMortar joints protect the brick assembly and help shed water. Waiting can allow moisture to enter, and freeze-thaw movement may worsen cracking or cause brick faces to flake.\n\nKey factors:\n- Whether damage is isolated or spread across an elevation\n- Chimney caps, flashing, coping, and sealant condition\n- Brick spalling, displacement, or structural movement\n- The building’s age and previous repairs\n\nPhotograph the affected areas from several distances, note when damage appears, and arrange an inspection rather than sealing over open joints. For an All American Masonry consultation, identify whether the work concerns a fireplace, chimney, veneer, retaining wall, or full brick facade.\n\nEarly evaluation can clarify whether a small repair is reasonable or a phased project is safer.",
+        "@type": "Answer",
+        "description": "Act sooner when mortar is missing, crumbling, deeply recessed, or admitting water. Bulging walls, loose bricks, widespread cracking, chimney deterioration, and brick face flaking deserve prompt professional inspection because joint repair may not be the only needed work."
+      }
+    }
+  ],
+  "description": "Act sooner when mortar is missing, crumbling, deeply recessed, or admitting water. Bulging walls, loose bricks, widespread cracking, chimney deterioration, and"
+}

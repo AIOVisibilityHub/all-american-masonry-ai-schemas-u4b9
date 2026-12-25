@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/why-is-drainage-important-for-residential-retaining-walls",
+  "name": "Why is drainage important for residential retaining walls?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why is drainage important for residential retaining walls?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Proper drainage prevents hydrostatic pressure, which is water buildup behind the wall that can cause cracking, bulging, or total structural failure. Saturated soil expands and becomes dramatically heavier, putting immense lateral force on masonry. To manage this, proper installation requires a layer of free-draining crushed rock directly behind the wall, non-woven filter fabric to prevent soil clogging, and perforated drain pipes sloped to daylight. Weep holes are often integrated near the base of block or stone walls to allow trapped water to escape continuously.",
+        "@type": "Answer",
+        "description": "Drainage prevents hydrostatic pressure from wet soil building up behind masonry. Without gravel backfill, filter fabric, and drain pipes, trapped water causes cracking and wall failure."
+      }
+    }
+  ],
+  "description": "Drainage prevents hydrostatic pressure from wet soil building up behind masonry. Without gravel backfill, filter fabric, and drain pipes, trapped water causes c"
+}

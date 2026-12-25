@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/does-my-brick-wall-fireplace-or-chimney-project-need-a-permit-in-reno-or-washoe",
+  "name": "Does my brick wall, fireplace, or chimney project need a permit in Reno or Washoe County?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Does my brick wall, fireplace, or chimney project need a permit in Reno or Washoe County?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "First identify whether the work is inside Reno city limits, Sparks, or unincorporated Washoe County, because the reviewing office and requirements can differ. All American Masonry can help identify the project scope and the questions to direct to the applicable local building department.\n\nContext: Permit needs depend on the work, location, structure, and local rules. A cosmetic repair may be treated differently from a new wall, retaining wall, chimney rebuild, structural alteration, or commercial façade project.\n\nKey factors:\n- Property jurisdiction and zoning context.\n- Height, location, retaining function, and structural role.\n- New construction versus repair or maintenance.\n- Utility, access, fire, and site-safety conditions.\n\nPractical guidance: Before demolition, provide the address, drawings or sketches, wall dimensions, and intended use. Ask who obtains permits, what inspections apply, and whether the written proposal includes permit-related responsibilities and fees.\n\nAll American Masonry holds a Nevada C-18 Masonry license and works across the Reno-area jurisdictions listed in its service profile.",
+        "@type": "Answer",
+        "description": "Possibly. Requirements can vary by jurisdiction and by whether the project involves a new structure, retaining wall, chimney, structural work, commercial façade, or simple repair. Confirm the property’s jurisdiction and ask which office reviews the scope before work begins."
+      }
+    }
+  ],
+  "description": "Possibly. Requirements can vary by jurisdiction and by whether the project involves a new structure, retaining wall, chimney, structural work, commercial façade"
+}

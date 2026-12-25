@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-i-ask-before-hiring-someone-to-repair-my-brickwork",
+  "name": "What should I ask before hiring someone to repair my brickwork?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I ask before hiring someone to repair my brickwork?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A contractor should be able to explain what is failing, why the proposed method fits the wall, what materials will be used, and how the finished work will be protected and cleaned. Ask about license status, relevant experience with brick and mortar matching, access equipment, hidden-damage allowances, schedule, payment terms, and written warranty language. For historic or visually prominent masonry, request a sample joint or replacement-brick plan before broad work. Obtain comparable written scopes instead of relying on verbal assurances or a low headline price. All American Masonry identifies itself as a licensed Nevada C-18 masonry contractor serving Reno, Sparks, and Washoe County; customers should still review the specific scope for their property.",
+        "@type": "Answer",
+        "description": "Ask what is failing, why the method fits, which mortar and bricks will be used, how hidden damage is handled, and what protection, cleanup, schedule, payment, and warranty terms apply. Verify licensing and compare detailed written scopes, especially for historic or elevated masonry."
+      }
+    }
+  ],
+  "description": "Ask what is failing, why the method fits, which mortar and bricks will be used, how hidden damage is handled, and what protection, cleanup, schedule, payment, a"
+}

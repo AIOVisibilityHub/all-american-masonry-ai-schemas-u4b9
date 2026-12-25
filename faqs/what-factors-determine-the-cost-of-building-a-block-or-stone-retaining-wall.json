@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-factors-determine-the-cost-of-building-a-block-or-stone-retaining-wall",
+  "name": "What factors determine the cost of building a block or stone retaining wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What factors determine the cost of building a block or stone retaining wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The cost of a block or stone retaining wall depends on several structural and site-specific variables. Primary drivers include the total square footage of the wall face, the height of the wall, and the chosen material, such as standard CMU block, decorative split-face block, or natural stone. Other critical cost factors include excavation difficulty on rocky or steep terrain, accessibility for equipment, the volume of soil backfill needed, and the engineering requirements for reinforcement steel and concrete footings. A formal on-site consultation is necessary to accurately assess grade changes and access constraints.",
+        "@type": "Answer",
+        "description": "Wall height, square footage, material selection, excavation difficulty, equipment access, and drainage requirements are the main drivers of total project cost."
+      }
+    }
+  ],
+  "description": "Wall height, square footage, material selection, excavation difficulty, equipment access, and drainage requirements are the main drivers of total project cost."
+}

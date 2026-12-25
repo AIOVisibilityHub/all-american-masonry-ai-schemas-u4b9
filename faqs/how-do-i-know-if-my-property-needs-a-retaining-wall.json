@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-i-know-if-my-property-needs-a-retaining-wall",
+  "name": "How do I know if my property needs a retaining wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I know if my property needs a retaining wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "You generally need a residential retaining wall when you have steep elevation changes causing soil erosion, structural instability near foundations or patios, or unusable sloped yard space. Installing a retaining wall terraces the slope, prevents dirt from washing out during storms, and creates level ground for gardens, patios, or pathways. A key decision factor is the surcharge load behind the wall: holding back a passive garden bed requires a simpler structural design than supporting a driveway or a nearby foundation. An on-site assessment determines the soil pressure and required wall depth.",
+        "@type": "Answer",
+        "description": "You need a retaining wall if your sloped yard suffers from soil erosion, threatens nearby foundations or patios, or creates unusable hillside terrain that needs leveling."
+      }
+    }
+  ],
+  "description": "You need a retaining wall if your sloped yard suffers from soil erosion, threatens nearby foundations or patios, or creates unusable hillside terrain that needs"
+}

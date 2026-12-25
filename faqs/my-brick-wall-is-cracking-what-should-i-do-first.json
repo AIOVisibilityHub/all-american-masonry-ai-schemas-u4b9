@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/my-brick-wall-is-cracking-what-should-i-do-first",
+  "name": "My brick wall is cracking—what should I do first?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "My brick wall is cracking—what should I do first?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Stop treating the wall as cosmetic until you know why it cracked. Photograph the crack, mark its ends with the date, and keep people away from loose masonry; a bulging, leaning, displaced, or rapidly worsening wall deserves prompt professional assessment. Brick damage may reflect failed mortar, water entry, freeze-thaw exposure, settlement, or pressure behind the wall. Key factors include crack direction, width, growth, nearby drainage, and whether doors or windows have changed. Do not simply fill a moving crack or coat over it. All American Masonry can assess brickwork across Reno, Sparks, and Washoe County and determine whether localized repair, repointing, replacement, or rebuilding is appropriate.",
+        "@type": "Answer",
+        "description": "Photograph and date the crack, check whether it is widening, and keep clear of loose or leaning masonry. Do not patch over a growing, stair-step, horizontal, or displaced crack before its cause is assessed. The repair may involve mortar replacement, brick replacement, water correction, or rebuilding."
+      }
+    }
+  ],
+  "description": "Photograph and date the crack, check whether it is widening, and keep clear of loose or leaning masonry. Do not patch over a growing, stair-step, horizontal, or"
+}

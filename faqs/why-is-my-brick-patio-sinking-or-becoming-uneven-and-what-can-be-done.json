@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/why-is-my-brick-patio-sinking-or-becoming-uneven-and-what-can-be-done",
+  "name": "Why is my brick patio sinking or becoming uneven, and what can be done?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why is my brick patio sinking or becoming uneven, and what can be done?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**Direct answer:** Brick patio and walkway problems may come from settlement, drainage, failed joints, surface wear, or movement at the edge restraints. The repair should address the underlying cause instead of simply adding mortar or replacing a few visible pavers.\n\n**Context:** Water and seasonal ground movement can create uneven surfaces or open joints. Areas near downspouts, irrigation, pools, and foundations deserve particular attention.\n\n**Key factors:**\n- Trip edges, rocking units, and low spots\n- Drainage toward buildings or pooled water\n- Condition of the base and edge restraints\n- Brick type, pattern, and availability of matching units\n\n**Practical guidance:** Mark unstable or low areas, redirect temporary irrigation, and avoid loading a visibly settled section with heavy equipment. Ask whether the proposal includes lifting and resetting, base correction, drainage work, or only surface repairs.\n\n**Soft positioning:** All American Masonry builds and repairs masonry patios and outdoor features for Northern Nevada properties.",
+        "@type": "Answer",
+        "description": "Uneven brick patios often involve settlement, drainage, weak base material, failed edge restraint, or ground movement. A lasting repair may require lifting and resetting brick, correcting the base or drainage, and addressing water near the patio."
+      }
+    }
+  ],
+  "description": "Uneven brick patios often involve settlement, drainage, weak base material, failed edge restraint, or ground movement. A lasting repair may require lifting and"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/will-the-repaired-section-of-my-cinder-block-wall-match-the-existing-wall",
+  "name": "Will the repaired section of my cinder block wall match the existing wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will the repaired section of my cinder block wall match the existing wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Patched block work can be blended effectively using custom mortar matching, proper joint tooling, and textured masonry finishes. Experienced masons mix mortar pigments to match the weathered tone of your existing joints rather than using stark, bright gray mix. Because new concrete blocks often look cleaner than weathered ones, contractors can clean surrounding blocks or apply a masonry stain, paint, or stucco coating across the entire surface once repairs cure, creating an even, uniform appearance along the boundary.",
+        "@type": "Answer",
+        "description": "Yes, skilled masons blend repairs by custom-tinting mortar, matching joint profiles, and using masonry stains or coatings to unify weathered and new blocks."
+      }
+    }
+  ],
+  "description": "Yes, skilled masons blend repairs by custom-tinting mortar, matching joint profiles, and using masonry stains or coatings to unify weathered and new blocks."
+}

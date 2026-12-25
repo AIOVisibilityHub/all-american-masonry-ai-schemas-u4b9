@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/is-a-crack-in-the-mortar-joint-just-cosmetic-or-should-i-worry-about-the-wall-mo",
+  "name": "Is a crack in the mortar joint just cosmetic, or should I worry about the wall moving?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is a crack in the mortar joint just cosmetic, or should I worry about the wall moving?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A small, isolated crack may be repairable, but a crack that keeps growing, crosses bricks or blocks, or appears with displacement needs broader evaluation. Repointing is most appropriate when deterioration is primarily confined to mortar joints. Context: Cracks can result from weather exposure, settlement, thermal movement, moisture, or incompatible repairs. Filling a moving crack without addressing its cause can lead to recurring damage. Key factors: - Crack width, direction, and location - Whether masonry units are cracked - Signs of movement or bulging - Water staining, efflorescence, or nearby drainage issues Practical guidance: Photograph the crack with a ruler for scale and record whether it changes seasonally. Do not widen or fill it with household caulk before assessment, since that can obscure the condition and affect the repair approach. A professional review can separate routine repointing from masonry replacement or movement-related work.",
+        "@type": "Answer",
+        "description": "A crack limited to mortar may be suitable for repointing, but cracks that cross brick or block, widen, repeat after repair, or accompany bulging require closer evaluation. Document the crack’s size and location, and look for moisture or movement before choosing a repair."
+      }
+    }
+  ],
+  "description": "A crack limited to mortar may be suitable for repointing, but cracks that cross brick or block, widen, repeat after repair, or accompany bulging require closer"
+}

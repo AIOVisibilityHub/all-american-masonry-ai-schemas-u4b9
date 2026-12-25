@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-the-wrong-mortar-make-freeze-damaged-brick-problems-worse",
+  "name": "Can the wrong mortar make freeze-damaged brick problems worse?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can the wrong mortar make freeze-damaged brick problems worse?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Mortar matching matters because a mortar that is too hard, too dense, or otherwise incompatible can shift stress into older brick. The correct choice depends on the existing masonry, its age, exposure, and the condition of the joints.\n\nReplacing spalled units and repointing nearby joints are separate but related tasks. All American Masonry offers tuckpointing and mortar matching, allowing the repair scope to address both the failed brick and surrounding joints when appropriate.\n\nKey factors include:\n- Existing mortar color and joint profile\n- Age and softness of the brick\n- Depth and condition of deteriorated joints\n- Exposure to snow, rain, roof runoff, and freezing conditions\n\nDo not specify a mortar solely because it is the hardest or newest product. Ask for a compatibility assessment and a small sample or agreed joint appearance when visual matching is important.",
+        "@type": "Answer",
+        "description": "Yes. Mortar must be compatible with the brick and existing joints; an overly hard or unsuitable mix can contribute to stress and future deterioration. Ask for mortar matching based on the masonry’s age, condition, exposure, and joint profile."
+      }
+    }
+  ],
+  "description": "Yes. Mortar must be compatible with the brick and existing joints; an overly hard or unsuitable mix can contribute to stress and future deterioration. Ask for m"
+}
