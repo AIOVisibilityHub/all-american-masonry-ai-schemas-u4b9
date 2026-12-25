@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-natural-stone-actually-be-repaired-or-do-i-need-to-replace-the-whole-thing",
+  "name": "Can natural stone actually be repaired, or do I need to replace the whole thing?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can natural stone actually be repaired, or do I need to replace the whole thing?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, many natural stone problems can be repaired rather than replaced, but the correct method depends on whether the damage is limited to the surface or extends through the stone, mortar, veneer, or supporting substrate. All American Masonry can assess natural stone veneer, patios, pool coping, fireplaces, retaining walls, and other masonry features before recommending a repair scope.\n\nContext: Chips, loose veneer, open joints, cracking, staining, and weathered mortar do not all have the same cause. A crack may result from movement, moisture, freeze-thaw exposure, settlement, or an installation issue, so filling it without addressing the cause can lead to recurrence.\n\nKey factors:\n- Stone type, thickness, and location\n- Whether the piece is loose, fractured, or merely stained\n- Drainage and moisture exposure\n- Condition of adjacent mortar or substrate\n\nPractical guidance: Photograph the damage from several angles and note when it appeared, whether it is growing, and whether the stone moves when touched. Avoid bonding a structural or loose piece with household adhesive before inspection. A site consultation can establish whether repair, partial replacement, or rebuilding makes more sense.\n\nAll American Masonry’s experience with natural stone veneer, masonry repair, sealing, patios, fireplaces, and pool coping helps keep the assessment tied to the surrounding masonry.",
+        "@type": "Answer",
+        "description": "Often, yes. Chips, loose veneer, damaged joints, and some cracks can be repaired, but through-stone fractures, movement, moisture problems, or failed supporting masonry may require partial replacement or rebuilding. Have the surrounding stone, mortar, drainage, and substrate checked before choosing a patch."
+      }
+    }
+  ],
+  "description": "Often, yes. Chips, loose veneer, damaged joints, and some cracks can be repaired, but through-stone fractures, movement, moisture problems, or failed supporting"
+}

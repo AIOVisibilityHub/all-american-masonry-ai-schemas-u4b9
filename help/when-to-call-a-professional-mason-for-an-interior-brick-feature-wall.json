@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "When to Call a Professional Mason for an Interior Brick Feature Wall",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Exposed brick walls bring timeless character to indoor dining rooms, basements, and entryways, but certain project factors call for an experienced hand rather than DIY guesswork.\n\nWhen Professional Guidance Helps:\n- Difficult corner and edge wraps: Wrapping brick around outside corners requires specialized corner brick units and precise cuts to avoid clumsy seams that ruin the authentic look.\n- Historic restoration or matching: If you are exposing or repairing original brick in an older Reno property, matching historic mortar composition and brick density is essential to prevent wall deterioration.\n- Mounting heavy fixtures afterward: Planning to hang heavy mirrors, artwork, or flat-screen televisions requires solid structural anchors installed properly into brick and framing rather than plastic drywall anchors.\n- Tight spaces and ceiling junctions: Getting the top course of brick tight against ceiling lines without messy mortar smudges demands practiced trowel control and clean execution.\n\nCalling a licensed C-18 masonry contractor ensures your wall looks authentic, straight, and durable. Contact All American Masonry at (775) 673-3854 to schedule your consultation in Reno or Sparks.",
+  "datePublished": "2026-12-25"
+}

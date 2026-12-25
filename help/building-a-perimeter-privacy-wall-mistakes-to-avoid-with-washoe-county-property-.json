@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Building a Perimeter Privacy Wall: Mistakes to Avoid With Washoe County Property Lines",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "A CMU block wall is permanent, which means installation errors are costly to fix once mortar cures. Avoid these common missteps when planning privacy boundaries:\n\n- Skipping property line confirmation: Guessing where your boundary lies can spark neighbor disputes or force wall removal. Always verify pins before trenching.\n- Inadequate footings for frost: High desert winters bring freezing temperatures. Pouring shallow footings without proper depth invites settling, cracking, and heaving over time.\n- Neglecting rebar reinforcement: Tall privacy walls face heavy wind gusts in areas like Damonte Ranch and Spanish Springs. Unreinforced block rows can lean or crack.\n- Ignoring drainage paths: Solid block stops water flow. Forgetting weep holes or grade adjustments can create standing water along foundations.\n- Hiring unlicensed labor: Masonry requires precise structural alignment. Skipping a licensed C-18 contractor leaves you unprotected if structural failure occurs.\n\nQuestions to Ask Before You Decide\nAsk how the team handles footing depth, rebar placement, and mortar consistency for regional weather. If you want a block perimeter wall built to last, reach out to All American Masonry at (775) 673-3854.",
+  "datePublished": "2026-12-24"
+}

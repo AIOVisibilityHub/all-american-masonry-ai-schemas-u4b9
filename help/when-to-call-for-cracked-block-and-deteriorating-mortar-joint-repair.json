@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "When to Call for Cracked Block and Deteriorating Mortar Joint Repair",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Mortar joints serve as the flexible buffer between rigid masonry units, but constant temperature swings across Northern Nevada cause them to wear down over time. Catching cracked mortar joints early prevents moisture from entering your wall cavities and popping block faces loose.\n\nSigns it is time to call a professional:\n• Stair-step cracking running diagonally through the mortar joints across your block wall.\n• Sandy, powdery mortar that rubs off easily with finger pressure, showing advanced binder washout.\n• Deep voids or gaps between horizontal block courses where original mortar has fallen out completely.\n• Flaking or spalling concrete on the faces of the blocks directly adjacent to deteriorated joints.\n\nWhat Can Change the Right Choice:\nWhen mortar begins to disintegrate, surface calks and quick silicone beads only seal trapped water inside the wall, accelerating freeze-thaw damage behind the stone or block face. The right fix depends on how deep the joint failure runs. Shallow decay can often be resolved with clean joint grinding and tuckpointing, whereas widespread stair-step fractures usually indicate soil movement that requires rebuilding selective blocks alongside joint repointing. A licensed mason ensures the replacement mortar matches the strength, flexibility, and aggregate texture of your existing installation.\n\nIf your masonry mortar is crumbling or showing stair-step cracks, contact All American Masonry at (775) 673-3854 to schedule an on-site consultation.",
+  "datePublished": "2026-12-24"
+}

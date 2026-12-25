@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Mistakes to Avoid When Repairing Damaged Cultured Stone Veneer",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "When cultured stone starts separating from exterior siding or an entryway knee wall, it is tempting to pick up quick construction adhesive and glue the piece back in place. That shortcut almost always backfires. Cultured stone is a lightweight concrete product that relies on a sound scratch coat, proper moisture barrier, and specific mortar to stay bonded through cold winters and dry summers. \n\nCommon Mistakes to Avoid\n- Gluing over failed mortar: Sticking stone back onto old, crumbling mortar creates a weak bond that breaks during the very next hard freeze.\n- Trapping moisture with silicone caulk: Smearing silicone around edges seals trapped water behind the stone, speeding up substrate decay.\n- Using mismatched mortar mixes: Standard pre-mixed cement cures with a stark gray color that stands out terribly against aged mortar joints.\n- Ignoring surrounding stones: A loose unit is rarely alone; neighboring stones frequently have broken bonds and need reset at the same time.\n- Skipping weatherproofing checks: Resetting stones without inspecting the underlying weather-resistive barrier leaves hidden wood framing vulnerable to rot.\n\nA quality repair restores the structural bond and matches the surrounding pattern seamlessly so no one notices work was done. All American Masonry brings thirty years of trade experience and Nevada State Contractors Board License #0057635 to every job. Call (775) 673-3854 to discuss your repair.",
+  "datePublished": "2026-12-25"
+}

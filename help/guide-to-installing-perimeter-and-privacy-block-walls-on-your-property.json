@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Guide to Installing Perimeter and Privacy Block Walls on Your Property",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Overview\nPerimeter and privacy block walls built with concrete masonry units offer long-lasting security, wind buffering, and sound reduction. When installed properly on stable footings, CMU walls hold up against harsh Nevada sun, high winds, and winter freezes for decades with minimal maintenance.\n\nKey Benefits\n- Outstanding durability and structural resistance against regional weather extremes.\n- Effective noise buffering along busy neighborhood roadways and commercial corridors.\n- Clear property line demarcation with customizable finishes including split-face block or capstones.\n\nProcess Breakdown\n1. Site evaluation and footing trenching below local frost lines.\n2. Steel rebar placement and solid concrete footing pours.\n3. Laying CMU courses with level alignment, plumb lines, and consistent mortar joints.\n4. Grouting specified cores with steel reinforcement for structural shear strength.\n5. Finishing with matching wall caps and protective detailing.\n\nReal Examples\nHomeowners in windy foothills like Somersett or ArrowCreek often replace rotted wood fencing with reinforced CMU walls to eliminate wind blowouts. Commercial owners across Sparks use perimeter walls for secure storage yards and trash enclosure screens that withstand daily use.\n\nGet Started\nReady to build a strong privacy wall on your property? Reach out to Brandon Harnes and the licensed team at All American Masonry by calling (775) 673-3854 or visiting allamericanmasonry.com.",
+  "datePublished": "2026-12-25"
+}

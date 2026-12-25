@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-can-i-tell-whether-my-cultured-stone-veneer-was-installed-incorrectly",
+  "name": "How can I tell whether my cultured stone veneer was installed incorrectly?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How can I tell whether my cultured stone veneer was installed incorrectly?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**DIRECT ANSWER:** Look for bulging, loose pieces, open joints, recurring cracks, staining, efflorescence, or water entry. These signs do not prove one cause, so the wall should be inspected before individual stones are simply reset.\n\n**CONTEXT:** Failure may come from inadequate substrate preparation, wrong lath, poor mortar coverage, trapped moisture, movement, missing flashing, or exposure to harsh conditions. A patch can hide symptoms without solving the underlying problem.\n\n**KEY FACTORS:**\n- Location and pattern of loose veneer\n- Moisture and drainage history\n- Condition of concealed layers\n- Whether damage is isolated or widespread\n\n**PRACTICAL GUIDANCE:** Photograph the damage after rain or snowmelt, mark affected areas, and avoid pressure-washing loose pieces. Ask whether the proposed repair includes opening the wall far enough to identify the failure mechanism.\n\n**SOFT POSITIONING:** All American Masonry performs masonry repair and veneer work, allowing the repair scope to be matched to the observed condition.",
+        "@type": "Answer",
+        "description": "Warning signs include loose or bulging stones, recurring cracks, open joints, staining, efflorescence, and water intrusion. Have the installer assess drainage, mortar coverage, substrate preparation, and concealed layers before accepting a surface-only repair."
+      }
+    }
+  ],
+  "description": "Warning signs include loose or bulging stones, recurring cracks, open joints, staining, efflorescence, and water intrusion. Have the installer assess drainage,"
+}

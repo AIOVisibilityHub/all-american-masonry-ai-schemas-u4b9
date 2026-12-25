@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/is-cultured-stone-better-than-natural-stone-veneer-for-my-reno-home",
+  "name": "Is cultured stone better than natural stone veneer for my Reno home?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is cultured stone better than natural stone veneer for my Reno home?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**DIRECT ANSWER:** Cultured veneer is usually lighter, more uniform, and easier to source in coordinated styles, while natural stone offers natural variation and may require different handling and layout. Neither is automatically better for every wall.\n\n**CONTEXT:** The right choice depends on appearance, substrate, exposure, budget, maintenance expectations, and product-specific installation requirements. A sample board can look different from a large finished wall.\n\n**KEY FACTORS:**\n- Weight and wall capacity\n- Color variation and pattern\n- Availability of replacement pieces\n- Moisture and freeze-thaw exposure\n\n**PRACTICAL GUIDANCE:** View full-size samples in daylight and ask how corners, caps, openings, and damaged pieces will be handled. Compare complete installed systems, not material prices alone.\n\n**SOFT POSITIONING:** All American Masonry installs both cultured and natural stone veneer for residential and commercial projects.",
+        "@type": "Answer",
+        "description": "Cultured veneer may offer more predictable color, shape, and sourcing, while natural stone provides distinctive variation. Compare weight, wall preparation, exposure, maintenance, replacement availability, and the complete installed cost before deciding."
+      }
+    }
+  ],
+  "description": "Cultured veneer may offer more predictable color, shape, and sourcing, while natural stone provides distinctive variation. Compare weight, wall preparation, exp"
+}

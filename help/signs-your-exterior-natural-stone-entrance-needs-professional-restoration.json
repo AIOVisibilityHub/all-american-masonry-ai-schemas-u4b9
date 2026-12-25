@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Signs Your Exterior Natural Stone Entrance Needs Professional Restoration",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "A natural stone entrance adds commanding curb appeal and timeless value to any home, but seasonal temperature swings can take a toll over the years. Real granite, quartzite, slate, or fieldstone is naturally durable, but the mortar beds, step treads, and structural foundations supporting them are not immune to ground movement or moisture damage. Catching issues early prevents safety hazards and keeps your home looking sharp.\n\nWhen Professional Guidance Helps\n- Shifting or rocking porch steps: If a heavy stone tread moves beneath your boots, the bedding mortar underneath has separated or washed away.\n- Deep cracking along entry columns: Vertical or stair-step cracks across pillar veneer signal settling weight or water expansion inside the core.\n- Mortar separation at porch-to-house joints: Gaps opening where stone porticos meet the main siding let wind-driven rain seep directly into wall cavities.\n- Spalling or flaking face stones: Flaking stone faces often mean salt or subsurface water has repeatedly frozen inside the natural fissures.\n\nFixing these issues requires masons who understand load bearing, proper slope drainage, and compatible mortar mixes. Brandon Harnes and All American Masonry have been creating and restoring exterior features across Reno and Sparks since 2004. Call (775) 673-3854 to book your free estimate.",
+  "datePublished": "2026-12-25"
+}

@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Hiring a Retaining Wall Contractor: Questions to Ask Before You Sign",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Hiring someone to install or replace a structural wall on your property is a major decision. In Northern Nevada, our intense freeze-thaw cycles and hillside grades put serious pressure on masonry work. If you are comparing bids, you need to know how a contractor approaches footings, drainage, and material durability before committing your budget.\n\nQuestions to Ask Before You Decide\n- How do you address hydrostatic pressure and subsurface drainage behind the wall?\n- What depth and reinforcement do you plan for the concrete footing given local soil movement?\n- Are you carrying an active Nevada C-18 Masonry license and full local liability insurance?\n- Who handles site cleanup and protection for the surrounding landscape?\n\nA reliable builder will provide straightforward answers rather than brushing off structural details. When a wall supports a driveway, patio, or steep backyard slope, cutting corners on backfill gravel or drainage pipe will cause settling and wall failure within a few seasons.\n\nIf you are planning a residential retaining wall in Reno or Sparks, talk through your site conditions with Brandon and the crew at All American Masonry by calling (775) 673-3854 or visiting allamericanmasonry.com.",
+  "datePublished": "2026-12-24"
+}

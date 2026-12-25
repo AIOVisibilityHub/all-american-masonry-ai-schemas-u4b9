@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Freeze-Damaged Brick Replacement: Signs It Is Time to Call for Repairs",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Spalling brick is more than a cosmetic annoyance on your Reno home or storefront. When brick faces flake, pit, or pop entirely off, the kiln-fired protective crust is gone. The porous ceramic underneath acts like a sponge, soaking up rain and melting snow. Once winter temperatures drop below freezing, that trapped moisture expands, destroying the brick from the inside out. Recognizing early signals allows you to resolve the problem before water penetrates interior framing.\n\nWhen Professional Guidance Helps:\n- Piles of Red Dust and Shards on the Ground: Finding brick crumbs, flakes, or chunks along your foundation or patio signals active surface failure that will not stop on its own.\n- Pitted, Hollowed-Out Brick Faces: Bricks that have lost their smooth outer face and show exposed aggregate are already deeply compromised by winter freezing.\n- Loose or Dislodged Units: Bricks that wiggle or pull forward from the wall indicate bond loss and moisture travel behind the veneer.\n- Localized Damage Near Rooflines and Downspouts: Severe flaking under gutters, parapet edges, or window sills points to chronic water dumping that demands unit replacement and moisture remediation.\n\nPatching spalled faces with paint, caulk, or thin surface stucco traps dampness and accelerates core collapse. Professional replacement cuts out damaged units cleanly and sets durable, weather-tested replacements. Brandon Harnes and All American Masonry have provided reliable residential and commercial masonry solutions across Reno and Sparks for over twenty years. Reach out at (775) 673-3854 or allamericanmasonry.com to get your repair underway.",
+  "datePublished": "2026-12-24"
+}

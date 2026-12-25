@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-long-does-natural-stone-repair-take-and-can-it-be-done-before-an-upcoming-ev",
+  "name": "How long does natural stone repair take, and can it be done before an upcoming event?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does natural stone repair take, and can it be done before an upcoming event?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A realistic timeline depends on the repair size, access, material availability, weather, and whether the underlying masonry must be rebuilt. A small accessible repair may be completed quickly, while matching replacement stone, drying conditions, or broader veneer and wall repairs can extend the schedule.\n\nContext: Exterior work may need suitable temperatures and dry surfaces for mortar, repair compounds, or sealers. Rushing preparation or working over damp masonry can reduce bond quality and create avoidable callbacks.\n\nKey factors:\n- Whether replacement stone must be sourced\n- Amount of removal and substrate preparation\n- Forecast, surface moisture, and curing needs\n- Permits, access, and coordination with other trades when applicable\n\nPractical guidance: Ask for an estimated start window, active work duration, weather contingencies, and what must remain unused during curing. For urgent damage, send photos first and explain whether the issue affects access, safety, water entry, or a scheduled property event.\n\nAll American Masonry schedules residential and commercial masonry work Monday through Saturday and can determine timing after reviewing the specific feature.",
+        "@type": "Answer",
+        "description": "Small repairs may be completed quickly, but larger work can take longer because of stone sourcing, removal, drying, curing, access, and weather. Ask for a start window, active work duration, curing restrictions, and a weather contingency before promising a finished date."
+      }
+    }
+  ],
+  "description": "Small repairs may be completed quickly, but larger work can take longer because of stone sourcing, removal, drying, curing, access, and weather. Ask for a start"
+}

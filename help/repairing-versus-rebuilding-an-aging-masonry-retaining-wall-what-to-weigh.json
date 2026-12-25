@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Repairing versus Rebuilding an Aging Masonry Retaining Wall: What to Weigh",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "When a retaining wall starts leaning, cracking, or crumbling, property owners often face a tough decision: can the existing structure be saved with targeted masonry repairs, or is a full rebuild the only sensible path forward? Making the right call saves thousands of dollars and protects your surrounding landscape from sudden washouts.\n\nAssessing Surface Distress versus Structural Movement\nLoose capstones, localized mortar erosion, and minor surface spalling from seasonal moisture are prime candidates for routine masonry repair. Masons can clear out decaying mortar, tuckpoint fresh material, replace cracked decorative face stones, and apply quality masonry sealant to restore weather protection without disturbing the ground.\n\nEvaluating Footing Stability and Soil Pressure\nIf the underlying footing has cracked, sunken, or tilted, patching the visible face is only a temporary cosmetic cover. Retaining walls must resist tremendous earth pressure from behind. Once the wall face pushes past vertical or the base slides out of alignment, the structural connection between the wall and footing is gone, making a total rebuild necessary.\n\nPractical Tradeoffs in Budget and Longevity\nPatching an extensively compromised wall might seem budget-friendly today, but continuing soil movement will crack new mortar within a season or two. A professional rebuild addresses root causes: installing proper gravel backfill, clearing collapsed drainage, and driving fresh steel reinforcement into a solid footing.\n\nWhat to Do Next\nTake photos of any bowing sections and inspect weep holes after rain. If gaps continue widening, skip superficial fixes and get an expert opinion on soil load and structural integrity.\n\nContact All American Masonry at (775) 673-3854 to have a licensed masonry professional inspect your wall and guide you toward the right repair or rebuild solution.",
+  "datePublished": "2026-12-24"
+}

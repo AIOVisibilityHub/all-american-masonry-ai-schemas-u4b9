@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Common Mistakes to Avoid When Planning a Custom Natural Stone Installation",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Natural stone brings timeless beauty to residential and commercial properties, but successful installations demand careful planning and specialized craftsmanship. Because stone lasts for decades, avoiding early installation oversights keeps your masonry sound and attractive.\n\nCommon Mistakes to Avoid:\n- Inadequate footing design: Natural stone carries immense dead weight. Setting stone atop undersized slabs or unreinforced dirt leads to shifting, cracked mortar lines, and leaning walls.\n- Neglecting stone moisture absorption: Porous stones must be dampened prior to mortaring; dry rock draws moisture straight out of wet mix, resulting in a weak, crumbly bond coat.\n- Skipping expansion and drainage joints: Exterior masonry walls expand and contract with seasonal temperatures. Omitting control joints or weep pathways traps water, causing frost spalling when winter freezes arrive.\n- Inconsistent color blending across pallets: Natural quarries produce variations in hue and veining. Pulling material from just one crate at a time creates awkward color banding across the finished wall.\n- Using incorrect mortar strength: Overly hard mortar can stress softer stones during settling, while weak mortar breaks down under weathering. Matching the mortar blend to the specific stone density is critical.\n\nHow to Compare Your Options:\nEvaluate stone profile, weight limits, and site drainage with an experienced tradesperson before ordering materials. Contact All American Masonry at (775) 673-3854 or visit allamericanmasonry.com to discuss your natural stone vision.",
+  "datePublished": "2026-12-24"
+}

@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "When to Call a Mason for Damaged Brickwork on Your Home",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Noticing cracked or crumbling exterior brick can feel unsettling, especially when you are wondering if it is cosmetic or a sign of deeper trouble. In Northern Nevada, freezing winter nights followed by sunny afternoons create intense freeze-thaw cycles that push moisture into tiny fissures, rapidly expanding damage. Knowing when simple wear crosses into necessary masonry intervention saves you from major structural rebuilds later.\n\nHere are the key signs it is time to bring in a professional:\n- Spalling brick faces: When the outer surface of the brick flakes off, pops, or turns powdery, trapped moisture has compromised the unit.\n- Stepped stair-crack patterns: Diagonal cracks following mortar joints, particularly near window frames or door headers, signal settlement or wall movement.\n- Loose or shifted brick units: Any brick you can wiggle by hand or that bows outward from the wall line indicates bond failure.\n- Interior damp spots behind masonry: Moisture penetrating through external walls points to water bypassing the outer masonry barrier.\n\nWhat to Do Next:\nTake a close walk around your property twice a year, specifically after winter storms. Photograph damaged areas to track whether cracks are expanding over time. If you observe flaking faces or movement, contact All American Masonry at (775) 673-3854 to schedule a consultation and evaluation across Reno, Sparks, and Washoe County.",
+  "datePublished": "2026-12-24"
+}

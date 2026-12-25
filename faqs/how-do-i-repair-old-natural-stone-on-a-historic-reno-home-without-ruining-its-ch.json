@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-i-repair-old-natural-stone-on-a-historic-reno-home-without-ruining-its-ch",
+  "name": "How do I repair old natural stone on a historic Reno home without ruining its character?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I repair old natural stone on a historic Reno home without ruining its character?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Historic natural stone should be repaired with the least destructive approach that preserves sound original material while correcting the failure. The project may involve careful cleaning, compatible mortar matching, selective repointing, stone resetting, or limited replacement rather than removing an entire feature.\n\nContext: Older masonry may use materials and joint profiles that differ from modern construction. Hard, incompatible mortar, aggressive cleaning, or unnecessary replacement can damage softer stone or erase important visual details.\n\nKey factors:\n- Age, construction method, and previous repairs\n- Existing mortar hardness and composition\n- Stone weathering, tooling, and joint profile\n- Whether the goal is stabilization, appearance, or both\n\nPractical guidance: Gather old photographs, prior repair records, and any information about additions or alterations. Ask for a small test area and a written explanation of what will be preserved, removed, matched, or replaced.\n\nAll American Masonry specifically lists historic brick and stone restoration and mortar matching among its masonry capabilities.",
+        "@type": "Answer",
+        "description": "Use a preservation-minded approach: retain sound original stone, match the existing mortar and joint profile, and avoid aggressive cleaning or unnecessary replacement. Share old photos and repair history, and request a test area before work begins on historic Reno masonry."
+      }
+    }
+  ],
+  "description": "Use a preservation-minded approach: retain sound original stone, match the existing mortar and joint profile, and avoid aggressive cleaning or unnecessary repla"
+}

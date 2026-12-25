@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Mistakes to Avoid on Your Cultured Stone Fireplace Facade",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Upgrading your fireplace with cultured stone veneer adds warmth and character, but the installation demands careful technical execution. Steering clear of common planning and installation errors ensures your new facade lasts for decades without loosening or cracking.\n\n### Common Mistakes to Avoid\n- Stacking over untreated drywall: Cultured stone requires a rigid, cementitious backing or wire lath with a cured scratch coat; adhering directly to painted drywall invites bond failure.\n- Ignoring non-combustible clearance zones: Placing stone veneer or wooden mantel supports too close to the firebox opening violates local fire safety codes.\n- Choosing the wrong stone scale: Heavy, rugged fieldstone profiles can overwhelm compact rooms, while ultra-thin ledgestone may look repetitive on soaring two-story walls.\n- Inadequate mortar coverage: Spot-gluing stones with adhesive rather than full mortar back-buttering creates hollow pockets that crack under heat exposure.\n- Forgetting the hearth transition: Failing to plan how the vertical facade aligns with the floor hearth or floorboards leaves clumsy, uneven gaps.\n\nWorking with an experienced masonry crew prevents unsightly layout seams and ensures every stone bonds securely. To plan your custom project, call Brandon and the team at All American Masonry at (775) 673-3854.",
+  "datePublished": "2026-12-25"
+}

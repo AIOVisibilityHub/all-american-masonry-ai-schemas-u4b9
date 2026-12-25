@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-much-does-natural-stone-repair-cost-around-reno-and-why-are-quotes-so-differ",
+  "name": "How much does natural stone repair cost around Reno, and why are quotes so different?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much does natural stone repair cost around Reno, and why are quotes so different?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Repair pricing cannot be estimated reliably from the stone type alone; the cost changes with access, preparation, damage depth, replacement matching, substrate condition, and whether related masonry must be corrected. A small isolated repair and a rebuild around multiple failed stones are very different scopes.\n\nContext: Labor may include removing loose material, cleaning, repairing backing, sourcing matching stone, rebuilding joints, resetting pieces, and sealing compatible surfaces. Travel within Reno, Sparks, or nearby communities may also be considered in scheduling and project scope, but a site review is needed for a meaningful estimate.\n\nKey factors:\n- Number and size of damaged stones\n- Height, access, and protection requirements\n- Need for custom stone matching or cutting\n- Drainage, mortar, or substrate repairs\n\nPractical guidance: Send clear photos, approximate dimensions, address, feature type, and information about when the problem began. Request a written scope that distinguishes repair, replacement, sealing, and optional work instead of comparing only a single total price.\n\nAll American Masonry offers consultations and estimates for residential and commercial masonry projects in the Reno-area communities it serves.",
+        "@type": "Answer",
+        "description": "Quotes vary because stone repair may involve cleaning, removal, matching, cutting, backing repairs, repointing, access equipment, and sealing—not just filling a crack. Share photos, dimensions, location, access details, and the damage history so contractors can compare similar scopes."
+      }
+    }
+  ],
+  "description": "Quotes vary because stone repair may involve cleaning, removal, matching, cutting, backing repairs, repointing, access equipment, and sealing—not just filling a"
+}

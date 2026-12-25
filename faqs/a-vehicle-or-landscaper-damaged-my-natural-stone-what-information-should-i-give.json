@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/a-vehicle-or-landscaper-damaged-my-natural-stone-what-information-should-i-give",
+  "name": "A vehicle or landscaper damaged my natural stone—what information should I give the repair contractor?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "A vehicle or landscaper damaged my natural stone—what information should I give the repair contractor?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Natural stone can often be repaired after impact, but the remedy depends on whether the stone is chipped, fractured, displaced, or supporting adjacent masonry. A superficial chip may need filling and finishing, while a broken or loose piece may require removal, replacement, or resetting.\n\nContext: Vehicle contact, equipment, moving materials, and landscaping work can damage veneer, walls, patios, and stone features. Impact may also loosen surrounding mortar even when only one stone appears visibly damaged.\n\nKey factors:\n- Direction and force of impact\n- Damage to adjacent stones and joints\n- Stability of the backing or wall\n- Availability of matching stone\n\nPractical guidance: Save fragments, photograph tire or equipment marks, and do not dispose of broken pieces before an estimate. Check for hidden looseness around the impact zone and tell the contractor whether water entered afterward.\n\nAll American Masonry can address natural stone veneer, walls, patios, fireplaces, and related masonry damaged by accidental impact.",
+        "@type": "Answer",
+        "description": "Provide wide and close-up photos, the approximate impact date, damaged dimensions, loose fragments, and details about whether surrounding stones or joints moved. Keep the fragments, avoid gluing them, and ask for an inspection of adjacent masonry because impact damage can extend beyond the visible chip."
+      }
+    }
+  ],
+  "description": "Provide wide and close-up photos, the approximate impact date, damaged dimensions, loose fragments, and details about whether surrounding stones or joints moved"
+}

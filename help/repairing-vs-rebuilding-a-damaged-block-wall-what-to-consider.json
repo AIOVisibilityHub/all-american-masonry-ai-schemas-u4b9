@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Repairing vs. Rebuilding a Damaged Block Wall: What to Consider",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "When a block wall cracks, chips, or shifts, homeowners face a critical financial and practical decision: can the existing masonry be repaired, or does the entire section need removal and reconstruction? Weighing the right factors saves you from paying for short-lived band-aids or premature demolition.\n\nHow to Compare Your Options\n1. Surface Cracking vs. Footing Failure: Hairline cracks along mortar lines can usually be resolved with professional tuckpointing, joint grinding, and localized block replacement. However, if the concrete footing underneath has cracked or dropped, resetting blocks without fixing the base will fail again quickly.\n2. Localized Impact vs. Systemic Leaning: A wall struck by a vehicle or damaged by an isolated tree root often allows for partial reconstruction of just the impacted panels. Conversely, a wall leaning continuously along its entire length typically requires full rebuilding with proper reinforcement.\n3. Freeze-Thaw Spalling Extent: If surface flaking is limited to a few top blocks from missing caps, replacing those units and adding sealed capstones solves the problem. If water has sat inside the wall for years, deteriorating internal cores, complete replacement is safer.\n\nPractical Tradeoffs\nTargeted repairs cost significantly less and take far less time, but they only work if the surrounding wall remains plumb and structurally sound. A full rebuild requires higher initial investment but provides a fresh 30-year foundation built to current standards.\n\nWhat to Do Next\nHave an experienced, licensed mason evaluate the footing and structural rebar before deciding. Call All American Masonry at (775) 673-3854 to review your wall and discuss practical repair solutions.",
+  "datePublished": "2026-12-24"
+}

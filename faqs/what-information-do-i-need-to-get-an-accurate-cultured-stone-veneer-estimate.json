@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-information-do-i-need-to-get-an-accurate-cultured-stone-veneer-estimate",
+  "name": "What information do I need to get an accurate cultured stone veneer estimate?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What information do I need to get an accurate cultured stone veneer estimate?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**DIRECT ANSWER:** The most useful estimate information includes wall measurements, photos, substrate type, product choice, access conditions, and the intended finish. Also disclose leaks, cracks, previous veneer, paint, siding, or known movement.\n\n**CONTEXT:** A contractor cannot reliably price veneer from a front elevation alone if hidden preparation or water management may be involved. Openings and corners require more layout and cutting than a flat wall.\n\n**KEY FACTORS:**\n- Approximate square footage\n- Wall construction and existing finish\n- Desired stone pattern and joint color\n- Roof, window, deck, and grade transitions\n\n**PRACTICAL GUIDANCE:** Send wide and close-up photographs, include a sketch with dimensions, and identify whether the work is new construction or a retrofit. Keep the manufacturer’s product sheet available for review.\n\n**SOFT POSITIONING:** These details help All American Masonry prepare a more useful consultation for properties throughout its service area.",
+        "@type": "Answer",
+        "description": "Provide wall dimensions, photos, substrate details, product information, access conditions, and any history of leaks or movement. Include doors, windows, corners, vents, and grade lines because those details affect preparation, labor, and material quantities."
+      }
+    }
+  ],
+  "description": "Provide wall dimensions, photos, substrate details, product information, access conditions, and any history of leaks or movement. Include doors, windows, corner"
+}

@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Failing Mortar on Older Reno Brickwork: When to Call a Restoration Mason",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Historic and mid-century brick homes possess distinct architectural charm, but aging mortar joints eventually reach the end of their service life. Left unaddressed, deteriorating joints allow rain, snowmelt, and wind-driven moisture to infiltrate your walls, creating hidden structural issues. Recognizing early physical warnings saves your vintage brick from costly irreversible damage.\n\nWhen Professional Guidance Helps:\n- Mortar Dusting or Powdering: Rub your finger along a horizontal joint. If mortar crumbles into sandy dust with light pressure, the binder has degraded and lost compressive integrity.\n- Gaps and Recessed Joints: If mortar has receded more than a quarter-inch behind the brick face, water can collect on exposed brick ledges, accelerating moisture intrusion.\n- Hairline Separation Cracks: Visible gaps running between the mortar and the brick edges indicate settlement movement or bond failure, allowing water behind the facade.\n- Spalling Brick Faces: If brick surfaces are flaking, popping off, or cracking at the edges, moisture trapped behind hard or failing mortar is freezing and expanding inside the brick body.\n- White Mineral Powders (Efflorescence): Heavy white salt crusts blooming across your brickwork indicate active moisture migration through the wall assembly.\n\nWhat to Do Next:\nRepointing older brick requires traditional lime mortar formulations tailored to historic compressive strengths. Modern hard cements trap water and accelerate brick spalling. If you spot these signs across your Reno or Sparks home, call All American Masonry at (775) 673-3854 to evaluate your brickwork.",
+  "datePublished": "2026-12-24"
+}

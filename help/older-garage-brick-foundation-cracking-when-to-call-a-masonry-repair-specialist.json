@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Older Garage Brick Foundation Cracking: When to Call a Masonry Repair Specialist",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Older detached garages and brick carriage houses across Washoe County face heavy exposure to ground moisture, roof runoff, and winter freeze-thaw cycles. Because these functional structures were often constructed without modern perimeter drainage or damp-proof barriers, masonry wear can escalate quickly if overlooked. Recognizing early structural warnings helps you protect the building before wall stabilization turns into an emergency.\n\nSigns it is time to bring in a licensed masonry professional:\n\n- Stepping stair-step cracks along corner mortar joints: Diagonal separation following mortar beds near garage door jambs often signals corner foundation settlement or roof thrust pushing outward against unreinforced walls.\n- Face spalling and flaking brick surfaces near grade level: Ground splashback and winter snowbanks drive moisture into base courses, popping off brick faces when temperatures plunge below freezing.\n- Bulging or leaning exterior walls: If an outbuilding wall bows inward or outward, individual brick wythes have separated from internal framing or collar joints, compromising load capacity.\n- Missing, powdery, or deeply recessed mortar: Joints that crumble away under light hand pressure allow driving rain deep into wall cores, accelerating winter expansion damage.\n- Rusting, sagging steel lintels over vehicle openings: Water penetration behind decorative brick headers corrodes structural angle irons, lifting outer masonry courses and cracking framing overhead.\n\nWhen Professional Guidance Helps\n\nAddressing garage brick failures requires checking whether movement is active or historical. A licensed masonry contractor can determine whether tuckpointing, localized rebuilding, or foundation tie-ins are necessary. Contact All American Masonry at (775) 673-3854 to set up an on-site structural evaluation for your outbuilding.",
+  "datePublished": "2026-12-24"
+}

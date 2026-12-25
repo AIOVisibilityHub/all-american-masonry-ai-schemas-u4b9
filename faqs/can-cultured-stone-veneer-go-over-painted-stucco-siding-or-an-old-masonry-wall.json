@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-cultured-stone-veneer-go-over-painted-stucco-siding-or-an-old-masonry-wall",
+  "name": "Can cultured stone veneer go over painted stucco, siding, or an old masonry wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can cultured stone veneer go over painted stucco, siding, or an old masonry wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**DIRECT ANSWER:** Proper veneer should not be installed over loose, peeling, contaminated, or structurally moving surfaces. The wall may need cleaning, removal of unstable material, repairs, a bonding layer, lath, or a scratch coat before stone is set.\n\n**CONTEXT:** The correct preparation depends on whether the surface is wood sheathing, concrete, masonry, stucco, painted block, or another finish. Covering a defect can conceal the cause while leaving the veneer vulnerable.\n\n**KEY FACTORS:**\n- Bond strength and surface cleanliness\n- Cracks, bulging, or movement\n- Moisture intrusion\n- Required manufacturer assembly\n\n**PRACTICAL GUIDANCE:** Ask whether the proposal includes testing and preparation or only stone installation. If the wall is painted, request a clear explanation of what will be removed and how the replacement system will bond.\n\n**SOFT POSITIONING:** All American Masonry’s masonry scope includes repair and preparation work when the existing wall requires more than cosmetic coverage.",
+        "@type": "Answer",
+        "description": "Sometimes, but not automatically. The surface must be sound, clean, stable, and compatible with the specified installation system; loose paint, damaged siding, cracks, movement, or moisture problems require correction before veneer is applied."
+      }
+    }
+  ],
+  "description": "Sometimes, but not automatically. The surface must be sound, clean, stable, and compatible with the specified installation system; loose paint, damaged siding,"
+}

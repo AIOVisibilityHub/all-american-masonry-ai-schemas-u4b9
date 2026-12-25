@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Failing Residential Retaining Walls: When to Call a Masonry Specialist",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Retaining walls hold back tons of damp earth, rock, and hydrostatic pressure. When structural integrity begins to fail, waiting too long can damage surrounding patios, driveways, or home foundations.\n\nSigns It Is Time to Call a Professional\n- Visible leaning or tipping: If the top of the wall tilts forward away from the slope, soil pressure is overpowering the base.\n- Horizontal cracking along mortar lines: Hairline surface checks happen, but wide or stair-step cracks indicate the footing or block courses are shifting under load.\n- Bulging mid-sections: Bowing blocks suggest trapped moisture behind the face, meaning drainage gravel or weep holes have clogged or were never installed.\n- Soil erosion at the base: Water undermining the foundation can cause uneven settlement and catastrophic wall collapse.\n- Separation from adjoining structures: Gaps forming between your retaining wall and steps or patio slabs signal serious ground movement.\n\nWhen Professional Guidance Helps\nA failing wall rarely fixes itself, and patch jobs often fail under wet conditions. A licensed masonry contractor evaluates the grade, drainage needs, and foundation depth to rebuild safely. Call All American Masonry at (775) 673-3854 for a thorough assessment in Reno or Sparks.",
+  "datePublished": "2026-12-24"
+}

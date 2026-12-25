@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Common Mistakes to Avoid When Replacing Freeze-Damaged Brickwork",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Fixing freeze-damaged brick seems simple on the surface, but cutting corners usually creates bigger structural headaches down the road. If you are preparing to repair or replace winter-damaged masonry around Reno, Washoe County, or Sparks, avoid these frequent missteps.\n\nCommon Mistakes to Avoid\n- Using modern, high-strength Portland cement on older brickwork: Modern mortar cures much harder than historic or softer vintage brick. When temperatures shift, the stiff mortar forces the softer brick to break instead of breathing, speeding up future spalling.\n- Patching over spalling faces with cosmetic caulking: Smearing sealants over crumbling brick traps moisture inside the wall assembly, which accelerates core decay during the very next freeze cycle.\n- Ignoring underlying water sources: Replacing ruined brick without fixing leaking gutters, faulty drip edges, or misdirected sprinkler heads guarantees the new brick will suffer the same fate.\n- Power-washing damaged brick at high pressure: Blasting already brittle brick surfaces strips away the protective outer glaze and blasts water deep into the wall cavities.\n- Delaying localized spot replacement until full structural failure occurs: Swapping out a handful of spalled bricks early prevents water migration that eventually requires rebuilding entire wall sections.\n\nWhat to Do Next\nTake time to inspect your exterior masonry each spring after the snow clears. To schedule an assessment with our licensed team, call All American Masonry at (775) 673-3854.",
+  "datePublished": "2026-12-25"
+}

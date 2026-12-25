@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Mistakes to Avoid When Choosing a Mortar Repair Contractor",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Mortar joint repair sounds straightforward, but cutting corners leads to water damage, mismatched facades, and accelerated masonry decay. Before you hire a contractor to repoint your property, watch out for these frequent missteps:\n\n1. Accepting mismatched mortar color: Standard pre-mixed mortar rarely matches weathered masonry. Ensure your contractor tests dried samples against your existing wall before committing to full joint filling.\n2. Allowing high-speed angle grinders without depth controls: Aggressive grinding cuts into the top and bottom of historic bricks, permanently scarring the masonry edges and shortening wall life.\n3. Using overly hard mortar mixes: Injecting rigid modern cement into vintage or softer brick walls traps stress inside the brick, causing the faces to fracture during winter freezes.\n4. Patching only surface cracks without proper raking: Skimming mortar over loose joints without raking back at least one-half inch to three-quarters inch guarantees the new material will pop loose within a season or two.\n5. Skipping weather considerations: Applying pointing mortar in freezing temperatures or blazing direct heat prevents proper hydration and ruins joint curing.\n\nQuestions to Ask Before You Decide\nAsk your contractor how they plan to remove the failed mortar and what methods they use to formulate custom color blends. Confirm they hold an active C-18 masonry license in Nevada and carry full liability coverage.\n\nTo get your masonry joints assessed properly, call Brandon and the crew at All American Masonry at (775) 673-3854 or submit a request online.",
+  "datePublished": "2026-12-24"
+}

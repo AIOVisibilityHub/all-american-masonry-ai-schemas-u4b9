@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Signs It Is Time to Replace Flaking and Freeze-Damaged Bricks",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Spalling occurs when moisture penetrates porous brick, freezes during chilly Northern Nevada nights, expands, and pops the brick face completely off. Leaving these damaged units in place allows water to penetrate deeper into the building envelope.\n\nSigns It Is Time to Call a Professional:\n- Brick faces are flaking, crumbling into reddish dust, or peeling away in chunks on ground-level courses or chimneys.\n- Deep pits and hollow cavities have opened up across individual brick surfaces, exposing the soft internal core.\n- Bricks feel loose to the touch, or entire pieces have fallen out onto walkways, patios, or landscaping.\n- White powdery efflorescence covers the surrounding wall, signaling persistent moisture migration behind the surface.\n- Cracking spans across multiple consecutive bricks along foundation walls or exterior retaining features.\n\nWhat Can Change the Right Choice\nSmall surface flaking can sometimes be stabilized, but once a brick loses its fired protective outer crust, complete unit extraction and replacement is the only lasting remedy. Sourcing salvage bricks or ordering precise size, density, and texture matches makes the difference between an invisible structural fix and a conspicuous checkerboard patch.\n\nTo stop moisture intrusion and protect your brick structure from further freeze-thaw damage, call All American Masonry at (775) 673-3854 to schedule an on-site consultation.",
+  "datePublished": "2026-12-24"
+}

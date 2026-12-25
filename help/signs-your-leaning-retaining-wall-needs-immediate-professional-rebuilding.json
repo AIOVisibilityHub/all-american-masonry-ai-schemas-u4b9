@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Signs Your Leaning Retaining Wall Needs Immediate Professional Rebuilding",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "A retaining wall does not always fail overnight. More often, it gives subtle structural warnings long before it completely gives way. Knowing when localized repairs are still possible and when an outright rebuild is necessary can prevent extensive damage to your landscape, driveways, or home foundation.\n\nBulging or Bowing Along the Face\nIf you notice the middle section of your wall pushing outward like a belly, trapped water behind the structure is exerting extreme hydrostatic pressure. When wet soil freezes and expands behind an unyielding wall with compromised drainage, the mortar joints break and the wall bows outward.\n\nSignificant Leaning or Tilting\nA vertical retaining wall should stay true. If the top edge of your wall leans forward by more than an inch or two off plumb, the foundation footing has likely shifted, or internal rebar has sheared. Simple patching cannot pull a tilted wall back into place; it usually requires dismantling and resetting the base.\n\nSeparation and Stepping Cracks\nSmall hairline cracks in surface mortar might only need minor pointing, but wide, stair-stepping cracks running through blocks or stone indicate serious subgrade settling. If individual units are shearing or pulling away from adjacent return walls, structural failure is actively underway.\n\nClogged Weep Holes and Standing Silt\nWhen weep holes stop discharging water after wet weather and soil accumulates along the wall base, internal drainage pipes have collapsed or filled with silt. Without working drainage, retaining walls in freeze-thaw climates face rapid failure.\n\nWhen Professional Guidance Helps\nIf you see visible movement, leaning, or persistent drainage failure, having a licensed masonry contractor evaluate the footing and soil pressure is critical before an unexpected collapse occurs.\n\nTo schedule an honest assessment and rebuild plan for your failing retaining wall, call All American Masonry at (775) 673-3854.",
+  "datePublished": "2026-12-24"
+}

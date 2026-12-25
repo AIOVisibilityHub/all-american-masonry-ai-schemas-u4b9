@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/should-i-choose-cultured-stone-veneer-brick-veneer-or-siding-for-my-exterior-rem",
+  "name": "Should I choose cultured stone veneer, brick veneer, or siding for my exterior remodel?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I choose cultured stone veneer, brick veneer, or siding for my exterior remodel?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**DIRECT ANSWER:** For a large exterior façade, compare the complete system, not just cultured stone versus brick or siding by material price. Consider appearance, wall preparation, weight, moisture management, repairs, maintenance, and how easily damaged areas can be replaced.\n\n**CONTEXT:** Veneer is one component of an exterior wall and may require substantial preparation at openings and transitions. A lower material price can disappear if the substrate needs extensive repair.\n\n**KEY FACTORS:**\n- Installed cost and preparation\n- Durability under local exposure\n- Compatibility with existing walls\n- Future repair and matching needs\n\n**PRACTICAL GUIDANCE:** Obtain itemized proposals for each option using the same wall area and scope. Ask bidders to state exclusions for sheathing, flashing, trim, removal, disposal, and access.\n\n**SOFT POSITIONING:** All American Masonry works with brick, block, natural stone, and cultured veneer, allowing the comparison to focus on project fit rather than one material alone.",
+        "@type": "Answer",
+        "description": "Compare complete installed systems by preparation, moisture control, weight, appearance, maintenance, repairability, and total cost. Use the same measured scope for every bid, including removal, flashing, trim, access, and cleanup."
+      }
+    }
+  ],
+  "description": "Compare complete installed systems by preparation, moisture control, weight, appearance, maintenance, repairability, and total cost. Use the same measured scope"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-long-does-cultured-stone-veneer-installation-take-and-can-it-be-done-before",
+  "name": "How long does cultured stone veneer installation take, and can it be done before winter?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does cultured stone veneer installation take, and can it be done before winter?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**DIRECT ANSWER:** A small, straightforward veneer project may take several working days, while a large façade or repair-heavy project can take longer. Weather, surface preparation, custom cuts, access, and mortar-curing conditions often control the schedule more than the stone placement itself.\n\n**CONTEXT:** Mortar should be protected from temperatures below about 40°F because it may not cure properly. Rain, freezing nights, and high exposure can require pauses or protection.\n\n**KEY FACTORS:**\n- Square footage and number of corners\n- Removal or repair of existing materials\n- Access, scaffolding, and height\n- Seasonal temperatures and precipitation\n\n**PRACTICAL GUIDANCE:** Ask for both an estimated work duration and the weather conditions that could shift it. Do not schedule final painting, trim, or adjacent landscaping so tightly that the masonry crew has no room for curing and cleanup.\n\n**SOFT POSITIONING:** A local contractor such as All American Masonry can assess site access and seasonal conditions during the estimate.",
+        "@type": "Answer",
+        "description": "Many projects take several working days, but the schedule depends on area, wall repairs, access, and weather. Mortar needs protection from freezing conditions, so a winter deadline should include curing time and a contingency for cold or wet weather."
+      }
+    }
+  ],
+  "description": "Many projects take several working days, but the schedule depends on area, wall repairs, access, and weather. Mortar needs protection from freezing conditions,"
+}

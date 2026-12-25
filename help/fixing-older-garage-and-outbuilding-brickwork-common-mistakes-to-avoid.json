@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Fixing Older Garage and Outbuilding Brickwork: Common Mistakes to Avoid",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Restoring brickwork on older garages, carriage houses, or backyard outbuildings requires avoiding quick-fix habits that create expensive structural issues later on.\n\nCommon Mistakes to Avoid:\n1. Slapping Silicone Caulk into Open Joints: Squirted caulk seals water inside the brick instead of allowing moisture to breathe out, causing rapid winter spalling.\n2. Infilling with Dense Modern Mortar: Using hard pre-mixed mortar on older outbuilding bricks causes the softer historic brick faces to fracture under seasonal shifting.\n3. Ignoring Water Runoff: Rebuilding damaged brick corners without addressing overflowing roof lines or missing gutters ensures the fresh work will erode quickly.\n4. Patching Over Shifting Foundations: Filling cracks while the outbuilding slab or perimeter footing continues to sink results in immediate re-cracking.\n5. Rebuilding Without Structural Ties: Forgetting to tie exterior brick wythes back to inner wood framing or backup walls leaves the structure vulnerable to wind loads and vibration.\n\nQuestions to Ask Before You Decide:\nAsk prospective masons if they test existing mortar hardness before mixing new batches, how they handle salvageable vintage bricks, and whether they inspect lintels above garage door openings. Knowing these details upfront ensures lasting durability.\n\nProtect your vintage garage or outbuilding with proven craftsmanship. Call All American Masonry at (775) 673-3854 or contact the team at allamericanmasonry.com to get your project evaluated.",
+  "datePublished": "2026-12-25"
+}

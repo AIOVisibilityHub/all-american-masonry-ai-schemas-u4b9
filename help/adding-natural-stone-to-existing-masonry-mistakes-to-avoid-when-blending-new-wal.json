@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Adding Natural Stone to Existing Masonry: Mistakes to Avoid When Blending New Walls",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Building an extension, retaining wall, or outdoor fireplace next to existing stonework requires careful planning so the new section doesn't look like an accidental afterthought. When blending natural stone on Reno properties, several common missteps can ruin the seamless look.\n\nCommon Mistakes to Avoid:\n- Ignoring Geological Weathering: Sourcing freshly quarried rock without accounting for years of sun and oxidation on your existing stone creates an obvious color clash. Avoid this by taking physical samples to source local rock with compatible mineral hues.\n- Mismatched Joint Widths and Tooling: Laying new stone with tight modern joints next to deep, wide raked joints highlights the boundary line immediately. Insist that your mason replicates the exact joint depth, strike profile, and mortar texture.\n- Overlooking Stone Scale and Grain Direction: Mixing large ledgestone blocks into a wall previously built with rounded river rock or thin fieldstone destroys continuity. Ensure your builder catalogs the ratio of heights, lengths, and face textures before laying the first course.\n- Incompatible Mortar Formulas: Using rigid, modern high-cement mixes against softer historic stone can trap moisture and trigger cracking during Northern Nevada freeze-thaw cycles. Match compressive strength and breathability to existing specifications.\n- Skipping a Dry-Lay Mockup: Committing stone directly to wet mortar without arranging a test section on the ground invites irregular pattern breaks. Always review a test panel on-site under natural lighting.\n\nWhat Can Change the Right Choice:\nYour elevation and direct sun exposure across areas like Caughlin Ranch or ArrowCreek will influence how quickly freshly cut stone patinas. Working with a dedicated crew ensures your addition harmonizes with your original structure. Call All American Masonry at (775) 673-3854 to schedule an on-site consultation.",
+  "datePublished": "2026-12-24"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-i-choose-between-full-bed-stone-and-stone-veneer-for-a-custom-home",
+  "name": "How do I choose between full-bed stone and stone veneer for a custom home?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I choose between full-bed stone and stone veneer for a custom home?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Custom homes often use a mix of full-bed structural masonry, thin stone veneers, and CMU perimeter retaining walls to blend architecture with landscape contours. Full-bed stone and structural brick offer authentic depth and permanent structural mass but require engineered foundation ledges to carry the load. In contrast, natural or cultured stone veneers adhere directly to framed and waterproofed exterior walls without extra footing width, reducing structural framing adjustments. Determining your approach early in the architectural design phase ensures wall ledges, flashing details, and moisture barriers are planned before framing starts.",
+        "@type": "Answer",
+        "description": "Choose full-bed stone if your foundation includes engineered support ledges; opt for stone veneer to achieve real stone textures on standard framed exterior walls without heavy footings."
+      }
+    }
+  ],
+  "description": "Choose full-bed stone if your foundation includes engineered support ledges; opt for stone veneer to achieve real stone textures on standard framed exterior wal"
+}

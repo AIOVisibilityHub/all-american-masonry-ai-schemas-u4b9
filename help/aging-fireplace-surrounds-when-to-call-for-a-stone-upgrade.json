@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Aging Fireplace Surrounds: When to Call for a Stone Upgrade",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "An outdated, discolored, or crumbling fireplace surround can drag down an entire living room. Knowing when it is time to bring in a licensed mason ensures your new cultured stone installation remains safe, balanced, and structurally sound.\n\n### When Professional Guidance Helps\n- Loose or detached facade pieces that create a falling hazard near the hearth.\n- Mortar that turns to chalky powder or crumbles when touched.\n- Smoke stains, heat cracks, or shifting brickwork indicating settling beneath the firebox.\n- A desire to convert a flat drywall chase into a full floor-to-ceiling stone statement wall.\n- Transitioning from an older wood burner to a modern gas or pellet insert that requires new clearance dimensions.\n\n### What to Prepare Before You Start\nTake a few rough photos of your current hearth, note the ceiling height, and gather any reference images of stone textures or colors you prefer, like dry-stack ledge or river rock. A quick review of your fireplace model helps verify heat clearance rules before any stone is purchased.\n\nHiring a trained professional guarantees clean joints, proper weight distribution, and durable mortar adhesion. Contact All American Masonry at (775) 673-3854 to review your fireplace upgrade plans.",
+  "datePublished": "2026-12-25"
+}

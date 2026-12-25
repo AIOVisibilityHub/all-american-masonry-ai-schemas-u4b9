@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Blending New Stone Features with Older Walls: When to Call a Pro",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Blending fresh stonework into an existing home exterior is an art that requires a trained eye and trade experience. If you are adding a courtyard wall, enclosing an outdoor kitchen, or expanding a stone entryway, trying to match stone on your own can quickly result in mismatched colors and structural separation.\n\nWatch for these signals that indicate it is time to bring in an experienced masonry contractor:\n\n- Your existing stonework is older or historic, making it difficult to find the original quarry source through standard big-box suppliers.\n- Previous mortar joints show custom aggregate textures or specific aging hues that cannot be duplicated with pre-mixed bags.\n- The new stone feature must tie structurally into your home's foundation or existing framing, requiring building code compliance.\n- The expansion area sits on a grade or slope where retaining strength and water drainage control are mandatory.\n- You notice visible hairline separation or shifting where an older addition met the original stone wall.\n\nWhat to Do Next\nBefore hiring, walk your property and identify the exact boundary lines where new construction meets old work. Note whether you want an identical extension or an intentional transition zone, like a pilaster or decorative column, to ease the visual shift. \n\nWith more than 20 years of family-owned masonry experience across Reno and Sparks, All American Masonry specializes in precision stone additions. Call us today at (775) 673-3854 to discuss your home project.",
+  "datePublished": "2026-12-25"
+}

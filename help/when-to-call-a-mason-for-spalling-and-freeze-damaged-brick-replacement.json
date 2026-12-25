@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "When to Call a Mason for Spalling and Freeze-Damaged Brick Replacement",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Northern Nevada winters bring intense freeze-thaw cycles that push moisture deep into porous brick. When that trapped water freezes and expands, the brick face pops off, crumbles, or flakes away. Leaving spalled brick unaddressed lets water penetrate deeper into your wall framing or foundation. Here is when to stop putting it off and get an experienced mason on-site.\n\nSigns it is time to call a professional:\n- Piles of brick dust or loose brick faces accumulating along your foundation or patio edge.\n- Deep pitting that exposes the inner, softer clay core of multiple bricks.\n- Soft, deteriorating mortar joints that wash out easily during rain or snowmelt.\n- Interior drywall dampness, staining, or musty smells directly behind an exterior brick section.\n- Cracking that runs horizontally or stair-steps through both bricks and mortar beds.\n\nWhen Professional Guidance Helps\nMinor cosmetic flaking on a single brick can occasionally wait, but widespread spalling threatens the structural stability of the wall. Proper repair requires carefully removing compromised units, matching the historical or existing brick dimensions and compressive strength, and blending the mortar chemistry so adjacent bricks do not crack under load.\n\nIf your Reno or Sparks home is showing signs of winter spalling, reach out to Brandon Harnes and the crew at All American Masonry at (775) 673-3854 or visit allamericanmasonry.com to set up a consultation.",
+  "datePublished": "2026-12-25"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-does-the-installation-timeline-look-like-for-outdoor-living-masonry",
+  "name": "What does the installation timeline look like for outdoor living masonry?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What does the installation timeline look like for outdoor living masonry?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A custom masonry project begins with on-site measurements, design planning, and site assessment, followed by excavation and forming the concrete footings. Once footings cure, masons lay the structural CMU block or brick sub-structure and rough-in any utility conduits for gas, water, or low-voltage lighting. The final phase involves applying cultured stone veneer, natural stone, or brick face, finishing joints with matching mortar, and applying breathable masonry sealers. Weather conditions, curing times, and the complexity of integrated features like BBQ cutouts or curved pool coping directly dictate the overall construction schedule.",
+        "@type": "Answer",
+        "description": "Outdoor masonry involves site excavation, pouring concrete footings, building structural block cores, applying facing stone or brick, and final sealing over several weeks."
+      }
+    }
+  ],
+  "description": "Outdoor masonry involves site excavation, pouring concrete footings, building structural block cores, applying facing stone or brick, and final sealing over sev"
+}

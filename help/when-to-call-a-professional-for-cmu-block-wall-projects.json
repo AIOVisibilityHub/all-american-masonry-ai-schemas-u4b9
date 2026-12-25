@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "When to Call a Professional for CMU Block Wall Projects",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "If you own property around Reno, Sparks, or Washoe County, a solid CMU block wall is one of the most reliable ways to secure your boundaries, create privacy, or retain grade. But getting a concrete masonry unit wall installed properly isn't just about stacking gray blocks. You need an assembly that stands up to our Northern Nevada freeze-thaw cycles without shifting, settling, or bowing down the road.\n\nWhen Professional Guidance Helps\n- Soil movement or slope changes: If the ground slopes or holds water, basic landscape edging won't cut it. You need engineered footings, rebar placement, and proper drainage.\n- High wind and weather exposure: Perimeter walls out in open areas like Spanish Springs or Damonte Ranch face brutal gusts. Unreinforced block simply won't hold up.\n- Structural cracking or leaning: If an older wall shows horizontal fracture lines or starts tilting, that points to foundation failure or lateral earth pressure.\n- Code and boundary compliance: Proper setbacks and footing depths require licensed trade know-how so you don't face costly tear-downs later.\n\nTaking the time to plan the footing depth, steel reinforcement, and mortar work ensures your investment lasts for decades. If you are planning a perimeter or retaining block project, reach out to All American Masonry at (775) 673-3854 or visit allamericanmasonry.com to arrange a free consultation.",
+  "datePublished": "2026-12-24"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-i-use-cultured-stone-veneer-around-a-fireplace-bbq-or-fire-pit",
+  "name": "Can I use cultured stone veneer around a fireplace, BBQ, or fire pit?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I use cultured stone veneer around a fireplace, BBQ, or fire pit?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**DIRECT ANSWER:** A fire feature requires more than decorative veneer: the fireplace or fire pit must have a suitable structural and heat-resistant assembly, and the veneer product must be approved for that application. Follow both the appliance and veneer manufacturer instructions.\n\n**CONTEXT:** Heat, combustion, moisture, and movement create different demands than a typical exterior wall. Indoor fireplaces, outdoor fireplaces, BBQs, and fire pits may require different materials and clearances.\n\n**KEY FACTORS:**\n- Appliance or firebox type\n- Heat exposure and insulation\n- Structural support\n- Interior versus exterior location\n\n**PRACTICAL GUIDANCE:** Provide the appliance model, drawings, and intended fuel before choosing veneer. Ask the contractor to distinguish decorative surround work from construction of the firebox, hearth, chimney, or supporting masonry.\n\n**SOFT POSITIONING:** All American Masonry builds and repairs masonry fireplaces, hearths, BBQs, and fire features in addition to veneer work.",
+        "@type": "Answer",
+        "description": "Possibly, but the product and assembly must suit the heat exposure and application. Provide the appliance details first, then confirm the required firebox, insulation, support, clearances, hearth, and exterior moisture-control details."
+      }
+    }
+  ],
+  "description": "Possibly, but the product and assembly must suit the heat exposure and application. Provide the appliance details first, then confirm the required firebox, insu"
+}

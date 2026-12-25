@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "When to Call a Mason for an Interior Stone Accent Wall Project",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Adding a stone feature wall inside your home is exciting, but certain structural and spatial challenges mean it is smart to involve an experienced mason rather than treating it like a casual weekend chore. \n\nWhen Professional Guidance Helps:\n- Heavy material weight: Natural stone and thick cultured stone add significant load to interior drywall and floor joists that standard studs may not support alone.\n- Fireplace and heat clearances: Tying stone into an existing fireplace surround requires proper heat-resistant mortars and precise clearances to stay code-compliant and safe.\n- Uneven or out-of-plumb walls: Older homes in Midtown or Old Southwest Reno frequently have shifted framing that causes stone veneers to bow or show irregular seams without professional shimming.\n- Integrating electrical and lighting: Working around wall sconces, floating television mounts, or flush outlets requires specialty stone cutting to keep lines crisp and avoid awkward gaps.\n\nA licensed masonry contractor handles these details so your stone wall stays securely anchored for decades. If you are planning a feature wall or fireplace upgrade in Reno or Sparks, call All American Masonry at (775) 673-3854 to discuss your vision.",
+  "datePublished": "2026-12-25"
+}

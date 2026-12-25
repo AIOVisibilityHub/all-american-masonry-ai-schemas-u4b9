@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/is-cultured-stone-veneer-suitable-for-my-exterior-wall-in-reno-or-sparks",
+  "name": "Is cultured stone veneer suitable for my exterior wall in Reno or Sparks?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is cultured stone veneer suitable for my exterior wall in Reno or Sparks?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**DIRECT ANSWER:** Cultured stone veneer can work well on many exterior walls, but the wall must be sound and the installation must control water behind the veneer. Northern Nevada’s temperature swings make drainage, coverage, clearances, and mortar curing particularly important.\n\n**CONTEXT:** Manufacturer guidance warns that trapped moisture can freeze, expand, and loosen veneer. The correct assembly depends on the wall construction and the product selected.\n\n**KEY FACTORS:**\n- Wood framing, concrete, stucco, or masonry\n- Exposure to rain and roof runoff\n- Freeze-thaw exposure\n- Manufacturer-approved mortar and accessories\n\n**PRACTICAL GUIDANCE:** Ask for the proposed wall assembly in writing, including flashing, drainage, clearances, and curing protection. Avoid treating a cosmetic stone sample as proof that the product is suitable for every exterior location.\n\n**SOFT POSITIONING:** All American Masonry evaluates veneer work within its broader masonry experience across the Reno area.",
+        "@type": "Answer",
+        "description": "Usually, but suitability depends on the wall substrate, moisture exposure, product instructions, and installation details. In Reno-area freeze-thaw conditions, the assembly must keep water from collecting behind the veneer and must be protected while mortar cures."
+      }
+    }
+  ],
+  "description": "Usually, but suitability depends on the wall substrate, moisture exposure, product instructions, and installation details. In Reno-area freeze-thaw conditions,"
+}

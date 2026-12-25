@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Historic Period Brick Restoration: Mistakes to Avoid When Hiring a Contractor",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Restoring vintage masonry accents on an older home requires respect for original craftsmanship and a clear understanding of regional climate demands. In Northern Nevada, decades of winter freeze-thaw cycles cause distinct wear on decorative brick features like soldier courses, dentil corbels, and arched entryways. Rushing into repairs without proper evaluation often compromises both building safety and historical character.\n\nCommon Mistakes to Avoid:\n\n- Selecting generic pre-bagged mortar: Modern high-strength Portland cements cure too hard and trap water inside older, softer kiln-fired brick units, leading to spalling during winter freezes. Make sure your mason analyzes and matches original mortar composition.\n- Sandblasting historic brick surfaces: High-pressure abrasives strip away the protective outer fire-skin of vintage brick, leaving soft interiors exposed to rapid deterioration. Always insist on gentle hand tools or mild chemical cleaning.\n- Installing unmatched replacement brick: Modern utility bricks often differ in dimensions, density, and color tone from early-century brickwork. A dedicated restoration specialist locates reclaimed vintage stock or sources close regional matches.\n- Patching cracks with silicone or caulking: Synthetic sealants seal natural moisture pathways within brick walls, causing deep internal decay behind the patch. True lime-compatible tuckpointing is required to maintain breathability.\n- Overlooking underlying water management: Decorative corbels and projecting ledges frequently fail because damaged gutters or missing flashings dump water directly across the decorative face. Fix water sources before repointing.\n\nWhat to Do Next\n\nBefore signing an estimate, ask prospective contractors about their experience with historic lime mortars and period detailing techniques. To evaluate your historic brickwork with a licensed team, call Brandon at All American Masonry at (775) 673-3854 to arrange a consultation.",
+  "datePublished": "2026-12-24"
+}

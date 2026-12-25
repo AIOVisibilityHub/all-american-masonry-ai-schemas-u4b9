@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-information-should-i-send-before-asking-all-american-masonry-for-a-cultured",
+  "name": "What information should I send before asking All American Masonry for a cultured stone veneer estimate?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What information should I send before asking All American Masonry for a cultured stone veneer estimate?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "For a prompt estimate, gather the property address, approximate dimensions, photos, preferred stone styles, wall height, access information, and any history of leaks or repairs. Include close-ups of corners, windows, doors, bases, cracks, chimneys, and the areas where veneer will meet other finishes. Key decisions include cultured versus natural stone, full facade versus accent areas, joint appearance, demolition, repairs, and desired timing. Tell the contractor whether the project is residential or commercial and whether other work is scheduled nearby. Do not hide prior water damage or DIY repairs; those details can change preparation and cost. All American Masonry offers consultations and estimates for residential and commercial masonry in its Northern Nevada service area.",
+        "@type": "Answer",
+        "description": "Send the address, approximate measurements, wall height, photos of every opening and corner, access limits, preferred styles, project timing, and any history of leaks, cracks, repairs, or DIY work. These details help identify preparation and scope issues early."
+      }
+    }
+  ],
+  "description": "Send the address, approximate measurements, wall height, photos of every opening and corner, access limits, preferred styles, project timing, and any history of"
+}

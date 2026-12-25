@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Mistakes to Avoid When Planning a Backyard Retaining Wall Installation",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Building a retaining wall requires careful planning around soil weight, water flow, and local climate realities. If you are preparing to hire a mason, watching out for these frequent mistakes will save you time, frustration, and unexpected rebuild costs.\n\nCommon Mistakes to Avoid\n- Skimping on the drainage system: How to avoid it: Always insist on dedicated perforated drain pipe and clean drainage gravel behind the wall so water never collects behind the masonry.\n- Ignoring freeze-thaw exposure: How to avoid it: Use materials and mortar mixed to endure Northern Nevada winter freezes without spalling or cracking.\n- Inadequate footing depth: How to avoid it: Ensure the base trench is dug below the disturbance line on compacted material rather than poured on loose dirt.\n- Guessing on height and load limits: How to avoid it: Consult an experienced builder if your wall retains heavy hillside slopes, driveways, or tiered landscape elevations.\n- Choosing unlicensed labor over trade specialists: How to avoid it: Verify an active Nevada State Contractors Board license so your project meets structural masonry standards.\n\nPlanning ahead protects your investment and keeps your yard stable for decades. To discuss your residential wall project with All American Masonry, reach out directly at (775) 673-3854 or request an estimate online at allamericanmasonry.com.",
+  "datePublished": "2026-12-24"
+}

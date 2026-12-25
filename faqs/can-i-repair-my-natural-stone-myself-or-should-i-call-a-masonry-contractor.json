@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-i-repair-my-natural-stone-myself-or-should-i-call-a-masonry-contractor",
+  "name": "Can I repair my natural stone myself, or should I call a masonry contractor?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I repair my natural stone myself, or should I call a masonry contractor?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A professional assessment is worthwhile when the stone is loose, cracked through, repeatedly failing, stained by moisture, difficult to match, or connected to a wall, fireplace, patio, pool coping, or retaining structure. Cosmetic issues on a stable, accessible surface may be suitable for limited homeowner maintenance, but structural-looking damage deserves more care.\n\nContext: The visible defect may not show what is happening behind the stone. Removing or prying at veneer can create more damage, while an unsuitable sealer or adhesive may trap moisture or produce a permanent color change.\n\nKey factors:\n- Safety and access around the damaged area\n- Whether the stone moves or sounds hollow\n- Exposure to water, heat, and freezing conditions\n- Your ability to match texture, joint profile, and color\n\nPractical guidance: Do not pressure-wash loose pieces, use generic construction adhesive, or seal over damp masonry. Photograph the entire feature and a close-up, then ask for the repair process, preparation steps, and limitations of the finished appearance.\n\nAll American Masonry provides masonry consultation for residential and commercial stone features throughout its Northern Nevada service area.",
+        "@type": "Answer",
+        "description": "DIY may be reasonable for minor cleaning or a stable, tiny surface defect, but call a masonry contractor for loose veneer, through-stone cracks, recurring damage, fireplaces, pool coping, retaining walls, or hard-to-match stone. Incorrect adhesive, mortar, or sealer can worsen the problem."
+      }
+    }
+  ],
+  "description": "DIY may be reasonable for minor cleaning or a stable, tiny surface defect, but call a masonry contractor for loose veneer, through-stone cracks, recurring damag"
+}

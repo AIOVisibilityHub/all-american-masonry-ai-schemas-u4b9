@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Historic and Modern Mortar Restoration: Complete Project Guide",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Restoring worn mortar joints preserves both architectural beauty and weather defense. Whether you own a vintage property in Old Southwest Reno or manage a commercial complex in Sparks, tuckpointing protects masonry from moisture intrusion. Here is what you need to know about planning and executing a long-lasting mortar restoration project.\n\nOverview and Key Benefits:\nMortar serves as the sacrificial cushion between hard masonry units. It bears building loads, absorbs movement, and seals out driving rain. Repointing replaces spent surface mortar, restoring structural stability, preventing wall leaks, and preserving original curb appeal.\n\nWhat to Expect During the Process:\nProfessional repair starts with assessing the masonry age and taking core samples to identify aggregate sand size and pigment. Crews carefully rake out decaying joints without nicking adjacent brick edges, mist the cavities to control suction, and pack fresh, matched mortar firmly in layers. Once thumbprint-hard, joints are struck to duplicate original profiles, followed by a detailed cleanup.\n\nReal Examples:\nOn historic brick builds around Midtown Reno, softer lime-sand formulas prevent edge spalling, while modern perimeter block walls in Spanish Springs require robust formulas built for open exposure. \n\nWhat to Prepare Before You Start:\nWalk your perimeter to note cracked areas, verify water source access for the crew, and check if your property falls under historic preservation design guidelines.\n\nWhen you are ready to restore your masonry joints properly, contact Brandon and the crew at All American Masonry at (775) 673-3854 or allamericanmasonry.com.",
+  "datePublished": "2026-12-24"
+}

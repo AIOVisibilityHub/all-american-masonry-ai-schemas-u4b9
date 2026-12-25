@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Wobbly or Shifting Garden Stones: When to Call a Masonry Contractor",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Stepping out into your yard should never feel like a balancing test. While dry-laid stepping stones or DIY flagstone paths often look charming right after installation, our Northern Nevada weather can quickly expose weak foundations. Between heavy snowmelt and winter freeze-thaw cycles, sub-base gravel can wash out, leaving stones uneven, sunken, or dangerously loose.\n\nRecognizing early warning signs keeps a small pathway repair from turning into a complete backyard hazard:\n\n- Stones rock or teeter under normal foot pressure, creating immediate trip hazards for family and guests.\n- Edge pieces are sliding outward into garden mulch or lawn beds because bordering restraints failed.\n- Water pools across the center of your path instead of shedding off toward designated drainage areas.\n- Joints have hollowed out, leaving deep gaps where ice expands and forces neighboring slabs apart.\n- Visible cracking has started running through large flags due to unsupported voids beneath the stone.\n\nWhen Professional Guidance Helps\nMinor soil movement might just take a quick rake of sand, but when multiple stones tilt or sink into the ground, the underlying base has likely failed. A licensed masonry team can lift the problematic sections, excavate down to firm ground, rebuild a compacted aggregate sub-base, and reset the field with proper drainage slopes. \n\nIf your garden stones are moving or collecting standing water, give All American Masonry a call at (775) 673-3854. We will evaluate your path and restore a level, durable walkway across your property.",
+  "datePublished": "2026-12-25"
+}

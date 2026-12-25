@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-damaged-cultured-stone-veneer-be-matched-if-i-do-not-have-the-original-produ",
+  "name": "Can damaged cultured stone veneer be matched if I do not have the original product?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can damaged cultured stone veneer be matched if I do not have the original product?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**DIRECT ANSWER:** Matching existing veneer is possible but not guaranteed, especially when the original product is discontinued, weathered, or installed in a blended pattern. A repair may require sourcing similar pieces, repainting adjacent areas, or replacing a larger section for a consistent appearance.\n\n**CONTEXT:** Color, texture, dimensions, corner pieces, and joint tooling all affect the result. New material can look noticeably different from older veneer even when the product name appears similar.\n\n**KEY FACTORS:**\n- Manufacturer and product line\n- Stone profile and corner availability\n- Weathering and color variation\n- Size of repair area\n\n**PRACTICAL GUIDANCE:** Save loose pieces and photograph the wall in natural light. Ask for a sample comparison before approving the repair and consider whether a deliberate transition will look better than an isolated patch.\n\n**SOFT POSITIONING:** All American Masonry can evaluate matching challenges as part of veneer repair or broader masonry restoration.",
+        "@type": "Answer",
+        "description": "Sometimes, but exact matching is uncertain when the product is discontinued or weathered. Keep loose pieces, identify the original manufacturer if possible, and compare samples before deciding between a localized patch and a larger coordinated replacement."
+      }
+    }
+  ],
+  "description": "Sometimes, but exact matching is uncertain when the product is discontinued or weathered. Keep loose pieces, identify the original manufacturer if possible, and"
+}

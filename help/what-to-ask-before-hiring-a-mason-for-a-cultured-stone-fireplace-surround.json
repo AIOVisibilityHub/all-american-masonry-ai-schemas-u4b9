@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "What to Ask Before Hiring a Mason for a Cultured Stone Fireplace Surround",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Hiring a mason to build an interior cultured stone surround means bringing specialized skills into the heart of your home. Before committing, asking direct questions about installation standards helps ensure your investment lasts without cracking or detaching.\n\nWhat to Ask Before You Decide\n- Which backing material will you install behind the stone? Cultured stone over drywall or framing requires proper cement backer board or wire lath with a scratch coat to support weight and prevent flex.\n- How do you address heat clearances? Verify they follow manufacturer specifications and clearance requirements around your firebox or gas insert.\n- Are you licensed and insured for interior structural masonry? Verify active credentials like Nevada State Contractors Board licensing.\n- Who handles site protection and clean-up? Interior masonry creates dust and mortar debris; reputable crews seal off living spaces and clean daily.\n\nAll American Masonry brings roughly thirty years of trade experience and Nevada C-18 masonry licensing to every custom fireplace build. Call (775) 673-3854 to schedule a free consultation for your Reno or Sparks home.",
+  "datePublished": "2026-12-24"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-i-do-first-if-my-outdoor-natural-stone-suddenly-cracks",
+  "name": "What should I do first if my outdoor natural stone suddenly cracks?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I do first if my outdoor natural stone suddenly cracks?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Start by preventing additional water entry and documenting the damage, then arrange an inspection if the crack is widening, the stone is loose, or the area supports a wall, fireplace, patio, or pool edge. Do not simply fill a moving crack and assume the problem is solved.\n\nContext: A hairline surface mark may be cosmetic, while a crack that crosses a full stone, repeats through nearby joints, or changes after freezing weather can indicate movement or moisture-related stress. Northern Nevada’s freeze-thaw conditions make water management especially relevant for exterior masonry.\n\nKey factors:\n- Crack width, length, and direction\n- Whether surrounding joints are also open\n- Recent weather, drainage, or construction changes\n- Whether the stone is part of a load-bearing or safety-sensitive feature\n\nPractical guidance: Mark the crack ends with a pencil, take dated photos, and keep irrigation or runoff away from the area until it is assessed. For a damaged fireplace, retaining wall, pool coping, or elevated veneer, limit use if pieces are unstable and request professional evaluation.\n\nAll American Masonry can review the stone and related masonry together rather than treating the visible line in isolation.",
+        "@type": "Answer",
+        "description": "Document the crack, keep water away from it, and check whether the stone or nearby joints are loose. If it is widening, repeats through the wall, affects a fireplace, retaining wall, pool coping, or elevated veneer, arrange an inspection instead of applying a quick filler."
+      }
+    }
+  ],
+  "description": "Document the crack, keep water away from it, and check whether the stone or nearby joints are loose. If it is widening, repeats through the wall, affects a fire"
+}

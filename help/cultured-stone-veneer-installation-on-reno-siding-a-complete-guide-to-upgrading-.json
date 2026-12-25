@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Cultured Stone Veneer Installation on Reno Siding: A Complete Guide to Upgrading Your Exterior",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Overview\nCultured stone veneer provides the rugged elegance of real stone masonry with lighter weight and incredible versatility. Whether you are replacing tired exterior siding in Old Southwest Reno or designing an interior fireplace feature in Damonte Ranch, proper installation is the key to enduring beauty.\n\nKey Benefits\nManufactured stone requires no extended concrete footings, making it ideal for retrofitting existing framing, foundations, or interior accent walls. It withstands intense sun exposure and cold winters when installed with proper flashing, weather barriers, and durable mortar beds.\n\nProcess Breakdown\nA complete installation begins with inspecting your existing wall substrate to confirm it can support the veneer system. Installers secure dual layers of water-resistive barrier, fasten corrosion-resistant metal lath into structural studs, and apply a cementitious scratch coat. Once cured, individual stones are buttered with mortar, pressed firmly into place, and grouted to create weather-tight joints.\n\nReal Examples\nHomeowners often use stone veneer to transform plain garage fronts, wrap covered patio posts in Somersett, or build custom outdoor barbecue surrounds that match the natural high-desert landscape.\n\nWhat to Do Next\nIf you are ready to upgrade your property with durable stone craftsmanship, contact Brandon Harnes and the licensed crew at All American Masonry at (775) 673-3854 or submit your project details online at allamericanmasonry.com.",
+  "datePublished": "2026-12-24"
+}

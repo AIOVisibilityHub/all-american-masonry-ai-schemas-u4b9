@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-should-cultured-stone-veneer-be-handled-around-windows-doors-roofs-and-decks",
+  "name": "How should cultured stone veneer be handled around windows, doors, roofs, and decks?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How should cultured stone veneer be handled around windows, doors, roofs, and decks?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**DIRECT ANSWER:** A veneer system usually needs planned transitions around windows, doors, rooflines, decks, vents, electrical fixtures, and wall bases. These areas deserve more attention than a broad uninterrupted wall.\n\n**CONTEXT:** Water can enter where materials meet or where runoff concentrates. Clearance from grade and paved surfaces also matters, and the exact dimensions should follow the product and applicable construction requirements.\n\n**KEY FACTORS:**\n- Flashing and drainage paths\n- Trim and casing depth\n- Bottom clearances\n- Roof and deck runoff\n\n**PRACTICAL GUIDANCE:** Mark every opening and attachment before estimating, and ask to see how the veneer will terminate at each one. Do not allow landscaping or trim to conceal required drainage gaps.\n\n**SOFT POSITIONING:** All American Masonry’s masonry planning includes the transitions that commonly affect durability in exterior work.",
+        "@type": "Answer",
+        "description": "Plan flashing, drainage, trim, clearances, and terminations at every opening and transition. Roof runoff, deck connections, wall bases, vents, and fixtures can create water-entry points, so they should appear in the written installation scope."
+      }
+    }
+  ],
+  "description": "Plan flashing, drainage, trim, clearances, and terminations at every opening and transition. Roof runoff, deck connections, wall bases, vents, and fixtures can"
+}

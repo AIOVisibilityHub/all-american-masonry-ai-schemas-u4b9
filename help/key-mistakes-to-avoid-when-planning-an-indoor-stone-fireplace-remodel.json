@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Key Mistakes to Avoid When Planning an Indoor Stone Fireplace Remodel",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Upgrading an indoor fireplace with cultured stone transforms your room, but subtle installation errors can lead to cracked mortar joints, loose stones, or code non-compliance. Avoiding these missteps protects your investment.\n\nCommon Mistakes to Avoid\n- Applying stone directly to drywall: Cultured stone cannot adhere safely to bare drywall; always require a proper cementitious backing or lath scratch coat.\n- Overlooking firebox clearances: Ignoring clearance zones around wood-burning or gas openings creates safety hazards and fails building inspections.\n- Poor mortar mixing: Using standard mortar without proper bonding additives can cause veneers to pop loose over repeated heating cycles.\n- Skipping stone blending: Pulling stones from a single box results in noticeable color clustering; blend pieces across multiple boxes before setting.\n- Hiring unlicensed handymen: Structural wall finishes require trade expertise to prevent moisture damage or falling pieces.\n\nAll American Masonry has maintained an A+ BBB rating since 2006, delivering reliable craftsmanship throughout Reno and Sparks. Contact our team at (775) 673-3854 to discuss your fireplace surround project.",
+  "datePublished": "2026-12-24"
+}

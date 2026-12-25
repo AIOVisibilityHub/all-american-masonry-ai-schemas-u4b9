@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-you-repair-the-mortar-around-natural-stone-without-replacing-the-stone",
+  "name": "Can you repair the mortar around natural stone without replacing the stone?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can you repair the mortar around natural stone without replacing the stone?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Mortar joints can often be repaired through selective repointing, but the new material should be compatible with the existing stone and masonry. Removing sound joints unnecessarily can cause damage, while leaving failed joints in place allows water to enter and movement to continue.\n\nContext: The work may involve carefully removing deteriorated material, cleaning the joint, checking the stone edges and backing, installing compatible mortar, and matching the existing profile and appearance. Historic or older masonry deserves extra care because hard or mismatched mortar can create new stress.\n\nKey factors:\n- Joint depth, width, and condition\n- Age and type of existing masonry\n- Stone softness and moisture exposure\n- Whether cracking repeats across the wall\n\nPractical guidance: Photograph representative joints and note whether material is powdery, missing, cracked, or damp. Ask what mortar compatibility and joint profile will be used rather than requesting a generic “re-mortar” service.\n\nAll American Masonry handles tuckpointing, mortar matching, historic brick and stone restoration, and masonry repair in the Reno area.",
+        "@type": "Answer",
+        "description": "Often, yes. Selective repointing can restore deteriorated joints when the stone remains sound, but the replacement mortar must suit the existing masonry. Ask about joint removal depth, mortar compatibility, profile matching, moisture conditions, and whether movement or loose backing also needs correction."
+      }
+    }
+  ],
+  "description": "Often, yes. Selective repointing can restore deteriorated joints when the stone remains sound, but the replacement mortar must suit the existing masonry. Ask ab"
+}

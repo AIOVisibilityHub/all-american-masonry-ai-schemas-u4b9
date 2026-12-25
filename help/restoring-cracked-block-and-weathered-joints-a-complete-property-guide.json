@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Restoring Cracked Block and Weathered Joints: A Complete Property Guide",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Maintaining the structural integrity of your block masonry requires addressing fractured blocks and eroded mortar joints before moisture penetrates deep into your walls. Northern Nevada's winter freeze-thaw cycles make timely repair critical.\n\nOverview:\nMortar joints act as sacrificial cushions between block units. When joints decay, water enters the hollow cavities, expanding when frozen and cracking the blocks themselves. Professional restoration preserves both strength and appearance.\n\nKey Benefits:\n• Stops water penetration into hollow CMU cells and foundation courses.\n• Restores original lateral strength to perimeter barriers and retaining walls.\n• Blends fresh mortar cleanly with existing architectural finishes.\n\nProcess Breakdown:\nTrained masons begin by inspecting cracked blocks and failing joints. Using dust-controlled grinders, the crew clears out decaying mortar to a solid bed depth. Split blocks are stabilized or carefully replaced. Masons then pack fresh, custom-tinted mortar into the joints and tool them to shed water cleanly. Finally, breathable sealers can be applied to repel driving rain and snow.\n\nReal Examples:\nA homeowner in Old Southwest Reno noticed step cracks separating their perimeter wall. Removing two fractured corner blocks and repointing twenty linear feet of failed joint stopped water infiltration and eliminated the risk of a wall collapse.\n\nWhat to Do Next:\nTake clear photos of the cracking and check whether water pooling near the base is contributing to the issue. Then contact All American Masonry at (775) 673-3854 to discuss your repair project.",
+  "datePublished": "2026-12-24"
+}

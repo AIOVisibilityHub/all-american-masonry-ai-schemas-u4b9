@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/will-cultured-stone-veneer-crack-or-fall-off-during-reno-s-freeze-thaw-weather",
+  "name": "Will cultured stone veneer crack or fall off during Reno’s freeze-thaw weather?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will cultured stone veneer crack or fall off during Reno’s freeze-thaw weather?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**DIRECT ANSWER:** Freeze-thaw conditions can cause veneer damage when water enters behind the stone, freezes, expands, and weakens the bond. The risk is reduced through proper drainage, coverage, compatible materials, and protection during curing.\n\n**CONTEXT:** Manufacturer guidance specifically warns about moisture behind veneer and recommends keeping water from collecting or freezing behind the system. Northern Nevada projects should receive particular attention at caps, roof runoff, wall bases, and exposed corners.\n\n**KEY FACTORS:**\n- Water-resistive barrier and flashing\n- Full back coverage and bond\n- Wall caps and drip edges\n- Freeze protection during curing\n\n**PRACTICAL GUIDANCE:** Ask how runoff will be diverted and how the bottom clearance will be maintained. Do not accept a dry-stacked exterior approach unless the specific product instructions clearly permit it for the site conditions.\n\n**SOFT POSITIONING:** All American Masonry designs masonry work with Northern Nevada’s weather exposure in mind.",
+        "@type": "Answer",
+        "description": "It can fail if water gets behind the veneer or mortar cures improperly, but correct drainage, full bonding, suitable materials, clearances, and cold-weather protection reduce the risk. The wall assembly matters as much as the stone product."
+      }
+    }
+  ],
+  "description": "It can fail if water gets behind the veneer or mortar cures improperly, but correct drainage, full bonding, suitable materials, clearances, and cold-weather pro"
+}

@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Retaining Wall Shifting: When to Call a Masonry Contractor",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "A retaining wall does heavy work holding back hundreds of pounds of soil, and small visible shifts can point to serious structural troubles behind the face. Knowing when a wall has moved past simple cosmetic patching helps you protect your yard, patio, or home foundation from sudden failure.\n\n### When Professional Guidance Helps\n- Sudden outward leaning or bowing along the middle of the wall face.\n- Deep stair-step cracks running through CMU blocks or separated mortar joints.\n- Water pooling heavily behind the structure or leaking out of cracked seams without dedicated weep hole flow.\n- Sinkholes or sunken turf forming directly behind the top cap.\n- Loose, detached stones or falling blocks after heavy winter snowmelt.\n\n### What Can Change the Right Choice\nSoil type, total height, and surcharge loads—like a driveway or patio resting above the wall—dictate whether a quick reinforcement works or if excavation and full rebuilding are mandatory. Freeze-thaw cycles in the Reno area also expand trapped moisture behind stone and block, speeding up damage if drainage lines fail.\n\nIf you spot bowing, shifted blocks, or standing water, having an experienced team evaluate the site is the safest path forward. Reach out to All American Masonry at (775) 673-3854 to schedule an on-site evaluation.",
+  "datePublished": "2026-12-25"
+}

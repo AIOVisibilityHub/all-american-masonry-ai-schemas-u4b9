@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/why-is-white-powder-coming-through-my-natural-stone-and-can-i-just-seal-it",
+  "name": "Why is white powder coming through my natural stone, and can I just seal it?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why is white powder coming through my natural stone, and can I just seal it?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Do not assume every white, powdery deposit is a sealer problem; it may be efflorescence caused by moisture carrying soluble salts through masonry. Cleaning may improve the appearance, but recurring deposits usually require identifying how water is entering or moving through the wall.\n\nContext: Efflorescence can appear on veneer, retaining walls, patios, and other masonry. The visible deposit may return when irrigation, runoff, trapped moisture, open joints, or drainage problems remain.\n\nKey factors:\n- Whether deposits recur after cleaning or wet weather\n- Moisture sources behind, above, or beside the stone\n- Condition of joints, caps, and drainage paths\n- Stone and mortar compatibility\n\nPractical guidance: Brush or clean only with a method confirmed suitable for the stone, and avoid sealing before the wall is dry and the moisture source is addressed. Photograph the deposits before cleaning and record where water collects after storms or irrigation.\n\nAll American Masonry can review natural stone, mortar joints, sealing, and drainage-related masonry conditions as part of a repair assessment.",
+        "@type": "Answer",
+        "description": "White powder may be efflorescence from moisture moving through the masonry, not simply a surface defect. Cleaning and sealing without correcting water entry can lead to recurrence. Check runoff, irrigation, open joints, caps, and drainage, then confirm the stone is dry before sealing."
+      }
+    }
+  ],
+  "description": "White powder may be efflorescence from moisture moving through the masonry, not simply a surface defect. Cleaning and sealing without correcting water entry can"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-be-included-in-a-cultured-stone-veneer-installation-quote",
+  "name": "What should be included in a cultured stone veneer installation quote?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should be included in a cultured stone veneer installation quote?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**DIRECT ANSWER:** A quote should identify the veneer product, measured area, preparation, moisture-control layers, mortar, corners, joints, flashing, trim, cleanup, and exclusions. It should also state what happens if hidden damage is found.\n\n**CONTEXT:** Two proposals with the same square-foot price can represent very different systems. Missing preparation or transition details may become change orders later.\n\n**KEY FACTORS:**\n- Labor and material separation\n- Repair allowances\n- Access and protection\n- Warranty and manufacturer compliance\n\n**PRACTICAL GUIDANCE:** Ask each bidder to describe the wall assembly and list all areas not included. Verify license information and compare references for similar veneer work rather than comparing only the lowest total.\n\n**SOFT POSITIONING:** All American Masonry is a Nevada-licensed C-18 masonry contractor serving residential and commercial customers.",
+        "@type": "Answer",
+        "description": "A useful quote lists the product, measured area, substrate preparation, moisture-control layers, mortar, corners, joints, flashing, cleanup, access, exclusions, and hidden-damage procedures. Compare complete scopes rather than headline prices."
+      }
+    }
+  ],
+  "description": "A useful quote lists the product, measured area, substrate preparation, moisture-control layers, mortar, corners, joints, flashing, cleanup, access, exclusions,"
+}

@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Building a Backyard Retaining Wall: Mistakes to Avoid on Sloped Lots",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Retaining walls serve as critical structural supports on uneven residential properties. A small design flaw can lead to premature failure under heavy rain and snowmelt. Watch out for these frequent mistakes:\n\n- Skimping on backfill drainage: Earth expands when saturated. Failing to place clean crushed rock and drainage pipe behind block courses traps water that pushes walls outward.\n- Inadequate footing depth: Laying block directly on loose dirt or shallow trenches invites shifting during Northern Nevada freeze-thaw cycles.\n- Forgetting geogrid or tiebacks on tall cuts: Walls holding substantial slope heights need reinforcement grids extending into backfill soil to anchor lateral pressure.\n- Ignoring local height restrictions: Building above standard residential thresholds without engineered plans can lead to safety hazards and municipal code issues.\n- Choosing temporary materials for permanent retention: Timber rots and loose stacked stones wash out. Concrete block masonry provides decades of stability when built correctly.\n\nHow to Compare Your Options\nLook at the total investment over twenty years. A properly engineered block retaining wall with built-in drainage eliminates recurring replacement expenses. Contact All American Masonry at (775) 673-3854 for dependable retaining wall installation.",
+  "datePublished": "2026-12-24"
+}

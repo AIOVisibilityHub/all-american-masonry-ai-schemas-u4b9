@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "When to Call a Mason for Brick Wall Cracks and Crumbling Mortar",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Noticing deteriorating brickwork around your property can be stressful, especially when you are not sure if it is purely cosmetic or a structural threat. Northern Nevada's freeze-thaw cycles put masonry through intense stress every winter, turning minor issues into major repairs if water gets behind the facade.\n\nWhen Professional Guidance Helps:\n- Stair-step cracks following mortar joints, which frequently indicate foundation settlement or shifting ground.\n- Spalling bricks, where the face of the brick flakes off, cracks, or crumbles due to trapped moisture freezing.\n- Powdery or missing mortar joints where the bond between bricks has completely washed away.\n- Bulging or leaning wall sections that have pulled away from the framing or backup support.\n- Efflorescence, seen as white chalky mineral deposits indicating active moisture movement through the wall.\n\nAddressing these warning signs early keeps repairs localized to tuckpointing or isolated brick replacement rather than requiring a full rebuild. If you notice any of these red flags on your home or commercial building in Reno or Sparks, reach out to All American Masonry at (775) 673-3854 to schedule a free consultation with our team.",
+  "datePublished": "2026-12-24"
+}

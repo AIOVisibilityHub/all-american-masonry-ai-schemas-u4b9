@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/should-i-seal-my-natural-stone-before-repairing-it-or-after",
+  "name": "Should I seal my natural stone before repairing it, or after?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I seal my natural stone before repairing it, or after?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, natural stone can often be sealed, but sealing does not repair movement, loose veneer, open joints, or water entering behind the stone. The surface should be clean, dry, and suitable for the chosen sealer before application.\n\nContext: Sealer selection depends on the stone’s porosity, finish, location, and exposure to weather, food, pool chemicals, heat, or foot traffic. Some products can darken the stone, change sheen, or interfere with later repairs if used without testing.\n\nKey factors:\n- Porosity and stone type\n- Interior versus exterior exposure\n- Existing sealer and surface contamination\n- Desired appearance and maintenance expectations\n\nPractical guidance: Do not seal over active cracks, damp areas, efflorescence, or loose pieces. Keep the product label and application history, and ask whether a small test area is needed before treating a visible patio, fireplace, or veneer wall.\n\nAll American Masonry includes masonry repair and sealing among its services, allowing surface protection to be considered after repair preparation is addressed.",
+        "@type": "Answer",
+        "description": "Usually, repair and moisture issues should be addressed before sealing. Sealers do not fix loose stone, open joints, or cracks, and the wrong product can alter color or complicate future work. Confirm the stone type, existing sealer, exposure, and required dry conditions first."
+      }
+    }
+  ],
+  "description": "Usually, repair and moisture issues should be addressed before sealing. Sealers do not fix loose stone, open joints, or cracks, and the wrong product can alter"
+}

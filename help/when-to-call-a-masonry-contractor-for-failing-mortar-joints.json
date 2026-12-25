@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "When to Call a Masonry Contractor for Failing Mortar Joints",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Mortar joints are the unsung heroes of your masonry walls, acting as flexible cushions that bear structural loads and keep water out. Over decades, sun exposure, rain, and winter temperature swings wear down this binding material long before the bricks give out. When mortar fails, water enters your wall cavity, leading to expensive interior and structural issues.\n\nWatch for these clear signals that your mortar joints need tuckpointing:\n- Powdery or sandy joints: Running a key or screwdriver lightly across the joint scratches away loose sand easily.\n- Recessed mortar depth: The mortar has weathered back more than a quarter-inch from the front face of the brick.\n- Hollow voids and gaps: Noticeable holes or missing segments where wind-driven rain can pool.\n- Hairline cracks running along joint edges: Gaps separating the mortar from the brick edge, breaking the watertight bond.\n\nWhen Professional Guidance Helps:\nRepointing is not simply slapping fresh mix over old joints; doing so leads to shallow bonds that pop off after one winter. True tuckpointing requires raking out damaged joints to a uniform depth before packing in fresh, compatible mortar. If your home's mortar is eroding, reach out to All American Masonry at (775) 673-3854 or visit allamericanmasonry.com to arrange a free consultation with our experienced team.",
+  "datePublished": "2026-12-24"
+}

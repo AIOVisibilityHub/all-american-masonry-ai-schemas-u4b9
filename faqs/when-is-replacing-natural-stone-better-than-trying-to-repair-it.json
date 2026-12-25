@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/when-is-replacing-natural-stone-better-than-trying-to-repair-it",
+  "name": "When is replacing natural stone better than trying to repair it?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "When is replacing natural stone better than trying to repair it?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Replacing a damaged stone is usually preferable when it is broken through, unstable, badly deteriorated, or impossible to finish acceptably, while repair may be preferable when the original stone is sound and matching material is scarce. The decision should balance durability, appearance, access, and the condition of the surrounding masonry.\n\nContext: Replacement can produce a cleaner result but may require sourcing, cutting, removing adjacent joints, and repairing the backing. A patch preserves original material and may reduce disruption, but color and texture differences can remain.\n\nKey factors:\n- Structural stability and depth of damage\n- Availability and match of replacement stone\n- Exposure to weather, traffic, heat, or water\n- Cost and disruption of removing adjacent material\n\nPractical guidance: Ask for both repair and replacement options when practical, with separate scopes and limitations. Bring any spare stone from the original installation and disclose prior coatings or repairs.\n\nAll American Masonry can compare repair, replacement, resetting, and broader masonry work for natural stone features.",
+        "@type": "Answer",
+        "description": "Replacement is often better when the stone is broken through, unstable, severely weathered, or visually impossible to match with a patch. Repair may make more sense when the stone is sound, the defect is limited, or matching replacement material is unavailable. Compare durability, appearance, and scope."
+      }
+    }
+  ],
+  "description": "Replacement is often better when the stone is broken through, unstable, severely weathered, or visually impossible to match with a patch. Repair may make more s"
+}

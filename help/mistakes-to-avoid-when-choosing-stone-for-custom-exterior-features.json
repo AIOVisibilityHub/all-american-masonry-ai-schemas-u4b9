@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Mistakes to Avoid When Choosing Stone for Custom Exterior Features",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Selecting natural stone for an outdoor feature like a courtyard entryway, outdoor kitchen, or garden pillar is an exciting investment. Because authentic stone lasts decades, small missteps during the selection and planning stage can cause ongoing maintenance headaches or premature weathering. Choosing materials tailored to Northern Nevada climate guarantees your investment looks just as good ten years from now.\n\nCommon Mistakes to Avoid\n- Picking overly soft porous stones: High-porosity stones absorb winter moisture and flake apart when sub-zero temperatures arrive.\n- Overlooking surface slip resistance: Polished or overly smooth flagstones become dangerously slick on porch steps when wet or iced over.\n- Ignoring stone weight requirements: Heavy natural stone requires dedicated concrete footers; placing it over standard wood decking causes dangerous sagging.\n- Forgetting about drainage pitch: Installing flat column caps or step treads without a slight outward slope traps pooling water that degrades mortar.\n- Using unsealed soft stone near irrigation: Sprinkler overspray loaded with hard mineral water stains darker fieldstones with persistent calcium deposits.\n\nWorking with an experienced masonry team ensures you select quarry stone with the right density, profile, and bonding compatibility for your specific property. All American Masonry brings decades of hands-on expertise to Washoe County homes. Call (775) 673-3854 to discuss your exterior stone plans with our team.",
+  "datePublished": "2026-12-25"
+}

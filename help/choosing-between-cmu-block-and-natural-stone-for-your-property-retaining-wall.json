@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Choosing Between CMU Block and Natural Stone for Your Property Retaining Wall",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Selecting the right material for your property retaining wall comes down to balancing structural demands, visual preferences, and long-term care. In Northern Nevada, where winter temperatures drop below freezing and summer heat is intense, your wall materials must stand up to harsh climate swings without shifting or crumbling.\n\nStrength and Efficiency of Structural CMU Block\nConcrete masonry unit block construction is an industry standard for raw structural performance. CMU walls provide exceptional lateral load resistance, making them ideal for tall cuts, driveway borders, and boundary retaining walls. They can be built with decorative textured split faces or designed as a sturdy structural core ready to receive decorative exterior finishes later.\n\nCharacter and Timeless Beauty of Stone\nNatural and cultured stone walls bring organic texture and enduring elegance that complement native high-desert landscapes. While natural stone requires careful shaping and specialized trade skill to fit every unit tight, it creates an unmistakable, high-end look that never goes out of style and blends seamlessly with outdoor fireplaces and patios.\n\nWhat Can Change the Right Choice\nWall height and engineering requirements often determine whether a reinforced CMU core with stone veneer makes better sense than freestanding solid stone masonry. Budget, architectural style of your home, and required load capacities should guide your final direction.\n\nTo discuss material options and plan a retaining wall built for decades of stability, reach out to Brandon Harnes and the crew at All American Masonry by calling (775) 673-3854.",
+  "datePublished": "2026-12-24"
+}

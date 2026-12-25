@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Mistakes to Avoid When Upgrading Your Home Exterior with Natural Stone Features",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Upgrading your front entry or outdoor living space with natural stone adds incredible visual warmth, but exterior features face heavy foot traffic, wind, and freezing weather. Steering clear of these frequent planning errors ensures your stonework looks sharp for decades.\n\nCommon Mistakes to Avoid:\n- Omitting sloped capstones on pillars and walls: Flat-topped stone columns hold pooling water that seeps into joints and causes freeze damage. Always specify pitched or overhanging caps with drip edges.\n- Mismatched stone scale for the entryway: Massive boulders on a compact porch overwhelm the doorway, while tiny ledger pieces on a grand two-story facade look cluttered. Match the stone profile to your home's proportions.\n- Inadequate footings under landscape features: Free-standing stone features like courtyard walls or mailbox pillars will tilt over time if built on shallow foundations rather than footings set below frost depth.\n- Direct contact with surrounding soil: Stacking exterior stone directly into dirt beds draws moisture up through the mortar, leading to persistent staining and joint breakdown.\n- Ignoring drainage behind attached entry walls: Failing to provide gravel backfill or weep vents allows hydrostatic pressure to push against structural masonry.\n\nWhat to Prepare Before You Start:\nTake photos of your entry at different times of day, note down drainage paths from roof gutters, and check with your neighborhood association on approved exterior materials.\n\nTo review design options for stone entrances and features, call All American Masonry at (775) 673-3854 or visit allamericanmasonry.com to set up a free consultation.",
+  "datePublished": "2026-12-24"
+}

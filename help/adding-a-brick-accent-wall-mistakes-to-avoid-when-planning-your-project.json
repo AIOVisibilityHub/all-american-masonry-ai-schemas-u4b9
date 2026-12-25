@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Adding a Brick Accent Wall: Mistakes to Avoid When Planning Your Project",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "A brick accent wall brings classic texture and visual weight into modern homes and offices, but poor planning can leave you with crooked joints, cracked drywall, or messy cleanups. Taking time to review common project pitfalls helps ensure your installation looks intentional and lasts for decades.\n\nCommon Mistakes to Avoid\n- Overlooking Floor and Wall Structural Capacity: Full-depth brick weighs significantly more than thin brick veneer; installing full units on standard interior framing without reinforcing the foundation or joists can cause sagging floors.\n- Skipping Proper Backer Preparation: Mortar will not bond permanently to painted drywall alone; failing to fasten cement board or wire lath directly to studs risks loose bricks down the road.\n- Picking the Wrong Mortar Color: Mortar makes up nearly twenty percent of your wall's visible surface; choosing a stark white or mismatched gray without testing samples on-site often clashes with your flooring and lighting.\n- Ignoring Electrical and Outlet Planning: Forgetting to install box extenders before setting brick means your switches and receptacles end up recessed dangerously deep into the masonry.\n- Skimping on Dust Control: Mixing mortar and cutting brick indoors creates fine masonry dust; neglecting sealed plastic barriers can track grit through your HVAC vents.\n\nWhat to Do Next\nA successful brick accent wall relies on careful surface prep and seasoned craftsmanship. If you are planning an accent wall in Washoe County, reach out to All American Masonry at (775) 673-3854 or visit allamericanmasonry.com to discuss materials and get a straightforward estimate.",
+  "datePublished": "2026-12-24"
+}

@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Planning Residential and Commercial Brick Construction: A Complete Buyer Guide",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Investing in brick construction offers exceptional longevity, fire resistance, and architectural appeal for commercial centers and residential properties alike across Reno and Sparks. Whether you are planning a storefront facade, perimeter wall, or custom home accent, making sound decisions early saves money down the road.\n\nOverview:\nBrick construction pairs timeless aesthetics with dense structural mass that naturally resists Northern Nevada's severe temperature swings. Quality construction relies on proper footing design, flashing integration, and climate-rated materials.\n\nKey Benefits:\n- Outstanding durability that withstands decades of dry heat and winter freezes.\n- Low exterior maintenance compared to painted wood or synthetic siding options.\n- Superior fire and sound resistance for busy residential streets and commercial zones.\n\nProcess Breakdown:\nEvery successful build starts with engineered footings below the local frost line. From there, masons lay structural backing, install weeps and continuous flashing, and lay exterior brick courses with reinforced ties. Finally, tooled joints seal the exterior against water intrusion.\n\nWhat Can Change the Right Choice:\nYour site's soil composition, property exposure, and architectural design will dictate whether single-wythe veneer or reinforced structural brick makes the most practical sense.\n\nWhat to Do Next:\nPrepare your site plans or sketches, confirm property lines, and contact a licensed contractor with decades of hands-on field experience. Call All American Masonry at (775) 673-3854 to review your build specifications.",
+  "datePublished": "2026-12-24"
+}

@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "What Affects the Cost of Block and Stone Retaining Wall Construction",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Investing in a retaining wall is a major structural decision for any property in Washoe County. Whether you are terracing a steep slope in Caughlin Ranch or carving out usable patio space in Sparks, getting an accurate estimate requires understanding what drives the real scope of work.\n\nMaterial Selection and Architectural Style\nThe materials you select directly influence overall project costs. Standard concrete masonry units (CMU) offer exceptional durability and clean lines at an efficient rate. Integrating natural stone, cultured stone veneer, or custom radius curves requires additional artisan labor, material sorting, and precision mortar joints.\n\nSite Access, Excavation Depth, and Soil Conditions\nA level site with open machine access costs far less to prepare than a narrow, sloped lot where materials must be moved manually. Excavating rocky, hardpan Nevada soils or clearing existing failing timbers increases site prep time before any base gravel can be compacted.\n\nSurcharge Loads and Drainage Engineering\nA low garden wall holds back far less lateral pressure than a wall supporting an upper driveway or swimming pool. Walls carrying heavy surcharge loads require engineered footings, increased steel rebar, structural core grouting, and extensive gravel backfill systems to relieve hydrostatic pressure during winter snowmelt.\n\nQuestions to Ask Before You Decide\nAsk your contractor whether the proposal covers necessary excavation, aggregate base compaction, behind-wall drainage systems, and site cleanup. Clarifying these items prevents unexpected cost changes once excavation begins.\n\nFor straightforward advice and a detailed estimate on building a resilient block or stone retaining wall, contact All American Masonry at (775) 673-3854 or visit allamericanmasonry.com.",
+  "datePublished": "2026-12-24"
+}

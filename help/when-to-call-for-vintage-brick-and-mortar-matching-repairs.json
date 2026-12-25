@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "When to Call for Vintage Brick and Mortar Matching Repairs",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "It is easy to put off brick repairs until loose material starts falling, but waiting can turn a localized repair into a major structural rebuild. Catching issues early saves historic masonry from permanent damage.\\n\\nWhen Professional Guidance Helps:\\n- Crumbling or sandy mortar: If mortar rubs away easily under your finger, the joint binder has degraded and can no longer seal out driving rain.\\n- Spalling brick surfaces: When brick faces flake, peel, or pop off, moisture is expanding behind the surface during cold Reno winter freezes.\\n- Step cracks along joint lines: Stair-stepping cracks through mortar indicate building settlement or pressure that needs expert assessment.\\n- Staining and white powder deposits: Persistent efflorescence shows water is traveling through the wall assembly, dissolving salts along its path.\\n- Incompatible past patches: Gray, dense cement slopped over historic joints during older repairs should be replaced before it damages surrounding units.\\n\\nCatching masonry decay early keeps your building sound and authentic. All American Masonry has worked with Washoe County home and business owners since 2004. Contact Brandon Harnes and the team at (775) 673-3854 or visit allamericanmasonry.com to arrange an estimate.",
+  "datePublished": "2026-12-24"
+}

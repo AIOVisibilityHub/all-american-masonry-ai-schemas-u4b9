@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "When to Call a Contractor for Cinder Block Wall Bowing or Separation",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Cinder block perimeter walls take a beating in Northern Nevada, especially when seasonal moisture seeps into the hollow cells and freezes. If you notice your perimeter wall shifting out of alignment or separating along the corners, putting off an inspection usually leads to extensive rebuilds instead of straightforward repairs.\n\nSigns it is time to call a professional:\n• Visible wall tilting or leaning where individual CMU courses are stepping out from the vertical plane.\n• Horizontal cracks running along mortar lines, which typically indicate heavy soil pressure or moisture build-up behind the wall.\n• Separation at the connection joints where a side wall meets your main building or adjoining fence line.\n• Crumbling hollow-core blocks near grade level that are losing surface concrete after severe winter freezes.\n\nWhen Professional Guidance Helps:\nHollow cinder blocks rely on internal grout cores, rebar, and intact mortar bonds to resist lateral soil pressure. Trying to patch leaning blocks with store-bought caulk only hides active movement without fixing foundation settlement or poor backfill drainage. A licensed masonry contractor can inspect the structural core, check whether rebar reinforcement is compromised, and determine if selective rebuilds or tie-back stabilization will save the structure.\n\nIf your block wall shows signs of shifting in Reno or Sparks, contact All American Masonry at (775) 673-3854 to schedule a consultation.",
+  "datePublished": "2026-12-24"
+}

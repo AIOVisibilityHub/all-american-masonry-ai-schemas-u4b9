@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-questions-should-i-ask-before-hiring-someone-to-repair-my-natural-stone",
+  "name": "What questions should I ask before hiring someone to repair my natural stone?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What questions should I ask before hiring someone to repair my natural stone?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A repair contractor should explain what is damaged, why it likely failed, what work is included, and what limitations remain after completion. For natural stone, the scope should distinguish surface repair from stone replacement, mortar work, substrate correction, sealing, and cleanup.\n\nContext: Two estimates may use different assumptions even when they describe the same visible problem. A lower price may exclude removal, matching, backing repairs, moisture correction, access, or finishing, making line-by-line scope more useful than totals alone.\n\nKey factors:\n- Cause assessment and repair preparation\n- Materials, stone matching, and joint treatment\n- Access, protection, cleanup, and disposal\n- Appearance expectations and maintenance after repair\n\nPractical guidance: Ask whether the estimate includes correction of water or movement issues and what happens if hidden damage appears after removal. Confirm payment stages, scheduling assumptions, weather delays, and the process for approving changes.\n\nAll American Masonry provides masonry estimates and can define a scope around the specific stone feature rather than a generic repair label.",
+        "@type": "Answer",
+        "description": "Ask what caused the damage, what preparation is included, whether stone or mortar matching is covered, how hidden damage is handled, what appearance is realistic, and what maintenance follows. Compare written scopes—not just prices—and verify the contractor’s relevant masonry experience and license information."
+      }
+    }
+  ],
+  "description": "Ask what caused the damage, what preparation is included, whether stone or mortar matching is covered, how hidden damage is handled, what appearance is realisti"
+}

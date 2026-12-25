@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Adding Stonework to an Existing Reno Home: Complete Buyer's Guide",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Adding fresh stonework to a home that already features existing masonry requires careful planning. Whether you are extending an outdoor patio, building a matching retaining wall, or continuing stone veneer across a new home addition, your new masonry needs to look like it has always been there. \n\nOverview\nNatural stone additions enhance exterior beauty and property value, but success hinges on matching color variations, quarry texture, cut profiles, and mortar composition.\n\nKey Benefits\nA seamless stone expansion preserves your home's architectural continuity, prevents disjointed curb appeal, and ensures long-term structural harmony under Northern Nevada's climate.\n\nProcess Breakdown\n1. Quarry and mineral identification: Masons inspect your original stone to source matching stone types from regional suppliers.\n2. Cut and pattern profiling: The installation pattern—whether ashlar, fieldstone, or ledgestone—is measured to match existing joint lines and surface depths.\n3. Mortar formulation: Mortar color and joint tooling are tailored so the cured bonding agent blends naturally with weathered seams.\n4. Professional installation: Experienced masons tie new structural anchors into the building envelope and lay stones with meticulous care.\n\nWhat to Prepare Before You Start\nLocate any records from prior builds or take clear, well-lit photos of your existing masonry in morning and afternoon light. Noting the age of the original stone helps masons account for natural mineral patina.\n\nFor an expert stone match in Washoe County, contact All American Masonry at (775) 673-3854 to schedule a consultation.",
+  "datePublished": "2026-12-25"
+}

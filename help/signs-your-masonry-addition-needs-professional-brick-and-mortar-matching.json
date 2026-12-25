@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Signs Your Masonry Addition Needs Professional Brick and Mortar Matching",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Planning an exterior remodel, home addition, or structural repair on an older masonry home requires balancing historic charm with modern structural standards. Attempting a quick patch or relying on mismatched materials creates jarring visual lines and weak joints. Knowing when to bring in an experienced mason ensures your investment looks original to the structure.\n\nSigns Your Project Needs Professional Material Matching:\n- A previous repair left noticeable color patches, mismatched unit sizes, or glossy grey mortar smeared across weathered red clay.\n- You are removing a window or door and need to infill the opening without leaving an obvious framed silhouette.\n- An outdoor room, garage, or kitchen addition must tie seamlessly into your original 1920s or 1930s brick facade.\n- Exterior chimney damage requires rebuilding upper courses while keeping the lower stack visually intact.\n- Foundation settling or mechanical penetrations left fractured brickwork that cannot be concealed by standard tuckpointing alone.\n\nWhat to Expect During the Process:\nProfessional material matching goes beyond flipping through modern product catalogs. An experienced local mason evaluates the original manufacturing method, surface glaze, and clay density. By sourcing appropriate salvage stock or custom-blended reproduction brick and pairing it with tailored mortar matrices, the finished repair preserves the integrity of your home. \n\nTo discuss your brick matching needs with Brandon Harnes and the licensed team at All American Masonry, call (775) 673-3854 or visit allamericanmasonry.com to get started.",
+  "datePublished": "2026-12-25"
+}

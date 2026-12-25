@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Hiring for Period-Style Masonry Detailing: Mistakes to Avoid Before You Sign",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Restoring or adding period-style masonry requires a thoughtful touch. When property owners rush into hiring, small missteps can compromise both structural integrity and historic authenticity.\n\nCommon Mistakes to Avoid:\n1. Using Modern, Incompatible Mortar: Older brick requires softer, flexible mortar mixes. Applying rigid, modern Portland cement traps water and cracks vintage brick edges. Always verify your mason formulates period-appropriate mortar.\n2. Ignoring Joint Profile Details: Vintage masonry often uses specific tooling like struck, weathered, or bead joints. Applying generic concave tooling ruins the authentic period appearance.\n3. Overlooking Brick Sourcing: Sizing, texture, and coloration varied widely in early construction. Tossing standard modern brick into an ornate pattern creates an obvious, clashing patch.\n4. Aggressive Pressure Washing: Blasting older masonry strips the hardened outer protective fire-skin of vintage brick, making it vulnerable to rapid freeze-thaw erosion.\n5. Skipping Proper Moisture Flashing: Focusing purely on surface cosmetics without correcting hidden water drainage guarantees quick joint failure.\n\nWhat to Prepare Before You Start:\nTake close-up photos of your existing decorative coursework, note any dampness after rain, and check whether prior repairs used mismatched mortar. Clear away clinging ivy or shrubs so your contractor can inspect the full surface.\n\nFor authentic period craftsmanship, call All American Masonry at (775) 673-3854 or schedule a consultation online at allamericanmasonry.com.",
+  "datePublished": "2026-12-25"
+}

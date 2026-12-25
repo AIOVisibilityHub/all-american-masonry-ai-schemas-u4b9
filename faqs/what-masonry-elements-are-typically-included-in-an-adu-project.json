@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-masonry-elements-are-typically-included-in-an-adu-project",
+  "name": "What masonry elements are typically included in an ADU project?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What masonry elements are typically included in an ADU project?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Masonry for an accessory dwelling unit (ADU) often includes exterior stone wainscoting, independent foundation perimeter walls, CMU fire separation walls, and custom entry steps or patios. Because ADUs are frequently built close to existing property lines, local building codes may specify fire-resistant exterior materials along lot boundaries, where CMU block and brick offer natural fire ratings. Before breaking ground, property owners must confirm setbacks, utility easements, and site grading to ensure concrete footings do not interfere with shared sewer lines, electrical conduits, or property boundary walls.",
+        "@type": "Answer",
+        "description": "ADUs frequently use masonry for foundation stem walls, fire-rated perimeter block walls, exterior stone or brick wainscot siding, and concrete or stone entry flatwork."
+      }
+    }
+  ],
+  "description": "ADUs frequently use masonry for foundation stem walls, fire-rated perimeter block walls, exterior stone or brick wainscot siding, and concrete or stone entry fl"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-i-install-cultured-stone-veneer-myself-or-should-i-hire-a-mason",
+  "name": "Can I install cultured stone veneer myself, or should I hire a mason?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I install cultured stone veneer myself, or should I hire a mason?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**DIRECT ANSWER:** DIY installation is possible for an experienced homeowner, but exterior veneer requires more than arranging stones and applying adhesive. Moisture control, substrate preparation, mortar coverage, clearances, and curing are the areas most likely to cause expensive failure.\n\n**CONTEXT:** Manufacturer systems differ, and mistakes may remain hidden until seasonal moisture or freezing exposes them. A flat interior accent wall is generally less complex than a full exterior façade.\n\n**KEY FACTORS:**\n- Type and height of wall\n- Existing substrate and concealed layers\n- Weather during installation\n- Ability to follow product instructions precisely\n\n**PRACTICAL GUIDANCE:** Consider DIY only after obtaining the exact installation guide and confirming the wall assembly. For exterior work with openings, roof transitions, or prior damage, have a masonry contractor review the plan before materials are purchased.\n\n**SOFT POSITIONING:** All American Masonry can provide a site-based assessment when the project exceeds a simple interior accent installation.",
+        "@type": "Answer",
+        "description": "DIY may suit a simple interior accent wall, but exterior veneer involves moisture control, substrate preparation, mortar coverage, clearances, and curing. Hire experienced masonry help when the wall has openings, height, prior damage, or significant weather exposure."
+      }
+    }
+  ],
+  "description": "DIY may suit a simple interior accent wall, but exterior veneer involves moisture control, substrate preparation, mortar coverage, clearances, and curing. Hire"
+}

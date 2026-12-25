@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Mistakes to Avoid When Planning a Historic Facade Repair Project",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Historic facade restoration is an investment in your building's lifespan and character. Making the wrong choices early on can result in costly rework or irreversible damage to irreplaceable architectural masonry.\\n\\nCommon Mistakes to Avoid:\\n- Selecting low-bid contractors without historic experience: General masonry skills do not automatically translate to working on delicate vintage building materials and lime-based systems.\\n- Pressure washing with aggressive high-pressure equipment: Blasting vintage masonry strips off the hard-baked protective outer crust of bricks, leaving them vulnerable to fast deterioration.\\n- Sealing exterior walls with non-breathable waterproof coatings: Trapping moisture within exterior brick assemblies leads to extensive hidden rot and severe freeze-thaw spalling during Northern Nevada winters.\\n- Failing to address roof drainage and flashing issues first: Repairing facade masonry before fixing leaking gutters or cracked parapet caps means water will quickly ruin the new work.\\n- Discarding salvageable architectural components: Tossing original carved stone or specialty bricks instead of having skilled masons rebuild and repoint them erodes historical authenticity.\\n\\nWhat to Do Next:\\nProtect your property by teaming up with experienced craftsmen who respect architectural heritage. Brandon Harnes and the team at All American Masonry offer free project consultations across Washoe County. Call (775) 673-3854 or visit allamericanmasonry.com to get started.",
+  "datePublished": "2026-12-24"
+}

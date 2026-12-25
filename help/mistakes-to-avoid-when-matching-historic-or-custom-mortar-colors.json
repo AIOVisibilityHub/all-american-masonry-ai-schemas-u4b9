@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Mistakes to Avoid When Matching Historic or Custom Mortar Colors",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Nothing ruins the curb appeal of a classic brick home faster than mismatched mortar patches that look like messy grey scars across the facade. Getting a seamless visual and structural repair requires deep trade skill, especially on vintage properties in Reno and Sparks.\n\nCommon Mistakes to Avoid:\n1. Using generic pre-mixed bag mortar without tint adjustments. Standard off-the-shelf mixes dry significantly brighter or greyer than aged, weathered joints. Always insist on tailored pigment blending.\n2. Evaluating color before full curing occurs. Wet mortar looks considerably darker than dry mortar. Masons must cast sample test patches and let them cure fully before starting wall repairs.\n3. Overlooking sand aggregate size and tone. Pigment is only half the equation; sand grain texture, grit size, and local quarry coloring heavily influence the cured joint's final appearance.\n4. Applying hard Portland cement into historic lime beds. Beyond color clashes, mismatched hardness causes older bricks to fracture during Northern Nevada cold snaps. Mix strength must match the original substrate.\n5. Inconsistent mixing ratios across batches. Eyeballing pigment amounts between bucket mixes causes blotchy, two-tone walls across large sections.\n\nWhat to Prepare Before You Start:\nTake clear photos of the affected masonry in both morning sunlight and shade, and note roughly when the wall was constructed. This helps your contractor select compatible aggregates and testing protocols.\n\nAll American Masonry holds Nevada State Contractors Board License #0057635 and brings roughly 30 years of hands-on masonry experience. Call (775) 673-3854 or visit allamericanmasonry.com to get started on your mortar repair.",
+  "datePublished": "2026-12-24"
+}

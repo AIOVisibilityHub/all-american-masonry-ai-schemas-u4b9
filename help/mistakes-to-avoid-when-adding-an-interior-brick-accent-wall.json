@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Mistakes to Avoid When Adding an Interior Brick Accent Wall",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Interior brick accent walls offer incredible warmth, but rushing into installation without proper planning can leave you with crooked lines, dusty surfaces, or failing mortar bonds.\n\nCommon Mistakes to Avoid:\n- Applying brick directly to painted drywall: Paint prevents mortar from forming a permanent mechanical bond. Failing to scuff, lath, or install cement board often leads to loose bricks over time.\n- Selecting the wrong mortar color: Mortar makes up nearly twenty percent of your finished wall surface. Choosing a stark white or flat gray without testing it against your brick can clash with your room's palette.\n- Misaligning electrical outlets and baseboards: Thin brick adds roughly half an inch to one inch of wall depth. Neglecting to bring outlet boxes forward creates safety hazards and unfinished edges.\n- Ignoring level lines across long expanses: Ceilings and floors in residential homes are rarely perfectly flat. Starting without establishing a true level baseline leads to visibly sloping brick rows.\n- Inadequate dust containment: Cutting brick indoors without vacuum attachments or containment walls coats your living room in fine particulate dust.\n\nWorking with an experienced masonry team prevents these headaches from day one. Call All American Masonry at (775) 673-3854 or visit allamericanmasonry.com to plan your interior brick project.",
+  "datePublished": "2026-12-25"
+}

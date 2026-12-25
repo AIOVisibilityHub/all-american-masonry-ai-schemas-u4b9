@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Cultured Stone Veneer on Northern Nevada Homes: Signs It Is Time to Call a Professional",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Manufactured stone veneer is built to deliver the timeless look of natural rock without the heavy structural footings, but everyday wear, settling, or improper initial installation can lead to noticeable issues. In Northern Nevada, fluctuating temperatures test the bond between mortar and wall sheathing every single winter. Recognizing the warning signs early keeps minor veneer problems from turning into costly wall damage.\n\nWhen to Call a Masonry Expert\n- Hollow sounds when tapped: If knocking gently on a stone sounds hollow rather than solid, the mortar bond behind it has likely failed.\n- Hairline cracks spreading along joint lines: Cracks in the mortar joints let rain and melting snow seep behind neighboring stones, creating freeze-thaw expansion that loosens surrounding units.\n- Efflorescence or chalky white staining: White mineral deposits running down your stone face often point to moisture trapped behind the wall assembly that needs immediate attention.\n- Loose or shifting corner pieces: Corner stones take extra impact and movement; once they detach, surrounding fieldstones quickly follow.\n- Water stains on interior drywall: Moisture penetrating an exterior stone facade without a proper drainage plane can travel right into your framing.\n\nAddressing loose veneer early prevents structural sheathing damage and preserves your home's exterior appeal. If you notice cracking, loose stones, or moisture stains, contact All American Masonry at (775) 673-3854 or visit allamericanmasonry.com to arrange a site evaluation.",
+  "datePublished": "2026-12-24"
+}

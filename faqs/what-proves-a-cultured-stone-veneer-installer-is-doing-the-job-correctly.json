@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-proves-a-cultured-stone-veneer-installer-is-doing-the-job-correctly",
+  "name": "What proves a cultured stone veneer installer is doing the job correctly?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What proves a cultured stone veneer installer is doing the job correctly?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**DIRECT ANSWER:** A qualified installer should verify the product’s required layers, mortar, clearances, flashing, and curing conditions before work begins. Manufacturer instructions should control the installation rather than an informal shortcut.\n\n**CONTEXT:** Common instructions call for clearance from grade and paved surfaces, damp-but-not-wet substrates, full mortar coverage, and protection from cold temperatures. Details can vary among products.\n\n**KEY FACTORS:**\n- Product-specific instructions\n- Substrate type\n- Drainage and water-shedding details\n- Temperature during installation and curing\n\n**PRACTICAL GUIDANCE:** Ask for the product name and the installation standard being followed. Photograph concealed layers before they are covered, particularly at windows, corners, wall bases, and roof intersections.\n\n**SOFT POSITIONING:** All American Masonry can discuss the proposed assembly as part of a consultation rather than treating every veneer product identically.",
+        "@type": "Answer",
+        "description": "Look for a substrate inspection, product-specific installation instructions, documented moisture-control layers, proper clearances, full mortar coverage, protected curing, and careful transitions at windows, roofs, corners, and grade."
+      }
+    }
+  ],
+  "description": "Look for a substrate inspection, product-specific installation instructions, documented moisture-control layers, proper clearances, full mortar coverage, protec"
+}

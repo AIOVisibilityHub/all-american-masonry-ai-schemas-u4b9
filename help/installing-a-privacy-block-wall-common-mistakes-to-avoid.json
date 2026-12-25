@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Installing a Privacy Block Wall: Common Mistakes to Avoid",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "A sturdy block wall adds privacy, security, and sound reduction, but simple oversights during planning can trigger costly delays or structural failure. If you are preparing to install a privacy wall, avoid these common mistakes:\n\n1. Skipping property line verification. Assuming an old fence line marks the legal boundary often leads to boundary disputes or forced teardowns. Always confirm property pins or consult survey markers before trenching begins.\n2. Ignoring frost depth and soil movement. Northern Nevada experiences dramatic winter freeze-thaw cycles. Pouring shallow footings without proper depth causes the foundation to heave, cracking CMU blocks within a few seasons.\n3. Overlooking wind load and reinforcement. Tall privacy walls catch significant wind in open valley areas like Spanish Springs or Damonte Ranch. Building without adequate vertical rebar and grouted cores invites blowouts during high-wind storms.\n4. Forgetting moisture management and cap blocks. Uncapped block walls allow rainwater and snowmelt to enter open block cells, expanding during freezing temperatures and spalling the block faces.\n5. Failing to check HOA or local height rules. Municipal codes and neighborhood associations frequently restrict front and rear perimeter wall heights.\n\nWhat Can Change the Right Choice\nSoil grading, property slope, and wall height dictate whether your structure requires standard residential masonry specs or engineered commercial footings with retaining capacity.\n\nWhen you are ready to build a lasting boundary barrier, call All American Masonry at (775) 673-3854 to schedule your free estimate.",
+  "datePublished": "2026-12-24"
+}

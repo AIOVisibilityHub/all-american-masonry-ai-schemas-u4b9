@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Signs It Is Time to Upgrade Your Fireplace Facade with Cultured Stone",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "An outdated or worn fireplace surround can diminish your entire living area. Knowing when an update makes practical and visual sense helps you plan the project before minor issues turn into structural headaches.\n\nSigns It Is Time to Call a Professional\n- Outdated materials: Tired brick, discolored drywall, or damaged tile from decades past make rooms feel dark and neglected.\n- Loose or cracked surface pieces: Gaps, crumbling grout lines, or unstable mantle elements signal settling or failing adhesive layers.\n- Inefficient heat management: Older facades often show heat scorching or soot stains, indicating poor material selection for fireplace surrounds.\n- Converting your fireplace unit: Switching from wood-burning to a modern gas insert is the natural time to redesign the surround with cultured stone for a cohesive look.\n\nReplacing an old facade with custom cultured stone veneer provides enduring visual appeal and warmth without the heavy structural weight of full-bed natural stone. Brandon Harnes and the crew at All American Masonry provide personalized planning and meticulous craftsmanship across Washoe County. Call (775) 673-3854 to request an estimate on your fireplace remodel.",
+  "datePublished": "2026-12-24"
+}

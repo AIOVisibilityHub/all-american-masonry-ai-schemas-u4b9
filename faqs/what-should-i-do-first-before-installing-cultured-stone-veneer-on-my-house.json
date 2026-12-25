@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-i-do-first-before-installing-cultured-stone-veneer-on-my-house",
+  "name": "What should I do first before installing cultured stone veneer on my house?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I do first before installing cultured stone veneer on my house?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**DIRECT ANSWER:** Start by confirming the wall is structurally sound, identifying the veneer manufacturer, and checking whether the surface requires a water-resistive barrier, metal lath, scratch coat, or direct mortar application. Do not install over loose paint, damaged sheathing, active leaks, or unstable masonry.\n\n**CONTEXT:** Exterior veneer is a layered system, not simply stone glued to a wall. Manufacturer instructions commonly distinguish wood-framed walls from concrete, masonry, and stucco substrates.\n\n**KEY FACTORS:**\n- Substrate and existing finish\n- Exterior versus interior location\n- Water drainage and flashing\n- Stone profile, joint style, and manufacturer requirements\n\n**PRACTICAL GUIDANCE:** Photograph the wall, disclose previous repairs, and gather the product name before requesting an estimate. For All American Masonry, a site review can clarify whether repair, preparation, or full installation is appropriate.\n\n**SOFT POSITIONING:** This preparation is especially relevant for homes in Reno, Sparks, and surrounding Washoe County.",
+        "@type": "Answer",
+        "description": "First, identify the substrate, inspect for movement or moisture, and follow the veneer manufacturer’s installation system. Exterior wood-framed walls may need water-resistive barriers, lath, and a scratch coat, while sound masonry may qualify for a different preparation method."
+      }
+    }
+  ],
+  "description": "First, identify the substrate, inspect for movement or moisture, and follow the veneer manufacturer’s installation system. Exterior wood-framed walls may need w"
+}

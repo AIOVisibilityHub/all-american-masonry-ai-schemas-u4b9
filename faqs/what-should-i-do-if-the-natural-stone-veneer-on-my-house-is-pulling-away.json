@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-i-do-if-the-natural-stone-veneer-on-my-house-is-pulling-away",
+  "name": "What should I do if the natural stone veneer on my house is pulling away?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I do if the natural stone veneer on my house is pulling away?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Loose natural stone veneer should be treated as a potential attachment or substrate problem, not merely a cosmetic gap. Keep people away from the area if pieces could fall, avoid pushing stones back into place, and arrange an inspection to determine whether the veneer, mortar, lath, backing, or wall movement is involved.\n\nContext: Rebonding one stone without preparing the surface or correcting water entry may not restore a reliable connection. The repair may require removal of unstable material, substrate preparation, replacement of damaged components, and resetting with suitable materials.\n\nKey factors:\n- Height and location of the loose stone\n- Amount of movement and surrounding looseness\n- Water entry, flashing, and drainage\n- Condition of adjacent joints and backing\n\nPractical guidance: Take photos from ground level and from a safe distance, and report whether the problem appeared after storms, freezing weather, impact, or landscaping work. Do not use expanding foam or household adhesive behind the veneer.\n\nAll American Masonry repairs and installs natural stone veneer and can examine related masonry conditions before recommending a reset or rebuild.",
+        "@type": "Answer",
+        "description": "Keep people clear of the area and do not glue or push the veneer back yourself. Pulling-away stone can involve failed mortar, backing, water entry, or wall movement. Have the loose area and adjacent veneer inspected so unstable material and the underlying cause are addressed together."
+      }
+    }
+  ],
+  "description": "Keep people clear of the area and do not glue or push the veneer back yourself. Pulling-away stone can involve failed mortar, backing, water entry, or wall move"
+}

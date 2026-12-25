@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Common Mistakes Homeowners Make When Installing Natural Stone Garden Walkways",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Natural stone garden paths should feel like a permanent part of your landscape, but skipping vital prep work often leaves homeowners with crooked slabs and washed-out borders. Before breaking ground on your yard walkway, keep these common errors in mind.\n\nCommon Mistakes to Avoid:\n- Inadequate base excavation: Laying flagstones directly over native garden topsoil guarantees shifting and settling after the first heavy rain. Always dig down to install a compacted crushed aggregate base.\n- Leaving out weed barrier fabric: Skipping heavy-duty geotextile fabric allows garden soil to mix with your gravel subgrade, weakening stability and letting aggressive weeds sprout through joints.\n- Forgetting edge restraints: Paths without solid edging creep outward over time as foot traffic pushes loose stone into lawn borders. Anchor borders securely to lock materials in place.\n- Inconsistent stepping spacing: Placing stones with random, uncomfortable stride gaps makes walking awkward. Lay stones matching natural human gait lengths.\n- Poor drainage planning: Running a stone walkway through low lawn depressions without cross-drainage turns the path into a seasonal creek during snowmelt.\n\nWhat to Prepare Before You Start\nMark your desired route with garden hoses or marking paint, observe where runoff flows after rain, and check yard grades. Professional masons evaluate these factors to build durable pathways that handle local soil movement.\n\nFor expert pathway planning from a licensed team serving Reno and Sparks, call All American Masonry at (775) 673-3854 or reach out online at allamericanmasonry.com.",
+  "datePublished": "2026-12-24"
+}

@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Hiring a Cultured Stone Veneer Contractor: Questions to Ask Before You Decide",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Adding cultured stone veneer can completely change the exterior curb appeal or interior hearth of your home, but picking the right contractor determines whether those stones stay anchored through decades of Sierra Nevada seasons. Before you sign an agreement or make a deposit, there are essential questions you should ask to make sure your installer understands the technical demands of manufactured stone.\n\nQuestions to Ask Before You Decide\n- What experience do you have with Washoe County freeze-thaw cycles? Manufactured stone must be backed with proper moisture drainage and temperature-appropriate mortar so water does not freeze behind units and cause popping.\n- Are you a fully licensed masonry contractor? General handymen often take on stone veneer jobs without carrying a dedicated C-18 masonry license or appropriate liability coverage.\n- How do you prepare the substrate wall? Ask whether your specific wall type requires self-furring metal lath, two layers of water-resistive barrier, or specific scratch coats before stone placement.\n- Do you provide written consultations and project scopes? A reputable team will walk your site, inspect your wall lines, and provide clear details about prep work and site cleanup.\n\nTaking time to verify licensing and prep techniques protects your investment against moisture intrusion and loose stones. When you want reliable guidance on your residential or commercial project, reach out to Brandon Harnes and the team at All American Masonry at (775) 673-3854 to schedule a consultation.",
+  "datePublished": "2026-12-24"
+}

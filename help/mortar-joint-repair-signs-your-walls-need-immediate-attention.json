@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Mortar Joint Repair: Signs Your Walls Need Immediate Attention",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Mortar joints hold masonry units in place while cushioning individual blocks against natural settlement and environmental stress. When seams begin cracking or eroding, water infiltrates the inner wall, causing structural instability across residential and commercial properties in Washoe County.\n\nWhen Professional Guidance Helps:\n- Stair-step cracking across joints: Stepped cracks running diagonally through mortar seams often indicate soil settlement, wind shear, or freeze-thaw shifting that requires fast joint stabilization.\n- Deep joint erosion on exposed walls: Windblown dirt and driving rain hollow out mortar beds, exposing brick or block edges to weather damage.\n- Efflorescence blooms: White powdery salt deposits leaching across joints signal ongoing water movement inside the masonry assembly.\n- Cracking along perimeter block walls: Retaining walls and CMU perimeter fences in neighborhoods like Somersett or ArrowCreek face lateral soil pressure that ruptures aged joints.\n- Chimney seam separation: Chimneys take the brunt of severe storms; cracked mortar collars or flue seams require prompt intervention to prevent interior leaks.\n\nWhat Can Change the Right Choice:\nA freestanding garden wall faces different structural stresses than an exterior load-bearing wall or chimney stack. The depth of deterioration and localized moisture exposure determine whether targeted joint cutting and repointing suffices or whether partial rebuilding is necessary.\n\nAll American Masonry has delivered reliable masonry repairs across Reno, Sparks, and Verdi since 2004 under owner Brandon Harnes. Reach our team at (775) 673-3854 to schedule a prompt consultation.",
+  "datePublished": "2026-12-24"
+}

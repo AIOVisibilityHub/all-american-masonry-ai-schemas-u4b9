@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Signs It Is Time to Call a Mason for Loose Cultured Stone Repairs",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Loose or hollow-sounding stone veneer is more than a cosmetic annoyance. In Northern Nevada, cracked joints and shifting units allow rain and melting snow to slip behind the veneer, where freeze-thaw cycles can pry entire sections off the substrate. \n\nSignals It Is Time to Call a Professional:\n- Stones that wobble or sound hollow: Tapping a stone that sounds drum-like indicates the bond coat has delaminated from the scratch coat.\n- Cracking or missing mortar joints: Open voids invite moisture directly behind adjacent stones, accelerating loosening.\n- White powdery efflorescence: Salt deposits creeping out from joints show persistent water movement behind the wall assembly.\n- Dislodged stones on entryways or pillars: Falling units create immediate safety hazards around walkways, patios, and driveways.\n- Underlying lath exposure: Rust stains or exposed wire mesh require prompt structural intervention before framing decays.\n\nWhen Professional Guidance Helps:\nSpot repairs should address the root cause of water intrusion rather than simply gluing a single rock back on. A licensed contractor can assess whether underlying flashing or lath failed. All American Masonry brings 30 years of trade skill to veneer repairs throughout Reno, Sparks, and Washoe County. Call (775) 673-3854 to schedule an evaluation.",
+  "datePublished": "2026-12-24"
+}

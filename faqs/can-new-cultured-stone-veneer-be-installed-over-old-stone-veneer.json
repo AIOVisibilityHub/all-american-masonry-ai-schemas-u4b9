@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-new-cultured-stone-veneer-be-installed-over-old-stone-veneer",
+  "name": "Can new cultured stone veneer be installed over old stone veneer?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can new cultured stone veneer be installed over old stone veneer?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**DIRECT ANSWER:** Yes, but the contractor should identify whether the existing veneer can be removed without damaging the substrate and where replacement layers are required. Reusing the wall may be practical only if it remains sound and compatible with the new system.\n\n**CONTEXT:** Demolition can reveal damaged sheathing, deteriorated lath, poor bonding, or trapped moisture. Installing new veneer over an unknown failed assembly can repeat the original problem.\n\n**KEY FACTORS:**\n- Existing veneer bond and movement\n- Condition of the substrate\n- Removal damage and disposal\n- New product requirements\n\n**PRACTICAL GUIDANCE:** Ask for two options: removal and full reconstruction, and selective removal with repair if feasible. Photograph concealed conditions during demolition and approve any scope change before rebuilding.\n\n**SOFT POSITIONING:** All American Masonry handles veneer replacement and related masonry repairs when an older installation has failed.",
+        "@type": "Answer",
+        "description": "Sometimes, but only after confirming the old veneer and substrate are stable, clean, and compatible with the new system. Removal may expose moisture or damaged layers, so request separate pricing for full removal and selective repair."
+      }
+    }
+  ],
+  "description": "Sometimes, but only after confirming the old veneer and substrate are stable, clean, and compatible with the new system. Removal may expose moisture or damaged"
+}

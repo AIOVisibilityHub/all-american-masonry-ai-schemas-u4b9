@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Common Mistakes Homeowners Make When Patching Cultured Stone Veneer",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Patching cultured stone seems straightforward, but minor oversights often result in moisture damage, falling pieces, and mismatched walls. When repairing manufactured stone veneer, steering clear of these common missteps protects your property.\n\nCommon Mistakes to Avoid:\n- Using standard hardware-store adhesive instead of masonry mortar: Construction glues turn brittle under extreme weather swings. Always anchor stone using an appropriate cementitious setting bed.\n- Ignoring underlying water barriers: Gluing a loose stone over torn building paper or rusted lath traps existing water inside the wall. Inspect the moisture membrane before mounting replacement pieces.\n- Forgetting to match mortar texture and color: New gray mortar beside aged, weathered joints creates an unsightly checkerboard effect. Take time to blend custom color pigments to match existing grout lines.\n- Setting dry stones into dry mortar: Dry cultured stone rapidly sucks water out of fresh mortar, starving the chemical cure and weakening adhesion. Lightly moisten the stone back before setting.\n- Overlooking joint sealant and drainage gaps: Packing mortar tight against rooflines or hard ground blocks necessary drainage paths, forcing runoff into the wall cavity.\n\nWhat Can Change the Right Choice:\nSubstrate condition, wall exposure, and matching stone availability determine whether you can simply re-adhere a few pieces or need a wider section rebuilt. For durable repairs that hold tight through local weather changes, call All American Masonry at (775) 673-3854.",
+  "datePublished": "2026-12-24"
+}

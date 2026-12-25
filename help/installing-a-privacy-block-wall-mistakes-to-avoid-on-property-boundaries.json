@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Installing a Privacy Block Wall: Mistakes to Avoid on Property Boundaries",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "A masonry block wall is one of the most durable boundary investments you can make, but building on property lines requires careful technical and logistical planning. Avoiding common mistakes ensures your privacy barrier stands strong against severe Washoe County winds without creating neighbor disputes or costly code violations.\n\nCommon Mistakes to Avoid\n- Building Without a Property Survey: Assuming a fence line matches your legal lot boundary is a frequent pitfall; building even a few inches over the line can force an expensive teardown.\n- Underestimating Footing Depth: Northern Nevada winters bring freezing soil temperatures; shallow footings without proper depth crack and heave when moisture freezes beneath them.\n- Skipping Vertical Steel Reinforcement: Concrete blocks alone cannot resist lateral earth or high wind pressure; omitting tied rebar and grouted cells leads to leaning and structural failure.\n- Ignoring Drainage on Sloped Lots: Block walls act as dams against runoff; failing to install weep holes or gravel backfill behind retaining sections traps water that deteriorates mortar.\n- Forgetting HOA and Municipal Height Caps: Most jurisdictions restrict front yard and rear yard wall heights; building without checking local covenants invites fines and permit rejections.\n\nWhat to Do Next\nBuilding a durable privacy wall requires proper engineering, clean mortar work, and deep footings. Contact All American Masonry at (775) 673-3854 or visit allamericanmasonry.com to discuss your property boundary needs with a licensed C-18 contractor.",
+  "datePublished": "2026-12-24"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/is-it-safe-to-keep-using-a-natural-stone-fireplace-with-cracks-or-loose-pieces",
+  "name": "Is it safe to keep using a natural stone fireplace with cracks or loose pieces?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is it safe to keep using a natural stone fireplace with cracks or loose pieces?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A natural stone fireplace or hearth should be evaluated differently from a decorative wall because heat, fire exposure, joints, clearances, and supporting masonry affect the repair approach. Stop using the fireplace if stone is loose, severely cracked, spalling, or shedding pieces until the condition is assessed.\n\nContext: Surface discoloration may be cosmetic, but through-stone cracking, failed joints, or deteriorated masonry can affect stability and safe operation. Heat-resistant repair materials are not interchangeable with ordinary exterior fillers or sealers.\n\nKey factors:\n- Whether damage is in the hearth, firebox, surround, chimney, or veneer\n- Heat exposure and evidence of spalling\n- Loose stones or deteriorated mortar\n- Moisture entry from the chimney or exterior wall\n\nPractical guidance: Photograph the fireplace unused and identify when cracking or spalling began. Do not paint, caulk, or seal heated surfaces without confirming product suitability and the complete repair plan.\n\nAll American Masonry builds and repairs custom fireplaces, hearths, chimneys, natural stone veneer, and related masonry in residential and commercial properties.",
+        "@type": "Answer",
+        "description": "Not automatically. Stop using it if stone is loose, severely cracked, spalling, or shedding material, and have the fireplace or hearth assessed. Heat, chimney moisture, failed joints, and structural support can change the repair method, so ordinary filler or sealer may be unsuitable."
+      }
+    }
+  ],
+  "description": "Not automatically. Stop using it if stone is loose, severely cracked, spalling, or shedding material, and have the fireplace or hearth assessed. Heat, chimney m"
+}

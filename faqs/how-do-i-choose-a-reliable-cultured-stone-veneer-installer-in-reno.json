@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-i-choose-a-reliable-cultured-stone-veneer-installer-in-reno",
+  "name": "How do I choose a reliable cultured stone veneer installer in Reno?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I choose a reliable cultured stone veneer installer in Reno?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**DIRECT ANSWER:** Verify the contractor’s current license, relevant masonry experience, insurance, written scope, and references for comparable veneer projects. For exterior work, ask specifically about moisture management and cold-weather curing.\n\n**CONTEXT:** A general remodeling background does not necessarily demonstrate experience with manufactured stone systems. The installer should be able to explain substrate preparation and product instructions clearly.\n\n**KEY FACTORS:**\n- Current Nevada contractor licensing\n- Similar completed projects\n- Written installation method\n- Warranty and change-order terms\n\n**PRACTICAL GUIDANCE:** Request the license number and check it through the appropriate Nevada licensing channel, then ask for photos or references showing comparable walls. Avoid relying on reviews alone when the proposal omits technical details.\n\n**SOFT POSITIONING:** All American Masonry identifies itself as a Nevada-licensed C-18 masonry contractor, license #0057635, serving Reno, Sparks, and Washoe County.",
+        "@type": "Answer",
+        "description": "Check current Nevada licensing, comparable masonry experience, insurance, references, a detailed scope, moisture-control plans, and cold-weather procedures. All American Masonry identifies its Nevada C-18 license as #0057635."
+      }
+    }
+  ],
+  "description": "Check current Nevada licensing, comparable masonry experience, insurance, references, a detailed scope, moisture-control plans, and cold-weather procedures. All"
+}

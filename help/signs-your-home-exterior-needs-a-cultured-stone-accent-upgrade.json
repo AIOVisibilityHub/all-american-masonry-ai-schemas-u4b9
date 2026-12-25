@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Signs Your Home Exterior Needs a Cultured Stone Accent Upgrade",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Exterior siding, stucco, and entryways take severe beatings from winter storms and high summer sun. Recognizing when your exterior surfaces need a durable masonry accent helps maintain property value and curb appeal.\n\nSigns It Is Time to Call a Professional\n- Weathered or deteriorating siding: Fading stucco, rotting trim, or peeling paint near ground level indicate high moisture exposure that stone veneer handles far better.\n- Flat, uninspired curb appeal: Homes with vast expanses of plain siding often lack architectural character that front-entry stone wainscoting instantly provides.\n- Transition zone wear: Areas where walls meet patios or driveways frequently suffer impact and splash damage, making stone accents a durable protective shield.\n- Pre-sale exterior upgrades: Homeowners preparing to sell often add stone accent pillars or facade bands to elevate listing photographs and buyer impressions.\n\nCultured stone gives you the texture and visual weight of natural rock without the need for reinforced foundation footings. All American Masonry brings decades of hands-on masonry experience to residential projects across Reno and Sparks. Call (775) 673-3854 to explore exterior accent wall options with our team.",
+  "datePublished": "2026-12-24"
+}

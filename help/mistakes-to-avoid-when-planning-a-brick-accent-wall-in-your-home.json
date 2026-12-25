@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Mistakes to Avoid When Planning a Brick Accent Wall in Your Home",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Adding an interior brick accent wall transforms your room, but planning oversights can complicate the installation or compromise the finished look. Keeping these missteps in mind helps ensure your project runs smoothly from start to finish.\n\nCommon Mistakes to Avoid:\n1. Neglecting electrical box extensions: Failing to adjust electrical switch and outlet boxes forward means your covers will not sit flush once brick depth is added.\n2. Overlooking floor weight and support: While thin brick is lighter than full brick, tall accent walls still add dead load that must be planned against your subfloor framing.\n3. Choosing the wrong mortar color: Mortar makes up roughly twenty percent of the visible wall surface. Test sample boards first to confirm the joint tone complements your room.\n4. Skipping wall surface preparation: Installing brick over slick, painted drywall without mechanical fasteners or proper bonding substrate risks debonding.\n5. Inconsistent joint spacing: Uneven lines across an eye-level indoor wall stand out immediately. Professional spacers and skilled hands make all the difference.\n\nQuestions to Ask Before You Decide:\nAsk your contractor about their surface preparation methods, dust management during cutting, and cleanup procedures. For expert design and installation in Reno, reach out to All American Masonry at (775) 673-3854.",
+  "datePublished": "2026-12-24"
+}

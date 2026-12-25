@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Choosing Mortar Joint Tuckpointing: Practical Mistakes to Avoid",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "When mortar joints crumble or blocks develop hairline splits, property owners often look for quick fixes. However, using the wrong materials or rushed methods can cause long-term structural distress across your masonry installations.\n\nCommon Mistakes to Avoid:\n• Using mortar that is too hard for the existing masonry: Packing modern, high-strength Portland cement into softer, vintage block joints causes the block edges to break under thermal expansion. Mortar must always be slightly softer than the surrounding block.\n• Caulking over deteriorating mortar joints: Applying elastomeric caulk over failing joints traps groundwater inside the masonry wall, causing accelerated winter spalling. Always grind out degraded joint material and repoint with breathable mortar.\n• Grinding out joints too shallow: Simply skim-coating mortar into a quarter-inch recess leads to premature bond failure. Joints must be cut back cleanly to solid mortar before repointing.\n• Ignoring color and sand texture matching: Using random pre-mixed gray mortar leaves patchy, unsightly seams across your wall. Professional joint repair requires precise aggregate blending.\n• Washing fresh joints with aggressive acid solutions: Using harsh muriatic acid washes on fresh block work can permanently burn the masonry surface and weaken new bonds.\n\nWhen you need precise tuckpointing and mortar matching for your home or business in Reno or Sparks, call All American Masonry at (775) 673-3854.",
+  "datePublished": "2026-12-24"
+}

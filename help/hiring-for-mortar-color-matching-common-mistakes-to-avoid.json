@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Hiring for Mortar Color Matching: Common Mistakes to Avoid",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Tuckpointing looks deceptive on home renovation shows, but matching mortar is one of the most technical tasks in masonry. A sloppy patch job stands out like mismatched paint on a sports car, and worse, the wrong mix can physically crack your original brickwork. Before you hire a contractor or attempt a quick cosmetic touch-up, keep an eye out for these frequent missteps.\n\nCommon Mistakes to Avoid:\n- Using Pre-Mixed Gray Bags Off the Shelf: Factory mixes rarely match aged masonry. Regional sand colors, lime content, and decades of weathering dictate the true shade. Always insist on custom test batches dried in real sunlight.\n- Installing Mortar That Is Too Hard: Modern Portland-heavy mortars cure far harder than vintage brick. When temperature shifts happen, the historic bricks snap instead of the joint flexing. Balance compressive strength with original material softness.\n- Ignoring Joint Depth Preparation: Smearing thin skim coats over crumbling material guarantees early failure. Proper repair requires grinding or raking back deteriorated joints cleanly to solid bedding.\n- Failing to Account for Wet Versus Cured Color: Mortar looks significantly darker when wet. A hasty contractor who approves color while wet risks leaving you with chalky, glaring seams once fully cured.\n- Overlooking Local Weather Conditions: Applying fresh mix during freezing Northern Nevada nights stops hydration and leaves joints powdery.\n\nAll American Masonry brings thirty years of hands-on field trade experience to every repair across Washoe County. Call (775) 673-3854 to discuss your restoration with our licensed crew.",
+  "datePublished": "2026-12-24"
+}

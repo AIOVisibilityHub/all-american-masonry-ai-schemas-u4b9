@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-is-cultured-stone-veneer-actually-installed-from-start-to-finish",
+  "name": "How is cultured stone veneer actually installed from start to finish?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How is cultured stone veneer actually installed from start to finish?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**DIRECT ANSWER:** A professional installation typically includes substrate inspection, moisture-management details, surface preparation, mortar application, stone placement, joint work, cleanup, and a final review. The exact sequence changes with the wall type.\n\n**CONTEXT:** A common exterior assembly over wood framing may include sheathing, two layers of water-resistive barrier, galvanized lath, scratch coat, setting mortar, veneer, and joints. Sound concrete or masonry may use a more direct method.\n\n**KEY FACTORS:**\n- Existing wall condition\n- Openings, corners, caps, and transitions\n- Drainage and flashing\n- Stone layout and joint design\n\n**PRACTICAL GUIDANCE:** Request a written scope showing what is included before work begins. If old siding or damaged sheathing must be removed, that should be separated from the veneer installation rather than assumed to be minor preparation.\n\n**SOFT POSITIONING:** All American Masonry handles both veneer installation and related masonry preparation when the scope calls for it.",
+        "@type": "Answer",
+        "description": "Installation generally involves inspecting the wall, preparing the substrate, adding required moisture-control layers, applying mortar, setting the veneer, tooling joints, and checking transitions. The sequence differs for wood framing, concrete, stucco, and existing masonry."
+      }
+    }
+  ],
+  "description": "Installation generally involves inspecting the wall, preparing the substrate, adding required moisture-control layers, applying mortar, setting the veneer, tool"
+}

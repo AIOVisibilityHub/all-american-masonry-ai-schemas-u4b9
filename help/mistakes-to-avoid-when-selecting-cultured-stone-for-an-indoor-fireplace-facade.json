@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Mistakes to Avoid When Selecting Cultured Stone for an Indoor Fireplace Facade",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Upgrading your fireplace with manufactured stone veneer creates an eye-catching centerpiece, but small oversights during planning can leave you with mismatched colors, messy joints, or installation delays.\n\nCommon Mistakes to Avoid:\n- Overlooking Pattern and Color Mix: Laying stones directly from one box can cluster matching shades together. Masons blend pieces from several boxes simultaneously to distribute tones naturally.\n- Skipping Corner Pieces: Using flat stones at outside wall corners leaves exposed raw edges. Ordering specialized L-shaped corner units gives the authentic appearance of solid masonry blocks.\n- Installing Directly Over Drywall: Cultured stone needs a rigid, non-flexible substrate like cement board or wire lath with a scratch coat. Mortaring directly to painted wallboard causes detachment.\n- Choosing the Wrong Profile for Mantels: Extra-thick, rugged fieldstone styles can project too far past a slim mantle or hearth extension. Match the stone profile depth to your woodwork.\n- Neglecting Non-Combustible Clearance Guidelines: Heat output from wood or gas inserts requires specific clearances between the firebox opening and combustible framing or mantels.\n\nA proper stone facade requires experienced hands to ensure safety and clean lines. All American Masonry handles custom indoor and outdoor stone fireplaces across Reno and Sparks. Reach out at (775) 673-3854 or visit https://allamericanmasonry.com to get started.",
+  "datePublished": "2026-12-24"
+}

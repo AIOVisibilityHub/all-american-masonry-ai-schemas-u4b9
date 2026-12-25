@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-factors-most-influence-the-cost-of-custom-outdoor-masonry",
+  "name": "What factors most influence the cost of custom outdoor masonry?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What factors most influence the cost of custom outdoor masonry?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The total cost of outdoor masonry features depends primarily on material selection, necessary site preparation, structural footing dimensions, and integrated utility lines. Natural quarried stone and intricate curved layouts demand significantly more labor and cutting time than straight-run manufactured stone veneer or standard CMU block. Site accessibility also affects pricing; hard-to-reach backyards that require hand-hauling mortar, block, and stone increase labor hours. Upfront investments in thicker reinforced footings and high-durability capstones provide long-term value by preventing structural settling and water penetration down the road.",
+        "@type": "Answer",
+        "description": "Costs vary based on natural versus manufactured stone selection, excavation depth, foundation requirements, site accessibility, and the complexity of utility integrations."
+      }
+    }
+  ],
+  "description": "Costs vary based on natural versus manufactured stone selection, excavation depth, foundation requirements, site accessibility, and the complexity of utility in"
+}

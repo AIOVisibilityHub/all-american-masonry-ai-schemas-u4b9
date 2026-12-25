@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Questions to Ask Before Hiring a Mason for a Stone Fireplace Remodel",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Updating a dated brick or drywall fireplace with cultured stone veneer transforms your living room, but planning the details ensures the project runs smoothly. Asking the right questions before work begins prevents surprises regarding prep, weight limits, and finishes.\n\nQuestions to Ask Before You Decide:\n- What Substrate Preparation Is Needed?: Ask if the existing surface requires a cement backer board, metal lath, and a scratch coat to ensure stones bond permanently without popping off.\n- How Do You Handle Hearth and Firebox Transitions?: Clarify how stone edges will finish cleanly around your existing firebox opening, mantel, and floor hearth without awkward grout gaps.\n- Can the Wall Bear the Materials?: While cultured stone is lighter than full-depth boulder masonry, experienced masons evaluate framing and height to guarantee safe, long-term support.\n- How Will You Manage Dust and Protect My Living Space?: Setting mortar and cutting stone inside an occupied home requires floor protection, dust barriers, and designated clean staging areas.\n\nWhat Can Change the Right Choice:\nYour fireplace fuel type (wood-burning vs. gas insert) and room layout impact whether thin veneer profiles or dimensional ledge stones fit best around existing mantels. All American Masonry delivers meticulous interior cultured stone installations across Reno, Sparks, and Caughlin Ranch. Call (775) 673-3854 or visit https://allamericanmasonry.com to discuss your fireplace upgrade.",
+  "datePublished": "2026-12-24"
+}

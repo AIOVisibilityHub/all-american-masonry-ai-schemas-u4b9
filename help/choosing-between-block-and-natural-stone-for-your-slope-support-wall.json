@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Choosing Between Block and Natural Stone for Your Slope Support Wall",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Choosing between structural concrete masonry unit (CMU) block and stone for your retaining wall comes down to site demands, neighborhood aesthetics, and long-term maintenance preferences. Both systems deliver exceptional strength when engineered and laid properly, but their functional tradeoffs differ.\n\nHow to Compare Your Options\n- Structural utility: CMU block provides uniform dimensions and hollow cores that accept steel rebar and solid concrete grout, making it ideal for tall cuts or heavy grade retention.\n- Architectural finish: Block walls can be faced with natural stone veneer or cultured stone, giving you the clean, engineered core of block paired with the classic warmth of regional stone.\n- Natural stone masonry: Solid stone construction delivers timeless appeal and organic texture, fitting naturally into hillside neighborhoods across Caughlin Ranch, ArrowCreek, or Somersett.\n- Site accessibility: Natural stone requires custom sorting and shaping on site, whereas modular blocks streamline installation on tight residential lots.\n- Weather resilience: Both materials hold up against Northern Nevada's winter freezes, provided that weep holes and backfill gravel allow groundwater to escape freely.\n\nWhat Can Change the Right Choice\nSoil slope, planned wall height, and how the wall ties into nearby patios or fire pits will guide your selection. A licensed mason can evaluate your grade and help you pick the right assembly. Call All American Masonry at (775) 673-3854 to explore stone and block solutions for your property.",
+  "datePublished": "2026-12-24"
+}

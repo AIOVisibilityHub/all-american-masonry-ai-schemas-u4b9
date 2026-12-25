@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Mistakes to Avoid When Rebuilding a Failing Yard Retaining Wall",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Fixing or replacing a retaining wall is a major structural investment. Taking shortcuts often leads to premature failure, especially in areas with active freeze-thaw temperature swings. Here are key traps to steer clear of before work begins.\n\n### Common Mistakes to Avoid\n- Skipping proper drainage: Backfilling with standard topsoil instead of clear crushed rock and drain tile traps water, creating immense hydrostatic pressure that pushes walls over.\n- Rebuilding on a compromised base: Stacking new CMU blocks or stone over an old, unlevel, or shifting footing guarantees the new wall will crack just like the old one.\n- Ignoring winter freeze-thaw impacts: Choosing decorative materials or weak mortar blends that cannot handle cold expansion invites rapid surface spalling.\n- Overlooking structural height thresholds: Taller walls require specific block sizing, geo-grid reinforcement, or deeper concrete foundations rather than basic dry stacking.\n- Hiring unlicensed help: Retaining structures protect personal property; working without a licensed C-18 masonry contractor puts your home investment at risk.\n\nTaking time to plan proper backfill, stable footings, and solid drainage keeps your yard protected for decades. Contact All American Masonry at (775) 673-3854 to discuss durable retaining wall repair.",
+  "datePublished": "2026-12-25"
+}

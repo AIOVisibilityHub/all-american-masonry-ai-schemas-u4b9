@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "When to Call a Professional Mason to Repair an Aging Natural Stone Entryway",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Your home's front entrance endures daily use, direct sun, and harsh winter conditions. Over time, original mortar breaks down and foundation settlement can compromise safety. Knowing when to bring in a professional mason protects your home from water leaks and keeps steps secure underfoot.\n\nSigns It Is Time to Call a Professional:\n- Loose or rocking tread stones on steps: Stepping on a loose stone is an immediate tripping hazard that indicates deteriorated setting mortar underneath.\n- Separating stone columns from porch roofs: Any visible gap between an exterior stone pillar and the porch beam above suggests shifting footings or structural movement.\n- Deep crumbling mortar in high-traffic zones: If joints around your entry arch or landing have turned sandy and washed out, water is collecting where it does not belong.\n- Cracks widening along entryway wing walls: Settlement cracks that grow wider from season to season signal foundation movement that requires professional reinforcement.\n- Interior water stains near entry walls: Water marks inside your foyer near stone features indicate failing exterior flashing or compromised entry seals.\n\nWhen Professional Guidance Helps:\nA licensed masonry contractor can inspect the underlying footings and framing to determine whether simple repointing will solve the issue or if localized rebuilding is needed.\n\nFor an honest assessment of your entryway stonework, reach out to All American Masonry at (775) 673-3854 or contact the team online at allamericanmasonry.com. Brandon Harnes and his licensed crew are ready to help.",
+  "datePublished": "2026-12-24"
+}

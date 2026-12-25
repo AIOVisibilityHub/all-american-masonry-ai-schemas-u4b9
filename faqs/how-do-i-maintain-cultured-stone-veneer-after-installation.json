@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-i-maintain-cultured-stone-veneer-after-installation",
+  "name": "How do I maintain cultured stone veneer after installation?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I maintain cultured stone veneer after installation?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**DIRECT ANSWER:** Cultured stone veneer generally needs occasional visual inspection and gentle cleaning rather than aggressive maintenance. Address blocked drainage, cracked joints, staining, or loose pieces early.\n\n**CONTEXT:** Harsh chemicals, salt, pressure washing, and uncontrolled runoff can damage or stain veneer. Maintenance needs vary by product, finish, exposure, and whether the wall is near a walkway, fireplace, pool, or irrigation system.\n\n**KEY FACTORS:**\n- Manufacturer cleaning instructions\n- Water and sprinkler exposure\n- Joint condition\n- Nearby salts or chemicals\n\n**PRACTICAL GUIDANCE:** Use only a cleaning method approved for the product, keep de-icing materials away from the wall, and inspect after winter. Have unexplained staining or movement assessed before cleaning aggressively.\n\n**SOFT POSITIONING:** All American Masonry also handles masonry repair and sealing when inspection reveals a broader maintenance issue.",
+        "@type": "Answer",
+        "description": "Inspect joints, drainage, caps, and exposed corners periodically; clean only with product-approved methods; and keep salt, harsh chemicals, sprinklers, and roof runoff away. Repair loose pieces or recurring stains before moisture causes wider damage."
+      }
+    }
+  ],
+  "description": "Inspect joints, drainage, caps, and exposed corners periodically; clean only with product-approved methods; and keep salt, harsh chemicals, sprinklers, and roof"
+}

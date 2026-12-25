@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "When to Call a Mason for Loose Manufactured Stone Veneer",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Noticing a piece of manufactured stone sitting loose on your foundation wall or outdoor fireplace is never fun. In Northern Nevada, freezing winter nights followed by sunny afternoons push moisture right behind adhered stone, cracking tired mortar beds and popping units loose. If you ignore detached pieces, water seeps deeper into the substrate, rotting sheathing and creating expensive structural headaches. Knowing when to stop patching things with silicone and call in a licensed mason saves you serious money down the road.\n\nWhen Professional Guidance Helps\n- Visible gaps or hollow sounds: Tapping along the wall reveals a hollow, drummy sound where mortar bond has failed behind adjacent stones.\n- Loose corner or cap pieces: Water enters fastest at exposed wall caps, corners, and window returns, accelerating substrate rot.\n- White powdery stains or crumbling mortar: Efflorescence leaching through joints shows active moisture movement behind the veneer.\n- Failing wire lath or exposed backing: If paper-backed lath has rusted through, individual glue jobs will not hold up to our freeze-thaw cycles.\n\nGetting repairs handled promptly protects your property value and prevents full wall tear-outs. Brandon and the team at All American Masonry have spent over two decades fixing and sealing stone across Reno and Sparks. Call (775) 673-3854 to schedule a free on-site consultation.",
+  "datePublished": "2026-12-25"
+}

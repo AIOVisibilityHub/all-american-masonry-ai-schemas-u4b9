@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Signs Your CMU Block Wall Needs Professional Structural Repair",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Concrete masonry unit walls are engineered for strength, but ground settlement, moisture, and winter weather can compromise their stability over time. Knowing the early warning signs helps you address structural problems before a wall collapses.\n\nKey Signs It Is Time for Professional Repair:\n- Stair-step cracks along mortar joints: Diagonal cracking that traces the mortar lines indicates differential soil settling or footing movement beneath the wall.\n- Horizontal fractures across block faces: Continuous horizontal cracks often signal lateral soil pressure or inadequate internal rebar, showing the wall is bowing outward.\n- Visible leaning or tipping: A wall that is out of plumb poses an active fall hazard and requires immediate evaluation before wind or moisture causes a failure.\n- Crumbling or spalling block surfaces: Moisture trapped inside block cores during freeze-thaw cycles causes the face of the CMU to flake, pop, and lose density.\n- Separation at expansion joints or corners: Gaps widening between wall sections indicate foundational shifting that needs stabilization.\n\nWhen Professional Guidance Helps\nMinor cosmetic hairline cracks in surface stucco can sometimes wait, but any crack wider than a quarter inch, visible leaning, or hollow-sounding blocks requires an experienced mason to assess safety and stability.\n\nIf your block wall shows cracks, movement, or winter damage, contact All American Masonry at (775) 673-3854 to schedule an inspection and repair estimate.",
+  "datePublished": "2026-12-24"
+}

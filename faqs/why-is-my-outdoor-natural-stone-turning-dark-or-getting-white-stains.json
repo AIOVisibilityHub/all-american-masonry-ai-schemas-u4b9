@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/why-is-my-outdoor-natural-stone-turning-dark-or-getting-white-stains",
+  "name": "Why is my outdoor natural stone turning dark or getting white stains?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why is my outdoor natural stone turning dark or getting white stains?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Do not assume the darkening is permanent damage; it may be surface dirt, moisture, organic growth, efflorescence, staining, or a sealer-related change. The correct cleaning method depends on the stone and contaminant, and aggressive acids or pressure can etch, scratch, or loosen masonry.\n\nContext: Stone that stays damp or darkens after rain may indicate water retention or entry behind the surface. White deposits can point to moisture moving through masonry, so cleaning without correcting the source may provide only temporary improvement.\n\nKey factors:\n- Whether the discoloration is white, green, rust-colored, oily, or uniformly dark\n- Time needed to dry after weather\n- Stone finish and porosity\n- Nearby irrigation, sprinklers, or drainage\n\nPractical guidance: Photograph the area dry and wet, avoid household acids, and test any cleaner in an inconspicuous spot. If staining returns, ask for a moisture and drainage review along with surface cleaning.\n\nAll American Masonry can assess stone and related masonry when staining, sealing, joints, or water entry overlap.",
+        "@type": "Answer",
+        "description": "Darkening may come from retained moisture, organic growth, dirt, or sealer changes; white deposits often relate to moisture moving through masonry. Avoid acids and aggressive pressure washing until the stone and stain are identified, especially if discoloration returns after cleaning."
+      }
+    }
+  ],
+  "description": "Darkening may come from retained moisture, organic growth, dirt, or sealer changes; white deposits often relate to moisture moving through masonry. Avoid acids"
+}

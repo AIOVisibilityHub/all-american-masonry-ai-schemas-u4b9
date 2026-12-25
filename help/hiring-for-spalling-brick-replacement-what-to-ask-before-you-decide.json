@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Hiring for Spalling Brick Replacement: What to Ask Before You Decide",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Discovering crumbling, peeling brick surfaces on your chimney or exterior walls is frustrating. In Northern Nevada, freezing moisture causes bricks to spall, popping off their hard outer faces and exposing the soft interior core to rapid decay. Replacing freeze-damaged brick requires careful assessment so your wall remains structurally sound and visually cohesive. Knowing what to review before hiring ensures you get quality work that lasts.\n\nQuestions to Ask Before You Decide:\n- How Will You Match the Original Bricks?: Ask how the contractor sources discontinued or weathered units. Experienced masons salvage matching bricks, turn sound units, or pull from architectural recovery yards to blend the repairs naturally.\n- What Technique Do You Use to Remove Damaged Units?: Chipping out bricks with heavy, vibrating tools can fracture neighboring units. Ensure your contractor cuts perimeter joints cleanly with precise hand or diamond tools to isolate damaged pieces.\n- What Mortar Formulation Fits My Wall?: Using high-strength modern mortar against older, softer brick causes future spalling. Verify that your mason matches mortar elasticity and vapor permeability to the specific brick type.\n- What Underlying Moisture Cause Needs Correction?: Replacing spalled bricks without addressing roof runoff, leaking gutters, or failed chimney crowns means new bricks will fail just as quickly.\n\nLicensed under Nevada State Contractors Board #0057635, All American Masonry has solved freeze-thaw masonry issues across Washoe County since 2004. Call (775) 673-3854 or visit allamericanmasonry.com for an honest evaluation of your brickwork.",
+  "datePublished": "2026-12-24"
+}

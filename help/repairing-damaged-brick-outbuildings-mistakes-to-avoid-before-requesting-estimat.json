@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Repairing Damaged Brick Outbuildings: Mistakes to Avoid Before Requesting Estimates",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Repairing vintage brick outbuildings and historic garages requires a methodical approach that balances structural integrity with historic preservation. Property owners who rush into repairs often make critical missteps that increase overall repair costs or unintentionally accelerate wall deterioration.\n\nCommon Mistakes to Avoid:\n\n- Patching active foundation settlement cracks with rigid mortar: If ground movement or drainage issues remain unresolved, packing hard cement into moving cracks merely redirects stress, causing adjacent bricks to fracture. Solve soil stability and drainage first.\n- Rebuilding structural corners without proper temporary shoring: Outbuildings frequently lack robust interior framing, meaning exterior brick corners bear heavy roof loads. Attempting localized tear-outs without proper mechanical jacks causes roof sagging.\n- Using impermeable waterproof paints over damp garage walls: Coating moisture-laden brick with waterproof paints traps internal ground water, rapidly turning underlying masonry into wet powder behind the paint membrane.\n- Overlooking lintel failure above garage doors: Cracks above wide vehicle openings usually stem from corroding, undersized support lintels. Repointing brickwork without treating or replacing the sagging iron underneath guarantees the crack returns.\n- Failing to match regional mortar hardness: In Northern Nevada's freeze-thaw climate, applying modern hard mortar against weathered outbuilding brick causes severe winter spalling along every joint line.\n\nWhat to Prepare Before You Start\n\nTake clear photos of all cracking patterns, note whether cracks widen after wet weather, and identify any roof drainage dumping near the foundation. For expert help restoring an older outbuilding, call Brandon at All American Masonry at (775) 673-3854 or visit https://allamericanmasonry.com.",
+  "datePublished": "2026-12-24"
+}

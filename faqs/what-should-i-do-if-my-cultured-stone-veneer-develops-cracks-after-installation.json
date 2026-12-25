@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-i-do-if-my-cultured-stone-veneer-develops-cracks-after-installation",
+  "name": "What should I do if my cultured stone veneer develops cracks after installation?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I do if my cultured stone veneer develops cracks after installation?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**DIRECT ANSWER:** The contractor should identify whether the crack is in the veneer, mortar joint, substrate, or supporting wall before repairing it. Hairline joint cracking may have a different cause and remedy than displaced stone or a widening structural crack.\n\n**CONTEXT:** Movement, settlement, moisture, thermal changes, inadequate bond, and impact can all produce visible cracking. Covering a crack without checking movement can lead to recurrence.\n\n**KEY FACTORS:**\n- Crack width, direction, and location\n- Displacement or bulging\n- Water entry or staining\n- Repeated seasonal movement\n\n**PRACTICAL GUIDANCE:** Photograph the crack with a ruler for scale, record when it changes, and avoid filling it before inspection. Ask whether adjacent veneer must be removed to examine the substrate.\n\n**SOFT POSITIONING:** All American Masonry provides masonry repair and restoration assessments for properties in the Reno region.",
+        "@type": "Answer",
+        "description": "Document the crack, check for loose or displaced stone and water entry, and have the cause assessed before applying filler. The correct repair depends on whether the issue is a joint, veneer piece, substrate movement, or moisture-related failure."
+      }
+    }
+  ],
+  "description": "Document the crack, check for loose or displaced stone and water entry, and have the cause assessed before applying filler. The correct repair depends on whethe"
+}

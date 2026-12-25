@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-does-the-northern-nevada-climate-affect-outdoor-masonry-design",
+  "name": "How does the Northern Nevada climate affect outdoor masonry design?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does the Northern Nevada climate affect outdoor masonry design?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Masonry features in Reno and Washoe County must be engineered to withstand the local climate, marked by intense summer sun and sub-freezing winter nights. Rapid freeze-thaw cycles cause water trapped in porous masonry or weak mortar to expand, leading to spalling, cracking, and surface separation. Local masonry installations require proper aggregate compaction, air-entrained concrete footings below regional frost lines, and water-repellent sealers suited to dry, high-desert conditions. Ensuring proper drainage slopes around patio perimeters and pool copings prevents pooling water from freezing against structural foundations.",
+        "@type": "Answer",
+        "description": "Severe freeze-thaw cycles in Washoe County require frost-depth footings, dense stone selection, specialized mortar mixes, and proper grading to prevent winter cracking."
+      }
+    }
+  ],
+  "description": "Severe freeze-thaw cycles in Washoe County require frost-depth footings, dense stone selection, specialized mortar mixes, and proper grading to prevent winter c"
+}

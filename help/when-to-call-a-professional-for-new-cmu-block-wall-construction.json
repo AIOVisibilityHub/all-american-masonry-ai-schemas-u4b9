@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "When to Call a Professional for New CMU Block Wall Construction",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Starting a new CMU block wall project is a major improvement for any home or commercial site in Northern Nevada. Knowing when to pull in an experienced, licensed mason makes all the difference in the final result.\n\nWhen Professional Guidance Helps\n- Stepped slopes or grade retention: If your wall must hold back dirt on an uneven parcel in Somersett or ArrowCreek, engineering requirements call for experienced masonry pros.\n- Heavy commercial perimeter requirements: Commercial properties needing secure, fire-rated, and impact-resistant enclosures require precise reinforcement and clean commercial finishing.\n- Property line boundary questions: Establishing exact wall placement along property borders requires clear planning and experienced site layout.\n- Long-term weather exposure: Desert heat combined with sub-freezing winter temps puts intense stress on masonry bonds, demanding proven mortar matching and joint work.\n\nWhat to Prepare Before You Start\nBefore reaching out, determine your preferred wall height, note where property pins or utilities run, and think about whether you want a raw block finish or future stone veneer. \n\nAll American Masonry brings decades of hands-on experience and C-18 licensing to every build. Call (775) 673-3854 or visit allamericanmasonry.com to get your project moving.",
+  "datePublished": "2026-12-24"
+}

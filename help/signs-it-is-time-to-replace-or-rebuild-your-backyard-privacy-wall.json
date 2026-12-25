@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Signs It Is Time to Replace or Rebuild Your Backyard Privacy Wall",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "While concrete block walls are engineered for decades of service, ground movement, seasonal freeze-thaw cycles, and heavy wind gusts can take a toll over time. Knowing when minor mortar tuckpointing is enough versus when your boundary wall requires professional replacement protects your home, pets, and neighborhood safety.\n\nSigns It Is Time to Call a Professional\n- Visible Leaning or Tilting: If your privacy wall tilts away from plumb by more than an inch, the foundation has likely shifted or vertical rebar has broken, creating an immediate collapse hazard.\n- Stair-Step Cracks Through Blocks: Hairline mortar cracks are common, but wide, diagonal fractures cutting directly through the concrete blocks signal foundation settlement or soil subsidence.\n- Spalling and Crumbling Block Faces: Flaking block surfaces and powdery mortar indicate deep moisture intrusion and repeated winter freezing that has compromised the wall's internal integrity.\n- Separation at Corner Junctions: When perpendicular wall sections pull apart, joint reinforcement has failed, leaving both spans unsupported against high wind loads.\n- Earth Pressure Bowing: If soil from an adjacent yard or slope pushes the middle of your wall outward, the structure lacks necessary retaining strength and drainage.\n\nWhen Professional Guidance Helps\nRebuilding a failing block wall requires safe demolition, structural rebar integration, and properly poured footings. To schedule an on-site inspection in Reno, Sparks, or surrounding Washoe County, call All American Masonry at (775) 673-3854.",
+  "datePublished": "2026-12-24"
+}

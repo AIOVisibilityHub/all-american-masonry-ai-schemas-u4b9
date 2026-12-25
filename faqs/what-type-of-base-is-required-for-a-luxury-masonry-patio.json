@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-type-of-base-is-required-for-a-luxury-masonry-patio",
+  "name": "What type of base is required for a luxury masonry patio?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What type of base is required for a luxury masonry patio?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Luxury patios built with mortared stone or brick pavers perform best when laid over a reinforced, poured concrete slab with engineered drainage. Northern Nevada experiences rapid winter freeze-thaw shifts, meaning soil expands and contracts beneath flatwork. Mortaring stone directly over an unreinforced or poorly compacted base causes joint failure and shifting within just a few seasons. Establishing a proper sub-base, setting slope away from house foundations, and using high-grade mortar with expansion joints are critical preparation steps before laying premium natural stone or high-end flagstone surfaces.",
+        "@type": "Answer",
+        "description": "Luxury mortared stone and brick patios require a reinforced poured concrete slab over compacted aggregate with proper grading to prevent freeze-thaw cracking and moisture damage."
+      }
+    }
+  ],
+  "description": "Luxury mortared stone and brick patios require a reinforced poured concrete slab over compacted aggregate with proper grading to prevent freeze-thaw cracking an"
+}

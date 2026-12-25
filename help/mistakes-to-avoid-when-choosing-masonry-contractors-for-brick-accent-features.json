@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Mistakes to Avoid When Choosing Masonry Contractors for Brick Accent Features",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Adding a masonry accent wall is an investment that transforms a room, but small oversights during planning or hiring can lead to bowed walls, messy mortar, or structural movement. Here are key mistakes to avoid before work begins.\n\nCommon Mistakes to Avoid:\n1. Installing brick directly over standard drywall without proper reinforcement. Masonry requires rigid backer board or metal lath secured to framing; standard sheetrock can sag or detach under added weight.\n2. Skipping outlet, switch, and trim depth adjustments. Brick projects out from the wall, meaning electrical junction boxes must be extended before brick is laid so plates sit flush.\n3. Overlooking mortar color testing. Mortar covers up to twenty percent of your finished wall surface. Selecting mortar from a swatch instead of reviewing real cured samples can leave you with mismatched tones under indoor lighting.\n4. Hiring general remodelers without dedicated bricklaying experience. Laying uniform, level brick courses requires dedicated trade skills. An inexperienced hand often produces wavy lines and sloppy mortar smears that stain brick faces.\n5. Forgetting about indoor dust containment. Cutting bricks and mixing mortar indoors without proper plastic barriers and HEPA vacuums spreads dust across living spaces.\n\nHiring an experienced, licensed masonry contractor prevents these issues from day one. Contact All American Masonry at (775) 673-3854 or visit allamericanmasonry.com to discuss your custom accent wall ideas.",
+  "datePublished": "2026-12-24"
+}

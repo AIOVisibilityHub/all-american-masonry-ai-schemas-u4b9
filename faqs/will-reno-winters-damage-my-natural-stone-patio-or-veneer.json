@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/will-reno-winters-damage-my-natural-stone-patio-or-veneer",
+  "name": "Will Reno winters damage my natural stone patio or veneer?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will Reno winters damage my natural stone patio or veneer?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Freeze-thaw damage is more likely when water enters porous stone, joints, or gaps and then freezes and expands, but the risk depends on drainage, exposure, material, installation, and maintenance. A sealer alone is not a guarantee against failure.\n\nContext: Reno, Sparks, and nearby Washoe County properties experience winter conditions that can stress exterior masonry. Water management, sound joints, properly supported stone, and suitable materials matter alongside surface protection.\n\nKey factors:\n- Standing water or discharge near the feature\n- Open joints and cracks that admit moisture\n- Stone porosity and installation details\n- Repeated exposure to freezing and thawing\n\nPractical guidance: Inspect before winter for loose veneer, open mortar, damaged coping, and clogged drainage paths. Keep downspouts and irrigation from wetting the masonry, and address small defects before water can enter deeper assemblies.\n\nAll American Masonry designs and repairs masonry for Northern Nevada conditions, including natural stone veneer, patios, pool coping, walls, and fireplaces.",
+        "@type": "Answer",
+        "description": "They can, especially when porous stone, open joints, cracks, or poor drainage allow water to enter and freeze. Before winter, inspect for loose pieces and damaged mortar, redirect runoff and irrigation, and repair moisture paths rather than relying on sealer alone."
+      }
+    }
+  ],
+  "description": "They can, especially when porous stone, open joints, cracks, or poor drainage allow water to enter and freeze. Before winter, inspect for loose pieces and damag"
+}

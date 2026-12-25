@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/should-i-repair-loose-cultured-stone-veneer-or-replace-the-whole-wall",
+  "name": "Should I repair loose cultured stone veneer or replace the whole wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I repair loose cultured stone veneer or replace the whole wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**DIRECT ANSWER:** Repair may be reasonable when the damage is localized, the wall is stable, and the moisture-management system remains sound. Replacement or partial removal is more appropriate when stones are broadly loose, the substrate moves, or water is trapped behind the veneer.\n\n**CONTEXT:** Resetting a few stones can solve a limited bond problem, but it will not correct missing flashing or an unsuitable wall assembly. The decision should be based on the cause, not just the visible area.\n\n**KEY FACTORS:**\n- Number and distribution of failures\n- Evidence of moisture behind the wall\n- Condition of lath and scratch coat\n- Matching availability for existing stone\n\n**PRACTICAL GUIDANCE:** Keep spare stones, product labels, and past invoices if available. Request separate pricing for localized repair, exploratory removal, and broader replacement so the options can be compared honestly.\n\n**SOFT POSITIONING:** All American Masonry can assess both veneer repairs and larger masonry restoration needs across its service area.",
+        "@type": "Answer",
+        "description": "Repair can work when failure is isolated and the underlying wall is sound. Broad loosening, trapped moisture, movement, or missing installation layers may require partial or full replacement; inspect the cause before choosing the cheaper-looking option."
+      }
+    }
+  ],
+  "description": "Repair can work when failure is isolated and the underlying wall is sound. Broad loosening, trapped moisture, movement, or missing installation layers may requi"
+}

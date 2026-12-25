@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Mistakes to Avoid When Planning Exterior Stone Veneer for Northern Nevada Homes",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Planning a natural stone veneer upgrade is an exciting investment, but exterior masonry requires careful detail work to hold up against Washoe County winters. Avoiding these common missteps keeps your project on schedule and protects your investment.\n\nCommon Mistakes to Avoid:\n- Skipping proper moisture flashing: Water finding a way behind stone veneer can freeze and pop stones off the wall. Always verify that water barriers, weep screeds, and flashing details match exterior requirements.\n- Choosing purely by catalog pictures: Natural stone quarried from the earth features inherent variations in color and grain. Review physical samples in natural daylight against your siding or trim before committing.\n- Overlooking structural load capacity: While thin stone veneer is lightweight compared to full-bed stone, exterior walls and sheathing must still be inspected to ensure they can carry the assembly without flexing.\n- Using improper mortar mixes in cold weather: Mortar must cure under controlled temperatures; working in freezing conditions without proper precautions weakens the bond significantly.\n- Forgetting about transition caps: Terminating stone without sill stones or protective cap ledges leaves open joints exposed to direct rain and melting snow.\n\nQuestions to Ask Before You Decide:\nAsk your contractor how they prep underlying framing, what moisture barriers they install, and how long they let scratch coats cure. A licensed mason will explain these steps clearly.\n\nReady to add durable natural stone veneer to your home? Reach out to Brandon Harnes and the team at All American Masonry by calling (775) 673-3854 or visiting allamericanmasonry.com for an estimate.",
+  "datePublished": "2026-12-24"
+}

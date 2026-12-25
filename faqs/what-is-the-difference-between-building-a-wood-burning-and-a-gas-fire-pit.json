@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-is-the-difference-between-building-a-wood-burning-and-a-gas-fire-pit",
+  "name": "What is the difference between building a wood-burning and a gas fire pit?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What is the difference between building a wood-burning and a gas fire pit?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Wood-burning fire pits require refractory fire brick and high-temperature fireclay mortar inside the firebox, whereas gas fire pits can be built with standard CMU block cores beneath decorative stone veneers. Wood burns at significantly higher temperatures and produces direct ember contact that will crack standard concrete block or regular mortar over time. Gas features require careful coordination of gas supply lines and proper ventilation ports built into the base to prevent gas accumulation. If you choose wood, prepare for ash removal maintenance; gas units allow instant shutoff and clean burning with decorative glass or lava rock.",
+        "@type": "Answer",
+        "description": "Wood-burning fire pits need refractory fire brick and heat-rated mortar inside the burn area, while gas pits use standard masonry cores with integrated gas lines and ventilation vents."
+      }
+    }
+  ],
+  "description": "Wood-burning fire pits need refractory fire brick and heat-rated mortar inside the burn area, while gas pits use standard masonry cores with integrated gas line"
+}

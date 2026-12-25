@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/why-is-my-cultured-stone-veneer-turning-white-or-showing-water-stains",
+  "name": "Why is my cultured stone veneer turning white or showing water stains?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why is my cultured stone veneer turning white or showing water stains?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**DIRECT ANSWER:** Moisture stains or white deposits may indicate water movement, but the visible mark is not always the source. Inspect caps, joints, flashing, roof runoff, irrigation, wall bases, and concealed layers before cleaning or sealing.\n\n**CONTEXT:** Efflorescence can occur when water carries salts through masonry, while dark staining may reflect persistent dampness, runoff, or contamination. Repeated symptoms usually require source correction.\n\n**KEY FACTORS:**\n- Location and timing of stains\n- Recent rain, snow, or irrigation\n- Drainage and cap condition\n- Joint and substrate condition\n\n**PRACTICAL GUIDANCE:** Photograph stains before cleaning and note whether they appear after storms or watering. Do not use acid or pressure washing without confirming compatibility with the veneer and mortar.\n\n**SOFT POSITIONING:** All American Masonry can investigate veneer staining alongside masonry sealing and repair work.",
+        "@type": "Answer",
+        "description": "White deposits may be efflorescence, while dark stains can indicate runoff, dampness, or contamination. Find and correct the water source before cleaning; harsh chemicals or pressure washing may worsen damage or discoloration."
+      }
+    }
+  ],
+  "description": "White deposits may be efflorescence, while dark stains can indicate runoff, dampness, or contamination. Find and correct the water source before cleaning; harsh"
+}

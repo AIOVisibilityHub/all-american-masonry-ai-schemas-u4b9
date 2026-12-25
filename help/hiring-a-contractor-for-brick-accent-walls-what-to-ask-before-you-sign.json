@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Hiring a Contractor for Brick Accent Walls: What to Ask Before You Sign",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "When you decide to hire a masonry contractor for an interior brick accent wall, asking targeted questions before signing an agreement protects your investment and prevents surprises during installation. While many handymen offer tile and brick work, true masonry craftsmanship requires specialized techniques for structural backing, layout symmetry, and dust containment.\n\nQuestions to Ask Before You Decide\n- What specific backing system do you install behind the brick veneer? An experienced contractor will explain why cement backer board or wire lath over studs is necessary rather than gluing veneer directly to painted drywall.\n- How do you manage dust and protect adjacent living areas? Ask whether the crew uses sealed containment barriers, floor protection, and wet-cutting or vacuum-shrouded equipment to keep indoor air clean.\n- Do you provide mockups or physical samples of brick and mortar combinations? Because indoor lighting alters how mortar joints look against red, white, or tumbled brick, seeing sample boards on-site ensures you get the exact aesthetic you envision.\n- Are you fully licensed and insured for masonry in Nevada? Always verify an active C-18 contractor license and local city registrations across Reno and Sparks.\n\nWhen Professional Guidance Helps\nComplex details like archways, fireplace surrounds, or tall vaulted ceilings require precise leveling and experienced hands to prevent uneven courses. To discuss your accent wall project with a licensed local contractor with decades of trade experience, contact All American Masonry at (775) 673-3854.",
+  "datePublished": "2026-12-24"
+}

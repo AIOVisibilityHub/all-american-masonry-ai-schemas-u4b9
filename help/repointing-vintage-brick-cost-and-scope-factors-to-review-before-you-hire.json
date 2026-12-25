@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Repointing Vintage Brick: Cost and Scope Factors to Review Before You Hire",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Older brick homes throughout Old Southwest Reno, Midtown, and historic Washoe County neighborhoods feature soft, kiln-fired clay bricks bound together by traditional lime-based mortar. When those mortar joints crumble, hiring a restoration specialist who understands vapor-permeable lime mixes is essential. Understanding the key variables that shape your repointing proposal helps you make an informed decision.\n\nWhat Can Change the Right Choice:\n- Joint Depth and Degradation Severity: If mortar has degraded deeper than half an inch, masons must carefully rake out compromised joints without chipping historic brick arrises. Deeper raking increases labor time but ensures the new lime bedding adheres securely.\n- Accessibility and Wall Height: Multi-story gables, tight property lines, and chimney stacks require specialized staging or scaffolding, which affects setup logistics compared to street-level perimeter foundations.\n- Historic Mortar Composition: Matching original sand grit, lime ratios, and historic pigment requires sampling and testing. Using generic off-the-shelf masonry cement instead of custom lime mortar might seem cheaper initially, but rigid Portland cement will spall and destroy fragile historic brickwork during winter freezes.\n- Extent of Damaged Bricks: Properties with spalled or cracked bricks may need salvage replacements carefully matched in size, texture, and density before repointing begins.\n\nQuestions to Ask Before You Decide:\nAsk your contractor about their dust-containment practices and the hand-tooling methods they use to remove old mortar. An experienced historic restoration mason prioritizes hand chisels and specialized oscillating rakes over aggressive angle grinders that scar antique brick faces.\n\nFor honest advice on repointing historic brickwork in Reno and Sparks, contact All American Masonry at (775) 673-3854 to schedule an assessment.",
+  "datePublished": "2026-12-24"
+}

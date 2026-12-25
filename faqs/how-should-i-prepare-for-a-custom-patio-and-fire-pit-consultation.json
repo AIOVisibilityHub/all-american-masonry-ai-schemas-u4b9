@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-should-i-prepare-for-a-custom-patio-and-fire-pit-consultation",
+  "name": "How should I prepare for a custom patio and fire pit consultation?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How should I prepare for a custom patio and fire pit consultation?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Before your masonry consultation, measure your available yard space, gather photos of masonry styles you prefer, and note any buried utilities or drainage paths. You should decide whether outdoor features will use wood or gas, as fuel lines must be planned before footings are poured. Identify grade changes across your yard, as uneven slopes may require structural retaining walls alongside your patio or BBQ island. Having your property survey and HOA architectural guidelines on hand ensures the initial design complies with local height and setback limitations.",
+        "@type": "Answer",
+        "description": "Determine your fuel preferences (wood or gas), gather design examples, note yard drainage and slopes, and check your property lines and HOA guidelines before meeting."
+      }
+    }
+  ],
+  "description": "Determine your fuel preferences (wood or gas), gather design examples, note yard drainage and slopes, and check your property lines and HOA guidelines before me"
+}

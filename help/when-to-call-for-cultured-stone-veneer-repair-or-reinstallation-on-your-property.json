@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "When to Call for Cultured Stone Veneer Repair or Reinstallation on Your Property",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "When cultured stone veneer is installed correctly, it stays firmly anchored and protects your exterior walls for decades. However, improper mortar mixes, missing weep screeds, or skipped moisture barriers can cause stones to loosen and let water sneak into wall assemblies. Knowing when a simple patch will not cut it saves your property from extensive structural repairs.\n\nSigns You Need Professional Repair or Reinstallation\n- Loose stones pulling away from the lath: If whole sections of stone flex when touched or pull away from the wall, the mechanical bond has failed and the assembly needs professional resetting.\n- Soft or crumbling mortar beds: Mortar that turns powdery or falls out in chunks indicates an incorrect water-to-cement ratio or cold-weather damage during the initial pour, leaving joints open to freeze-thaw damage.\n- Missing or blocked weep screeds: If water has no clear path to escape from the base of your stone wall, it backs up into wall studs and insulation, demanding corrective reinstallation.\n- Extensive cracking across stone faces: Surface impact or foundation settling can crack stone units; cracked stones allow moisture direct access into the scratch coat beneath.\n\nWhen Professional Guidance Helps\nMinor surface blemishes might look simple, but peeling back a failed stone facade often reveals hidden moisture issues that only an experienced masonry contractor can properly diagnose and repair.\n\nIf your stone veneer shows signs of shifting, cracking, or water intrusion, contact All American Masonry at (775) 673-3854 to schedule an honest evaluation with an experienced local mason.",
+  "datePublished": "2026-12-24"
+}

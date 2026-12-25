@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Hiring a Cinder Block Wall Repair Contractor: Critical Mistakes to Avoid",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Repairing a damaged cinder block wall is not just about patching holes; it requires an eye for soil pressure, structural cores, and weather exposure. Homeowners and property managers frequently run into expensive issues by taking shortcuts during the repair process.\n\nCommon Mistakes to Avoid:\n• Ignoring the root cause of movement: Patching a split block without addressing improper drainage or soil shifting guarantees the crack will reappear after the next wet winter. Always address water accumulation behind the wall first.\n• Using rigid surface patches over moving joints: Smearing rigid cement paste over an active tension split simply fractures again. Proper rebuilding of sheared blocks is needed to restore load capacity.\n• Skipping structural reinforcement checks: High retaining walls require solid grout cells and vertical rebar. Overlooking rusted or missing steel inside damaged block cavities leads to sudden failure.\n• Hiring unvetted labor without specialty trade licensing: General handyman repairs often skip building standards required for structural block masonry. Always verify trade licensing like Nevada C-18.\n• Leaving exposed block cavities unsealed: Cinder blocks absorb standing water. Leaving tops or damaged block faces unsealed invites water penetration that accelerates freeze-thaw damage across the wall face.\n\nIf you need a reliable structural evaluation for a damaged block wall in Washoe County, reach out to All American Masonry at (775) 673-3854 or visit allamericanmasonry.com.",
+  "datePublished": "2026-12-24"
+}

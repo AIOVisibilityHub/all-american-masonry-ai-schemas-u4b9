@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Hiring a Block Wall Contractor: What to Verify Before Signing an Estimate",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Putting up a permanent boundary wall is a major structural investment that changes your yard for decades. Before you sign an estimate, make sure you know exactly what you are getting from your contractor.\n\nWhat to Prepare Before You Start\n- License and C-18 classification: Verify active licensing with the Nevada State Contractors Board and proper insurance for masonry work.\n- Footing depth and reinforcement: Northern Nevada experiences winter freeze-thaw cycles. Confirm your proposal specifies concrete footings poured below frost depth with rebar tie-ins.\n- Property line verification: Ensure you have an accurate boundary marker or plot plan so you do not accidentally build over property limits or utility easements.\n- Clean job site expectations: Masonry work involves mortar mixing and block cutting. Ask how the crew protects your driveway, landscape, and access pathways.\n\nA concrete masonry unit wall offers unbeatable longevity compared to wood or vinyl, but proper engineering matters from day one. If you want dependable craftsmanship on your Washoe County property, call Brandon and the crew at All American Masonry at (775) 673-3854 to schedule your consultation.",
+  "datePublished": "2026-12-24"
+}

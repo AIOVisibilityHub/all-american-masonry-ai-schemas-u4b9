@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Repairing Spalled Brickwork: Mistakes Property Owners Make Before Calling a Pro",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Homeowners facing flaking, crumbling bricks often try quick cosmetic fixes before understanding why the damage happened. Unfortunately, masonry repairs require precise material knowledge, especially in areas with sub-freezing winters. Here are common pitfalls to avoid.\n\nCommon Mistakes to Avoid:\n1. Smearing hardware-store caulking over cracked faces. Caulking seals water inside the porous core, accelerating winter freeze expansion behind the repair. Instead, cut out damaged joints and repoint with proper mortar.\n2. Using overly hard mortar mix for historical or vintage brick. High-strength Portland mortar expands and contracts differently than softer heritage brick, crushing neighboring units. Always select mortar formulated for your brick's specific age and compressive strength.\n3. Replacing spalled units without addressing the moisture leak. If an overflowing gutter, poor roof flashing, or sprinkler spray keeps soaking the wall, new bricks will fail just as fast. Fix water sources first.\n4. Delaying repairs until spring. Spalled cores drink up rainwater rapidly. Freezing winter nights can crack entire structural courses if exposed cores are left bare during storms.\n5. Painting over crumbling surfaces. Standard acrylic house paint traps rising dampness and vapor, creating hidden pockets of decay that suddenly collapse behind the paint film.\n\nTaking care of these factors early saves substantial reconstruction money. For expert brick replacement and mortar matching in Reno and Sparks, call All American Masonry at (775) 673-3854 to set up a site visit.",
+  "datePublished": "2026-12-24"
+}

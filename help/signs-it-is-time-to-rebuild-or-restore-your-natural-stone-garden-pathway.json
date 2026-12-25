@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Signs It Is Time to Rebuild or Restore Your Natural Stone Garden Pathway",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "A natural stone pathway adds unmatched character to your garden, but Northern Nevada's dramatic temperature shifts can disrupt poorly built walkways over time. Knowing whether you need a minor tune-up or a complete relay can save your landscape from turning into a safety hazard.\n\nSigns It Is Time for Professional Help:\n- Sunken or rocking flags: Stones that wobble when stepped on indicate base gravel erosion or improper soil compaction beneath the surface.\n- Substantial trip ledges: When winter frost pushes adjacent stones more than an inch out of level, the walkway becomes dangerous for guests and family members.\n- Mortar separation on wet-laid paths: Cracks splitting through joints on concrete-set pathways let water pool underneath, expanding and lifting entire sections during freezes.\n- Invasive weed and silt intrusion: Dry-laid stones separating so far apart that dirt and roots take over signify that edge restraints and filter fabrics have broken down.\n- Heavy pooling after rain or snowmelt: Water standing on your walkway instead of draining into garden beds leads to ice sheets in winter and muddy subgrade washout.\n\nHow to Compare Your Options\nYou can choose between dry-laid stone set on compacted aggregate for flexible drainage, or wet-laid stone set on a concrete pad for a rigid, formal patio feel. The best choice depends on soil stability, slope, and expected foot traffic.\n\nTo schedule a free site evaluation for your garden pathway in Washoe County, contact All American Masonry at (775) 673-3854 or visit allamericanmasonry.com.",
+  "datePublished": "2026-12-24"
+}

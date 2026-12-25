@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Mistakes Homeowners Make When Repointing Older Brick Mortar Joints",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Restoring older brickwork requires a gentle touch and respect for traditional materials. Many property owners unintentionally cause irreversible damage by treating historic brick just like modern construction. Here are the most critical missteps to avoid before work begins.\n\nCommon Mistakes to Avoid:\n- Patching with modern Portland cement: Standard Portland mortar cures far harder than pre-1940s kiln-fired brick. When seasonal ground movement or temperature shifts occur, hard cement refuses to give, forcing the historic bricks to crack and shear instead.\n- Raking joints with high-speed grinder wheels: Aggressive power tools quickly skip off deteriorated mortar lines and slice deep gouges into soft vintage brick edges. Hand tools or variable-speed heritage tools keep original profiles intact.\n- Trapping moisture behind waterproof coatings: Brushing clear elastomeric sealers over damp, decaying mortar traps ground moisture inside the wall, which destroys brick faces during winter freeze-thaw cycles.\n- Ignoring mortar color and aggregate texture: Using generic white or grey bagged mix leaves bright, jarring stripes across an aged facade. Custom aggregate grading creates an authentic match.\n- Waiting until bricks loosen: Neglecting eroding joints lets rainwater penetrate into structural framing and inner wall cavities, turning simple tuckpointing into extensive structural rebuilding.\n\nWhat to Do Next:\nBefore you approve an estimate for repointing, confirm your contractor understands breathable lime binders and historic preservation practices. Call All American Masonry at (775) 673-3854 or submit your details at allamericanmasonry.com to arrange an estimate.",
+  "datePublished": "2026-12-25"
+}

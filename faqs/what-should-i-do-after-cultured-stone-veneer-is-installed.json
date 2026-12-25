@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-i-do-after-cultured-stone-veneer-is-installed",
+  "name": "What should I do after cultured stone veneer is installed?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I do after cultured stone veneer is installed?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**DIRECT ANSWER:** Protect the wall from rain, snow, freezing temperatures, and physical impact until the mortar and joints have properly cured. Keep sprinklers, roof runoff, and de-icing products away from the new veneer.\n\n**CONTEXT:** Water behind veneer can freeze and expand, while salt and harsh chemicals may damage manufactured stone. The protection period depends on the mortar, product, weather, and installation system.\n\n**KEY FACTORS:**\n- Temporary covers and ventilation\n- Runoff and irrigation\n- Foot traffic or nearby construction\n- Joint and mortar cure\n\n**PRACTICAL GUIDANCE:** Confirm who removes temporary protection and when washing, sealing, painting adjacent surfaces, or installing landscaping can safely occur. Do not seal the veneer unless the product and contractor indicate that sealing is appropriate.\n\n**SOFT POSITIONING:** All American Masonry includes cleanup and post-installation guidance appropriate to the completed masonry scope.",
+        "@type": "Answer",
+        "description": "Protect the work from freezing, rain, impact, runoff, sprinklers, and de-icing chemicals while mortar cures. Confirm when adjacent work, cleaning, sealing, and landscaping can proceed, and follow the product’s maintenance instructions."
+      }
+    }
+  ],
+  "description": "Protect the work from freezing, rain, impact, runoff, sprinklers, and de-icing chemicals while mortar cures. Confirm when adjacent work, cleaning, sealing, and"
+}

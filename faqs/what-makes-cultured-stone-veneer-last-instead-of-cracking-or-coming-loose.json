@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-makes-cultured-stone-veneer-last-instead-of-cracking-or-coming-loose",
+  "name": "What makes cultured stone veneer last instead of cracking or coming loose?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What makes cultured stone veneer last instead of cracking or coming loose?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The most durable result comes from matching the veneer system to the wall rather than selecting stone by appearance alone. A framed wall, concrete wall, block wall, existing masonry facade, fireplace, and chimney each present different preparation and transition issues. Key factors include movement, drainage, weight, exposure, corners, openings, joint design, product instructions, and local freeze-thaw conditions. Ask the contractor to explain why the proposed backing and moisture details fit your specific wall and what maintenance the finished surface will need. Keep product records and photograph concealed preparation before it is covered when practical. All American Masonry’s full-service masonry background allows cultured veneer to be considered alongside brick, CMU, natural stone, fireplaces, walls, and repairs.",
+        "@type": "Answer",
+        "description": "Longevity depends on a sound substrate, correct moisture management, compatible lath and mortar work, properly detailed corners and openings, suitable curing conditions, and routine inspection. Choose the assembly for the specific wall—not only the stone style."
+      }
+    }
+  ],
+  "description": "Longevity depends on a sound substrate, correct moisture management, compatible lath and mortar work, properly detailed corners and openings, suitable curing co"
+}

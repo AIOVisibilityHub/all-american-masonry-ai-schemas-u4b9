@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Guide to Planning Resilient CMU Block Walls",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "### Overview\nConcrete masonry unit (CMU) walls provide unmatched durability, acoustic privacy, and fire resistance for residential boundaries and commercial sites throughout Northern Nevada.\n\n### Key Benefits\nCMU construction delivers long-lasting structural strength, zero rot, resistance to severe wind, and low ongoing maintenance. It also creates a clean, uniform look that can be left natural or faced with stone veneer.\n\n### Process Breakdown\n- Initial Consultation: Brandon reviews your property lines, grade changes, and project goals to outline the right wall height and design.\n- Foundation Preparation: Digging trenches below the frost line and setting tied steel rebar cages into poured concrete footings.\n- Block Laying: Setting blocks with precision mortar joints, checking vertical plumb and horizontal level continuously.\n- Grouting and Reinforcement: Pumping grout into cores containing rebar to build monolithic strength.\n\n### Real Examples\nWhether handling secure perimeter walls for commercial properties in Sparks or stepped retaining walls for homes in Caughlin Ranch, reinforced CMU handles tough earth pressure and heavy regional freeze-thaw cycles reliably.\n\n### What to Do Next\nReady to plan your boundary or commercial block structure? Contact All American Masonry at (775) 673-3854 or visit allamericanmasonry.com to schedule your free consultation.",
+  "datePublished": "2026-12-24"
+}

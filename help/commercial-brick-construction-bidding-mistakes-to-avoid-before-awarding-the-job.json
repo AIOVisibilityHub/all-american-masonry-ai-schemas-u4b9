@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Commercial Brick Construction Bidding: Mistakes to Avoid Before Awarding the Job",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Procuring brick construction services for a commercial facility or custom residential build involves significant capital. In the Reno and Sparks market, cutting corners during the bidding phase frequently leads to schedule headaches, water intrusion, or unexpected cost increases.\n\nCommon Mistakes to Avoid:\n1. Selecting contractors based solely on lowest upfront price. Bids that omit flashing details, seismic ties, or adequate site cleanup end up costing more through change orders.\n2. Overlooking Nevada State Contractors Board licensing. Verify active status under C-18 Masonry (like All American Masonry's license #0057635) to ensure legitimate qualification.\n3. Failing to clarify cold-weather masonry protocols. Northern Nevada winters demand specific heating and protection measures during mortar cure times to prevent structural weakness.\n4. Skipping written specifications for expansion joints. Long commercial brick runs require properly spaced movement joints to prevent stress fractures under intense summer heat.\n5. Ignoring trade experience on clean job sites. Commercial operations need contractors who manage staging, dust, and daily cleanup without disrupting neighboring businesses.\n\nQuestions to Ask Before You Decide:\nAsk bidders how they handle staging, what mortar types they specify for your wall assemblies, and who oversees daily quality control on-site. Choosing an experienced, BBB-accredited team guarantees your investment holds up. Call Brandon Harnes at All American Masonry at (775) 673-3854 to discuss your upcoming commercial or residential build.",
+  "datePublished": "2026-12-24"
+}

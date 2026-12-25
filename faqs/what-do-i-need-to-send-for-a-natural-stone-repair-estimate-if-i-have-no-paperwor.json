@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-do-i-need-to-send-for-a-natural-stone-repair-estimate-if-i-have-no-paperwor",
+  "name": "What do I need to send for a natural stone repair estimate if I have no paperwork from the original install?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What do I need to send for a natural stone repair estimate if I have no paperwork from the original install?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "You can request an estimate without complete project documentation, but photos, measurements, installation history, and access details make the initial scope more useful. A site visit may still be needed to distinguish a cosmetic defect from a substrate, drainage, or structural masonry issue.\n\nContext: Many homeowners do not know the stone species, mortar type, sealer history, or original installer. Those gaps are manageable if the contractor can inspect the feature and understand when the damage appeared.\n\nKey factors:\n- Clear close-ups and full-feature photos\n- Approximate dimensions and height\n- Location, access, and surrounding conditions\n- Prior repairs, leaks, impacts, or freeze damage\n\nPractical guidance: Send the address, photos in daylight, a brief timeline, and any fragments or product labels you have. Mention whether the issue is urgent, recurring, or connected to a sale, event, water leak, or safety concern.\n\nAll American Masonry serves residential and commercial properties across Reno, Sparks, and Washoe County and can determine what additional information is needed after reviewing the request.",
+        "@type": "Answer",
+        "description": "Send daylight photos of the full feature and close-up damage, approximate dimensions, address, access information, and when the issue began. Mention leaks, impacts, prior repairs, winter damage, or loose pieces. You do not need to know the exact stone or mortar type before requesting an assessment."
+      }
+    }
+  ],
+  "description": "Send daylight photos of the full feature and close-up damage, approximate dimensions, address, access information, and when the issue began. Mention leaks, impa"
+}

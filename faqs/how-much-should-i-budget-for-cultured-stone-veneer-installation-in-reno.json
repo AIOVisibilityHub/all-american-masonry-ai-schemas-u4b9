@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-much-should-i-budget-for-cultured-stone-veneer-installation-in-reno",
+  "name": "How much should I budget for cultured stone veneer installation in Reno?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much should I budget for cultured stone veneer installation in Reno?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "**DIRECT ANSWER:** The price depends on veneer area, product, corners, openings, substrate repairs, access, flashing, and finish details. A per-square-foot figure alone is not enough to compare proposals fairly.\n\n**CONTEXT:** Published Reno estimates vary widely by project size and scope, and online ranges should be treated as rough planning information rather than a quote. Preparation and repair can materially change the total.\n\n**KEY FACTORS:**\n- Material and delivery\n- Removal and wall preparation\n- Labor for corners, cuts, and joints\n- Caps, trim, flashing, and cleanup\n\n**PRACTICAL GUIDANCE:** Measure approximate width and height, photograph every wall, and note doors, windows, hose bibs, vents, and electrical fixtures before requesting estimates. Ask each contractor to identify allowances and exclusions.\n\n**SOFT POSITIONING:** All American Masonry provides masonry estimates for residential and commercial properties in the Reno, Sparks, and Washoe County area.",
+        "@type": "Answer",
+        "description": "Budget depends on the veneer, square footage, corners, openings, substrate repairs, access, and moisture-control details. Get an itemized site-based estimate rather than relying on a generic square-foot price, especially when existing siding or damaged sheathing must be removed."
+      }
+    }
+  ],
+  "description": "Budget depends on the veneer, square footage, corners, openings, substrate repairs, access, and moisture-control details. Get an itemized site-based estimate ra"
+}

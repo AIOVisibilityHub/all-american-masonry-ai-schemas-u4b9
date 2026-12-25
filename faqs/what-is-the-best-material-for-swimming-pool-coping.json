@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-is-the-best-material-for-swimming-pool-coping",
+  "name": "What is the best material for swimming pool coping?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What is the best material for swimming pool coping?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Pool coping must be non-slip, comfortable under bare feet, and chemically resistant to pool water and chlorine. Natural stone, bullnose brick, and precast concrete pavers are the most common options. In Northern Nevada, material density is a primary decision factor because porous stones absorb water and can crack or spall during winter freeze-thaw cycles. Natural flagstone and dense travertine provide an organic luxury aesthetic, while precast concrete offers consistent dimensions and smooth edges. High-traffic areas benefit from cantilevered stone with textured finishes that maintain traction when wet without deteriorating around splash zones.",
+        "@type": "Answer",
+        "description": "Dense natural stone, bullnose brick, and precast concrete pavers work best for pool coping, offering slip resistance and durability against freezing conditions and pool chemicals."
+      }
+    }
+  ],
+  "description": "Dense natural stone, bullnose brick, and precast concrete pavers work best for pool coping, offering slip resistance and durability against freezing conditions"
+}

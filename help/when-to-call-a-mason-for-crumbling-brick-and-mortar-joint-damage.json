@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "When to Call a Mason for Crumbling Brick and Mortar Joint Damage",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Northern Nevada winters take a genuine toll on exterior brick. Between sudden temperature drops and wet snow cycles in Reno and Sparks, water works its way behind brick faces and into mortar joints. If you are inspecting your property and wondering whether you can put off repairs, keep an eye out for these clear warning signals.\n\nWhen Professional Guidance Helps:\n- Flaking or Spalling Bricks: When face brick begins popping off or crumbling into powder, moisture is expanding inside the unit during freeze-thaw cycles.\n- Recessed or Sandy Mortar: If your mortar joints shed grit when touched or have receded more than a quarter-inch, tuckpointing is overdue.\n- Stepped Diagonal Cracks: Cracks following mortar joints in a stair-step pattern often signal foundation movement or localized settling that needs immediate evaluation.\n- Staining and Efflorescence: White powdery mineral deposits show persistent moisture travel that can quickly degrade surrounding masonry.\n\nDelaying tuckpointing or joint repairs lets water reach structural framing, turning a routine joint refresh into extensive masonry rebuilding. A licensed masonry contractor can match mortar hardness and color properly so the fix lasts. To have Brandon and the crew evaluate your property, call All American Masonry at (775) 673-3854 to schedule an on-site estimate.",
+  "datePublished": "2026-12-24"
+}

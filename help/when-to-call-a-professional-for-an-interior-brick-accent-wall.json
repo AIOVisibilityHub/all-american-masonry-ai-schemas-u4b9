@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "When to Call a Professional for an Interior Brick Accent Wall",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "An interior brick accent wall adds warmth, texture, and character to living rooms, kitchens, entryways, or commercial spaces. While faux panels exist, working with an experienced masonry team ensures a lasting, authentic architectural feature that holds up beautifully.\n\nWhen Professional Guidance Helps:\n- Building over existing drywall: A professional evaluates whether your framing requires additional blocking, cement backer board, or structural support.\n- Wrapping corners, columns, or openings: Achieving clean mitered edges and seamless returns around windows and doorways demands precision cutting and trade skills.\n- Integrating electrical or plumbing: Outlets, light switches, sconces, and entertainment wiring must be brought flush with the finished brick depth before installation.\n- Working around fireplaces or heating appliances: Interior brick accents touching hearths or wood stoves must comply with clearance and heat-resistance requirements.\n- Selecting the right sealing approach: High-traffic or cooking areas need breathable interior sealers to prevent dusting and grease absorption without creating unnatural shine.\n\nWhat to Do Next:\nBringing in a skilled mason guarantees flawless joint spacing, clean cuts, and durable bonding. If you are ready to design a custom brick accent wall for your home in Reno, Sparks, or Washoe County, contact All American Masonry at (775) 673-3854 to talk through your ideas.",
+  "datePublished": "2026-12-24"
+}

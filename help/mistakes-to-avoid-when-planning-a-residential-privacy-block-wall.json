@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Mistakes to Avoid When Planning a Residential Privacy Block Wall",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Building a perimeter or privacy block wall adds lasting security and property value, but a block wall is only as reliable as its foundation and reinforcement. Property owners across Reno and Sparks often run into costly revisions by overlooking basic structural planning.\n\nMistakes to Avoid\n- Skimping on footing depth and soil preparation: Northern Nevada experiences freezing conditions and shifting desert soils. Pouring shallow footings without proper compaction leads to ground heave and wall failure.\n- Omitting engineered steel reinforcement and core grouting: Concrete blocks need continuous vertical and horizontal rebar with solid grout fills at designated intervals to withstand high valley wind gusts.\n- Ignoring property boundary line verification: Building a permanent concrete block wall before obtaining a clear property survey can lead to boundary disputes or costly teardowns.\n- Forgetting drainage paths: Solid block walls act as dams against natural yard drainage. Omitting weep holes or swales traps water, creating hydrostatic pressure against the foundation.\n- Hiring unlicensed workers without masonry credentials: Non-specialists often miss crucial code requirements for pilasters, bond beams, and mortar mix ratios.\n\nWhat to Prepare Before You Start\nCheck your property pins, review local setback guidelines, and talk through height and finish preferences with an experienced mason. To get clear guidance on your residential or commercial block project, call All American Masonry at (775) 673-3854.",
+  "datePublished": "2026-12-25"
+}

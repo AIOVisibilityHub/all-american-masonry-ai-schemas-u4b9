@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/is-it-better-to-patch-chipped-natural-stone-or-replace-the-damaged-piece",
+  "name": "Is it better to patch chipped natural stone or replace the damaged piece?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is it better to patch chipped natural stone or replace the damaged piece?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Small surface chips may be repairable with a compatible color-matched filler, but large edge losses, broken stones, loose veneer, and damage through the full piece often need a more involved masonry repair or replacement. The best choice depends on the stone’s location, texture, color, and structural role.\n\nContext: A countertop-style patch is not automatically suitable for exterior veneer, a patio, pool coping, or a fireplace. The repair must bond to the material, tolerate exposure, and blend with surrounding joints and surfaces.\n\nKey factors:\n- Whether the stone is natural veneer, flagstone, slab, or masonry unit\n- Exposure to weather, heat, water, or foot traffic\n- Size and depth of the missing section\n- Availability of a visually compatible replacement\n\nPractical guidance: Save loose fragments and avoid sanding or painting the damaged area before assessment. Provide the stone’s approximate age, installation location, and any remaining pieces when requesting an estimate. Ask whether a patch, reset, partial replacement, or broader rebuild offers the best durability.\n\nAll American Masonry handles natural stone veneer, patios, fireplaces, pool coping, and related masonry, so the repair method can match the feature’s use.",
+        "@type": "Answer",
+        "description": "Patch a small, stable chip when the stone and backing are sound; replace or reset the piece when damage is deep, loose, badly mismatched, or exposed to heavy weather or traffic. Exterior veneer, patios, pool coping, and fireplaces need repair materials suited to their specific conditions."
+      }
+    }
+  ],
+  "description": "Patch a small, stable chip when the stone and backing are sound; replace or reset the piece when damage is deep, loose, badly mismatched, or exposed to heavy we"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-is-a-custom-outdoor-bbq-island-constructed",
+  "name": "How is a custom outdoor BBQ island constructed?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How is a custom outdoor BBQ island constructed?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A built-in BBQ island requires a dedicated concrete pad, a structural core, and protective masonry linings. Most islands are constructed using structural CMU block or steel framing faced with cement board, which is then finished with natural stone veneer, cultured stone, or brick. If your grill island includes gas plumbing, electrical outlets, or refrigeration, those rough-ins must be set into the base before stone installation begins. A practical tradeoff is choosing between natural stone and manufactured veneer: natural stone provides maximum resistance to grease splatters and direct heat, whereas manufactured stone offers lighter weight and faster installation.",
+        "@type": "Answer",
+        "description": "Custom BBQ islands are built on a reinforced concrete pad using a CMU block or framed core, faced with natural or cultured stone, and fitted with heat-resistant counter surfaces."
+      }
+    }
+  ],
+  "description": "Custom BBQ islands are built on a reinforced concrete pad using a CMU block or framed core, faced with natural or cultured stone, and fitted with heat-resistant"
+}

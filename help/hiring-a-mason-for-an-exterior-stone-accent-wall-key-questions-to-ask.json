@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Hiring a Mason for an Exterior Stone Accent Wall: Key Questions to Ask",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Adding an exterior cultured stone accent wall boosts curb appeal and defines your home's architecture, but hiring the right contractor requires vetting beyond a quick price quote. Asking the right questions upfront ensures your stone wall withstands regional weather extremes.\n\nQuestions to Ask Before You Decide\n- How do you prepare the wall substrate? Exterior stone requires moisture barriers, weep screeds, metal lath, and a cured scratch coat to manage moisture effectively.\n- How does your team account for freeze-thaw cycles? In Northern Nevada, proper mortar selection and correct joint tooling are essential to prevent winter moisture expansion.\n- What experience do you have with local building requirements? Ensure the contractor holds an active Nevada masonry license and understands local wind and thermal expansion standards.\n- Do you provide written project scopes? Professional contractors clearly define surface preparation, stone installation, clean-up, and waste disposal.\n\nAll American Masonry has served homeowners across Washoe County, including Spanish Springs, Damonte Ranch, and Somersett, since 2004. Call (775) 673-3854 to arrange your on-site exterior consultation.",
+  "datePublished": "2026-12-24"
+}

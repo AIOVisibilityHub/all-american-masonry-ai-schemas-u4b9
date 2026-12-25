@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Matching New Stone Additions to Vintage Masonry: Critical Mistakes to Avoid",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "When extending an existing natural stone facade, retaining wall, or outdoor fireplace, the biggest challenge is avoiding an obvious seam between old and new construction. A bad match sticks out immediately and diminishes your home's resale value.\n\nCritical Mistakes to Avoid:\n\n1. Buying stone without dry-matching on site: Relying on showroom samples or online catalog photos often leads to color clashes. Always bring sample pieces directly to your existing wall to evaluate color undertones in natural daylight.\n2. Overlooking mortar color and aggregate size: Using bright white or standard gray off-the-shelf mortar next to decades-old, weathered joints creates harsh lines. Custom pigmenting and sand matching are necessary for visual consistency.\n3. Ignoring existing pattern scale: Mixing tight ledgestone pieces alongside broad, irregular fieldstone creates visual chaos. Match the average stone dimensions and layout ratios of your original work.\n4. Failing to tie into structural framing: Simply abutting new stone against an old wall without proper metal ties or expansion joint planning leads to separation cracking over time.\n5. Disregarding weathered stone patina: Brand-new quarried stone can look starkly fresh. A skilled mason knows how to blend stones so new surfaces don't look artificial against aged rock.\n\nHow to Compare Your Options\nAsk prospective contractors whether they have direct experience with historic restoration and mortar matching. A masonry team with historical expertise understands how materials age and handle seasonal freeze-thaw cycles.\n\nReady to expand your stone features cleanly? Call All American Masonry at (775) 673-3854 or visit allamericanmasonry.com.",
+  "datePublished": "2026-12-25"
+}

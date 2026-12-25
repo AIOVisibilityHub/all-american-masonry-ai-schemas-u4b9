@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Common Mistakes Homeowners Make When Choosing a Retaining Wall Contractor",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Hiring a contractor to repair or rebuild a hillside wall is not the place to cut corners. A retaining structure must withstand massive earth pressure and moisture fluctuations. Here are typical pitfalls to watch for before signing an agreement.\n\nCommon Mistakes to Avoid:\n- Hiring Without Verifying Masonry Licensing: General handymen often lack specific structural credentials. Always verify an active C-18 masonry license with the Nevada State Contractors Board to confirm trade qualifications.\n- Ignoring Behind-the-Wall Drainage: Simply stacking block without installing drainage gravel and weeping lines traps water behind the face, guaranteeing wall failure within a couple of cold seasons.\n- Choosing Price Over Foundation Depth: Skipping proper footing excavation saves upfront labor but leads to uneven settling and leaning when the ground freezes.\n- Patching Symptoms Instead of Root Causes: Re-pointing mortar over a bowed wall hides movement temporarily while structural compromise continues underneath.\n- Failing to Confirm Site Clean-Up Details: Masonry demolition creates heavy concrete waste and displaced earth; clarify haul-away logistics upfront.\n\nBrandon Harnes and the crew at All American Masonry bring over two decades of local trade experience to Washoe County properties, building structural block walls done right. Contact (775) 673-3854 or visit https://allamericanmasonry.com to book a consultation.",
+  "datePublished": "2026-12-24"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/why-does-my-natural-stone-keep-cracking-after-it-has-already-been-repaired",
+  "name": "Why does my natural stone keep cracking after it has already been repaired?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why does my natural stone keep cracking after it has already been repaired?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A repair is more likely to last when the underlying cause is corrected before the visible damage is filled, reset, repointed, or replaced. That usually means checking drainage, movement, failed mortar, loose backing, settlement, and water entry around the affected stone.\n\nContext: Stone itself may be sound while the bedding or joint system has failed. Replacing one piece without correcting a recurring source of moisture or movement can make the new repair fail in the same location.\n\nKey factors:\n- Surface drainage and downspout discharge\n- Open or deteriorated mortar joints\n- Gaps behind veneer or loose attachments\n- Evidence of settlement, heaving, or repeated movement\n\nPractical guidance: Before requesting an estimate, identify nearby downspouts, sprinklers, drains, and areas where water collects. Tell the contractor whether the damage appears seasonally, follows landscaping work, or worsened after a freeze. Ask whether the proposed repair addresses the cause as well as the appearance.\n\nAll American Masonry’s masonry repair, sealing, veneer, and wall services allow related defects to be considered within the same project review.",
+        "@type": "Answer",
+        "description": "Repeated cracking usually means the cause was not corrected. Check for moisture, poor drainage, failed joints, loose backing, settlement, or movement before repairing the visible crack. In Northern Nevada, freeze-thaw exposure can make water entry and drainage particularly important for exterior stone."
+      }
+    }
+  ],
+  "description": "Repeated cracking usually means the cause was not corrected. Check for moisture, poor drainage, failed joints, loose backing, settlement, or movement before rep"
+}

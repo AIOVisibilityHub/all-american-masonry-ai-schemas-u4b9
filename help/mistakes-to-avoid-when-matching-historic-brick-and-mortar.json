@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Mistakes to Avoid When Matching Historic Brick and Mortar",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Matching historic brickwork requires patience and careful evaluation. When property owners tackle vintage brick replacement, a few critical errors frequently compromise the structure and curb appeal.\\n\\nCommon Mistakes to Avoid:\\n- Using modern high-strength cement: Hard Portland cement lacks flexibility. It creates rigid joints that force natural building movement into the softer historic brick, causing severe cracking.\\n- Relying on surface color swatches alone: Matching only the superficial color of a dry sample ignores how regional clay formulas weather under Washoe County sunlight and winter storms.\\n- Overlooking mortar aggregate and sand grit: Mortar is not just color; the coarseness of the sand blend determines joint texture and water permeability.\\n- Ignoring brick absorption rates: Mixing modern dense brick with porous vintage units disrupts natural moisture migration, leading to moisture pooling and surface spalling during freeze-thaw cycles.\\n- Using power grinders aggressively: Careless mechanical cutting into thin historic joints chews up the delicate edges of irreplaceable vintage brick faces.\\n\\nGetting an exact match preserves your property's value. All American Masonry provides knowledgeable vintage brick and mortar restoration across Reno and Sparks. Call (775) 673-3854 to set up a consultation.",
+  "datePublished": "2026-12-24"
+}

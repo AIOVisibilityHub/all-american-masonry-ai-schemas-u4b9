@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Brick Tuckpointing: Signs It Is Time to Call a Professional Mason",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "When exterior brick joints start degrading on a Reno or Sparks home, waiting usually leads to far more expensive masonry damage. Northern Nevada's intense freeze-thaw cycles allow moisture to enter compromised seams, expanding as ice and cracking adjacent bricks. Recognizing these issues early saves you money and preserves structural integrity.\n\nWhen Professional Guidance Helps:\n- Sandy or powdery mortar: Mortar that sheds dust or crumbles under light finger pressure has lost its binders and cannot support joint loads.\n- Visible gaps and recesses: Recessions deeper than a quarter-inch let rainwater and melting snow pool directly behind the brick face.\n- Hairline cracks spreading across joints: Fractures run through horizontal beds or vertical head joints, often widening during rapid spring thaw shifts.\n- Spalling brick faces: The brick surface flakes or pops off because trapped water cannot escape through dense or failing joints.\n- Loose or shifting bricks: Units along retaining walls, chimneys, or corners that wobble require immediate stabilization.\n\nWhat Can Change the Right Choice:\nA home built decades ago in Old Southwest Reno requires a softer lime-based mortar mix, while newer builds in Damonte Ranch or Somersett feature different structural compositions. Using an overly hard modern mortar on older units causes irreversible brick face fractures. \n\nIf you notice crumbling seams or gaps across your brick features, All American Masonry brings over two decades of local trade experience under Nevada License #0057635. Call (775) 673-3854 Monday through Saturday to schedule an on-site evaluation.",
+  "datePublished": "2026-12-24"
+}

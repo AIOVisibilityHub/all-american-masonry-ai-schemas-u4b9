@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Matching Weathered Brick for a Renovation: Questions to Ask Before You Hire",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Whether you are expanding a historic bungalow in Midtown Reno, patching a damaged chimney, or opening a wall for French doors, tying new work into existing masonry requires meticulous planning. Sourcing matching brick is only half the battle; how those units integrate determines whether the repair blends in or sticks out forever.\n\nQuestions to Ask Before You Decide:\n- How will you match the unique size and texture of our original brick? Antique bricks vary widely from modern modular sizes, featuring irregular edges, wire-cut textures, or handmade mouldings.\n- What is your strategy for sourcing salvaged or reproduction units? A reputable mason searches architectural salvage channels and specialized heritage brickmakers to find compatible units rather than forcing standard home-center stock into the wall.\n- How will you formulate the mortar color and sand profile? Mortar accounts for nearly twenty percent of a wall’s surface; matching weathered sand grain and binder tone is just as crucial as matching the clay units.\n- How do you handle tooth-ins and structural tie-ins? Seamless repairs require cutting back alternating courses so new units integrate directly into existing patterns without leaving straight, obvious vertical seams.\n\nWhat Can Change the Right Choice:\nRegional climate plays an enormous role in material selection. Any salvaged brick brought into Reno, Sparks, or Washoe County must have proven durability against regional freeze-thaw cycles. Low-fired interior bricks used on an exterior facade will rapidly deteriorate when winter temperatures drop below freezing.\n\nTo review your vintage brick matching project with an experienced local mason, call All American Masonry at (775) 673-3854 or visit allamericanmasonry.com.",
+  "datePublished": "2026-12-25"
+}

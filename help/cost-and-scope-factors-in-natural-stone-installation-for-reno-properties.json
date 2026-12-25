@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Cost and Scope Factors in Natural Stone Installation for Reno Properties",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Investing in natural stone adds enduring character and value to any property, but planning a project requires clear visibility into what drives overall cost and timeline. Unlike synthetic options, natural stone varies considerably in weight, shaping requirements, and base preparation needs.\n\nQuestions to Ask Before You Decide:\n- What type of stone cut fits the architecture? Full-bed dimensional stone requires heavier structural foundations, while natural stone thin veneers can often install against standard framing with suitable lath and scratch coats.\n- How will site access affect material handling? Natural stone is dense and heavy; moving tons of rock into backyard patios, hillside retaining walls, or garden pathways requires planned staging zones and equipment routes.\n- Is the existing foundation designed to carry the dead load? Exterior walls or grand entryways receiving full stone must have proper masonry ledges or footings poured below local frost depths to avoid settling cracks.\n- How will joints be finished? Tight dry-stack looks demand meticulous hand-chiseling and sorting by experienced artisans, while broader mortared joints lean on precise pointing techniques and color-matched mortars.\n\nEvaluating these project elements early prevents surprises and ensures your investment lasts for generations. For an on-site consultation to review natural stone options for your home or commercial building, call All American Masonry at (775) 673-3854.",
+  "datePublished": "2026-12-24"
+}

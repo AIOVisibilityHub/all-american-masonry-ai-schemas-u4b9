@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-i-stop-my-repaired-natural-stone-from-failing-again-next-year",
+  "name": "How do I stop my repaired natural stone from failing again next year?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I stop my repaired natural stone from failing again next year?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Sealing can reduce water absorption for some stones, but it does not make every natural stone maintenance-free or prevent all cracking, staining, or freeze-thaw damage. The right maintenance plan depends on porosity, finish, exposure, use, prior sealer, and whether the masonry remains sound.\n\nContext: Exterior stone in Northern Nevada may face sun, wind, irrigation, snow, freezing temperatures, and dust. A maintenance plan should include inspection and cleaning as well as sealing, because recurring moisture or movement must be corrected rather than covered.\n\nKey factors:\n- Stone type and porosity\n- Outdoor exposure and traffic\n- Sealer condition and product compatibility\n- Open joints, cracks, and drainage\n\nPractical guidance: Inspect annually for loose pieces, open joints, staining, and water paths, especially before winter. Ask for a maintenance recommendation based on the actual stone and feature rather than applying a fixed schedule to every surface.\n\nAll American Masonry provides masonry repair and sealing for natural stone features and can identify repairs that should precede maintenance.",
+        "@type": "Answer",
+        "description": "Correct moisture, movement, failed joints, and drainage before sealing. Inspect the stone at least seasonally for loose pieces, cracks, staining, and open joints, especially before winter. Maintenance frequency depends on the stone, exposure, traffic, and sealer—not a universal calendar."
+      }
+    }
+  ],
+  "description": "Correct moisture, movement, failed joints, and drainage before sealing. Inspect the stone at least seasonally for loose pieces, cracks, staining, and open joint"
+}

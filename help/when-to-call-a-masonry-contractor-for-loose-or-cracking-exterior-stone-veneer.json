@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "When to Call a Masonry Contractor for Loose or Cracking Exterior Stone Veneer",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Exterior stone veneer is built for durability, but changes in temperature, ground movement, or aging building materials can eventually cause trouble. Recognizing early warning signs prevents isolated issues from turning into costly wall repairs.\n\nSigns It Is Time to Call a Professional:\n- Loose or sounding hollow stones: If a stone shifts when touched or sounds hollow when tapped, the bond coat has failed and moisture may be entering behind the wall.\n- Cracking through stone or mortar lines: Hairline settlement cracks can expand rapidly during cold winter nights as trapped water freezes and forces joints apart.\n- White powdery staining: Known as efflorescence, this mineral deposit shows that water is migrating through the masonry, carrying salts out to the surface.\n- Gaps forming at window and door trim: Separations between the stone assembly and wood or vinyl trim allow wind-driven rain into your home's envelope.\n- Bulging or bowed wall sections: Any outward shift indicates serious bond failure or substrate movement that requires immediate attention.\n\nWhen Professional Guidance Helps:\nSpot repairs should be evaluated by an experienced trade specialist who can diagnose whether the issue stems from poor flashing, foundation settlement, or water intrusion.\n\nIf you notice cracking or loose veneer on your property, contact All American Masonry at (775) 673-3854 or request a consultation at allamericanmasonry.com. Brandon Harnes and his team have served Reno and Sparks since 2004 with licensed masonry solutions.",
+  "datePublished": "2026-12-24"
+}

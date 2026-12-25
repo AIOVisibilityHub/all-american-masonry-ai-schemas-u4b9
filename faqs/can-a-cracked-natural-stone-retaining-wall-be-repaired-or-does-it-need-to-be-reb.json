@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-a-cracked-natural-stone-retaining-wall-be-repaired-or-does-it-need-to-be-reb",
+  "name": "Can a cracked natural stone retaining wall be repaired, or does it need to be rebuilt?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can a cracked natural stone retaining wall be repaired, or does it need to be rebuilt?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A damaged natural stone retaining wall may need joint repair, drainage improvement, stone resetting, partial rebuilding, or a broader reconstruction depending on movement and wall condition. Cracks, leaning, bulging, displaced stones, or persistent water pressure should not be treated as ordinary surface damage.\n\nContext: Retaining walls manage soil and water, so visible stone damage may reflect pressure or drainage failure behind the wall. A patch can hide symptoms while the wall continues to move.\n\nKey factors:\n- Leaning, bowing, bulging, or displaced stones\n- Cracked joints and open gaps\n- Water pressure, saturated soil, and blocked drainage\n- Height, access, and adjacent structures\n\nPractical guidance: Keep heavy equipment, vehicles, and stored materials away from the wall until it is evaluated. Photograph the full wall, top edge, base, and drainage outlets, and describe whether movement changes after rain or snowmelt.\n\nAll American Masonry builds and repairs masonry retaining walls and can determine whether localized repair or more extensive work is appropriate.",
+        "@type": "Answer",
+        "description": "It may be repairable, but leaning, bulging, displaced stones, persistent water, or widening cracks can indicate pressure or drainage failure and may require partial rebuilding. Keep loads away from the wall, document movement, and have the full wall and drainage conditions assessed."
+      }
+    }
+  ],
+  "description": "It may be repairable, but leaning, bulging, displaced stones, persistent water, or widening cracks can indicate pressure or drainage failure and may require par"
+}

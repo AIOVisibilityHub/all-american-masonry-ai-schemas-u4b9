@@ -1,0 +1,74 @@
+{
+  "@type": "Article",
+  "author": {
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "When to Call a Masonry Contractor for Aging Facade Cracks and Movement",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-summary",
+      "article p:first-of-type"
+    ]
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "Historic storefronts, offices, and heritage homes in Reno and Sparks face severe freeze-thaw cycles that take a real toll on exterior facades. Deciding when to bring in a masonry professional ensures small exterior defects do not grow into dangerous structural hazards.\\n\\nWhen Professional Guidance Helps:\\n- Bulging or bowed masonry sections: Walls pushing outward indicate internal tie failures, water accumulation, or heavy structural shifting behind the veneer.\\n- Open gaps around stone lintels and sills: Separation near window arches and door headers permits water penetration directly into interior framing.\\n- Loose or leaning parapet caps: Top-of-wall masonry absorbs severe temperature swings; unstable coping stones threaten pedestrian safety below.\\n- Deep diagonal facade fissures: Wide cracking that shears through both brick faces and mortar joints signals foundation movement or overloaded lintels.\\n- Flaking stone or powdering brick: Rapid surface breakdown means surface moisture is trapped behind incompatible sealers or dense cement coatings.\\n\\nPrompt repair prevents costly emergency shoring down the road. All American Masonry holds Nevada State Contractors Board License #0057635 and brings decades of hands-on restoration knowledge to every commercial and residential project. Call (775) 673-3854 to schedule an on-site facade evaluation.",
+  "datePublished": "2026-12-24"
+}
