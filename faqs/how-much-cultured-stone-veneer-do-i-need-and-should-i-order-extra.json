@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-much-cultured-stone-veneer-do-i-need-and-should-i-order-extra",
+  "name": "How much cultured stone veneer do I need, and should I order extra?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much cultured stone veneer do I need, and should I order extra?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The right quantity is based on measured field area plus the product’s recommended allowance for cuts, breakage, corners, and pattern selection. Ordering only the visible wall area can leave you short, while ordering too much may create an avoidable expense. Key measurements include each wall, opening, corner, return, base, trim area, and the amount of stone needed for the chosen layout. Keep the product name, color blend, lot information, and leftover pieces for future repairs. Ask the installer who is responsible for quantity verification and what happens if the product is discontinued or backordered. All American Masonry can account for detailed features such as returns, columns, fireplaces, and irregular masonry surfaces during the estimate.",
+        "@type": "Answer",
+        "description": "Measure each wall, opening, corner, return, base, and trim area, then add the manufacturer’s recommended allowance for cuts and breakage. Keep product and color information, plus leftover pieces, because future matching may be difficult."
+      }
+    }
+  ],
+  "description": "Measure each wall, opening, corner, return, base, and trim area, then add the manufacturer’s recommended allowance for cuts and breakage. Keep product and color"
+}

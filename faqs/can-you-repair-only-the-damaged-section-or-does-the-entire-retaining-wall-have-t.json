@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-you-repair-only-the-damaged-section-or-does-the-entire-retaining-wall-have-t",
+  "name": "Can you repair only the damaged section, or does the entire retaining wall have to come down?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can you repair only the damaged section, or does the entire retaining wall have to come down?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A retaining wall can often be repaired without removing every course, but that depends on whether the base, backfill, and reinforcement remain reliable. Localized dismantling may expose the failed section and allow proper rebuilding, while widespread movement usually requires a larger removal. Key factors include the pattern of damage, wall material, access behind the wall, drainage condition, and whether adjacent sections are tied together. Ask how much of the wall will be opened and how the remaining section will be protected during work. All American Masonry can compare a limited masonry repair with a broader rebuild after reviewing the actual wall condition.",
+        "@type": "Answer",
+        "description": "Sometimes only a section can be removed and rebuilt, but widespread movement, a failed base, or shared drainage problems may require more demolition. The decision depends on the wall’s underlying support, not just visible damage."
+      }
+    }
+  ],
+  "description": "Sometimes only a section can be removed and rebuilt, but widespread movement, a failed base, or shared drainage problems may require more demolition. The decisi"
+}

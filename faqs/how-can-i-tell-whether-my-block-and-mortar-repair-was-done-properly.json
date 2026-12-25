@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-can-i-tell-whether-my-block-and-mortar-repair-was-done-properly",
+  "name": "How can I tell whether my block and mortar repair was done properly?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How can I tell whether my block and mortar repair was done properly?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A durable repair should leave the joint sound, properly bonded, visually compatible, and less vulnerable to recurring water entry. It should also address the reason the mortar failed when that cause is identifiable. Repaired mortar should not be expected to stop movement caused by settlement or pressure without separate corrective work. Ask how adjacent joints and blocks will be checked, how the replacement mortar will be matched, and what maintenance or monitoring is recommended afterward. All American Masonry’s work includes masonry repair, tuckpointing, mortar matching, and sealing options suited to the condition rather than a single filler for every crack.",
+        "@type": "Answer",
+        "description": "Look for sound, fully packed joints with a compatible profile and color, no loose edges, and no unresolved water or movement source. A proper repair should explain what caused the failure, how adjacent masonry was checked, and what monitoring or maintenance is needed."
+      }
+    }
+  ],
+  "description": "Look for sound, fully packed joints with a compatible profile and color, no loose edges, and no unresolved water or movement source. A proper repair should expl"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-you-repair-crumbling-mortar-between-cinder-blocks",
+  "name": "How do you repair crumbling mortar between cinder blocks?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do you repair crumbling mortar between cinder blocks?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Cracked mortar joints are often repaired by removing loose or failing material to sound mortar and installing compatible new mortar, a process commonly called repointing or tuckpointing. The joint should be prepared carefully rather than simply covered with a thin surface layer.\n\nThe correct mortar and tooling depend on the existing masonry, exposure, joint condition, and desired appearance. A repair that is substantially harder or less compatible than the surrounding masonry can create new damage as materials expand, contract, or absorb water differently.\n\nKey factors include:\n- Joint depth and whether the mortar is powdery or detached\n- Mortar color, texture, and aggregate\n- Weather, moisture, and curing conditions\n- Adjacent cracked blocks or movement\n\nDo not rake out joints aggressively without understanding wall stability. All American Masonry offers masonry repair, tuckpointing, and mortar matching for older and newer properties throughout Northern Nevada.",
+        "@type": "Answer",
+        "description": "Crumbling joints usually require removing loose mortar to sound material, cleaning the joint, and installing compatible new mortar in properly tooled layers. Simply smearing mortar over the face is short-lived. Mortar color, texture, joint depth, weather, and any underlying movement affect the repair."
+      }
+    }
+  ],
+  "description": "Crumbling joints usually require removing loose mortar to sound material, cleaning the joint, and installing compatible new mortar in properly tooled layers. Si"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-i-keep-a-new-cmu-block-wall-from-holding-water-or-getting-damaged-by-free",
+  "name": "How do I keep a new CMU block wall from holding water or getting damaged by freezing?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I keep a new CMU block wall from holding water or getting damaged by freezing?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A new CMU wall should be planned with water control from the beginning, especially where it meets soil, paving, a building, or a sloped yard. Depending on the assembly, relevant details may include caps, flashing, weeps, sealants, drainage aggregate, waterproofing, grading, or solid grouting. Context: Water can enter through the top, joints, cracks, interfaces, or retained soil and then contribute to staining, freeze-related damage, or pressure behind the wall. The correct details depend on the wall’s construction and exposure. Key factors: • Whether the wall is single-wythe or backed by another assembly • Finished grade and runoff direction • Retaining versus freestanding use • Openings, caps, and adjacent paving Practical guidance: Ask where rainwater and irrigation will go and whether the finished grade will slope away from structures. Include drainage and moisture-control items in the written scope instead of treating them as optional afterthoughts. All American Masonry’s Northern Nevada masonry work includes new walls as well as repair and sealing services.",
+        "@type": "Answer",
+        "description": "Plan water control before construction through appropriate caps, joints, flashing or weeps where applicable, drainage, grading, and waterproofing details. Retaining walls need special attention to soil-side drainage. Ask exactly where rain, irrigation, and subsurface water will go after the wall is finished."
+      }
+    }
+  ],
+  "description": "Plan water control before construction through appropriate caps, joints, flashing or weeps where applicable, drainage, grading, and waterproofing details. Retai"
+}

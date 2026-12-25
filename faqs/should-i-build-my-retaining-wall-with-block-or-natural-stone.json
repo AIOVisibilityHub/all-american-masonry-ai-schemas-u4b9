@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/should-i-build-my-retaining-wall-with-block-or-natural-stone",
+  "name": "Should I build my retaining wall with block or natural stone?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I build my retaining wall with block or natural stone?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Usually, the right choice depends less on appearance than on height, soil pressure, drainage, available space, and the load above the wall. All American Masonry works with CMU block, natural stone, and related masonry systems, so the material can be matched to the site and the surrounding property. Context: Block can provide consistent courses and a clean geometry, while natural stone offers varied texture and can suit landscape or existing masonry. Neither material compensates for a weak base or trapped water. Key factors: wall height and shape; soil and slope conditions; required reinforcement or footing; desired finish and maintenance; access for excavation and material handling. Practical guidance: Ask for a comparison showing base preparation, drainage, reinforcement, finish, and repair implications—not merely the face material. Bring photos, approximate dimensions, and information about irrigation or downspouts. A consultation can narrow the options without choosing on looks alone.",
+        "@type": "Answer",
+        "description": "Choose block or stone after reviewing height, soil, drainage, access, appearance, and loads above the wall. Block offers more uniform courses; natural stone provides a varied, site-specific finish. All American Masonry can compare the systems based on the actual Reno-area conditions rather than appearance alone."
+      }
+    }
+  ],
+  "description": "Choose block or stone after reviewing height, soil, drainage, access, appearance, and loads above the wall. Block offers more uniform courses; natural stone pro"
+}

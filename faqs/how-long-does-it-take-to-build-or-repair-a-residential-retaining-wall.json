@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-long-does-it-take-to-build-or-repair-a-residential-retaining-wall",
+  "name": "How long does it take to build or repair a residential retaining wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does it take to build or repair a residential retaining wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A small, accessible wall may be completed quickly, but retaining-wall work has no reliable one-size-fits-all schedule. Excavation, drainage repairs, demolition, material availability, inspections, weather, site access, and unexpected soil conditions can extend the work. Northern Nevada’s freeze-thaw conditions make proper base and water management especially important rather than optional finishing steps. Before scheduling, ask whether the estimate includes demolition, disposal, drainage, grading, permits, and landscape restoration. For an All American Masonry consultation, provide the wall location, approximate length and height, photos, and any urgent access constraints.",
+        "@type": "Answer",
+        "description": "A straightforward low wall may take much less time than a repair involving demolition, drainage, difficult access, permitting, or unstable soil. Weather and material availability also affect timing. Ask whether the schedule includes excavation, disposal, drainage, inspections, grading, and restoring disturbed landscaping."
+      }
+    }
+  ],
+  "description": "A straightforward low wall may take much less time than a repair involving demolition, drainage, difficult access, permitting, or unstable soil. Weather and mat"
+}

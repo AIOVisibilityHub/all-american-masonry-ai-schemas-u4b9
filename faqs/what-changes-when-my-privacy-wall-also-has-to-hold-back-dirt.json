@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-changes-when-my-privacy-wall-also-has-to-hold-back-dirt",
+  "name": "What changes when my privacy wall also has to hold back dirt?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What changes when my privacy wall also has to hold back dirt?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A wall that becomes a retaining wall should be priced and designed separately from a simple privacy barrier. Retained soil creates lateral pressure, and water behind the wall can greatly increase that pressure if drainage is missing or blocked. Key factors include retained height, slope, soil, footing elevation, reinforcement, drainage outlet, surcharge from driveways or structures, and whether the wall is terraced. Measure the vertical difference on both sides and photograph where water runs during storms or snowmelt. Do not bury the lower portion or add soil after construction without confirming the design can handle it. All American Masonry handles both perimeter and retaining-wall masonry, which can help coordinate the visible privacy section with the load-bearing portion.",
+        "@type": "Answer",
+        "description": "It becomes a retaining-wall project, not just a fence replacement. The design may need different footings, reinforcement, drainage, and evaluation of soil, slope, retained height, and nearby driveways or structures. Price and document the retaining portion separately so the scope is not underestimated."
+      }
+    }
+  ],
+  "description": "It becomes a retaining-wall project, not just a fence replacement. The design may need different footings, reinforcement, drainage, and evaluation of soil, slop"
+}

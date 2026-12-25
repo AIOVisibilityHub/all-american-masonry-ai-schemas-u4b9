@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/will-a-solid-block-wall-actually-make-my-yard-quieter-and-more-private",
+  "name": "Will a solid block wall actually make my yard quieter and more private?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will a solid block wall actually make my yard quieter and more private?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A privacy wall can reduce direct sightlines, but it should not be assumed to block all sound. Solid masonry generally provides a more continuous barrier than a slatted fence, yet gaps at gates, wall height, nearby buildings, terrain, and reflective surfaces affect what people hear. Key factors include the noise source, wall location relative to windows and patios, traffic direction, desired height, gate construction, and whether landscaping will supplement the barrier. Identify the specific view or noise problem and mark the sightline from the rooms or outdoor areas that need privacy. Ask for a design that avoids unnecessary openings and coordinates caps, gates, and adjacent features. All American Masonry can evaluate a masonry screen wall together with patios, fireplaces, veneer, or other existing masonry so the result fits the property rather than appearing as an isolated barrier.",
+        "@type": "Answer",
+        "description": "It can improve visual privacy and may reduce some sound, but results depend on height, continuity, gates, terrain, nearby structures, and the noise source. Identify the exact sightlines and sound paths before design. A solid, well-fitted wall usually performs better than one with openings."
+      }
+    }
+  ],
+  "description": "It can improve visual privacy and may reduce some sound, but results depend on height, continuity, gates, terrain, nearby structures, and the noise source. Iden"
+}

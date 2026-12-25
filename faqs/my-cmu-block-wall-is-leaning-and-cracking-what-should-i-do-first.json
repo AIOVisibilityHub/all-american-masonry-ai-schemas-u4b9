@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/my-cmu-block-wall-is-leaning-and-cracking-what-should-i-do-first",
+  "name": "My CMU block wall is leaning and cracking—what should I do first?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "My CMU block wall is leaning and cracking—what should I do first?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A leaning, bulging, or rapidly cracking CMU wall should be assessed before patching. The first step is to photograph the damage, note when it appeared, and check whether water, soil pressure, vehicle impact, or nearby construction may be involved. Small hairline mortar cracks can differ greatly from displaced blocks or a failing footing. Key factors include wall height, whether it retains soil, crack width and direction, drainage, footing condition, and proximity to structures or utilities. Keep people and vehicles away from an unstable section, avoid adding soil or attaching loads, and arrange an inspection with All American Masonry. The team can determine whether localized repair, rebuilding, drainage work, or a more extensive masonry solution is appropriate.",
+        "@type": "Answer",
+        "description": "Stop adding pressure near the wall, keep people away from visibly unstable areas, and document the cracks and movement. A professional should inspect whether the cause is drainage, soil pressure, impact, footing movement, or deteriorated mortar before anyone patches or rebuilds it."
+      }
+    }
+  ],
+  "description": "Stop adding pressure near the wall, keep people away from visibly unstable areas, and document the cracks and movement. A professional should inspect whether th"
+}

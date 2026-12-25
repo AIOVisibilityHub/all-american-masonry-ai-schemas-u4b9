@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/does-cultured-stone-veneer-keep-rain-out-or-can-water-get-behind-it",
+  "name": "Does cultured stone veneer keep rain out, or can water get behind it?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Does cultured stone veneer keep rain out, or can water get behind it?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Cultured stone veneer is not automatically waterproof; the wall assembly must direct water away from the backing and provide appropriate protection at transitions. Installation guidance identifies water-resistive barriers, lath, scratch coats, mortar, and joints as parts of the installation sequence. Key areas include window and door heads, sills, roof intersections, wall bases, corners, hose bibs, vents, and changes between veneer and other finishes. Ask the contractor to explain where water goes if it gets behind the veneer and how the bottom edge is detailed. Do not accept a proposal that describes only “attach stone” without substrate and moisture work. All American Masonry can include masonry repair, sealing, and veneer transitions in the evaluation when existing water management is uncertain.",
+        "@type": "Answer",
+        "description": "Cultured stone veneer is not a standalone waterproofing system. Proper moisture protection, flashing, drainage, lath, mortar, joints, and carefully detailed transitions around openings and rooflines are needed to reduce water-related problems."
+      }
+    }
+  ],
+  "description": "Cultured stone veneer is not a standalone waterproofing system. Proper moisture protection, flashing, drainage, lath, mortar, joints, and carefully detailed tra"
+}

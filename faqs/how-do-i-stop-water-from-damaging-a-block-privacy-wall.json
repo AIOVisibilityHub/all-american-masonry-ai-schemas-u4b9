@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-i-stop-water-from-damaging-a-block-privacy-wall",
+  "name": "How do I stop water from damaging a block privacy wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I stop water from damaging a block privacy wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The wall base should be planned with drainage and irrigation in mind, not simply sealed after construction. Water that repeatedly reaches the footing or freezes beside the wall can contribute to staining, soil movement, and deterioration, while runoff directed toward a neighbor can create a separate problem. Key factors include grade, roof downspouts, sprinkler overspray, planting beds, soil contact, drainage outlets, and whether the wall retains earth. Show the contractor where water flows during heavy rain or snowmelt and identify all downspouts and irrigation heads near the line. Keep planting and irrigation plans compatible with access and the masonry finish. All American Masonry can coordinate perimeter-wall masonry with patios, retaining walls, sealing, and related outdoor work when several drainage surfaces meet.",
+        "@type": "Answer",
+        "description": "Control roof runoff, sprinkler overspray, soil contact, and water trapped behind or beside the wall. Check grade, downspouts, drainage outlets, planting beds, and retaining conditions before construction. A wall that holds soil may need a dedicated drainage design rather than surface sealant alone."
+      }
+    }
+  ],
+  "description": "Control roof runoff, sprinkler overspray, soil contact, and water trapped behind or beside the wall. Check grade, downspouts, drainage outlets, planting beds, a"
+}

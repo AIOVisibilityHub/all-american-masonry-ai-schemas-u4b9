@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-i-use-a-standard-cmu-block-wall-to-hold-back-soil",
+  "name": "Can I use a standard CMU block wall to hold back soil?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I use a standard CMU block wall to hold back soil?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A retaining wall should be treated as a separate category from a decorative or boundary wall. It must resist soil pressure and manage water, and its footing, reinforcement, drainage, height, and nearby loads should be evaluated for the specific site. Context: Slopes, driveways, buildings, fences, pools, and saturated soil can add pressure beyond the retained earth itself. A wall that looks similar to a perimeter wall may require a substantially different construction approach. Key factors: • Retained height and soil conditions • Surface and subsurface drainage • Surcharge from vehicles, structures, or stored materials • Terraces, property lines, and access Practical guidance: Tell the estimator what is uphill and what will remain near the wall after construction. Ask whether the scope includes drainage material, outlets, grading, and any required technical documents or inspections. All American Masonry performs both CMU and retaining-wall masonry, but the suitable design depends on the site.",
+        "@type": "Answer",
+        "description": "Do not assume a standard boundary wall can retain soil. Retaining walls must account for soil pressure, drainage, retained height, nearby loads, footing, and reinforcement. Explain the slope and what will be above the wall so the contractor can determine the appropriate scope and review needs."
+      }
+    }
+  ],
+  "description": "Do not assume a standard boundary wall can retain soil. Retaining walls must account for soil pressure, drainage, retained height, nearby loads, footing, and re"
+}

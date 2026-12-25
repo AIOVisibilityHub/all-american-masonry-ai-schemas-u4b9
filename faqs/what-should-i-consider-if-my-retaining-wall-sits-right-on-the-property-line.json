@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-i-consider-if-my-retaining-wall-sits-right-on-the-property-line",
+  "name": "What should I consider if my retaining wall sits right on the property line?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I consider if my retaining wall sits right on the property line?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A retaining wall beside a property line requires careful planning because excavation, access, drainage, and restoration may affect adjacent improvements. Do not assume a contractor can work beyond the property boundary or discharge water wherever convenient. Key factors include surveyed limits, fences, landscaping, neighboring structures, shared drainage, and equipment access. Identify the property line and notify the contractor about sensitive areas before work is scoped. All American Masonry can discuss work boundaries and site constraints for properties throughout its stated Northern Nevada service area.",
+        "@type": "Answer",
+        "description": "Confirm property boundaries, access rights, drainage direction, fences, landscaping, and neighboring structures before work begins. A wall-line project may need a narrower equipment plan and careful protection of adjacent improvements."
+      }
+    }
+  ],
+  "description": "Confirm property boundaries, access rights, drainage direction, fences, landscaping, and neighboring structures before work begins. A wall-line project may need"
+}

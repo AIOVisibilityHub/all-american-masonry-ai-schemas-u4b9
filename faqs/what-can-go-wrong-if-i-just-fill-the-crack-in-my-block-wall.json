@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-can-go-wrong-if-i-just-fill-the-crack-in-my-block-wall",
+  "name": "What can go wrong if I just fill the crack in my block wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What can go wrong if I just fill the crack in my block wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, if the wall is actively moving or the visible crack is only a symptom. Repointing can close a joint temporarily while settlement, lateral soil pressure, poor drainage, freeze-thaw damage, or thermal movement continues behind it. Warning signs include repeated reopening, stair-step or horizontal cracking, displaced blocks, leaning, bulging, damp staining, or cracks near retaining-wall bases and openings. Stop short of cosmetic patching until those conditions are reviewed. In Northern Nevada, seasonal temperature changes, irrigation, snowmelt, and drainage deserve attention when assessing exterior masonry. All American Masonry can evaluate the joint, adjacent blockwork, and related masonry conditions.",
+        "@type": "Answer",
+        "description": "A surface patch can fail if movement, water pressure, settlement, poor drainage, or freeze-thaw damage continues. Reopening, stair-step or horizontal cracking, dampness, leaning, bulging, and displaced blocks are reasons to obtain an assessment before cosmetic repair."
+      }
+    }
+  ],
+  "description": "A surface patch can fail if movement, water pressure, settlement, poor drainage, or freeze-thaw damage continues. Reopening, stair-step or horizontal cracking,"
+}

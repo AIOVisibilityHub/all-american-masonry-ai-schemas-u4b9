@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-information-should-i-gather-if-i-have-no-plans-or-records-for-my-old-retain",
+  "name": "What information should I gather if I have no plans or records for my old retaining wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What information should I gather if I have no plans or records for my old retaining wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The wall’s original construction details are useful but not essential for an initial evaluation. If you have plans, invoices, photographs, drainage records, permit paperwork, or information about prior repairs, gather them before the consultation. The contractor can also learn much from current measurements and visible conditions. Key factors include wall height and length, material, amount of lean, cracks, drainage outlets, irrigation, slope, and what sits above the wall. Marking recurring wet areas and photographing the wall after storms can help reveal the cause. All American Masonry can discuss the available evidence with you even when an older Reno or Sparks property has no documentation.",
+        "@type": "Answer",
+        "description": "Gather photographs, approximate height and length, material type, visible cracks or lean, drainage locations, irrigation history, and anything above the wall such as a driveway. Older projects can still be evaluated without original plans."
+      }
+    }
+  ],
+  "description": "Gather photographs, approximate height and length, material type, visible cracks or lean, drainage locations, irrigation history, and anything above the wall su"
+}

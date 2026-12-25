@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-block-wall-finish-looks-best-and-will-hold-up-around-a-reno-home",
+  "name": "What block wall finish looks best and will hold up around a Reno home?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What block wall finish looks best and will hold up around a Reno home?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The best finish depends on the surrounding home, maintenance preference, budget, and whether the wall is new or being matched to existing masonry. Standard CMU can be finished with a clean block pattern, cap, stucco-like coating, veneer, or selected decorative details, depending on the design. A veneer may improve appearance but adds materials, interfaces, and installation steps. Key factors include color variation, sun exposure, irrigation overspray, wall height, cap design, gate materials, and the appearance from both properties. Photograph nearby brick, stone, stucco, and existing walls before choosing samples. Request samples or a small approved mock-up when color and texture are critical. All American Masonry also works with brick, cultured stone, natural stone veneer, and mortar matching, which can help coordinate a new wall with older Reno-area masonry.",
+        "@type": "Answer",
+        "description": "Choose the finish by matching nearby masonry, controlling irrigation exposure, and considering maintenance, caps, gates, and sun. Options may include finished CMU, decorative block, coating, or stone or brick veneer. Samples or a small mock-up are worthwhile when color and texture must match an existing home."
+      }
+    }
+  ],
+  "description": "Choose the finish by matching nearby masonry, controlling irrigation exposure, and considering maintenance, caps, gates, and sun. Options may include finished C"
+}

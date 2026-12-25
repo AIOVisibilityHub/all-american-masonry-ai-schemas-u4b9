@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/when-does-a-cracked-block-perimeter-wall-need-partial-rebuilding-instead-of-repo",
+  "name": "When does a cracked block perimeter wall need partial rebuilding instead of repointing?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "When does a cracked block perimeter wall need partial rebuilding instead of repointing?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A perimeter wall may need attention when cracks widen, joints crumble, blocks shift, caps separate, water stains appear, or the wall begins to lean. Small, stable joint deterioration may be repaired by removing failed mortar and repointing, while repeated movement or damaged units can require rebuilding part of the wall. Check whether irrigation overspray, grade, gates, posts, or tree roots are affecting the area, but do not dig beside an unstable section. Provide photographs of corners, posts, caps, and both sides when requesting an estimate. All American Masonry repairs CMU block and perimeter walls in Reno, Sparks, Spanish Springs, Damonte Ranch, and nearby communities.",
+        "@type": "Answer",
+        "description": "Partial rebuilding may be needed when blocks are displaced or broken, the wall leans, caps and corners separate, cracks repeatedly reopen, or movement affects more than the mortar. Stable, localized joint deterioration may instead be suitable for repointing."
+      }
+    }
+  ],
+  "description": "Partial rebuilding may be needed when blocks are displaced or broken, the wall leans, caps and corners separate, cracks repeatedly reopen, or movement affects m"
+}

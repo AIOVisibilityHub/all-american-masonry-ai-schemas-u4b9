@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-be-included-in-a-retaining-wall-repair-estimate-so-i-can-compare-con",
+  "name": "What should be included in a retaining wall repair estimate so I can compare contractors?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should be included in a retaining wall repair estimate so I can compare contractors?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A quality estimate should describe the existing condition, recommended work, materials, drainage approach, excavation, demolition, disposal, restoration, and exclusions. It should also state whether the price assumes a sound base or allows for concealed damage discovered after opening the wall. Key factors include wall dimensions, access, material matching, reinforcement, drainage outlets, and permit or design coordination. Compare scopes line by line rather than choosing solely by the lowest total. For All American Masonry, ask how the proposed work fits the property’s masonry type and the surrounding grade in Reno, Sparks, or Washoe County.",
+        "@type": "Answer",
+        "description": "Compare demolition, excavation, base work, drainage, materials, reinforcement, disposal, restoration, exclusions, and concealed-condition allowances. A low price may omit the drainage or foundation work needed for a lasting result."
+      }
+    }
+  ],
+  "description": "Compare demolition, excavation, base work, drainage, materials, reinforcement, disposal, restoration, exclusions, and concealed-condition allowances. A low pric"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-i-put-a-fence-patio-or-driveway-above-my-retaining-wall",
+  "name": "Can I put a fence, patio, or driveway above my retaining wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I put a fence, patio, or driveway above my retaining wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A retaining wall should be inspected before placing a fence, shed, driveway expansion, patio, pool feature, or heavy soil above it. The added weight may act as a surcharge and change the wall’s structural demand; Washoe County identifies surcharge-supported walls as a factor in permit requirements. Context: Even a modest load can matter when it is close to the wall edge or when the wall is already leaning. A fence may also add wind load, while irrigation and roof runoff can add water pressure. Key factors: distance from the wall; weight and footprint of the proposed feature; wall height and condition; soil type; drainage path; property setbacks and easements. Practical guidance: Share the proposed improvement during the first consultation rather than after construction. Ask whether the wall needs strengthening, additional setback, redesign, or separate review. All American Masonry can coordinate the masonry portion with related patios, caps, steps, and outdoor features when appropriate.",
+        "@type": "Answer",
+        "description": "Do not assume the wall can support a new fence, patio, driveway, shed, or added soil. The added weight can act as a surcharge, affect design, and influence permit requirements. Have the wall and proposed load reviewed first, including distance from the wall, drainage, condition, and any needed strengthening."
+      }
+    }
+  ],
+  "description": "Do not assume the wall can support a new fence, patio, driveway, shed, or added soil. The added weight can act as a surcharge, affect design, and influence perm"
+}

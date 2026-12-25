@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-actually-happens-when-a-contractor-repairs-or-rebuilds-a-retaining-wall",
+  "name": "What actually happens when a contractor repairs or rebuilds a retaining wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What actually happens when a contractor repairs or rebuilds a retaining wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The usual sequence is site review, measurements, utility and property-line checks, drainage planning, material selection, excavation, base preparation, wall construction, backfilling, and final grading. Repair work may require exposing the wall or removing unstable sections before the actual fix is visible. The correct sequence depends on whether the problem is cosmetic, drainage-related, foundation-related, or structural. Useful preparation includes photos, approximate dimensions, irrigation details, and information about previous repairs. Keep access clear for excavation equipment and discuss where removed soil, rock, and landscaping will go. All American Masonry’s retaining-wall scope can be coordinated with its masonry repair, block, stone, and sealing experience.",
+        "@type": "Answer",
+        "description": "A typical project includes inspection, measurements, utility and property-line checks, drainage planning, excavation, base preparation, construction, backfilling, and grading. A leaning wall may need partial or complete removal before repair. Photos, dimensions, irrigation information, and access details help establish the right scope."
+      }
+    }
+  ],
+  "description": "A typical project includes inspection, measurements, utility and property-line checks, drainage planning, excavation, base preparation, construction, backfillin"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-i-waterproof-my-block-wall-instead-of-paying-for-a-full-repair",
+  "name": "Can I waterproof my block wall instead of paying for a full repair?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I waterproof my block wall instead of paying for a full repair?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A surface coating may reduce water exposure, but it will not correct wall movement, missing drainage, displaced blocks, or a failing footing. Coating a damp or unstable wall can conceal evidence and may trap moisture if the product is unsuitable for the masonry. First determine whether the wall is stable and why water is reaching it; then select a compatible, breathable repair or sealing approach. Record where water appears, whether the wall dries between events, and whether cracks reopen after coating. All American Masonry can evaluate masonry repair and sealing together rather than treating paint or waterproofing as a substitute for structural correction.",
+        "@type": "Answer",
+        "description": "Waterproofing may help with exposure, but it cannot restore displaced blocks, correct movement, or replace failed drainage and support. Identify the moisture source and wall condition first, then choose a compatible repair or sealer that will not conceal active damage."
+      }
+    }
+  ],
+  "description": "Waterproofing may help with exposure, but it cannot restore displaced blocks, correct movement, or replace failed drainage and support. Identify the moisture so"
+}

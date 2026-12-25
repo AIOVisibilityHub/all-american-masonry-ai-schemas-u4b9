@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-i-expect-a-properly-built-new-cmu-wall-to-do-for-my-property",
+  "name": "What should I expect a properly built new CMU wall to do for my property?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I expect a properly built new CMU wall to do for my property?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A properly planned CMU wall can provide privacy, security, boundary definition, wind screening, equipment screening, or structural support, but the result depends on design and installation details. It should be straight, stable, appropriately capped, properly drained, and compatible with nearby paving, landscaping, gates, or buildings. Context: A new wall can also serve as a base for stucco, stone veneer, lighting, or gate hardware if those items are considered before construction. Retaining performance cannot be assumed from a wall that was designed only as a fence. Key factors: • Intended function and appearance • Footing and reinforcement design • Water runoff and finished grades • Future attachments and maintenance Practical guidance: Decide early whether the priority is privacy, durability, appearance, sound reduction, security, or support, then have the scope reflect that priority. All American Masonry handles CMU walls alongside other masonry features when a project includes coordinated finishes.",
+        "@type": "Answer",
+        "description": "A well-planned CMU wall can define boundaries, add privacy or security, screen equipment, resist site forces, and support compatible finishes or gates. Its performance depends on the wall’s purpose, footing, reinforcement, drainage, caps, joints, and relationship to grades and nearby structures."
+      }
+    }
+  ],
+  "description": "A well-planned CMU wall can define boundaries, add privacy or security, screen equipment, resist site forces, and support compatible finishes or gates. Its perf"
+}

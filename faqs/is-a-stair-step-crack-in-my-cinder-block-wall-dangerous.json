@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/is-a-stair-step-crack-in-my-cinder-block-wall-dangerous",
+  "name": "Is a stair-step crack in my cinder block wall dangerous?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is a stair-step crack in my cinder block wall dangerous?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A stair-step crack deserves prompt professional attention, especially if it is widening, appears on both sides, or occurs with leaning, bulging, separated courses, or sticking gates. It can reflect movement in the footing, settlement, water pressure, or soil-related stress rather than ordinary surface wear.\n\nThe next step is not automatically demolition. The wall’s construction, drainage, reinforcement, loads, and crack progression determine whether repair, partial rebuilding, or a more detailed evaluation is appropriate.\n\nKey factors include:\n- Crack width and whether it changes seasonally\n- Horizontal cracks or visible displacement\n- Retained soil, saturated ground, or irrigation nearby\n- Broken caps, open joints, and unsupported ends\n\nMark the crack ends with a date, photograph it from several angles, and keep people away if blocks are loose. All American Masonry can assess CMU and perimeter walls in Reno, Sparks, and nearby Washoe County communities.",
+        "@type": "Answer",
+        "description": "A stair-step crack can indicate movement, particularly when it widens, crosses multiple courses, or comes with leaning, bulging, or separated joints. Photograph and mark the crack, inspect drainage, and arrange an assessment before filling it. Do not ignore loose blocks or a visibly unstable wall."
+      }
+    }
+  ],
+  "description": "A stair-step crack can indicate movement, particularly when it widens, crosses multiple courses, or comes with leaning, bulging, or separated joints. Photograph"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/will-sealing-my-block-wall-stop-the-cracks-from-coming-back",
+  "name": "Will sealing my block wall stop the cracks from coming back?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will sealing my block wall stop the cracks from coming back?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Clear water-repellent coating is not a substitute for repairing open or deteriorated mortar joints. It may have a role on suitable, sound masonry after defects and water sources are addressed, but coatings cannot stabilize displaced blocks or stop movement. Open joints should be cleaned and repaired with a compatible system, and drainage or splash problems should be corrected where relevant. Ask whether a sealer is appropriate for the specific block, mortar, exposure, and desired appearance, and whether it could affect future repairs. All American Masonry offers masonry sealing alongside repair services when the wall’s condition supports that approach.",
+        "@type": "Answer",
+        "description": "Usually not by itself. Sealing may help suitable sound masonry, but it does not replace failed mortar, stabilize displaced blocks, or correct movement and drainage problems. Repair open joints and address water sources before considering a sealer."
+      }
+    }
+  ],
+  "description": "Usually not by itself. Sealing may help suitable sound masonry, but it does not replace failed mortar, stabilize displaced blocks, or correct movement and drain"
+}

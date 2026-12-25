@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-does-a-mason-need-to-know-before-quoting-a-cracked-block-wall-repair",
+  "name": "What does a mason need to know before quoting a cracked block wall repair?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What does a mason need to know before quoting a cracked block wall repair?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "An estimate is more useful when the contractor can see the full wall and the surrounding conditions, not just a close-up crack. Prepare photos, measurements, property access details, wall dimensions, approximate age, prior repairs, and information about drainage, irrigation, soil changes, or impact. Identify whether the wall is structural, retaining, decorative, a perimeter wall, or part of a building. Ask for the proposed repair method, material compatibility, exclusions, preparation, cleanup, and any monitoring recommendation. All American Masonry serves homeowners and commercial properties throughout Reno, Sparks, Washoe County, Spanish Springs, and Damonte Ranch.",
+        "@type": "Answer",
+        "description": "Provide wall dimensions, photos, crack measurements, age, access details, prior repairs, and notes about drainage, irrigation, soil changes, or impact. Explain whether it is a retaining, perimeter, decorative, or building wall, and request an itemized scope with exclusions."
+      }
+    }
+  ],
+  "description": "Provide wall dimensions, photos, crack measurements, age, access details, prior repairs, and notes about drainage, irrigation, soil changes, or impact. Explain"
+}

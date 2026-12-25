@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-you-match-old-mortar-in-a-cmu-wall-repair",
+  "name": "How do you match old mortar in a CMU wall repair?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do you match old mortar in a CMU wall repair?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Mortar matching is more than choosing a color from a sample. The existing joint profile, aggregate appearance, texture, hardness, weathering, and installation age affect the result. A mortar that is substantially harder than older masonry can create compatibility concerns, while a weak or poorly prepared repair may weather differently. Ask for a small test area when appearance matters, especially on older Reno masonry. All American Masonry handles tuckpointing, mortar matching, and historic brick or stone restoration, so the repair scope can address both appearance and joint condition.",
+        "@type": "Answer",
+        "description": "A good match considers joint color, profile, texture, aggregate, hardness, and weathering—not color alone. A test area can help confirm the appearance, while the repair method should remain compatible with the existing masonry and its condition."
+      }
+    }
+  ],
+  "description": "A good match considers joint color, profile, texture, aggregate, hardness, and weathering—not color alone. A test area can help confirm the appearance, while th"
+}

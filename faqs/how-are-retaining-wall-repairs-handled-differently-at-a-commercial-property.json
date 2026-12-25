@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-are-retaining-wall-repairs-handled-differently-at-a-commercial-property",
+  "name": "How are retaining wall repairs handled differently at a commercial property?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How are retaining wall repairs handled differently at a commercial property?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Commercial retaining-wall repairs may require more coordination than residential work because of vehicle traffic, pedestrian routes, tenant operations, deliveries, drainage infrastructure, and protection of surrounding improvements. The wall may also support parking or other significant loads that need to be considered in the scope. Key factors include operating hours, access control, safety barriers, staging space, utility locations, and the need to keep portions of the property open. Provide a site plan and identify busy periods before scheduling. All American Masonry serves both commercial properties and homeowners, so the work plan can account for an occupied business environment.",
+        "@type": "Answer",
+        "description": "Commercial work may require phased access, pedestrian and vehicle controls, delivery coordination, utility review, and protection of ongoing operations. Share operating hours, traffic patterns, staging limits, and required open areas before scheduling."
+      }
+    }
+  ],
+  "description": "Commercial work may require phased access, pedestrian and vehicle controls, delivery coordination, utility review, and protection of ongoing operations. Share o"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-can-i-compare-two-cultured-stone-veneer-estimates-without-choosing-the-wrong",
+  "name": "How can I compare two cultured stone veneer estimates without choosing the wrong contractor?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How can I compare two cultured stone veneer estimates without choosing the wrong contractor?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A veneer estimate should identify preparation, materials, labor, access, repairs, joints, corners, cleanup, and exclusions rather than presenting one unexplained total. Broad published guides show that installed manufactured veneer pricing varies substantially, reinforcing why site-specific scope matters. Key comparison points include the same square footage, same product, same corner treatment, substrate work, flashing, demolition, scaffolding, sealants, and warranty terms. Ask why one bid excludes repairs or uses a different joint and corner method before assuming it is cheaper. Get decisions and changes in writing, especially after hidden damage is exposed. All American Masonry can provide a project-specific consultation for residential or commercial masonry rather than relying on a generic rate.",
+        "@type": "Answer",
+        "description": "Compare identical scopes: product, measured area, corners, openings, substrate preparation, moisture details, demolition, access, joints, cleanup, exclusions, and warranty terms. A lower total may omit repairs or essential wall preparation, so ask for line-item explanations."
+      }
+    }
+  ],
+  "description": "Compare identical scopes: product, measured area, corners, openings, substrate preparation, moisture details, demolition, access, joints, cleanup, exclusions, a"
+}

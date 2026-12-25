@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-a-new-cmu-wall-be-built-on-a-sloped-lot-in-spanish-springs-or-damonte-ranch",
+  "name": "Can a new CMU wall be built on a sloped lot in Spanish Springs or Damonte Ranch?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can a new CMU wall be built on a sloped lot in Spanish Springs or Damonte Ranch?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A wall on a slope should not be priced or built as though the ground were level. The plan may need stepped footings, changes in wall height, additional reinforcement, drainage, grading, or separate treatment for any retained soil. Context: Properties in Spanish Springs, Damonte Ranch, Caughlin Ranch, Somersett, and foothill areas can have varying grades and access conditions, but the parcel must be assessed individually. A freestanding wall and a retaining wall respond to slope in different ways. Key factors: • Elevation change along the wall • Soil pressure and uphill drainage • Access for excavation and material handling • Transitions, steps, and exposed footing Practical guidance: Mark the proposed alignment and identify where water currently flows before the site visit. Ask for cross-sections or clear descriptions of stepped areas, drainage outlets, and finished grades in the written scope. All American Masonry can review sloped residential and commercial sites across its Northern Nevada service area.",
+        "@type": "Answer",
+        "description": "Yes, but a sloped lot may require stepped footings, adjusted heights, reinforcement, grading, and drainage. First determine whether the wall is freestanding or retaining soil, then document the grade changes and water flow so the estimate and construction plan address the actual site."
+      }
+    }
+  ],
+  "description": "Yes, but a sloped lot may require stepped footings, adjusted heights, reinforcement, grading, and drainage. First determine whether the wall is freestanding or"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-i-build-a-small-retaining-wall-myself-or-should-i-hire-a-contractor",
+  "name": "Can I build a small retaining wall myself, or should I hire a contractor?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I build a small retaining wall myself, or should I hire a contractor?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A DIY retaining wall may be reasonable only for a small, low, non-loaded landscape edge when the site is simple and local requirements are satisfied. A taller wall, terraced system, wall supporting a driveway or structure, or wall showing movement calls for professional evaluation and may require plans or permitting. Context: Washoe County materials distinguish certain exempt walls from walls supporting surcharges, and local conditions still matter. Stone handling, excavation, compaction, drainage, and safe temporary support can create hazards even on residential property. Key factors: height measured from adjacent grades; soil and slope; access for equipment; water management; proximity to utilities and structures. Practical guidance: Before buying materials, confirm the applicable requirements and calculate the full system—not only face units or stone. If the wall is failing, do not dismantle it casually from the downhill side. All American Masonry can evaluate whether the project is suitable for a masonry contractor’s scope.",
+        "@type": "Answer",
+        "description": "DIY may suit a simple, low, non-loaded landscape edge, but taller, terraced, sloped, water-affected, or failing walls deserve professional evaluation. Washoe County requirements vary, and walls supporting a surcharge may need a permit. Consider excavation, drainage, compaction, utilities, and safe temporary support—not just stacking material."
+      }
+    }
+  ],
+  "description": "DIY may suit a simple, low, non-loaded landscape edge, but taller, terraced, sloped, water-affected, or failing walls deserve professional evaluation. Washoe Co"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-measurements-and-photos-should-i-send-for-a-block-wall-estimate",
+  "name": "What measurements and photos should I send for a block wall estimate?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What measurements and photos should I send for a block wall estimate?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A long wall is usually easier to price and build when divided into straight runs, corners, steps, gates, and special features. Measuring only the total perimeter can hide the extra work created by changes in height, material, access, or footing elevation. Key factors include linear footage, height transitions, corner count, gate openings, wall thickness, cap style, demolition, and equipment access. Sketch each segment and label the highest and lowest points, existing fences, gates, and nearby structures. Ask for quantities and assumptions by segment so a change in one area does not obscure the rest of the scope. All American Masonry can evaluate CMU perimeter walls alongside masonry gates, stone accents, or other features that affect the final layout.",
+        "@type": "Answer",
+        "description": "Send total length, heights at changes in grade, corners, gate widths, access points, photos from both sides, nearby structures, existing fence conditions, utilities, drainage, and the desired finish. A simple sketch divided into straight runs and special sections helps produce a more accurate, comparable estimate."
+      }
+    }
+  ],
+  "description": "Send total length, heights at changes in grade, corners, gate widths, access points, photos from both sides, nearby structures, existing fence conditions, utili"
+}

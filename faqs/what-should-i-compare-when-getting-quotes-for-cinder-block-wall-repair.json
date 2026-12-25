@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-i-compare-when-getting-quotes-for-cinder-block-wall-repair",
+  "name": "What should I compare when getting quotes for cinder block wall repair?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I compare when getting quotes for cinder block wall repair?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The best comparison is between scopes, not just prices. Each proposal should identify the cause being addressed, demolition limits, replacement units, mortar or finish matching, drainage work, cleanup, curing expectations, exclusions, and how hidden damage will be handled.\n\nA patch-only proposal may cost less initially but leave active movement or water unresolved. A more extensive option may be justified when several courses, the footing, retaining pressure, or repeated repairs are involved.\n\nKey factors include:\n- Repair versus partial rebuild versus full replacement\n- Materials, access, disposal, and site protection\n- Whether sealing, cap repair, or drainage correction is included\n- Workmanship terms and communication expectations\n\nAsk each contractor to explain why the proposed scope fits the observed damage. All American Masonry is a licensed Nevada C-18 masonry contractor serving Reno, Sparks, and Washoe County, and can provide a masonry-focused scope for comparison.",
+        "@type": "Answer",
+        "description": "Compare diagnosis and scope, not only price. Check demolition limits, block replacement, mortar matching, drainage, caps, access, cleanup, curing, exclusions, hidden damage, and workmanship terms. Ask why each option fits the crack pattern and whether it addresses the cause or only the visible surface."
+      }
+    }
+  ],
+  "description": "Compare diagnosis and scope, not only price. Check demolition limits, block replacement, mortar matching, drainage, caps, access, cleanup, curing, exclusions, h"
+}

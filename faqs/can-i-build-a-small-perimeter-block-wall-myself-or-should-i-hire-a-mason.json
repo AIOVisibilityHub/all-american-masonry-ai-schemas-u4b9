@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-i-build-a-small-perimeter-block-wall-myself-or-should-i-hire-a-mason",
+  "name": "Can I build a small perimeter block wall myself, or should I hire a mason?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I build a small perimeter block wall myself, or should I hire a mason?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A professional assessment is worthwhile when the wall is tall, long, stepped, near a slope, connected to a structure, or showing movement. DIY work may be reasonable for minor cosmetic repairs by an experienced homeowner, but excavation, reinforcement, gate posts, property-line placement, and retaining conditions create higher consequences when mistakes are hidden. Key factors include tools and equipment, access, soil, wall loads, permit obligations, material handling, and the ability to protect fresh masonry. Before choosing DIY, price disposal, concrete, reinforcement, block, equipment rental, inspection work, and your time—not just the block. A masonry contractor can also identify whether the existing foundation is reusable. All American Masonry’s scope includes new and repair masonry, which is useful when the project combines construction with an existing-wall problem.",
+        "@type": "Answer",
+        "description": "DIY may suit minor, nonstructural work for an experienced homeowner, but professional help is prudent for retaining conditions, long runs, gates, slopes, property-line constraints, reinforcement, or visible cracking. Compare the full cost of materials, equipment, disposal, inspections, and correcting mistakes—not just block prices."
+      }
+    }
+  ],
+  "description": "DIY may suit minor, nonstructural work for an experienced homeowner, but professional help is prudent for retaining conditions, long runs, gates, slopes, proper"
+}

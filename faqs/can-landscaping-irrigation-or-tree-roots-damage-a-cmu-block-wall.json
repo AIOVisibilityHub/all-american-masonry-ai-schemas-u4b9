@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-landscaping-irrigation-or-tree-roots-damage-a-cmu-block-wall",
+  "name": "Can landscaping, irrigation, or tree roots damage a CMU block wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can landscaping, irrigation, or tree roots damage a CMU block wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Do not automatically plant trees, add soil, or install heavy features beside a CMU wall until its condition and drainage are understood. Roots, saturated soil, irrigation, grading changes, and added loads can increase pressure or conceal movement. Existing landscaping may also restrict equipment access and make demolition or rebuilding more labor-intensive. Mark irrigation lines, identify large roots, photograph grade changes, and tell the contractor about planned landscaping or hardscape. All American Masonry can account for access and related masonry conditions when evaluating a wall project.",
+        "@type": "Answer",
+        "description": "Yes. Irrigation, saturated soil, grading changes, roots, added soil, and heavy landscaping can contribute to pressure, movement, or difficult access. Identify irrigation lines and planned landscaping before repair or construction so drainage and work areas are considered."
+      }
+    }
+  ],
+  "description": "Yes. Irrigation, saturated soil, grading changes, roots, added soil, and heavy landscaping can contribute to pressure, movement, or difficult access. Identify i"
+}

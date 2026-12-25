@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-long-does-cinder-block-wall-repair-usually-take",
+  "name": "How long does cinder block wall repair usually take?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does cinder block wall repair usually take?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Repair timing ranges from a short localized visit to a larger project requiring demolition, replacement, rebuilding, curing, and finish matching. The visible crack may be simple, but hidden deterioration, restricted access, weather, material availability, and drainage work can extend the schedule.\n\nA clear scope should state what will be removed, repaired, rebuilt, sealed, cleaned, and left unchanged. Fresh mortar and other materials also need suitable curing conditions before exposure to heavy moisture or freezing temperatures.\n\nKey factors include:\n- Number of blocks and courses affected\n- Access for workers, tools, and material handling\n- Custom or discontinued block matching\n- Active water, unstable soil, or weather delays\n\nAsk whether the proposed timing covers only masonry work or also site preparation, protection, cleanup, and curing. All American Masonry can discuss scope and scheduling during consultation for properties across Reno, Sparks, and Washoe County.",
+        "@type": "Answer",
+        "description": "A small mortar repair may be completed much faster than block replacement or partial rebuilding. Timing depends on damage extent, access, matching materials, drainage, demolition, weather, and curing conditions. Ask whether the schedule includes preparation, protection, cleanup, curing, and any work needed to correct the cause."
+      }
+    }
+  ],
+  "description": "A small mortar repair may be completed much faster than block replacement or partial rebuilding. Timing depends on damage extent, access, matching materials, dr"
+}

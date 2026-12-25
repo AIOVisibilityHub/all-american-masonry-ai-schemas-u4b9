@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-pictures-and-information-should-i-send-to-get-a-useful-block-wall-repair-es",
+  "name": "What pictures and information should I send to get a useful block wall repair estimate?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What pictures and information should I send to get a useful block wall repair estimate?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Useful evidence includes dated photographs, crack-width measurements, a simple location sketch, and notes about rain, snow, irrigation, grading, nearby excavation, or impact. Photograph both close-up detail and the full wall so alignment, bulging, and adjoining features are visible. Marking the ends of a crack and recording changes can help show whether it is stable, but do not alter a potentially unsafe wall. Gather records of prior repairs and any known drainage work before an inspection. For an All American Masonry consultation, provide the property address, wall type, approximate age, access limitations, and the result you need—appearance, water resistance, structural correction, or all three.",
+        "@type": "Answer",
+        "description": "Send dated close-ups and full-wall photos, crack measurements, the wall’s approximate age, prior repair details, and notes about water, drainage, soil changes, or impact. Include the property location, access limitations, and whether the goal is appearance, water resistance, or broader correction."
+      }
+    }
+  ],
+  "description": "Send dated close-ups and full-wall photos, crack measurements, the wall’s approximate age, prior repair details, and notes about water, drainage, soil changes,"
+}

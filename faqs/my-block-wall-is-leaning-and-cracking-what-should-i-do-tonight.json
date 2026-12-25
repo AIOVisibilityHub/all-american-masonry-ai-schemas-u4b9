@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/my-block-wall-is-leaning-and-cracking-what-should-i-do-tonight",
+  "name": "My block wall is leaning and cracking—what should I do tonight?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "My block wall is leaning and cracking—what should I do tonight?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Stop treating a leaning, bulging, or rapidly opening block wall as a cosmetic repair. Keep people, vehicles, and stored materials away from the affected area, photograph the damage, and arrange an on-site masonry assessment before patching or removing blocks. A qualified review should consider the footing, wall movement, soil pressure, drainage, and nearby structures. For a retaining or perimeter wall, the repair may require more than repointing a visible crack. Bring photos from several distances, measurements of crack width or offset, and notes about recent rain, snow, irrigation, or freeze-thaw conditions. All American Masonry can evaluate CMU and perimeter-wall concerns across Reno, Sparks, and Washoe County and explain whether repair, partial rebuilding, or additional evaluation is appropriate.",
+        "@type": "Answer",
+        "description": "Keep people and vehicles away from a leaning or bulging wall, photograph the cracks, and avoid patching or excavating until the cause is assessed. A masonry review should check movement, footing condition, soil pressure, and drainage—not just the visible crack."
+      }
+    }
+  ],
+  "description": "Keep people and vehicles away from a leaning or bulging wall, photograph the cracks, and avoid patching or excavating until the cause is assessed. A masonry rev"
+}

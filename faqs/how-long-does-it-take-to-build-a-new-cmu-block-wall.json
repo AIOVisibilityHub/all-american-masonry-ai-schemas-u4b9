@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-long-does-it-take-to-build-a-new-cmu-block-wall",
+  "name": "How long does it take to build a new CMU block wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does it take to build a new CMU block wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Many small, straightforward walls take several working days, but there is no reliable schedule without a site review. Excavation, footing work, inspections, material availability, curing, weather, access, reinforcement, demolition, and drainage can extend the project. Context: A long perimeter wall or a wall in a sloped Damonte Ranch, Spanish Springs, or foothill setting typically involves more layout and site coordination than a short freestanding wall. Cold, wet, or freezing conditions can also affect masonry work and curing. Key factors: • Wall length, height, and number of corners • Excavation and hauling conditions • Permit or inspection timing • Gate columns, pilasters, finishes, and access Practical guidance: Request a written schedule with separate allowances for approvals, site preparation, masonry installation, and final cleanup. All American Masonry can evaluate access and existing conditions during a consultation instead of offering an unsupported completion date.",
+        "@type": "Answer",
+        "description": "A small, uncomplicated wall may take several working days, while long, reinforced, retaining, sloped, or permit-requiring walls take longer. Site access, excavation, inspections, weather, material delivery, curing, gates, and finishes all affect the schedule, so request a written project timeline after a site review."
+      }
+    }
+  ],
+  "description": "A small, uncomplicated wall may take several working days, while long, reinforced, retaining, sloped, or permit-requiring walls take longer. Site access, excava"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-i-just-fill-a-crack-in-my-cinder-block-wall-or-will-it-keep-coming-back",
+  "name": "Can I just fill a crack in my cinder block wall, or will it keep coming back?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I just fill a crack in my cinder block wall, or will it keep coming back?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A small, stable surface crack may be repairable, but a crack that is widening, offset, stair-stepping, horizontal, or accompanied by bowing needs professional assessment first. The repair method depends on whether the block, mortar joint, footing, or surrounding soil caused the damage. Covering the crack with surface cement can hide movement without restoring the wall. Mark the crack ends, record its approximate width, photograph it after wet weather, and note whether doors, gates, or adjacent paving have shifted. All American Masonry can assess the wall and determine whether localized masonry repair, block replacement, drainage work, or rebuilding is the more suitable scope.",
+        "@type": "Answer",
+        "description": "You can fill a stable, minor crack, but widening, stair-step, horizontal, offset, or bowing damage should be assessed first. The lasting fix may involve drainage, footing movement, block replacement, or rebuilding rather than surface filler alone."
+      }
+    }
+  ],
+  "description": "You can fill a stable, minor crack, but widening, stair-step, horizontal, offset, or bowing damage should be assessed first. The lasting fix may involve drainag"
+}

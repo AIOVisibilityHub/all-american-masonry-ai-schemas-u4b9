@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/should-i-repair-my-old-block-wall-or-replace-it-with-a-new-cmu-wall",
+  "name": "Should I repair my old block wall or replace it with a new CMU wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I repair my old block wall or replace it with a new CMU wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Old or damaged masonry should be assessed before deciding whether to build over it, repair it, remove it, or construct a separate new wall. Covering unstable work can conceal movement, moisture, weak support, or deteriorated joints and may transfer problems into the new CMU. Context: Repair may be suitable for localized damage, while extensive settlement, leaning, or inadequate foundations can favor replacement. The best option depends on condition, appearance goals, wall function, and access. Key factors: • Cracking pattern and whether movement is ongoing • Footing and drainage condition • Compatibility between old materials and new CMU • Demolition, disposal, and temporary protection Practical guidance: Photograph cracks, leaning, loose caps, and damp areas before the consultation, and disclose prior repairs. All American Masonry handles new construction as well as masonry repair, tuckpointing, sealing, and restoration, so the scope can be evaluated rather than assumed.",
+        "@type": "Answer",
+        "description": "Repair may work for localized joint, cap, or surface damage, but replacement is often considered when the wall is leaning, settling, poorly supported, or chronically wet. Have the footing, drainage, movement, and intended use assessed before covering old masonry with new work."
+      }
+    }
+  ],
+  "description": "Repair may work for localized joint, cap, or surface damage, but replacement is often considered when the wall is leaning, settling, poorly supported, or chroni"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/are-cracks-in-my-retaining-wall-mortar-just-cosmetic",
+  "name": "Are cracks in my retaining-wall mortar just cosmetic?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Are cracks in my retaining-wall mortar just cosmetic?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A visible crack should be classified before it is filled. Hairline mortar cracking, separated joints, displaced units, diagonal cracking, wall lean, bulging, and cracking in nearby soil or pavement can point to different causes and require different responses. Context: Sealing or repointing may help a stable joint, but it will not correct settlement, water pressure, or a moving wall. All American Masonry provides masonry repair and sealing, so the repair can be matched to the observed condition. Key factors: crack width and direction; whether it is growing; moisture or staining; displacement; location near corners or ends; movement after rain or freezing. Practical guidance: Photograph and measure the crack periodically, note weather events, and avoid cosmetic patching before inspection. Tell the contractor whether the wall has been repaired before and whether drainage has changed. A diagnosis-first approach reduces the risk of hiding evidence of a larger problem.",
+        "@type": "Answer",
+        "description": "Sometimes, but not always. Measure and photograph cracks, then check for lean, bulging, displaced units, water stains, settlement, or nearby soil and pavement cracks. Repointing may suit a stable joint, while movement or trapped water requires a broader repair plan."
+      }
+    }
+  ],
+  "description": "Sometimes, but not always. Measure and photograph cracks, then check for lean, bulging, displaced units, water stains, settlement, or nearby soil and pavement c"
+}

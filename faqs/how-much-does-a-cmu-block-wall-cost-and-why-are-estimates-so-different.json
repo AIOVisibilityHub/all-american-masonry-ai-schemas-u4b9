@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-much-does-a-cmu-block-wall-cost-and-why-are-estimates-so-different",
+  "name": "How much does a CMU block wall cost, and why are estimates so different?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much does a CMU block wall cost, and why are estimates so different?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "CMU wall pricing cannot be determined responsibly from length alone. Height, footing size, reinforcement, block type, finish, access, demolition, grading, drainage, and whether the wall retains soil can all change the scope. A short retaining wall may require more preparation than a longer freestanding divider. Ask each contractor to identify demolition, disposal, footing, reinforcement, drainage, finishes, cleanup, and exclusions separately. Provide site photos, approximate length and height, access limitations, and the wall’s purpose when requesting an estimate from All American Masonry. Comparing the written scope—not merely the lowest number—helps reveal whether two proposals actually cover the same work.",
+        "@type": "Answer",
+        "description": "CMU wall cost depends on height, length, footing, reinforcement, access, demolition, drainage, finish, and whether the wall retains soil. Request a written scope showing each item so estimates can be compared fairly; length alone is not enough to price the project."
+      }
+    }
+  ],
+  "description": "CMU wall cost depends on height, length, footing, reinforcement, access, demolition, drainage, finish, and whether the wall retains soil. Request a written scop"
+}

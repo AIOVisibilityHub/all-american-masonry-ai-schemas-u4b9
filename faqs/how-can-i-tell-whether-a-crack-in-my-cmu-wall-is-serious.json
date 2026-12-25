@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-can-i-tell-whether-a-crack-in-my-cmu-wall-is-serious",
+  "name": "How can I tell whether a crack in my CMU wall is serious?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How can I tell whether a crack in my CMU wall is serious?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A cracked mortar joint is not automatically a structural emergency, but its pattern and movement matter. Vertical or stepped cracking, displaced blocks, bulging, leaning, open joints, and water intrusion deserve prompt professional attention. Surface deterioration limited to a small joint may be repairable, while cracks that repeat or pass through blocks can indicate movement behind the finish. Photograph both sides of the wall, place a ruler beside cracks for scale, and note whether doors, gates, paving, or adjacent soil have shifted. All American Masonry can help distinguish masonry maintenance from a larger repair or rebuild scope.",
+        "@type": "Answer",
+        "description": "Look for stepped or widening cracks, displaced blocks, bulging, leaning, open joints, water intrusion, and changes over time. Photograph cracks with a scale and record movement; a professional should inspect recurring or structural-looking damage before repointing."
+      }
+    }
+  ],
+  "description": "Look for stepped or widening cracks, displaced blocks, bulging, leaning, open joints, water intrusion, and changes over time. Photograph cracks with a scale and"
+}

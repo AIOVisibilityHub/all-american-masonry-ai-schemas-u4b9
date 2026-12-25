@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/is-building-a-residential-retaining-wall-myself-actually-cheaper",
+  "name": "Is building a residential retaining wall myself actually cheaper?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is building a residential retaining wall myself actually cheaper?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A failed DIY retaining wall often costs more to correct because unstable material must be removed, damaged areas exposed, and landscaping or pavement restored. The risk is higher when the wall is tall, terraced, near a property line, beside utilities, or supporting a driveway or structure. DIY may be reasonable only for minor decorative work with no meaningful retained soil or added load, and even then drainage matters. Before deciding, calculate excavation access, base preparation, material handling, drainage, disposal, and restoration—not just block cost. All American Masonry can provide a professional scope for comparison when the consequences of failure outweigh the initial savings.",
+        "@type": "Answer",
+        "description": "DIY may suit a small decorative wall, but the savings can disappear when excavation, base work, drainage, disposal, access, and landscape restoration are included. Taller, terraced, loaded, or visibly moving walls carry greater risk. Compare the complete installed scope with a professional estimate before deciding."
+      }
+    }
+  ],
+  "description": "DIY may suit a small decorative wall, but the savings can disappear when excavation, base work, drainage, disposal, access, and landscape restoration are includ"
+}

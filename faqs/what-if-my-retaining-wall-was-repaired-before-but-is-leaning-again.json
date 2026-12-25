@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-if-my-retaining-wall-was-repaired-before-but-is-leaning-again",
+  "name": "What if my retaining wall was repaired before but is leaning again?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What if my retaining wall was repaired before but is leaning again?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A retaining wall can continue to move after a repair if the underlying failure mechanism remains. Common unresolved issues include water pressure, weak or displaced base material, poor backfill, erosion, inadequate reinforcement, or a load above the wall that was not considered. Key factors include whether the wall was opened during repair and whether drainage was tested or improved. Ask for a written explanation of what caused the movement and which part of the repair addresses that cause. All American Masonry can evaluate a prior repair as an existing-condition issue rather than assuming the visible symptom is the whole problem.",
+        "@type": "Answer",
+        "description": "A repeat failure usually warrants a new assessment of drainage, backfill, base support, reinforcement, erosion, and loads above the wall. Ask what changed from the earlier repair and whether the wall must be opened to verify hidden conditions."
+      }
+    }
+  ],
+  "description": "A repeat failure usually warrants a new assessment of drainage, backfill, base support, reinforcement, erosion, and loads above the wall. Ask what changed from"
+}

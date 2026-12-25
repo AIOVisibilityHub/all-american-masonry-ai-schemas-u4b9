@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-a-cracked-mortar-joint-be-repaired-without-rebuilding-the-whole-block-wall",
+  "name": "Can a cracked mortar joint be repaired without rebuilding the whole block wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can a cracked mortar joint be repaired without rebuilding the whole block wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Not always. Repointing can be suitable when deterioration is localized to mortar joints, the blocks remain aligned, and the crack is stable. A crack running through a block, a displaced unit, bulging, leaning, or recurring separation may require block replacement, movement accommodation, drainage correction, or a broader repair. The work typically involves removing unsound mortar, cleaning the joint, checking adjacent units, and packing compatible new mortar in layers. Before requesting an estimate, photograph the wall from several distances and identify when the crack first appeared. All American Masonry handles CMU block repair and mortar matching for residential and commercial properties in Northern Nevada.",
+        "@type": "Answer",
+        "description": "Often, yes. A stable crack confined to the mortar joint may be repointed if the blocks are sound and aligned. Through-block cracks, displaced units, bulging, leaning, or recurring movement may require block replacement or additional corrective work."
+      }
+    }
+  ],
+  "description": "Often, yes. A stable crack confined to the mortar joint may be repointed if the blocks are sound and aligned. Through-block cracks, displaced units, bulging, le"
+}

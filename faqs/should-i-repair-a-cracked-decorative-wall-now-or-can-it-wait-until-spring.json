@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/should-i-repair-a-cracked-decorative-wall-now-or-can-it-wait-until-spring",
+  "name": "Should I repair a cracked decorative wall now, or can it wait until spring?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I repair a cracked decorative wall now, or can it wait until spring?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Repair priority depends on the wall’s function and the crack’s behavior, not simply its location in the yard. A small stable crack in a decorative wall may be scheduled differently from a growing crack in a retaining, foundation, perimeter, or commercial wall. Move faster when there is leaning, bulging, displaced block, horizontal cracking, active water, falling material, or a safety concern. Document the defect and request a scope that separates urgent stabilization from longer-term restoration. All American Masonry serves both homeowners and commercial properties and can discuss repair priorities for sites across Reno, Sparks, and Washoe County.",
+        "@type": "Answer",
+        "description": "A stable, localized decorative-wall crack may be scheduled later, but do not delay assessment when the wall leans, bulges, sheds material, has displaced blocks, horizontal cracking, active water, or a safety concern. Prioritize the wall’s function and crack behavior."
+      }
+    }
+  ],
+  "description": "A stable, localized decorative-wall crack may be scheduled later, but do not delay assessment when the wall leans, bulges, sheds material, has displaced blocks,"
+}

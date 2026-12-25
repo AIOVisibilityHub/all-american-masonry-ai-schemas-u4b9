@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-much-does-cinder-block-wall-repair-cost-and-why-do-quotes-vary-so-much",
+  "name": "How much does cinder block wall repair cost, and why do quotes vary so much?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much does cinder block wall repair cost, and why do quotes vary so much?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Repair cost depends more on scope and access than on the word “cinder block” alone. A few repointed joints can be substantially different from replacing multiple courses, rebuilding a leaning section, correcting drainage, or repairing a retaining wall with movement.\n\nA useful estimate should separate labor, materials, demolition, disposal, access, matching, rebuilding, sealing, and any recommended drainage or site work. An unusually low patch-only quote may not address the condition that caused the cracking.\n\nKey factors include:\n- Number of blocks and linear feet of damaged joints\n- Wall height, thickness, reinforcement, and accessibility\n- Whether the wall is painted, historic, capped, or retaining soil\n- Need for partial demolition, rebuilding, or water management\n\nAsk what is included, what is excluded, and how hidden damage would be handled. Send All American Masonry measurements and photos to help clarify the likely scope before an on-site consultation.",
+        "@type": "Answer",
+        "description": "Quotes vary because mortar repointing, individual block replacement, partial rebuilding, drainage correction, and retaining-wall work require very different labor and materials. Compare the scope, demolition, disposal, matching, access, sealing, and hidden-damage terms—not just the total price. Photos and dimensions improve estimate accuracy."
+      }
+    }
+  ],
+  "description": "Quotes vary because mortar repointing, individual block replacement, partial rebuilding, drainage correction, and retaining-wall work require very different lab"
+}

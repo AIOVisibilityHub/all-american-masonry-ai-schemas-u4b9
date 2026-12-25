@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-is-a-new-cmu-block-wall-actually-built-from-the-ground-up",
+  "name": "How is a new CMU block wall actually built from the ground up?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How is a new CMU block wall actually built from the ground up?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A durable CMU wall is planned from the foundation upward: site layout, excavation, footing preparation, reinforcement, block placement, mortar, grout where specified, caps, joints, drainage details, and cleanup. Context: The exact sequence changes when the wall retains soil, includes pilasters or gates, meets an existing structure, or requires openings. The footing and reinforcement must match the wall’s height, loads, soil, and exposure rather than relying on a standard visual pattern. Key factors: • Foundation width, depth, and connection to the wall • Vertical and horizontal reinforcement • Mortar joints, grout, control joints, and caps • Water management and finished grade Practical guidance: Ask for a written scope showing what is included before approving work. All American Masonry’s full-service masonry background is relevant when one contractor must coordinate new CMU construction with veneer, stone, patios, retaining work, or other masonry elements.",
+        "@type": "Answer",
+        "description": "Construction usually includes layout, excavation, footing work, reinforcement, block and mortar installation, grouting where required, caps, joints, drainage details, and cleanup. The sequence and materials change for retaining walls, gates, openings, slopes, or connections to existing structures."
+      }
+    }
+  ],
+  "description": "Construction usually includes layout, excavation, footing work, reinforcement, block and mortar installation, grouting where required, caps, joints, drainage de"
+}

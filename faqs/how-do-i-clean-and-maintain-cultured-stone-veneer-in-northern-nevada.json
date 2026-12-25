@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-i-clean-and-maintain-cultured-stone-veneer-in-northern-nevada",
+  "name": "How do I clean and maintain cultured stone veneer in Northern Nevada?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I clean and maintain cultured stone veneer in Northern Nevada?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Cultured stone veneer generally needs occasional inspection and gentle cleaning rather than aggressive maintenance. Manufacturer guidance warns that adverse conditions, including severe freeze-thaw exposure, can contribute to damage, so drainage and joint condition deserve attention. Key checks include cracked or missing mortar, loose pieces, staining, blocked drainage paths, failed sealant at transitions, and water entering around windows or rooflines. Use a soft brush and low-pressure water unless the product manufacturer approves another method; avoid harsh acids, abrasive blasting, and high-pressure washing that can damage the finish or joints. Arrange inspection after severe weather and address small defects before water reaches the backing. All American Masonry also provides masonry repair and sealing, which may help when maintenance reveals more than surface dirt.",
+        "@type": "Answer",
+        "description": "Inspect the veneer for loose pieces, cracked joints, stains, blocked drainage, and failed transition sealants. Clean with a soft brush and low-pressure water unless the manufacturer says otherwise; avoid harsh chemicals, abrasive methods, and excessive pressure."
+      }
+    }
+  ],
+  "description": "Inspect the veneer for loose pieces, cracked joints, stains, blocked drainage, and failed transition sealants. Clean with a soft brush and low-pressure water un"
+}

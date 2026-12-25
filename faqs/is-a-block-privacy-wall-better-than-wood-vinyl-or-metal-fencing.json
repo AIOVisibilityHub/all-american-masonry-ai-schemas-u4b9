@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/is-a-block-privacy-wall-better-than-wood-vinyl-or-metal-fencing",
+  "name": "Is a block privacy wall better than wood, vinyl, or metal fencing?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is a block privacy wall better than wood, vinyl, or metal fencing?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The useful comparison is not simply block versus wood fence; it is durability, privacy, maintenance, appearance, drainage, and total installed scope. CMU provides a solid barrier and can be finished or detailed to suit the property, while wood may install faster but typically requires more ongoing surface care. Vinyl and metal can reduce maintenance but may provide a different level of sound reduction, visual privacy, or wind behavior. Key factors include wind exposure, pets, gate size, irrigation, available footprint, HOA design rules, and whether the wall must also retain soil. Compare complete proposals that include demolition, excavation, footing, reinforcement, caps, gates, drainage, cleanup, and finish work. All American Masonry can compare block options with other masonry details such as veneer or stone accents when appearance matters.",
+        "@type": "Answer",
+        "description": "A block wall can offer solid privacy, durability, and low routine maintenance, but it usually involves more excavation and structural work than lighter fencing. Compare wind exposure, gates, drainage, HOA rules, appearance, maintenance, and the full installed scope—not just the material price."
+      }
+    }
+  ],
+  "description": "A block wall can offer solid privacy, durability, and low routine maintenance, but it usually involves more excavation and structural work than lighter fencing."
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/is-cultured-stone-veneer-safe-around-a-fireplace-or-chimney",
+  "name": "Is cultured stone veneer safe around a fireplace or chimney?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is cultured stone veneer safe around a fireplace or chimney?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A fireplace or chimney is not just another flat veneer wall because heat, clearances, flashing, water entry, and the existing structure may affect the installation. Have the fireplace, hearth, chimney, and surrounding backing inspected before selecting the stone. Key factors include whether the stone is near a firebox, the type of appliance, combustible materials, chimney condition, cap and flashing details, and interior versus exterior exposure. Request a scope that separates veneer from fireplace or chimney repairs and identifies any required manufacturer clearances. Do not cover cracked masonry or water-damaged chimney components without resolving them first. All American Masonry specifically handles custom fireplaces, hearths, chimney repairs, and stone veneer, making a combined assessment useful when these elements meet.",
+        "@type": "Answer",
+        "description": "It can be used around fireplaces and chimneys when the assembly, clearances, backing, flashing, and heat-related requirements are appropriate. Have the fireplace or chimney inspected first, and separate veneer work from any needed masonry or water repairs."
+      }
+    }
+  ],
+  "description": "It can be used around fireplaces and chimneys when the assembly, clearances, backing, flashing, and heat-related requirements are appropriate. Have the fireplac"
+}

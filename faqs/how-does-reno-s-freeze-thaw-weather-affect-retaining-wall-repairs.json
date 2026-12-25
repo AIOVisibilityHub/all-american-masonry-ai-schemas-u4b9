@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-does-reno-s-freeze-thaw-weather-affect-retaining-wall-repairs",
+  "name": "How does Reno’s freeze-thaw weather affect retaining wall repairs?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does Reno’s freeze-thaw weather affect retaining wall repairs?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Freeze-thaw weather can worsen cracks, loosen masonry, move blocks, and expand water-related damage, especially when drainage is poor. A repair that ignores water and base conditions may not last through repeated seasonal cycles. Key factors include exposed material, footing depth, drainage, backfill, wall orientation, and the timing of the work. Before winter, clear safe drainage outlets, correct obvious irrigation or downspout discharge, and ask whether temporary protection is needed. All American Masonry builds and repairs masonry for Northern Nevada properties with seasonal temperature changes in mind.",
+        "@type": "Answer",
+        "description": "Freeze-thaw cycles can enlarge cracks and move masonry when water remains behind the wall. A durable repair should address drainage, backfill, and base support—not just patch visible damage before winter."
+      }
+    }
+  ],
+  "description": "Freeze-thaw cycles can enlarge cracks and move masonry when water remains behind the wall. A durable repair should address drainage, backfill, and base support—"
+}

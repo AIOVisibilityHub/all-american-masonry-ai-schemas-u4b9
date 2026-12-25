@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-i-do-first-if-my-cinder-block-wall-suddenly-cracks",
+  "name": "What should I do first if my cinder block wall suddenly cracks?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I do first if my cinder block wall suddenly cracks?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A cinder block wall can often be repaired, but the correct method depends on whether the problem is surface damage, failing mortar, movement, water pressure, or foundation settlement. Start by photographing the damage, measuring visible cracks, and checking whether the wall is leaning or bulging.\n\nSmall dormant cracks may need masonry sealant or localized patching, while deteriorated joints generally require removal and replacement of loose mortar. Cracks that run in a stair-step pattern, pass through blocks, widen over time, or accompany displacement require a more careful assessment before cosmetic work.\n\nKey factors include:\n- Crack location, width, direction, and recent change\n- Whether blocks, mortar, caps, or footing are damaged\n- Drainage, irrigation, snowmelt, and soil pressure near the wall\n- Whether the wall is decorative, perimeter, retaining, or load-bearing\n\nAvoid smearing mortar over an active crack. Send All American Masonry clear photos, approximate measurements, the wall’s age, and any recent impact or drainage changes so the estimate can address the likely cause as well as the visible damage. All American Masonry serves Reno, Sparks, and Washoe County with residential and commercial CMU work.",
+        "@type": "Answer",
+        "description": "Photograph the crack, measure it, and check for leaning, bulging, water, or recent movement. Small stable surface cracks may need sealing, but stair-step cracks, cracks through blocks, widening damage, or wall displacement should be assessed before patching. Share photos, dimensions, wall age, and drainage changes with All American Masonry."
+      }
+    }
+  ],
+  "description": "Photograph the crack, measure it, and check for leaning, bulging, water, or recent movement. Small stable surface cracks may need sealing, but stair-step cracks"
+}

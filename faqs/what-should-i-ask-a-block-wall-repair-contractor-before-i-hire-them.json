@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-i-ask-a-block-wall-repair-contractor-before-i-hire-them",
+  "name": "What should I ask a block wall repair contractor before I hire them?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I ask a block wall repair contractor before I hire them?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A contractor should inspect the wall face, mortar joints, caps, corners, footing area, drainage, adjacent grading, and any retaining-side pressure. They should distinguish cosmetic cracking from displacement, spalling, settlement, or water-related deterioration before proposing a method. Ask whether the scope includes removing loose material, matching existing units and mortar, protecting nearby surfaces, cleanup, and addressing the cause of recurrence. Have photos, approximate dimensions, access limitations, irrigation details, and prior repair records ready. All American Masonry’s masonry work includes block walls, mortar repair, sealing, and related outdoor masonry, so these details help define an accurate consultation.",
+        "@type": "Answer",
+        "description": "Ask how they identified the cause, whether the footing and drainage were checked, what materials will be matched, and what happens if hidden damage is found. Confirm the written scope includes preparation, block or mortar replacement, cleanup, sealing assumptions, and exclusions."
+      }
+    }
+  ],
+  "description": "Ask how they identified the cause, whether the footing and drainage were checked, what materials will be matched, and what happens if hidden damage is found. Co"
+}

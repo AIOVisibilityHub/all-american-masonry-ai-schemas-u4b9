@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/why-is-my-cinder-block-wall-pulling-away-from-a-gate-post-or-corner",
+  "name": "Why is my cinder block wall pulling away from a gate post or corner?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why is my cinder block wall pulling away from a gate post or corner?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A wall that separates from a gate post, corner, driveway, or adjacent structure may be experiencing differential movement or a weak connection. The gap itself can sometimes be repaired, but the adjoining elements must be checked before mortar is installed.\n\nThe appropriate solution may involve rebuilding a short section, correcting a failed joint, replacing damaged blocks or caps, or addressing movement at the footing or connected feature. Rigidly filling a moving gap can cause cracking elsewhere.\n\nKey factors include:\n- Whether the gap is widening or seasonal\n- Condition of the corner, post, cap, and footing\n- Gate movement, vehicle impact, or fence loads\n- Drainage and soil changes at the transition\n\nPhotograph the connection from both sides and note whether gates drag or posts move. All American Masonry can assess perimeter walls, CMU features, and adjoining masonry across its Northern Nevada service area.",
+        "@type": "Answer",
+        "description": "Separation may result from differential settlement, a failed connection, gate or fence loads, impact, or movement at the footing. The adjoining post, corner, cap, and drainage should be checked before filling the gap. A moving connection may need partial rebuilding rather than a rigid surface patch."
+      }
+    }
+  ],
+  "description": "Separation may result from differential settlement, a failed connection, gate or fence loads, impact, or movement at the footing. The adjoining post, corner, ca"
+}

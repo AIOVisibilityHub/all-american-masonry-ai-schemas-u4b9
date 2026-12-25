@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-i-ask-a-contractor-before-hiring-them-for-a-cmu-block-wall",
+  "name": "What should I ask a contractor before hiring them for a CMU block wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I ask a contractor before hiring them for a CMU block wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A professional masonry contractor should be able to explain the wall’s purpose, construction method, drainage, reinforcement, footing, access, finish, and repair limits. Ask for relevant experience with CMU and perimeter walls, a written scope, insurance and licensing information, cleanup responsibilities, change-order handling, and how hidden conditions will be addressed. For a retaining wall or major rebuild, ask what additional design review may be needed. All American Masonry is a Nevada C-18 masonry contractor with an established local history, so homeowners can request a project-specific discussion rather than accept a vague allowance.",
+        "@type": "Answer",
+        "description": "Ask about CMU experience, footing, reinforcement, drainage, access, finish, written scope, cleanup, hidden conditions, licensing, insurance, and change orders. For retaining walls or major rebuilds, ask whether additional design review is needed and what is included."
+      }
+    }
+  ],
+  "description": "Ask about CMU experience, footing, reinforcement, drainage, access, finish, written scope, cleanup, hidden conditions, licensing, insurance, and change orders."
+}

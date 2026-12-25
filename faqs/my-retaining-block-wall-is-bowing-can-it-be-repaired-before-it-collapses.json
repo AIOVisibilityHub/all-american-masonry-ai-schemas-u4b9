@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/my-retaining-block-wall-is-bowing-can-it-be-repaired-before-it-collapses",
+  "name": "My retaining block wall is bowing—can it be repaired before it collapses?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "My retaining block wall is bowing—can it be repaired before it collapses?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A retaining wall should not be evaluated like a simple freestanding fence because soil and water behind it can create substantial pressure. Signs such as horizontal cracks, inward bowing, leaning, bulging, missing drainage outlets, or wet soil require prompt professional attention. Do not add soil, stack materials, excavate behind the wall, or run heavy equipment nearby while the condition is uncertain. Photograph the wall from both sides, note standing water and slope conditions, and identify nearby downspouts or irrigation. All American Masonry handles retaining-wall masonry and can determine whether the visible damage calls for drainage work, rebuilding, or another repair scope.",
+        "@type": "Answer",
+        "description": "Possibly, but bowing requires prompt assessment because soil and water pressure may be driving the movement. Keep loads and equipment away, avoid excavation, document drainage and cracks, and have the wall evaluated before cosmetic repairs."
+      }
+    }
+  ],
+  "description": "Possibly, but bowing requires prompt assessment because soil and water pressure may be driving the movement. Keep loads and equipment away, avoid excavation, do"
+}

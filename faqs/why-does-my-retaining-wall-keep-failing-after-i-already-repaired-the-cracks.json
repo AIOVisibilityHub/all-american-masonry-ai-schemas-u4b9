@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/why-does-my-retaining-wall-keep-failing-after-i-already-repaired-the-cracks",
+  "name": "Why does my retaining wall keep failing after I already repaired the cracks?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why does my retaining wall keep failing after I already repaired the cracks?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Drainage is often central to a retaining-wall repair because water trapped behind the wall increases soil weight and pressure. A durable repair may require correcting grading, clearing or adding drainage paths, replacing unsuitable backfill, or improving outlets—not merely sealing the face. Key factors include blocked weep holes, irrigation leaks, downspouts, uphill runoff, saturated soil, and freeze-thaw exposure. Ask how water will be collected, filtered, discharged, and protected from clogging, and whether the wall will be opened to inspect the backfill. All American Masonry’s masonry scope can be planned around the drainage conditions found at the property.",
+        "@type": "Answer",
+        "description": "Crack repair alone may not address water trapped behind the wall, poor grading, weak backfill, or a failed base. Ask for the drainage and foundation cause to be corrected before cosmetic masonry work is repeated."
+      }
+    }
+  ],
+  "description": "Crack repair alone may not address water trapped behind the wall, poor grading, weak backfill, or a failed base. Ask for the drainage and foundation cause to be"
+}

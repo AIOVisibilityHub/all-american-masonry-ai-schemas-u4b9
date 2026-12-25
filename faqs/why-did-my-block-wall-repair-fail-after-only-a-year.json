@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/why-did-my-block-wall-repair-fail-after-only-a-year",
+  "name": "Why did my block wall repair fail after only a year?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why did my block wall repair fail after only a year?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A previous patch that failed usually indicates either ongoing movement, unresolved water, incompatible material, inadequate preparation, or a repair that did not extend into damaged masonry. The next contractor should inspect the patch edges, surrounding joints, wall alignment, drainage, and any hidden deterioration before applying another layer. Do not scrape everything away blindly if the wall may be unstable. Photograph the failed repair, record when it was installed, and provide invoices or product information if available. All American Masonry can assess recurring CMU and mortar problems and outline what must change for the next repair to be more durable.",
+        "@type": "Answer",
+        "description": "Recurring failure often means the wall is still moving, wet, poorly prepared, or repaired with incompatible material. Inspect the failed patch and surrounding drainage before applying another layer, and share prior repair details so the next scope addresses the cause."
+      }
+    }
+  ],
+  "description": "Recurring failure often means the wall is still moving, wet, poorly prepared, or repaired with incompatible material. Inspect the failed patch and surrounding d"
+}

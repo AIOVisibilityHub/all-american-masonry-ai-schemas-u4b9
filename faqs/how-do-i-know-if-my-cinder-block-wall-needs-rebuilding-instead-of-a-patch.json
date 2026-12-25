@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-i-know-if-my-cinder-block-wall-needs-rebuilding-instead-of-a-patch",
+  "name": "How do I know if my cinder block wall needs rebuilding instead of a patch?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I know if my cinder block wall needs rebuilding instead of a patch?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A block wall may need more than patching when damage is active, widespread, or tied to movement. Warning signs include leaning, bulging, displaced courses, repeated cracking after repairs, crushed blocks, severe spalling, open horizontal joints, or water pressure behind the wall.\n\nThe contractor should identify whether only a portion can be safely removed and rebuilt or whether the wall’s footing, reinforcement, drainage, or layout must also be addressed. Rebuilding a section without correcting the source can lead to another failure.\n\nKey factors include:\n- Extent and pattern of displacement\n- Retained soil or loads near the wall\n- Condition of footing, caps, and adjoining masonry\n- Whether damage continues through several courses\n\nDo not anchor fences, gates, equipment, or heavy features to visibly unstable masonry. All American Masonry can explain the difference between localized CMU repair and a broader rebuilding scope.",
+        "@type": "Answer",
+        "description": "Rebuilding is more likely when the wall leans, bulges, has displaced courses, crushed blocks, repeated active cracks, severe spalling, or pressure from retained soil. The footing, reinforcement, drainage, and adjacent masonry must also be considered. A patch is not a substitute for correcting ongoing movement."
+      }
+    }
+  ],
+  "description": "Rebuilding is more likely when the wall leans, bulges, has displaced courses, crushed blocks, repeated active cracks, severe spalling, or pressure from retained"
+}

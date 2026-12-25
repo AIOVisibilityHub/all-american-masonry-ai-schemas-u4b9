@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/should-i-choose-block-natural-stone-or-a-segmental-retaining-wall-system",
+  "name": "Should I choose block, natural stone, or a segmental retaining-wall system?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I choose block, natural stone, or a segmental retaining-wall system?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Concrete block, natural stone, segmental blocks, and other systems can all be appropriate, but the best choice depends on height, soil, slope, drainage, appearance, access, and maintenance expectations. Masonry block may provide a structured wall with a compatible finish, while natural stone offers a different appearance and installation approach. Decorative veneer is not automatically a substitute for a structural retaining system. Compare the complete assembly—base, drainage, reinforcement where needed, structural backing, cap, and finish—not just the visible surface. All American Masonry works with CMU block, natural stone, cultured stone veneer, brick, and masonry repair, allowing the material discussion to account for the surrounding features.",
+        "@type": "Answer",
+        "description": "Choose based on wall height, soil pressure, drainage, slope, access, appearance, maintenance, and the required structural system. Compare the entire assembly—not only the visible finish—including base, drainage, reinforcement, backing, and cap. Natural stone or veneer may need a separate structural support system."
+      }
+    }
+  ],
+  "description": "Choose based on wall height, soil pressure, drainage, slope, access, appearance, maintenance, and the required structural system. Compare the entire assembly—no"
+}

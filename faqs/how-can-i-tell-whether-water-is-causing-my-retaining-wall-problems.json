@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-can-i-tell-whether-water-is-causing-my-retaining-wall-problems",
+  "name": "How can I tell whether water is causing my retaining-wall problems?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How can I tell whether water is causing my retaining-wall problems?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A wall that looks dry during an estimate can still have a drainage problem if water appears only after irrigation, storms, or snowmelt. Signs include damp staining, efflorescence, algae, eroded soil, clogged outlets, saturated backfill, frost displacement, and pooling above or below the wall. Context: Water may enter from roof runoff, sprinklers, uphill properties, broken irrigation, or groundwater rather than from visible rainfall alone. Repairing the face without tracing the source can lead to recurrence. Key factors: timing of moisture; location and color of stains; slope above; downspouts and sprinklers; outlet condition; neighboring drainage. Practical guidance: Record when water appears and temporarily redirect controllable irrigation or roof discharge away from the wall. Do not seal outlets that are intended to release water. All American Masonry can review visible masonry and drainage clues when determining the next repair step.",
+        "@type": "Answer",
+        "description": "Look for damp stains, efflorescence, algae, clogged outlets, eroded soil, pooling, saturated backfill, frost displacement, or problems that appear after irrigation, storms, or snowmelt. Trace downspouts and sprinklers before patching the face. Water-source control may be necessary for a lasting repair."
+      }
+    }
+  ],
+  "description": "Look for damp stains, efflorescence, algae, clogged outlets, eroded soil, pooling, saturated backfill, frost displacement, or problems that appear after irrigat"
+}

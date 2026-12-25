@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-poor-drainage-destroy-a-residential-retaining-wall-even-if-the-blocks-look-s",
+  "name": "Can poor drainage destroy a residential retaining wall even if the blocks look strong?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can poor drainage destroy a residential retaining wall even if the blocks look strong?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Water behind a retaining wall is a major warning sign because saturated soil creates added pressure and can wash out the base or backfill. Do not assume visible weep holes alone solve the problem; the wall may also need a properly graded surface, free-draining backfill, collection pipe, outlet, and protection from irrigation or roof runoff. Washoe County guidance calls for subsurface and surface drainage where needed for stability and directs drainage to an acceptable approved drainage way. Inspect after storms for ponding, muddy discharge, erosion, clogged outlets, and new cracks. Have All American Masonry evaluate both the wall and the source of the water before installing a surface drain or rebuilding masonry.",
+        "@type": "Answer",
+        "description": "Yes. Water-saturated soil adds pressure and can cause cracking, leaning, erosion, or base failure. Weep holes may not be enough if backfill, collection piping, grading, or discharge is inadequate. Check for ponding, clogged outlets, irrigation leaks, and erosion, then have the wall and drainage source assessed together."
+      }
+    }
+  ],
+  "description": "Yes. Water-saturated soil adds pressure and can cause cracking, leaning, erosion, or base failure. Weep holes may not be enough if backfill, collection piping,"
+}

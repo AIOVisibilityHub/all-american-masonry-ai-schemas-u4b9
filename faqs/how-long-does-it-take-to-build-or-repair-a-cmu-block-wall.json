@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-long-does-it-take-to-build-or-repair-a-cmu-block-wall",
+  "name": "How long does it take to build or repair a CMU block wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does it take to build or repair a CMU block wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A short project may still take longer than expected if demolition, footing excavation, access, drainage, material availability, inspections, or curing conditions add work. Repair timing also depends on whether the wall can be stabilized in place or must be dismantled and rebuilt. Weather and site conditions can affect outdoor masonry work in Northern Nevada. Ask for a written sequence covering preparation, demolition, footing, block installation, mortar or grout work, cleanup, and any inspection points. All American Masonry can explain the likely work stages after seeing the property rather than promising a calendar based only on wall length.",
+        "@type": "Answer",
+        "description": "Timing depends on wall size, access, demolition, footing work, drainage, reinforcement, inspections, weather, and material availability. A contractor should outline preparation, construction, curing, cleanup, and possible delays after assessing the actual site."
+      }
+    }
+  ],
+  "description": "Timing depends on wall size, access, demolition, footing work, drainage, reinforcement, inspections, weather, and material availability. A contractor should out"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/will-reno-s-freezing-winters-make-cinder-block-wall-repairs-fail",
+  "name": "Will Reno’s freezing winters make cinder block wall repairs fail?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will Reno’s freezing winters make cinder block wall repairs fail?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Cold weather can affect masonry repair by slowing curing and increasing the risk of moisture-related damage if fresh mortar is exposed to freezing conditions. Northern Nevada’s freeze-thaw cycles also make water entry and saturated masonry important parts of the repair assessment.\n\nThe contractor may adjust scheduling, protect fresh work, or postpone certain repairs during unsuitable conditions. Exact methods depend on the product, exposure, temperature, wind, and site conditions rather than the calendar alone.\n\nKey factors include:\n- Forecast temperatures during installation and curing\n- Wall exposure, shade, wind, and moisture\n- Existing spalling or saturated blocks\n- Whether the repair is urgent or cosmetic\n\nDo not apply patching products outside their stated conditions. Tell All American Masonry about recent freezes, snowmelt, irrigation, and the wall’s exposure so the work plan can account for the local climate.",
+        "@type": "Answer",
+        "description": "Freeze-thaw damage is more likely when masonry absorbs water and then freezes. Repair the source of moisture, use compatible materials, and protect fresh work from unsuitable weather. In Reno-area projects, discuss exposure, recent freezes, drainage, curing conditions, and spalling before selecting a repair method."
+      }
+    }
+  ],
+  "description": "Freeze-thaw damage is more likely when masonry absorbs water and then freezes. Repair the source of moisture, use compatible materials, and protect fresh work f"
+}

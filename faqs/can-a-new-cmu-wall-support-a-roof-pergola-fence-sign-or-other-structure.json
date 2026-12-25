@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-a-new-cmu-wall-support-a-roof-pergola-fence-sign-or-other-structure",
+  "name": "Can a new CMU wall support a roof, pergola, fence, sign, or other structure?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can a new CMU wall support a roof, pergola, fence, sign, or other structure?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A new CMU wall should not be used as a substitute for an engineered structural solution when it supports a building, substantial roof or equipment load, major retained soil, or unusual lateral forces. The contractor can identify when the wall’s purpose exceeds a typical masonry boundary or screen wall and when additional design input is needed. Context: Structural demand depends on height, thickness, openings, connections, soil, wind, seismic considerations, and nearby loads. A visually strong wall may still be unsuitable for an unrecognized load. Key factors: • What the wall supports or retains • Openings, beams, gates, and attachments • Site soil and slope • Required drawings, calculations, and inspections Practical guidance: Disclose every intended attachment and load before pricing, including pergolas, signs, fences, stairs, equipment, and roof elements. All American Masonry can define the masonry scope and identify when project-specific technical documents should be obtained.",
+        "@type": "Answer",
+        "description": "Possibly, but the wall must be planned for the actual load, connection, opening, height, foundation, and site conditions. Tell the contractor about every intended attachment before construction. A standard boundary wall should not be assumed suitable for structural support."
+      }
+    }
+  ],
+  "description": "Possibly, but the wall must be planned for the actual load, connection, opening, height, foundation, and site conditions. Tell the contractor about every intend"
+}

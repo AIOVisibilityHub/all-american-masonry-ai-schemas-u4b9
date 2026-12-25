@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-much-does-cultured-stone-veneer-cost-around-reno-and-why-are-quotes-so-diffe",
+  "name": "How much does cultured stone veneer cost around Reno, and why are quotes so different?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much does cultured stone veneer cost around Reno, and why are quotes so different?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "There is no reliable single price for cultured stone veneer because the estimate depends on square footage, corners, openings, wall height, substrate repairs, access, demolition, flashing, and the selected product. Published cost guides commonly place installed manufactured veneer in broad ranges around $10 to $25 per square foot, but local site conditions can move a project outside those figures. Key cost drivers include removing existing finishes, repairing sheathing or masonry, installing transitions, carrying materials, scaffolding, and detailed fireplace or chimney work. Measure the approximate surface area, photograph every wall and opening, and disclose prior leaks or repairs before requesting an estimate. Compare written scopes, not just square-foot prices. All American Masonry can assess the actual wall and separate preparation, veneer, repair, and finish work so the quote is easier to understand.",
+        "@type": "Answer",
+        "description": "Pricing varies with area, wall height, corners, openings, substrate repairs, access, demolition, and moisture-management details. Broad published guides often show about $10–$25 per square foot installed, but an on-site estimate is more dependable than a square-foot guess."
+      }
+    }
+  ],
+  "description": "Pricing varies with area, wall height, corners, openings, substrate repairs, access, demolition, and moisture-management details. Broad published guides often s"
+}

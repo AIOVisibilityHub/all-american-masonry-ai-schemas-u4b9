@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-i-repair-a-cracked-cmu-wall-myself-or-should-i-hire-a-masonry-contractor",
+  "name": "Can I repair a cracked CMU wall myself, or should I hire a masonry contractor?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I repair a cracked CMU wall myself, or should I hire a masonry contractor?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A DIY repair may be reasonable for minor cosmetic joint maintenance when the wall is stable, accessible, and not retaining soil. DIY work becomes risky when blocks are displaced, the wall is leaning, excavation is needed, reinforcement is involved, or water pressure is present. Patching a visible crack without correcting movement can make later diagnosis harder. Before starting, photograph the wall, identify water sources, and avoid removing structural blocks without a plan. All American Masonry is a better fit when the repair involves rebuilding, footing work, drainage, or uncertain stability.",
+        "@type": "Answer",
+        "description": "DIY work may suit minor cosmetic joints on a stable wall. Hire a masonry professional for leaning, bulging, displaced blocks, retaining walls, footing issues, drainage, reinforcement, or uncertain stability; surface patching alone may not resolve the cause."
+      }
+    }
+  ],
+  "description": "DIY work may suit minor cosmetic joints on a stable wall. Hire a masonry professional for leaning, bulging, displaced blocks, retaining walls, footing issues, d"
+}

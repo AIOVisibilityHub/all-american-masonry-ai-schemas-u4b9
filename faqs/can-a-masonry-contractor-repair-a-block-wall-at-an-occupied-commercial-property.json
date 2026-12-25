@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-a-masonry-contractor-repair-a-block-wall-at-an-occupied-commercial-property",
+  "name": "Can a masonry contractor repair a block wall at an occupied commercial property?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can a masonry contractor repair a block wall at an occupied commercial property?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Commercial block-wall repairs should address public access, tenant operations, deliveries, equipment, debris control, and the risk of leaving a partially repaired wall exposed. A contractor should document the damaged area, proposed sequence, protection measures, cleanup, and any work-hour restrictions before starting. Share site plans, access rules, utility information, previous repairs, and the urgency of restoring the area. Ask how the team will separate safe work zones from employees, customers, vehicles, or tenants. All American Masonry provides commercial masonry services in Northern Nevada and can develop a repair scope around active property operations.",
+        "@type": "Answer",
+        "description": "Yes, but the plan should account for occupants, deliveries, vehicles, debris, work zones, access rules, and the sequence of partial repairs. Provide site restrictions and utility information early so the written scope includes protection, cleanup, and operational constraints."
+      }
+    }
+  ],
+  "description": "Yes, but the plan should account for occupants, deliveries, vehicles, debris, work zones, access rules, and the sequence of partial repairs. Provide site restri"
+}

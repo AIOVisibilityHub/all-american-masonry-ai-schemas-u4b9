@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-if-my-neighbor-and-i-share-the-old-fence-line-and-want-a-new-block-wall",
+  "name": "What if my neighbor and I share the old fence line and want a new block wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What if my neighbor and I share the old fence line and want a new block wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A shared wall should be treated as a joint project even when one owner wants the privacy improvement. The parties should agree on the line, height, finish on each side, access for construction, gate use, drainage, maintenance, and payment before demolition or excavation. Key factors include title or survey information, existing-wall ownership, easements, HOA requirements, future repairs, and whether the wall will retain soil from one property. Put the agreed scope and access arrangements in writing and avoid placing materials on the other property without permission. Ask for the estimate to show whether the wall is new, rebuilt, or repaired and how each side will be finished. All American Masonry can prepare a masonry scope for the agreed design, but owner coordination should be settled before scheduling.",
+        "@type": "Answer",
+        "description": "Agree in writing on the boundary, height, finish, access, drainage, gates, maintenance, and payment before work starts. Verify the line with reliable property information rather than assuming the old fence is accurate. The contractor should receive one clear, jointly approved scope."
+      }
+    }
+  ],
+  "description": "Agree in writing on the boundary, height, finish, access, drainage, gates, maintenance, and payment before work starts. Verify the line with reliable property i"
+}

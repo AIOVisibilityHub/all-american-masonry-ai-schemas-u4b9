@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-changes-when-a-retaining-wall-supports-a-driveway-in-reno-or-sparks",
+  "name": "What changes when a retaining wall supports a driveway in Reno or Sparks?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What changes when a retaining wall supports a driveway in Reno or Sparks?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A retaining wall beside a driveway needs more than an attractive face because vehicles create additional load near the upper edge. The design review should account for the driveway’s distance, grade, pavement condition, drainage, wall height, and what lies behind the wall. Context: Washoe County treats material or loading supported above a retaining wall as a surcharge, which can affect permit status and design information. A driveway edge may also send runoff toward the wall or conceal settlement until cracks appear. Key factors: vehicle location and turning areas; wall setback; pavement cracks or sinking; water from gutters and snow; soil and rock conditions; safe excavation access. Practical guidance: Provide photos showing the full driveway and wall together, not just the face. Avoid parking heavy equipment close to a distressed wall. All American Masonry can discuss the masonry and drainage scope while the applicable authority confirms project requirements.",
+        "@type": "Answer",
+        "description": "A driveway can add surcharge load and runoff, so the wall needs review for vehicle distance, grade, drainage, height, soil, and existing movement. Washoe County identifies surcharge as relevant to permit requirements. Share full driveway-and-wall photos before work is planned, and keep heavy equipment away from a distressed wall."
+      }
+    }
+  ],
+  "description": "A driveway can add surcharge load and runoff, so the wall needs review for vehicle distance, grade, drainage, height, soil, and existing movement. Washoe County"
+}

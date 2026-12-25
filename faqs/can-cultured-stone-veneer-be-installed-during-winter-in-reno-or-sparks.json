@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-cultured-stone-veneer-be-installed-during-winter-in-reno-or-sparks",
+  "name": "Can cultured stone veneer be installed during winter in Reno or Sparks?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can cultured stone veneer be installed during winter in Reno or Sparks?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Cold, wet, windy, or rapidly changing conditions can affect mortar work, curing, protection, and the project schedule. Manufactured veneer guidance specifically warns that severe freeze-thaw conditions can contribute to damage, making weather planning and moisture control important. Key factors include overnight temperatures, precipitation, wind exposure, shaded walls, direct sun, and whether the work is exterior or interior. Ask how the crew will protect fresh work, whether installation will pause during unsuitable conditions, and how curing will be monitored. Avoid choosing a start date based only on calendar convenience; the wall’s exposure and forecast matter. All American Masonry’s Northern Nevada service area makes seasonal planning a practical part of the estimate and schedule.",
+        "@type": "Answer",
+        "description": "Winter installation may be possible, but cold, wet, windy, and freeze-thaw conditions can affect mortar curing and protection. Ask how the crew will protect fresh work, handle unsuitable weather, and adjust the schedule for the wall’s exposure."
+      }
+    }
+  ],
+  "description": "Winter installation may be possible, but cold, wet, windy, and freeze-thaw conditions can affect mortar curing and protection. Ask how the crew will protect fre"
+}

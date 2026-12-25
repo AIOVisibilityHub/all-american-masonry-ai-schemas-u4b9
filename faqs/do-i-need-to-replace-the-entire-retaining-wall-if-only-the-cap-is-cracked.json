@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/do-i-need-to-replace-the-entire-retaining-wall-if-only-the-cap-is-cracked",
+  "name": "Do I need to replace the entire retaining wall if only the cap is cracked?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need to replace the entire retaining wall if only the cap is cracked?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A retaining-wall cap is not merely decorative: it can shed water, protect the wall face, and finish the top edge, but it cannot compensate for unstable soil or missing drainage. Replacing loose caps may be appropriate when the wall itself is stable; cracked or displaced caps may also indicate movement below. Check cap slope, joints, attachment, overhang, runoff, and the condition of the top course before selecting a finish. Match the cap to the wall material and surrounding masonry so repairs do not create incompatible joints. All American Masonry’s block, brick, and stone capabilities can help coordinate cap replacement with broader masonry repairs when needed.",
+        "@type": "Answer",
+        "description": "Not necessarily. If the wall face, base, drainage, and top course are stable, cap replacement may be enough. But displaced or repeatedly cracked caps can signal movement below. Inspect cap slope, joints, runoff, top-course condition, and wall alignment before treating the problem as cosmetic."
+      }
+    }
+  ],
+  "description": "Not necessarily. If the wall face, base, drainage, and top course are stable, cap replacement may be enough. But displaced or repeatedly cracked caps can signal"
+}

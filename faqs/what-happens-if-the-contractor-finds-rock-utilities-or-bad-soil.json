@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-happens-if-the-contractor-finds-rock-utilities-or-bad-soil",
+  "name": "What happens if the contractor finds rock, utilities, or bad soil?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What happens if the contractor finds rock, utilities, or bad soil?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "If excavation uncovers buried rock, concrete, utilities, unsuitable soil, or unexpected water, work should pause long enough to reassess the scope safely. The contractor should explain the condition, its effect on base preparation, drainage, disposal, schedule, and price, then document any approved change before proceeding. Context: Northern Nevada properties can have rocky ground and variable fill, while irrigation and unknown drains can appear behind older walls. Covering an obstruction without adjusting the design may create settlement or drainage problems. Key factors: what was found; whether it affects the wall footprint; utility location; disposal method; water source; replacement material and access. Practical guidance: Request photos, a revised scope, and a clear statement of added or reduced work. Do not authorize broad verbal changes without understanding the consequence. All American Masonry can explain the masonry implications and the next practical step after the site condition is visible.",
+        "@type": "Answer",
+        "description": "Work may need to pause while the obstruction, utility, water source, or unsuitable soil is identified and the wall plan is reassessed. Request photos, the effect on base and drainage, disposal or repair details, schedule impact, and a written change before approving extra work."
+      }
+    }
+  ],
+  "description": "Work may need to pause while the obstruction, utility, water source, or unsuitable soil is identified and the wall plan is reassessed. Request photos, the effec"
+}

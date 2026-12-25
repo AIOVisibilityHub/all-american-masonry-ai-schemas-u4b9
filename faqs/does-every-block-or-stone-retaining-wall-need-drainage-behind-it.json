@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/does-every-block-or-stone-retaining-wall-need-drainage-behind-it",
+  "name": "Does every block or stone retaining wall need drainage behind it?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Does every block or stone retaining wall need drainage behind it?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A retaining wall commonly needs drainage behind it because water trapped in the backfill increases pressure and can contribute to movement. A typical design may use free-draining aggregate, a perforated drain line, outlets or weep details, and surface grading that directs water away, but the configuration depends on the site. Context: Reno-area conditions can include snowmelt, irrigation, intense storms, rocky or clay-containing soils, and freeze-thaw cycles. Drainage must connect to a safe discharge point; simply placing pipe behind a wall without an outlet does not solve the problem. Key factors: groundwater and irrigation; upper-slope runoff; soil type; wall height; available discharge route; neighboring property impacts. Practical guidance: Show all downspouts and sprinklers during the consultation, and avoid directing roof water behind the wall. Ask how cleanouts, outlets, and future access will be maintained. All American Masonry can include drainage planning in the masonry scope rather than treating it as an afterthought.",
+        "@type": "Answer",
+        "description": "Most retaining walls need a deliberate way to relieve water pressure, often involving free-draining aggregate and a perforated drain line with a safe outlet. The exact design depends on soil, height, slope, irrigation, and runoff. Never send downspout water behind the wall without a planned discharge path."
+      }
+    }
+  ],
+  "description": "Most retaining walls need a deliberate way to relieve water pressure, often involving free-draining aggregate and a perforated drain line with a safe outlet. Th"
+}

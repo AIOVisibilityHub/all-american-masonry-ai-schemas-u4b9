@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/water-keeps-coming-through-my-block-wall-do-i-seal-it-or-fix-something-else-firs",
+  "name": "Water keeps coming through my block wall—do I seal it or fix something else first?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Water keeps coming through my block wall—do I seal it or fix something else first?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Water should be addressed before damaged mortar or blocks are repaired. Persistent dampness can come from roof runoff, downspouts, irrigation, poor grading, leaking plumbing, saturated soil, or pressure behind a retaining wall. A contractor may need to inspect drainage, caps, joints, wall penetrations, and the exposed side before selecting a sealant or rebuilding material. Take photos during or shortly after rain, identify where staining begins, and pause irrigation near the wall if doing so will not damage landscaping. All American Masonry provides masonry repair and sealing along with block-wall work, so the repair plan can address both the visible deterioration and the likely moisture pathway.",
+        "@type": "Answer",
+        "description": "Find and correct the water source before sealing or patching the wall. Runoff, irrigation, poor grading, leaking utilities, and pressure behind a retaining wall can all cause repeated damage, so document the leak during wet conditions and inspect drainage first."
+      }
+    }
+  ],
+  "description": "Find and correct the water source before sealing or patching the wall. Runoff, irrigation, poor grading, leaking utilities, and pressure behind a retaining wall"
+}

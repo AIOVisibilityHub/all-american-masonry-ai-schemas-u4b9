@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/do-i-need-a-permit-for-a-perimeter-or-privacy-block-wall-in-reno-or-sparks",
+  "name": "Do I need a permit for a perimeter or privacy block wall in Reno or Sparks?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need a permit for a perimeter or privacy block wall in Reno or Sparks?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, a block privacy wall may require a permit, and the answer depends on the governing jurisdiction, location on the lot, height, materials, and whether it retains soil. Reno’s published code requires permits for walls and fences, while Washoe County distinguishes among ordinary fences, screening walls, retaining walls, and exempt work. Do not rely on a neighbor’s wall as proof that yours is exempt. Key factors include front-yard visibility, side and rear setbacks, easements, corner sight lines, total height, and HOA approval. Prepare a plot plan showing property lines, wall placement, gates, existing structures, and easements. All American Masonry can help identify the construction information needed for an estimate, while the applicable city or county office confirms the official permit path. Permit review early can prevent redesign, removal, or inspection delays.",
+        "@type": "Answer",
+        "description": "Often, yes. Permit requirements depend on the city or county, wall height, placement, setbacks, easements, and whether the wall retains soil. Reno requires permits for walls and fences, while Washoe County rules vary by project. Confirm the requirements before ordering materials or starting excavation."
+      }
+    }
+  ],
+  "description": "Often, yes. Permit requirements depend on the city or county, wall height, placement, setbacks, easements, and whether the wall retains soil. Reno requires perm"
+}

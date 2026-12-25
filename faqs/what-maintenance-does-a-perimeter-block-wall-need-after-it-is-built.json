@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-maintenance-does-a-perimeter-block-wall-need-after-it-is-built",
+  "name": "What maintenance does a perimeter block wall need after it is built?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What maintenance does a perimeter block wall need after it is built?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Maintenance is usually limited, but the wall should still be inspected periodically for movement, open joints, damaged caps, drainage problems, and irrigation overspray. Keep soil and mulch from covering drainage details, direct downspouts away from the wall, and repair small issues before water or freeze-thaw movement enlarges them. Key factors include wall age, finish, slope, sprinkler placement, nearby trees, vehicle exposure, and whether the wall retains soil. Take annual photos from the same locations and note new cracks, leaning, staining, or gate changes. Do not apply a coating or sealant without confirming it is compatible with the block and the wall’s moisture behavior. All American Masonry provides masonry repair and sealing services, so maintenance can be matched to the actual block, mortar, and exposure conditions.",
+        "@type": "Answer",
+        "description": "Inspect it for leaning, cracks, open joints, damaged caps, drainage issues, soil buildup, and sprinkler overspray. Keep runoff controlled, record changes with periodic photos, and address movement early. Use only compatible sealers or coatings; sealing alone will not correct structural or drainage problems."
+      }
+    }
+  ],
+  "description": "Inspect it for leaning, cracks, open joints, damaged caps, drainage issues, soil buildup, and sprinkler overspray. Keep runoff controlled, record changes with p"
+}

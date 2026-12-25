@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/should-i-choose-cmu-block-instead-of-wood-brick-poured-concrete-or-stone",
+  "name": "Should I choose CMU block instead of wood, brick, poured concrete, or stone?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I choose CMU block instead of wood, brick, poured concrete, or stone?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "CMU is often selected for durability, fire resistance, low routine maintenance, and the ability to receive caps, stucco, stone veneer, or other finishes. Wood fencing may be lighter and faster for some applications, while precast, poured concrete, brick, or stone can offer different appearances, costs, and installation requirements. Context: In Reno-area projects, access, wind exposure, freeze-thaw conditions, privacy goals, and the desired architectural style can change the best choice. A wall intended to retain soil should be compared by engineered performance, not appearance alone. Key factors: • Long-term maintenance and repainting or sealing • Foundation and installation complexity • Appearance and compatibility with the home • Gate, lighting, and utility coordination Practical guidance: Compare complete installed scopes, including foundations, finishes, drainage, repairs, and future maintenance—not just material prices. All American Masonry can discuss CMU together with brick, stone veneer, and other masonry options.",
+        "@type": "Answer",
+        "description": "CMU offers a durable masonry base that can remain exposed or receive stucco, veneer, or caps, while wood, brick, poured concrete, and stone differ in appearance, maintenance, foundation needs, and cost. Compare complete installed systems against your privacy, durability, drainage, and design priorities."
+      }
+    }
+  ],
+  "description": "CMU offers a durable masonry base that can remain exposed or receive stucco, veneer, or caps, while wood, brick, poured concrete, and stone differ in appearance"
+}

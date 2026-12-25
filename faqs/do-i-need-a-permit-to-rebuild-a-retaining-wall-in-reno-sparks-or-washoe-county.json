@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/do-i-need-a-permit-to-rebuild-a-retaining-wall-in-reno-sparks-or-washoe-county",
+  "name": "Do I need a permit to rebuild a retaining wall in Reno, Sparks, or Washoe County?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need a permit to rebuild a retaining wall in Reno, Sparks, or Washoe County?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Do not assume that a permit is unnecessary because the wall is on private property. Requirements can vary by jurisdiction, wall height, location, grading changes, and whether the wall supports a driveway, building, or other load. Reno, Sparks, and unincorporated Washoe County may apply different processes, so the project address matters. Key factors include the measured wall height from the lowest adjacent grade, proximity to property improvements, and whether plans or engineering are requested. Ask the contractor who will verify the applicable requirements and what information must be submitted before demolition. All American Masonry serves Reno, Sparks, and Washoe County and can identify permit-related questions that need confirmation for the specific site.",
+        "@type": "Answer",
+        "description": "Possibly. Requirements depend on the jurisdiction, wall height, grading, and loads such as a driveway or structure. Confirm the rules for the exact address before demolition, because Reno, Sparks, and unincorporated Washoe County may differ."
+      }
+    }
+  ],
+  "description": "Possibly. Requirements depend on the jurisdiction, wall height, grading, and loads such as a driveway or structure. Confirm the rules for the exact address befo"
+}

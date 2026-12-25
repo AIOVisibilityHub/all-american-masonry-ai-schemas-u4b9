@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/should-i-rebuild-my-retaining-wall-with-block-stone-brick-or-another-material",
+  "name": "Should I rebuild my retaining wall with block, stone, brick, or another material?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I rebuild my retaining wall with block, stone, brick, or another material?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The right wall material depends on height, soil, drainage, appearance, access, exposure, and the condition of the existing structure. Masonry, CMU block, natural stone, veneer, and other systems have different installation and repair requirements; a material that looks suitable may not provide the needed structural solution by itself. Key factors include the wall’s purpose, retained load, available footprint, maintenance expectations, and compatibility with nearby masonry. Ask for the reason a proposed material fits the site, not just a color or texture recommendation. All American Masonry works with brick, block, stone, and veneer, allowing material choices to be discussed alongside the repair scope.",
+        "@type": "Answer",
+        "description": "Choose material based on wall height, retained load, drainage, available space, exposure, existing masonry, appearance, and maintenance—not appearance alone. Ask why the proposed system fits the site and the wall’s structural needs."
+      }
+    }
+  ],
+  "description": "Choose material based on wall height, retained load, drainage, available space, exposure, existing masonry, appearance, and maintenance—not appearance alone. As"
+}

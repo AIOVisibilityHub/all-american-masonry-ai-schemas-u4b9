@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/why-is-white-powder-appearing-on-my-cinder-block-wall-after-rain",
+  "name": "Why is white powder appearing on my cinder block wall after rain?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why is white powder appearing on my cinder block wall after rain?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Efflorescence is a powdery salt deposit that often points to moisture moving through masonry. Cleaning the white residue may improve appearance, but it will return if water continues entering through joints, caps, cracks, grading, irrigation, or the opposite side of the wall.\n\nThe repair should address the moisture path before applying a sealer. Aggressive cleaning can damage soft mortar or spread salts, so the cleaning method must suit the masonry and finish.\n\nKey factors include:\n- Location and recurrence of the deposits\n- Dampness, staining, or leaks on the opposite face\n- Downspouts, sprinklers, soil contact, and wall caps\n- Existing paint, sealers, veneer, or damaged joints\n\nPhotograph the deposits after they appear and note weather or irrigation conditions. All American Masonry can evaluate masonry repair and sealing needs rather than treating the residue as an isolated cosmetic issue.",
+        "@type": "Answer",
+        "description": "White powder is often efflorescence caused by moisture carrying salts through masonry. Cleaning alone will not stop it if water continues entering through cracks, joints, caps, soil, irrigation, or poor drainage. Find the moisture source, repair damaged masonry, and choose cleaning or sealing methods suited to the existing finish."
+      }
+    }
+  ],
+  "description": "White powder is often efflorescence caused by moisture carrying salts through masonry. Cleaning alone will not stop it if water continues entering through crack"
+}

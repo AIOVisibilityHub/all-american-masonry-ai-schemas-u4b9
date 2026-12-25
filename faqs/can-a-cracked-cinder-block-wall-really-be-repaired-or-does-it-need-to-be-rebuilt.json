@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-a-cracked-cinder-block-wall-really-be-repaired-or-does-it-need-to-be-rebuilt",
+  "name": "Can a cracked cinder block wall really be repaired, or does it need to be rebuilt?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can a cracked cinder block wall really be repaired, or does it need to be rebuilt?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, but filling the visible crack alone may not solve the problem. A professional should first determine whether the damage is limited to mortar or reflects settlement, soil pressure, water intrusion, inadequate drainage, or movement in the footing.\n\nMortar-joint cracks may be candidates for repointing, while broken blocks may require partial unit replacement. A leaning or bowing wall, repeated cracking, horizontal separation, or displaced courses may require rebuilding or input from an appropriate design professional before masonry work proceeds.\n\nKey factors include:\n- Whether the crack is dormant or active\n- Stair-step, vertical, horizontal, or through-block configuration\n- Wall height, reinforcement, and nearby surcharge loads\n- Evidence of water collecting behind or beside the wall\n\nDo not rely on paint or surface cement to hide recurring movement. All American Masonry can evaluate residential and commercial block walls across Northern Nevada and explain whether localized repair, rebuilding, or further assessment is the practical next step.",
+        "@type": "Answer",
+        "description": "Many cracked block walls can be repaired, but the visible crack is only part of the decision. Stable mortar-joint damage may be repointed; broken blocks, active movement, leaning, bowing, or repeated cracks may require unit replacement or rebuilding. The cause should be assessed before cosmetic patching."
+      }
+    }
+  ],
+  "description": "Many cracked block walls can be repaired, but the visible crack is only part of the decision. Stable mortar-joint damage may be repointed; broken blocks, active"
+}

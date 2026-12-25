@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-is-different-about-a-cmu-retaining-wall-versus-a-regular-block-perimeter-wa",
+  "name": "What is different about a CMU retaining wall versus a regular block perimeter wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What is different about a CMU retaining wall versus a regular block perimeter wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A CMU retaining wall should not be treated like a freestanding fence. It must resist lateral soil and water pressure, so footing conditions, reinforcement, drainage, backfill, wall height, and nearby loads matter. Drainage behind the wall is especially important because trapped water increases pressure and can contribute to movement. Before requesting an estimate, record the retained height, slope, drainage outlets, irrigation locations, and any cracking or bulging. Ask All American Masonry what portion involves masonry repair, rebuilding, drainage, grading, or additional design review so the scope is clear.",
+        "@type": "Answer",
+        "description": "A retaining wall holds back soil and water, so it needs a different assessment of footing, reinforcement, drainage, backfill, slope, and nearby loads. A freestanding perimeter wall may have a simpler scope, but leaning or cracking still requires evaluation of its base and exposure."
+      }
+    }
+  ],
+  "description": "A retaining wall holds back soil and water, so it needs a different assessment of footing, reinforcement, drainage, backfill, slope, and nearby loads. A freesta"
+}

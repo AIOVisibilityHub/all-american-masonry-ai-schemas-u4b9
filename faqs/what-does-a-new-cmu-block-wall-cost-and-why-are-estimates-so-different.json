@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-does-a-new-cmu-block-wall-cost-and-why-are-estimates-so-different",
+  "name": "What does a new CMU block wall cost, and why are estimates so different?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What does a new CMU block wall cost, and why are estimates so different?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The price depends on more than the number of blocks. A useful estimate accounts for wall dimensions, footing and excavation, reinforcement, grout, caps, finishes, demolition, hauling, access, drainage, permits, and site restoration. Context: A basic freestanding wall generally costs less than a reinforced retaining wall, a tall privacy wall, or a wall with pilasters and custom gates. Difficult access or rocky, sloped, or previously landscaped ground can increase preparation work. Key factors: • Total square footage and wall thickness • Foundation, steel, grout, and drainage requirements • Block style, cap, stucco, veneer, or other finish • Removal of old work and cleanup Practical guidance: Ask each bidder to separate masonry, foundation, reinforcement, permits, demolition, and finish items so estimates can be compared fairly. All American Masonry provides consultations and estimates for residential and commercial masonry projects across the Reno area.",
+        "@type": "Answer",
+        "description": "Cost varies with wall size, footing, reinforcement, grout, access, excavation, drainage, caps, finishes, demolition, and local review. Compare written estimates by scope rather than by a single per-foot number, and ask whether foundation, steel, permits, hauling, and cleanup are included."
+      }
+    }
+  ],
+  "description": "Cost varies with wall size, footing, reinforcement, grout, access, excavation, drainage, caps, finishes, demolition, and local review. Compare written estimates"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/do-i-need-a-permit-for-a-new-cmu-block-wall-in-reno-or-washoe-county",
+  "name": "Do I need a permit for a new CMU block wall in Reno or Washoe County?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need a permit for a new CMU block wall in Reno or Washoe County?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Do not assume a new block wall is exempt from permits. Reno identifies block and screen walls among work that may require review, while Washoe County says construction not listed as exempt generally requires a building permit; Sparks and site-specific conditions may have separate requirements. Context: Height, location, retaining function, property-line placement, gates, and structural loads can change the review path. A wall that holds back soil or supports added weight deserves additional technical evaluation. Key factors: • Which jurisdiction controls the parcel • Wall height and proximity to property lines • Retaining, structural, or fire-related use • Whether drawings, inspections, or engineering are requested Practical guidance: Confirm the address and wall scope with the applicable building department before construction begins, and ask the contractor what documents are needed. All American Masonry serves Reno, Sparks, and Washoe County but should verify project-specific requirements rather than promise a uniform approval path.",
+        "@type": "Answer",
+        "description": "Possibly. Permit requirements can depend on the jurisdiction, wall height, property-line location, retaining function, and structural use. Confirm the parcel’s requirements with the applicable Reno, Sparks, or Washoe County building department before work starts, and ask what drawings or inspections are needed."
+      }
+    }
+  ],
+  "description": "Possibly. Permit requirements can depend on the jurisdiction, wall height, property-line location, retaining function, and structural use. Confirm the parcel’s"
+}

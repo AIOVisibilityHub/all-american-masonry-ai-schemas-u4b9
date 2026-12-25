@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-i-keep-my-repaired-block-wall-from-cracking-again",
+  "name": "How do I keep my repaired block wall from cracking again?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I keep my repaired block wall from cracking again?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A repaired wall still needs periodic observation, especially after heavy rain, irrigation changes, winter freezes, or nearby grading work. Watch for reopened joints, new cracks, damp staining, efflorescence, loose material, leaning, or changes in caps and corners. Keep gutters, downspouts, and irrigation from directing water at the wall, and maintain drainage features without disturbing an unstable section. Save photographs and dates so changes can be compared over time. All American Masonry can discuss sealing, tuckpointing, block repairs, and maintenance considerations for Northern Nevada masonry exposures.",
+        "@type": "Answer",
+        "description": "Monitor the wall after storms, irrigation changes, freezes, and nearby grading work. Keep water away from the masonry, watch for reopened joints or new movement, and retain dated photos. Maintenance helps, but recurring cracks still require review of the underlying cause."
+      }
+    }
+  ],
+  "description": "Monitor the wall after storms, irrigation changes, freezes, and nearby grading work. Keep water away from the masonry, watch for reopened joints or new movement"
+}

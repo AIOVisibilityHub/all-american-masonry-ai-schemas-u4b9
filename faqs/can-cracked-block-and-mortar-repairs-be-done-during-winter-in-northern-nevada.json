@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-cracked-block-and-mortar-repairs-be-done-during-winter-in-northern-nevada",
+  "name": "Can cracked block and mortar repairs be done during winter in Northern Nevada?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can cracked block and mortar repairs be done during winter in Northern Nevada?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Cold, wet, windy, or rapidly changing conditions can affect preparation, installation, and curing. Exterior repairs may need to be scheduled around weather so the joint can be protected and allowed to develop adequate strength. Winter damage should also be checked for moisture sources and loose material before new mortar is installed. Ask how the work will be protected, what conditions could delay it, and whether follow-up is needed after curing. For Northern Nevada properties, discuss exposure to winter freezing, strong sun, irrigation, and snowmelt when planning exterior block repairs. All American Masonry can schedule work around site conditions and the required preparation.",
+        "@type": "Answer",
+        "description": "Possibly, but cold, wet, windy, and rapidly changing conditions can affect preparation and mortar curing. Ask how the repair will be protected, what weather could delay work, and whether winter moisture or freeze damage must be addressed first."
+      }
+    }
+  ],
+  "description": "Possibly, but cold, wet, windy, and rapidly changing conditions can affect preparation and mortar curing. Ask how the repair will be protected, what weather cou"
+}

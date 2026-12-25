@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/why-is-the-crack-next-to-my-window-door-or-gate-post-different-from-a-normal-mor",
+  "name": "Why is the crack next to my window, door, or gate post different from a normal mortar crack?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why is the crack next to my window, door, or gate post different from a normal mortar crack?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A crack beside a door, window, gate post, corner, or wall opening deserves close attention because those areas concentrate loads and movement. The correct repair depends on whether the opening is shifting, the block is damaged, the joint is intended to move, or the surrounding wall remains aligned. Do not fill the line before photographing the opening, checking for binding or uneven gaps, and noting whether the crack changes with temperature or use. Include the entire opening and adjacent wall in the estimate request. All American Masonry can evaluate block, mortar, and related masonry details around residential and commercial openings.",
+        "@type": "Answer",
+        "description": "Openings and posts can concentrate loads and movement, so a nearby crack may involve more than a deteriorated joint. Photograph the full opening, note changes in gaps or operation, and have the surrounding blocks and mortar evaluated before filling it."
+      }
+    }
+  ],
+  "description": "Openings and posts can concentrate loads and movement, so a nearby crack may involve more than a deteriorated joint. Photograph the full opening, note changes i"
+}

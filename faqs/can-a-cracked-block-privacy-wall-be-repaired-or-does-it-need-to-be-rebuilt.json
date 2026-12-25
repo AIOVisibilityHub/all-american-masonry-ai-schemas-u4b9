@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-a-cracked-block-privacy-wall-be-repaired-or-does-it-need-to-be-rebuilt",
+  "name": "Can a cracked block privacy wall be repaired, or does it need to be rebuilt?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can a cracked block privacy wall be repaired, or does it need to be rebuilt?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Cracks should be evaluated before they are filled because the pattern and movement often reveal the cause. Hairline mortar cracking may be cosmetic, but stepped cracks, widening joints, leaning, displaced caps, bulging sections, or cracks that return after repair can indicate settlement, moisture, inadequate reinforcement, or movement at a gate opening. Key factors include crack width, direction, location, recent changes, wall height, soil pressure, and water exposure. Photograph the cracks with a ruler, note when they appeared, and check whether gates bind or the wall has shifted out of plumb. Avoid coating or patching the surface before an inspection if the wall may require partial rebuilding. All American Masonry provides masonry repair and CMU wall services, allowing the repair decision to account for the surrounding wall rather than just the visible crack.",
+        "@type": "Answer",
+        "description": "It depends on the crack pattern, movement, leaning, drainage, soil pressure, and condition of the footing. Stable surface or mortar damage may be repairable, while recurring stepped cracks, bulges, displaced caps, or a leaning wall may require partial or full rebuilding. Document the damage before patching."
+      }
+    }
+  ],
+  "description": "It depends on the crack pattern, movement, leaning, drainage, soil pressure, and condition of the footing. Stable surface or mortar damage may be repairable, wh"
+}

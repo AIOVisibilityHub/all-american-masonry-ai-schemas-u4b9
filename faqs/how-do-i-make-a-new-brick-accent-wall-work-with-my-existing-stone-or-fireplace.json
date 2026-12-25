@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-i-make-a-new-brick-accent-wall-work-with-my-existing-stone-or-fireplace",
+  "name": "How do I make a new brick accent wall work with my existing stone or fireplace?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I make a new brick accent wall work with my existing stone or fireplace?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A brick accent wall can often be coordinated with existing stone, block, fireplaces, patios, or retaining features, but the materials should be compared for color, scale, texture, joint style, and moisture behavior. Matching everything exactly is not always necessary; intentional contrast can work better.\\n\\n**Context:** Northern Nevada homes often combine masonry materials across interior and exterior spaces. The transition at corners, bases, caps, and openings usually matters more than finding identical colors.\\n\\n**Key factors:**\\n- Undertones and weathering of existing materials\\n- Unit size and visual scale\\n- Mortar or grout color and joint profile\\n- Transition details and water exposure\\n\\n**Practical guidance:** Bring photos or samples of nearby masonry and view options in the project’s actual light. Ask for a transition detail rather than comparing isolated material samples only.\\n\\nAll American Masonry works with brick, CMU block, natural stone, cultured stone, fireplaces, patios, and related masonry features.",
+        "@type": "Answer",
+        "description": "Compare undertones, scale, texture, joint style, and transition details rather than trying to match color exactly. Bring samples or photos of nearby masonry, and evaluate them in the project’s lighting. Corners, bases, caps, and openings should be planned together."
+      }
+    }
+  ],
+  "description": "Compare undertones, scale, texture, joint style, and transition details rather than trying to match color exactly. Bring samples or photos of nearby masonry, an"
+}

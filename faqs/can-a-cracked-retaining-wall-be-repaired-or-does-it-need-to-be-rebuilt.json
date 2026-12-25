@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-a-cracked-retaining-wall-be-repaired-or-does-it-need-to-be-rebuilt",
+  "name": "Can a cracked retaining wall be repaired, or does it need to be rebuilt?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can a cracked retaining wall be repaired, or does it need to be rebuilt?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Replacing a damaged face without correcting movement, water, or foundation problems usually provides only a temporary result. A sound repair may involve removing loose masonry, stabilizing the base, correcting drainage, rebuilding a section, repointing joints, sealing compatible surfaces, and restoring grade. If the wall supports a slope, driveway, patio, or structure, the consequences of failure are greater and the scope may require additional review. Important decision factors include crack pattern, wall movement, soil pressure, wall age, material condition, and access. All American Masonry’s masonry background is relevant when the repair involves block, brick, natural stone, veneer, or mortar matching.",
+        "@type": "Answer",
+        "description": "Some cracks can be repaired, but rebuilding may be necessary when the wall is leaning, bulging, separating, repeatedly cracking, or failing because of drainage or base movement. A surface patch will not correct soil pressure or water problems. The repair decision should follow an inspection of the wall, base, backfill, drainage, and loads above it."
+      }
+    }
+  ],
+  "description": "Some cracks can be repaired, but rebuilding may be necessary when the wall is leaning, bulging, separating, repeatedly cracking, or failing because of drainage"
+}

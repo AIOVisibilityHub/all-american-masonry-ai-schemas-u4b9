@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-can-i-tell-whether-my-retaining-wall-is-unsafe-or-just-cosmetically-cracked",
+  "name": "How can I tell whether my retaining wall is unsafe or just cosmetically cracked?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How can I tell whether my retaining wall is unsafe or just cosmetically cracked?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A clean-looking wall can still have a hidden drainage or foundation problem, while surface cracks do not always mean complete failure. Warning signs include progressive lean, bulging, separated joints, displaced caps, sinkholes, exposed base, clogged outlets, wet soil, and cracks that widen after storms or winter. A single small finish crack may be less urgent than movement that is increasing. Photograph the same locations with a ruler or fixed reference and record dates, weather, irrigation, and nearby construction. All American Masonry can assess block, brick, stone, mortar, caps, and visible drainage conditions before suggesting a repair path.",
+        "@type": "Answer",
+        "description": "Progressive leaning, bulging, separated joints, displaced caps, sinkholes, exposed base, wet soil, clogged outlets, and widening cracks are more concerning than an isolated finish crack. Photograph defects with a fixed reference and track changes after storms or irrigation. Increasing movement deserves prompt assessment."
+      }
+    }
+  ],
+  "description": "Progressive leaning, bulging, separated joints, displaced caps, sinkholes, exposed base, wet soil, clogged outlets, and widening cracks are more concerning than"
+}

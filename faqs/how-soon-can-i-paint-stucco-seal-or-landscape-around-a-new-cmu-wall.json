@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-soon-can-i-paint-stucco-seal-or-landscape-around-a-new-cmu-wall",
+  "name": "How soon can I paint, stucco, seal, or landscape around a new CMU wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How soon can I paint, stucco, seal, or landscape around a new CMU wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Do not paint or seal a new CMU wall immediately without confirming that mortar, grout, concrete, and the chosen finish are ready. New masonry can retain moisture, and the correct preparation depends on whether the surface is exposed block, stucco, veneer, or another coating. Context: Applying a coating too early or to an unsuitable surface can trap moisture, discolor the wall, or reduce adhesion. The contractor should identify the product system and preparation requirements rather than give a generic waiting period. Key factors: • Whether grout or concrete was used • Surface porosity and alkalinity • Weather and drying conditions • Primer, block filler, sealer, or breathable coating selection Practical guidance: Ask for written care instructions, including when cleaning, painting, sealing, irrigation, and landscaping can resume. All American Masonry can discuss masonry sealing and finish coordination as part of the broader project scope.",
+        "@type": "Answer",
+        "description": "Wait until the masonry, mortar, grout, concrete, and selected coating are ready under the product and project conditions. Timing depends on moisture, weather, surface preparation, and the finish system. Get written care instructions before painting, sealing, irrigation, or planting beside the wall."
+      }
+    }
+  ],
+  "description": "Wait until the masonry, mortar, grout, concrete, and selected coating are ready under the product and project conditions. Timing depends on moisture, weather, s"
+}

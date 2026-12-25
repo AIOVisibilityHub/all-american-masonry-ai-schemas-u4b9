@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-information-should-i-send-to-get-a-useful-cmu-wall-estimate",
+  "name": "What information should I send to get a useful CMU wall estimate?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What information should I send to get a useful CMU wall estimate?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A professional estimate is more accurate when the contractor can see the full wall and the conditions affecting it. Useful information includes approximate length and height, purpose, property address, access route, photos of both sides, visible cracks, drainage problems, irrigation, prior repairs, and whether the wall retains soil. Mention gates, utility lines, tight side yards, slopes, and any time-sensitive safety concern. Avoid covering damage or removing blocks before the inspection unless an unstable section presents an immediate hazard. All American Masonry can use this information to distinguish a repair, partial rebuild, new wall, or related masonry scope.",
+        "@type": "Answer",
+        "description": "Send the address, wall length and height, purpose, photos of both sides, access conditions, cracks, leaning, drainage, irrigation, prior repairs, and whether the wall retains soil. Mention gates, slopes, utilities, and any urgent safety concern so the estimate reflects the real scope."
+      }
+    }
+  ],
+  "description": "Send the address, wall length and height, purpose, photos of both sides, access conditions, cracks, leaning, drainage, irrigation, prior repairs, and whether th"
+}

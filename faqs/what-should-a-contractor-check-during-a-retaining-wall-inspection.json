@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-a-contractor-check-during-a-retaining-wall-inspection",
+  "name": "What should a contractor check during a retaining wall inspection?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should a contractor check during a retaining wall inspection?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A retaining wall inspection should look beyond cracks and loose blocks. The evaluator should review wall alignment, footing or base evidence, drainage outlets, soil saturation, erosion, joints, adjacent grades, irrigation, and loads above the wall. Key factors include measurements of height and length, the direction and amount of movement, material type, and signs that the base has shifted. Ask for photographs and a clear explanation of the suspected failure mechanism, proposed scope, and unresolved uncertainties. All American Masonry can use a site consultation to separate visible masonry symptoms from conditions requiring deeper repair.",
+        "@type": "Answer",
+        "description": "The inspection should cover alignment, cracks, base or footing, drainage, soil, erosion, irrigation, adjacent grades, and loads above the wall. Request photos, the suspected cause, the proposed scope, and any concealed-condition concerns."
+      }
+    }
+  ],
+  "description": "The inspection should cover alignment, cracks, base or footing, drainage, soil, erosion, irrigation, adjacent grades, and loads above the wall. Request photos,"
+}

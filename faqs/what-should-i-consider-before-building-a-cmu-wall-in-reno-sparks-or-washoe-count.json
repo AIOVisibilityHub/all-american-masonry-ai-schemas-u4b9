@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-i-consider-before-building-a-cmu-wall-in-reno-sparks-or-washoe-count",
+  "name": "What should I consider before building a CMU wall in Reno, Sparks, or Washoe County?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I consider before building a CMU wall in Reno, Sparks, or Washoe County?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A CMU perimeter wall can be suitable for Reno-area properties when its design accounts for local exposure, drainage, soil, access, and seasonal temperature changes. Freeze-thaw cycling is more damaging when masonry stays saturated, so grading, gutters, downspouts, irrigation control, and suitable detailing deserve attention. Spanish Springs, Damonte Ranch, and other parts of Washoe County can present different slopes, soil conditions, wind exposure, and neighborhood requirements. Share the property location, wall purpose, height, and site photos with All American Masonry so the estimate reflects actual conditions rather than a generic wall assumption.",
+        "@type": "Answer",
+        "description": "Plan for drainage, seasonal freeze-thaw exposure, slope, soil, wind, irrigation, access, and any local approval requirements. In Reno-area communities, provide the wall’s height, purpose, location, and site photos so the scope can reflect actual conditions."
+      }
+    }
+  ],
+  "description": "Plan for drainage, seasonal freeze-thaw exposure, slope, soil, wind, irrigation, access, and any local approval requirements. In Reno-area communities, provide"
+}

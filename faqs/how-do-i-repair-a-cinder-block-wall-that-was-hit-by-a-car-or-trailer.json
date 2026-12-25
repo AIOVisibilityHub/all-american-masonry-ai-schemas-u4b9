@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-i-repair-a-cinder-block-wall-that-was-hit-by-a-car-or-trailer",
+  "name": "How do I repair a cinder block wall that was hit by a car or trailer?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I repair a cinder block wall that was hit by a car or trailer?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Minor impact damage may be repairable if the surrounding wall remains plumb, bonded, and stable. A vehicle strike, fallen object, or equipment impact can still damage hidden joints, reinforcement, footing connections, or several blocks beyond the obvious hole.\n\nThe repair may require removing broken units, checking adjacent courses, replacing blocks, rebuilding joints, and matching caps or finishes. If the wall was pushed out of alignment, restoring appearance without correcting displacement may not be sufficient.\n\nKey factors include:\n- Impact location, force, and visible displacement\n- Cracked blocks or joints surrounding the impact\n- Wall purpose, height, and proximity to people or vehicles\n- Damage to caps, posts, gates, utilities, or attached features\n\nSecure the area, avoid leaning equipment against the wall, and document the damage before cleanup. All American Masonry can assess impact-related CMU damage for residential and commercial properties in its service area.",
+        "@type": "Answer",
+        "description": "Secure the area and photograph the impact before removing debris. A professional should check nearby blocks, joints, alignment, reinforcement, footing, caps, gates, and attached features. Repair may involve replacing units or rebuilding a section; patching the visible hole alone may leave hidden displacement."
+      }
+    }
+  ],
+  "description": "Secure the area and photograph the impact before removing debris. A professional should check nearby blocks, joints, alignment, reinforcement, footing, caps, ga"
+}

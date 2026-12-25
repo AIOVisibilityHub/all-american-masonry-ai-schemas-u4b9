@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-does-tight-access-in-damonte-ranch-or-spanish-springs-affect-a-block-wall-re",
+  "name": "How does tight access in Damonte Ranch or Spanish Springs affect a block wall repair?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does tight access in Damonte Ranch or Spanish Springs affect a block wall repair?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A wall beside a driveway, sidewalk, pool, or gate needs a repair plan that protects access and adjacent finishes while removing damaged masonry. Heavy equipment may not be necessary for a small repair, but tight access can increase hand demolition, staging, disposal, and protection requirements. Tell the contractor about gate use, pedestrian traffic, pool surfaces, sprinklers, underground utilities, and required working hours. Photograph access routes and measure the narrowest passage before the estimate. All American Masonry serves both residential and commercial properties and can include site protection and cleanup details in the written scope.",
+        "@type": "Answer",
+        "description": "Restricted access can affect demolition, material delivery, protection, labor, disposal, and scheduling. Point out gates, sidewalks, pools, sprinklers, utilities, and traffic needs before estimating so the scope accounts for the actual work area."
+      }
+    }
+  ],
+  "description": "Restricted access can affect demolition, material delivery, protection, labor, disposal, and scheduling. Point out gates, sidewalks, pools, sprinklers, utilitie"
+}

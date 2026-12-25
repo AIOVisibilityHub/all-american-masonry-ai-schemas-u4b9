@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/is-a-cracked-mortar-joint-in-my-retaining-wall-an-emergency",
+  "name": "Is a cracked mortar joint in my retaining wall an emergency?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is a cracked mortar joint in my retaining wall an emergency?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A crack in a retaining wall should be treated more cautiously than a small crack in a decorative garden wall because the wall may be resisting soil or water pressure. Look for horizontal cracking, outward bowing, leaning, displaced blocks, damp areas, blocked drainage, or soil pressing against the wall. Do not excavate behind or beside the wall to test it, and keep people away if movement appears significant. Provide photographs of both faces, the top surface, nearby grade, drainage outlets, and any recent landscaping changes. All American Masonry repairs block and masonry retaining walls and can determine whether the visible joint issue needs a broader scope.",
+        "@type": "Answer",
+        "description": "It can be more serious than a cosmetic wall crack, especially with horizontal cracking, bowing, leaning, displaced blocks, dampness, or blocked drainage. Keep clear of an unstable wall, avoid excavation, document both sides, and request prompt masonry assessment."
+      }
+    }
+  ],
+  "description": "It can be more serious than a cosmetic wall crack, especially with horizontal cracking, bowing, leaning, displaced blocks, dampness, or blocked drainage. Keep c"
+}

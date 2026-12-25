@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-a-new-cmu-wall-include-a-driveway-gate-or-pedestrian-gate",
+  "name": "Can a new CMU wall include a driveway gate or pedestrian gate?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can a new CMU wall include a driveway gate or pedestrian gate?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, a new CMU wall can be designed with gate posts, pilasters, openings, or service access, but those features should be laid out before the footing and block work begin. Gate hardware creates concentrated loads and movement that may require reinforced columns or a separate support strategy. Context: Last-minute openings often cause uneven block courses, awkward cuts, weak attachment points, or costly rework. Driveway gates also require coordination with vehicles, grades, utilities, and electrical work. Key factors: • Gate size, weight, swing, and hardware • Column dimensions and reinforcement • Clearance from vehicles and property lines • Electrical conduits, lighting, and access controls Practical guidance: Provide gate dimensions, hardware preferences, and any automation plans during estimating. Ask for the opening width, column layout, cap details, and responsibility for electrical or metalwork coordination in writing. All American Masonry can coordinate the masonry portion with broader residential or commercial site improvements.",
+        "@type": "Answer",
+        "description": "Yes, but gate openings and support columns must be planned before the footing and block layout. Share gate dimensions, weight, hardware, automation, lighting, and desired swing direction early so reinforcement, clearances, conduits, and finished caps can be coordinated."
+      }
+    }
+  ],
+  "description": "Yes, but gate openings and support columns must be planned before the footing and block layout. Share gate dimensions, weight, hardware, automation, lighting, a"
+}

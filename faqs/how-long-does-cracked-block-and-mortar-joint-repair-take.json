@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-long-does-cracked-block-and-mortar-joint-repair-take",
+  "name": "How long does cracked block and mortar joint repair take?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does cracked block and mortar joint repair take?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The duration depends more on access, crack extent, block replacement, mortar matching, and weather than on the visible crack length alone. A small, accessible joint repair may be completed during a short service visit, while multiple wall sections, damaged blocks, or a retaining or perimeter wall can require more preparation and follow-up. Mortar needs suitable conditions to cure properly, and cold or wet weather can affect scheduling. Ask whether the estimate includes protection, removal of failed material, cleanup, curing care, and sealing if appropriate. All American Masonry schedules masonry work Monday through Saturday and serves Reno, Sparks, Spanish Springs, Damonte Ranch, and nearby communities.",
+        "@type": "Answer",
+        "description": "Small, accessible joint repairs may be relatively quick, but multiple cracks, broken blocks, difficult access, weather, and drainage or movement problems can extend the work. Ask whether the timeline includes preparation, curing, cleanup, and any follow-up inspection."
+      }
+    }
+  ],
+  "description": "Small, accessible joint repairs may be relatively quick, but multiple cracks, broken blocks, difficult access, weather, and drainage or movement problems can ex"
+}

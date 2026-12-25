@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-i-compare-when-getting-retaining-wall-bids",
+  "name": "What should I compare when getting retaining-wall bids?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I compare when getting retaining-wall bids?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Do not choose a retaining-wall contractor from a low bid alone. Compare the written scope, drainage plan, base preparation, reinforcement, excavation, disposal, materials, warranty terms, cleanup, and responsibility for permits or design coordination. Context: Two bids can use the same wall material while offering very different underlying work. A price that excludes demolition, rock excavation, drainage outlets, grading, or restoration may not be comparable. Key factors: license and relevant masonry experience; insurance and contract clarity; references for similar walls; response to site-specific questions; exclusions and change-order terms. Practical guidance: Ask each contractor to explain how the wall will handle water and the load above it. Verify the contractor’s current credentials through the applicable Nevada resources and request a scope that reflects your actual dimensions. All American Masonry’s masonry experience includes block, stone, repair, and related outdoor work, which may help when the wall connects to other masonry.",
+        "@type": "Answer",
+        "description": "Compare complete scopes, not just total prices. Review base preparation, drainage, reinforcement, excavation, demolition, material, caps, grading, cleanup, exclusions, change orders, warranty terms, and responsibility for approvals. Ask how each bid addresses your wall height, soil, water, access, and loads above."
+      }
+    }
+  ],
+  "description": "Compare complete scopes, not just total prices. Review base preparation, drainage, reinforcement, excavation, demolition, material, caps, grading, cleanup, excl"
+}

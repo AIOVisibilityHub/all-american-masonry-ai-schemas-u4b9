@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-long-does-cultured-stone-veneer-take-to-install-on-a-house",
+  "name": "How long does cultured stone veneer take to install on a house?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does cultured stone veneer take to install on a house?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A full veneer job can take anywhere from a short project to a longer multi-stage installation, but a dependable schedule requires a site review. Square footage alone does not determine duration; corners, openings, height, repairs, access, weather, material availability, and curing all affect the plan. Key schedule questions include whether demolition is needed, when materials arrive, how many crews are assigned, and whether other trades must finish first. Ask for milestones covering preparation, stone placement, joint work, curing, inspection, and cleanup rather than one vague completion date. Keep access clear and disclose delivery or neighborhood restrictions early. All American Masonry can build the estimate around the actual Reno-area property conditions instead of promising a universal timeline.",
+        "@type": "Answer",
+        "description": "The duration depends on area, corners, openings, wall height, substrate repairs, access, material availability, weather, and curing. Ask for a schedule with preparation, installation, joint work, inspection, and cleanup milestones rather than a single broad promise."
+      }
+    }
+  ],
+  "description": "The duration depends on area, corners, openings, wall height, substrate repairs, access, material availability, weather, and curing. Ask for a schedule with pre"
+}

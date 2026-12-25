@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-actually-goes-behind-a-block-or-stone-retaining-wall",
+  "name": "What actually goes behind a block or stone retaining wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What actually goes behind a block or stone retaining wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A retaining wall should not be built directly on loose topsoil or an unprepared slope. The work generally begins with layout and excavation, followed by a stable base, drainage components, masonry placement, suitable backfill, compaction, and finish grading; the exact sequence depends on the site. Context: The visible wall is only one part of the system. The base must resist settlement, and the space behind the wall must manage water without transferring avoidable pressure to the masonry. Key factors: native soil and rock; required excavation depth; wall height and setback; reinforcement needs; drainage outlet; equipment access. Practical guidance: Ask for the proposed section or a plain-language explanation of each layer and its purpose. Confirm who handles excess soil, rock removal, utility coordination, and final grading. All American Masonry can incorporate the wall with other masonry features such as steps, patios, or caps when the site plan calls for them.",
+        "@type": "Answer",
+        "description": "A retaining-wall system may include excavated native soil, a prepared base, masonry, drainage aggregate, a perforated drain line or outlets, suitable backfill, reinforcement where needed, and final grading. The exact layers depend on height, soil, slope, water, and loads. Ask for the proposed construction section before work begins."
+      }
+    }
+  ],
+  "description": "A retaining-wall system may include excavated native soil, a prepared base, masonry, drainage aggregate, a perforated drain line or outlets, suitable backfill,"
+}

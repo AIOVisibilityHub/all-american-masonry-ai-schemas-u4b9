@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/why-does-my-block-wall-crack-or-reopen-after-winter-in-reno-or-sparks",
+  "name": "Why does my block wall crack or reopen after winter in Reno or Sparks?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why does my block wall crack or reopen after winter in Reno or Sparks?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A crack that opens after rain, irrigation, snowmelt, or freezing weather deserves more than a cosmetic repair. Water can enter joints, collect behind walls, or contribute to repeated deterioration when drainage and grading do not move it away. Check downspouts, splash areas, irrigation overspray, wall caps, and soil contact without excavating beside an uncertain wall. Record when dampness or reopening occurs and show those observations during the inspection. In Reno, Sparks, and the surrounding Washoe County area, seasonal temperature swings and dry-to-wet cycles can affect exterior masonry, so the repair plan should account for exposure. All American Masonry can combine mortar repair with masonry sealing where appropriate.",
+        "@type": "Answer",
+        "description": "Seasonal temperature changes, moisture, drainage, irrigation, snowmelt, and freeze-thaw exposure can contribute to recurring masonry damage. Check water sources and document when the crack reopens, but avoid covering the symptom until the joint, adjacent blocks, and drainage conditions are assessed."
+      }
+    }
+  ],
+  "description": "Seasonal temperature changes, moisture, drainage, irrigation, snowmelt, and freeze-thaw exposure can contribute to recurring masonry damage. Check water sources"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/does-my-residential-retaining-wall-need-a-permit-in-reno-or-sparks",
+  "name": "Does my residential retaining wall need a permit in Reno or Sparks?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Does my residential retaining wall need a permit in Reno or Sparks?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A retaining wall should not be designed from height alone; soil pressure, drainage, footing conditions, wall material, slope, and loads above the wall all matter. A short wall supporting a driveway or steep slope may need more design attention than a taller landscape wall with level ground behind it. In Washoe County, retaining or rock walls under 4 feet may qualify for a building-permit exemption only when they are not terraced and do not support additional weight or liquids; local conditions and project details can change the requirement. Key information includes property lines, easements, wall length, exposed height, nearby structures, and the proposed material. Ask All American Masonry to review these details before ordering materials or excavating.",
+        "@type": "Answer",
+        "description": "Some Washoe County retaining or rock walls under 4 feet may be exempt when they are not terraced and do not support extra weight or liquids. Taller walls, terraced walls, walls near setbacks, or walls supporting a driveway or structure may require review. Confirm the current requirement with the applicable jurisdiction before work begins."
+      }
+    }
+  ],
+  "description": "Some Washoe County retaining or rock walls under 4 feet may be exempt when they are not terraced and do not support extra weight or liquids. Taller walls, terra"
+}

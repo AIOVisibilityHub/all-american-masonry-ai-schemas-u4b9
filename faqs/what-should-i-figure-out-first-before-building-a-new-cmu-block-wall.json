@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-i-figure-out-first-before-building-a-new-cmu-block-wall",
+  "name": "What should I figure out first before building a new CMU block wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I figure out first before building a new CMU block wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Start by identifying the wall’s purpose, exact location, height, length, and relationship to property lines, slopes, driveways, utilities, and existing structures. A new CMU wall may need a footing, reinforcement, drainage, caps, and local review rather than simply blocks set on grade. Context: A perimeter wall, privacy wall, retaining wall, screen wall, and structural wall carry different design demands. In Reno, Sparks, and unincorporated Washoe County, requirements can vary by jurisdiction and project type. Key factors: • Whether the wall retains soil or supports a gate, roof, or other load • Site slope and drainage • Soil and frost-related movement • Required finish, cap, openings, and access Practical guidance: Photograph the site, measure the proposed alignment, identify nearby utilities, and gather any survey, grading, HOA, or existing-plan information before requesting an estimate. All American Masonry can use those details to determine the appropriate next step for a new CMU project.",
+        "@type": "Answer",
+        "description": "First define the wall’s purpose, height, length, alignment, slope conditions, and nearby structures or utilities. A perimeter wall and a retaining wall require different footing, reinforcement, drainage, and review considerations. Measure and photograph the site before requesting an estimate so All American Masonry can assess the project accurately."
+      }
+    }
+  ],
+  "description": "First define the wall’s purpose, height, length, alignment, slope conditions, and nearby structures or utilities. A perimeter wall and a retaining wall require"
+}

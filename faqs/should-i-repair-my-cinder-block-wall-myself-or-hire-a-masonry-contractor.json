@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/should-i-repair-my-cinder-block-wall-myself-or-hire-a-masonry-contractor",
+  "name": "Should I repair my cinder block wall myself or hire a masonry contractor?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I repair my cinder block wall myself or hire a masonry contractor?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "DIY repair is more reasonable for a small, stable surface defect on a non-retaining, non-load-bearing wall when the owner can identify the cause and use compatible masonry materials. It becomes risky when the wall is leaning, retaining soil, supporting another structure, cracked through multiple courses, or showing active movement.\n\nA surface patch can make a wall look better while allowing water or movement to continue behind it. Removing blocks or cutting joints can also disturb reinforcement or create instability if the construction is not understood.\n\nKey factors include:\n- Wall purpose and height\n- Crack pattern and progression\n- Loose blocks, bulging, or open joints\n- Safe access and ability to protect people nearby\n\nIf the repair affects structural stability or involves rebuilding, obtain a professional assessment first. All American Masonry’s C-18 masonry service includes residential and commercial masonry work in the Reno-area service region.",
+        "@type": "Answer",
+        "description": "DIY may suit a small, stable cosmetic defect on a non-retaining wall. Hire a masonry contractor for leaning, bulging, through-block, stair-step, repeated, or load-related damage, or whenever blocks must be removed. A surface patch can hide movement without fixing the cause."
+      }
+    }
+  ],
+  "description": "DIY may suit a small, stable cosmetic defect on a non-retaining wall. Hire a masonry contractor for leaning, bulging, through-block, stair-step, repeated, or lo"
+}

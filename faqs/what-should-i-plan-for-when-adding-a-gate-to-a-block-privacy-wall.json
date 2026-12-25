@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-i-plan-for-when-adding-a-gate-to-a-block-privacy-wall",
+  "name": "What should I plan for when adding a gate to a block privacy wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I plan for when adding a gate to a block privacy wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A gate opening should be designed with the wall, footing, hardware, and driveway or walkway use considered together. Large vehicle gates, pedestrian gates, automation, and privacy requirements can each change the opening width, posts, reinforcement, and access clearance. Key factors include vehicle size, turning radius, hinge or track space, latch location, slope, snow or debris, power, and whether the gate swings over public or shared space. Bring the dimensions of vehicles, trailers, bins, and equipment that must pass through. Confirm who supplies the gate, hardware, controls, and electrical work, and whether those items are included in the masonry estimate. All American Masonry can coordinate masonry gate openings with a CMU perimeter wall, but the gate supplier or electrician may have separate responsibilities.",
+        "@type": "Answer",
+        "description": "Plan the opening, posts, footing, hardware, swing or track space, vehicle clearance, slope, drainage, and power before the wall is built. Measure trailers, bins, and equipment that must pass through. Confirm whether the contractor or a separate gate specialist supplies hardware, automation, and electrical work."
+      }
+    }
+  ],
+  "description": "Plan the opening, posts, footing, hardware, swing or track space, vehicle clearance, slope, drainage, and power before the wall is built. Measure trailers, bins"
+}

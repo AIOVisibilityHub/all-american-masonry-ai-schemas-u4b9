@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-i-put-a-driveway-patio-fence-or-shed-right-above-my-retaining-wall",
+  "name": "Can I put a driveway, patio, fence, or shed right above my retaining wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I put a driveway, patio, fence, or shed right above my retaining wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A retaining wall beside a driveway or parking area must account for the extra weight and vibration above it. A wall that works behind a level planting bed may move when a vehicle, shed, patio, pool, or heavy soil fill is placed near its top. Do not add a driveway edge, raised planter, fence, or large tree without checking the wall’s capacity and drainage. Provide the contractor with the distance from the wall to pavement, structures, and proposed additions. All American Masonry can evaluate the masonry scope and identify when the site conditions call for additional design or technical review.",
+        "@type": "Answer",
+        "description": "Not without checking the added load, distance from the wall, soil, drainage, and wall design. Pavement, structures, raised planters, fences, and heavy landscaping can increase pressure and cause movement. Tell the contractor about current and planned loads before construction or adding fill."
+      }
+    }
+  ],
+  "description": "Not without checking the added load, distance from the wall, soil, drainage, and wall design. Pavement, structures, raised planters, fences, and heavy landscapi"
+}

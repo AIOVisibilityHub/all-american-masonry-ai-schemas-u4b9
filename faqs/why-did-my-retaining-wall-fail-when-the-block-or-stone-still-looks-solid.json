@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/why-did-my-retaining-wall-fail-when-the-block-or-stone-still-looks-solid",
+  "name": "Why did my retaining wall fail when the block or stone still looks solid?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why did my retaining wall fail when the block or stone still looks solid?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A retaining wall can fail even when the visible block or stone appears strong. Common causes include inadequate base preparation, poor drainage, weak or poorly compacted backfill, excessive load above the wall, frost or ground movement, erosion, and construction that does not match the wall’s height or geometry. Context: Northern Nevada’s freeze-thaw conditions and seasonal runoff can expose weaknesses over time. A wall beside a driveway or structure carries a different risk than a free-standing landscape edge. Key factors: water stains or outlets; settlement at the base; inward or outward lean; open joints; bulging; cracks in nearby pavement or soil; changes after storms or winter. Practical guidance: Document changes by date and keep irrigation and roof runoff away from the wall until the cause is understood. During an estimate, ask how base, drainage, backfill, and loads will be handled. All American Masonry can focus the consultation on the failure mechanism as well as the replacement finish.",
+        "@type": "Answer",
+        "description": "Failure can result from trapped water, an inadequate base, poor backfill compaction, excessive loads, erosion, frost movement, or a design mismatch—not merely weak masonry. Look for lean, bulging, settlement, open joints, and water stains. Address the cause before rebuilding the visible face."
+      }
+    }
+  ],
+  "description": "Failure can result from trapped water, an inadequate base, poor backfill compaction, excessive loads, erosion, frost movement, or a design mismatch—not merely w"
+}

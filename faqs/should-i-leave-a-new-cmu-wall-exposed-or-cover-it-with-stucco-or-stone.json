@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/should-i-leave-a-new-cmu-wall-exposed-or-cover-it-with-stucco-or-stone",
+  "name": "Should I leave a new CMU wall exposed or cover it with stucco or stone?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I leave a new CMU wall exposed or cover it with stucco or stone?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A new CMU wall can remain exposed, receive stucco, or be finished with brick, natural stone, or cultured stone veneer, depending on the design and substrate. The choice affects footing dimensions, ledges, flashing, attachment details, labor, maintenance, and final appearance. Context: Veneer and caps should be selected before block construction so the wall can be proportioned and detailed correctly. Mixing finishes after the wall is built can create misaligned edges or insufficient support. Key factors: • Weight and attachment method of the finish • Cap overhang and water shedding • Color, texture, and adjacent home materials • Future painting, sealing, or cleaning Practical guidance: Bring photos or samples of the home, driveway, landscape, and desired finish to the estimate. Ask for a sample or written description of the block, mortar, cap, veneer, and joint color before materials are ordered. All American Masonry installs CMU, brick, and stone-related masonry, allowing finish choices to be discussed within the same project scope.",
+        "@type": "Answer",
+        "description": "Exposed CMU, stucco, brick, natural stone, and cultured stone each change appearance, support details, cost, and maintenance. Choose the finish before construction so the wall, cap, ledges, flashing, and attachment method are coordinated rather than added after the block work."
+      }
+    }
+  ],
+  "description": "Exposed CMU, stucco, brick, natural stone, and cultured stone each change appearance, support details, cost, and maintenance. Choose the finish before construct"
+}

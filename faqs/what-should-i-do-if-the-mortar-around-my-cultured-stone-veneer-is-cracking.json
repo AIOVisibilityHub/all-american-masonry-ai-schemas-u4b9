@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-i-do-if-the-mortar-around-my-cultured-stone-veneer-is-cracking",
+  "name": "What should I do if the mortar around my cultured stone veneer is cracking?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I do if the mortar around my cultured stone veneer is cracking?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Cracked mortar does not always mean the entire veneer must be replaced, but the cause and location determine the appropriate repair. Hairline joint cracking can have a different cause from loose stone, bulging areas, cracks through the backing, or movement near openings. Key factors include crack width, pattern, recurrence, water entry, loose pieces, wall movement, and whether the damage is isolated or widespread. Photograph the crack with a ruler for scale and mark its ends so changes can be tracked before the inspection. Ask whether the repair includes removing unstable material and correcting the underlying detail, not just filling the visible gap. All American Masonry provides masonry repair and can assess whether repointing, partial replacement, or broader work is appropriate.",
+        "@type": "Answer",
+        "description": "Photograph and monitor the cracks, then have the area inspected before simply filling the joints. Loose stone, bulging veneer, recurring cracks, water entry, or cracks through the backing may require more than cosmetic repointing."
+      }
+    }
+  ],
+  "description": "Photograph and monitor the cracks, then have the area inspected before simply filling the joints. Loose stone, bulging veneer, recurring cracks, water entry, or"
+}

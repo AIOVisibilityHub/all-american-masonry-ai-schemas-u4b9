@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-block-wall-repair-be-done-in-winter-around-reno-or-should-i-wait",
+  "name": "Can block wall repair be done in winter around Reno, or should I wait?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can block wall repair be done in winter around Reno, or should I wait?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A repair may be more difficult during very hot, cold, wet, or rapidly changing weather because mortar, grout, and sealants need proper preparation and curing conditions. Northern Nevada properties can also have seasonal irrigation, snow, and freeze-thaw exposure that affect moisture and scheduling. The contractor should explain weather-related protection, curing expectations, and what happens if conditions delay the work. Before booking, disclose shade, wind exposure, water access, and whether the wall can be protected from traffic or irrigation. All American Masonry can plan masonry work around the specific wall, access conditions, and local exposure rather than applying one schedule to every project.",
+        "@type": "Answer",
+        "description": "Some repairs can be completed in colder months, but mortar and sealants need suitable curing conditions and protection. Discuss temperature, precipitation, wind, irrigation, access, and freeze-thaw exposure before scheduling rather than assuming every repair can proceed the same way."
+      }
+    }
+  ],
+  "description": "Some repairs can be completed in colder months, but mortar and sealants need suitable curing conditions and protection. Discuss temperature, precipitation, wind"
+}

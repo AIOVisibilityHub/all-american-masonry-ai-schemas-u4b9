@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-does-professional-cracked-block-and-mortar-joint-repair-actually-work",
+  "name": "How does professional cracked block and mortar joint repair actually work?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How does professional cracked block and mortar joint repair actually work?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A mason usually begins by determining whether the problem is confined to the joint or involves the blocks and wall movement. Loose material is removed, the joint is cleaned, and compatible mortar is installed and tooled to match the surrounding profile. Broken blocks may need careful removal and replacement rather than surface filling. Water entry, poor drainage, settlement, or a missing movement joint should be addressed before cosmetic finishing. Share the wall’s age, previous repairs, photographs, and any history of drainage or soil changes so the estimate reflects the actual condition. All American Masonry provides block repair, tuckpointing, sealing, and mortar matching.",
+        "@type": "Answer",
+        "description": "The process usually includes diagnosing the crack, removing loose mortar, cleaning the joint, checking adjacent blocks, installing compatible mortar, and matching the existing finish. Broken blocks or drainage and movement issues may require additional work before the repair is completed."
+      }
+    }
+  ],
+  "description": "The process usually includes diagnosing the crack, removing loose mortar, cleaning the joint, checking adjacent blocks, installing compatible mortar, and matchi"
+}

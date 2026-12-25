@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/is-cultured-stone-veneer-a-good-idea-for-a-house-in-reno-or-sparks",
+  "name": "Is cultured stone veneer a good idea for a house in Reno or Sparks?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is cultured stone veneer a good idea for a house in Reno or Sparks?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Cultured stone veneer can work well on a Reno-area home, but the wall assembly and moisture details matter as much as the stone. Before installation, have All American Masonry inspect the substrate, exposure, drainage path, and any existing cracks or water damage. In Northern Nevada, freeze-thaw exposure makes poor drainage, open joints, and trapped moisture more serious concerns. Key factors include the wall material, exterior versus interior use, freeze-thaw exposure, flashing, water-resistive barrier, lath, scratch coat, and joint design. Ask for the proposed assembly and confirm how transitions around windows, doors, rooflines, and penetrations will shed water. A site consultation is the practical first step when the wall condition is uncertain. All American Masonry’s local masonry experience can help determine whether cultured stone, natural stone veneer, repair, or another finish best fits the project.",
+        "@type": "Answer",
+        "description": "Yes, cultured stone veneer can suit Reno-area homes when the substrate, drainage, flashing, and mortar details are designed for local freeze-thaw exposure. Have the wall inspected first, especially if it has existing cracks, water staining, or older siding."
+      }
+    }
+  ],
+  "description": "Yes, cultured stone veneer can suit Reno-area homes when the substrate, drainage, flashing, and mortar details are designed for local freeze-thaw exposure. Have"
+}

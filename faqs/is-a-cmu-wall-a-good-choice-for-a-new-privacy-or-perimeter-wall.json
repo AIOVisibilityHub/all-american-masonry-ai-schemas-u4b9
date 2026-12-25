@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/is-a-cmu-wall-a-good-choice-for-a-new-privacy-or-perimeter-wall",
+  "name": "Is a CMU wall a good choice for a new privacy or perimeter wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is a CMU wall a good choice for a new privacy or perimeter wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A CMU wall can provide privacy, separation, and a durable masonry boundary, but its height, openings, footing, reinforcement, finish, drainage, and site exposure must match the property. A taller wall may require more material, stronger support, different access planning, and local review. Consider whether you need privacy, sound reduction, security, wind protection, or only a visual boundary before choosing the layout. Mark property lines and existing utilities, and confirm gate locations before requesting a proposal. All American Masonry can discuss block wall construction and related masonry features for residential and commercial properties.",
+        "@type": "Answer",
+        "description": "CMU can work well for a durable privacy or perimeter wall, but the design should match the required height, openings, footing, reinforcement, drainage, access, and site exposure. Decide the wall’s purpose and confirm property lines and utilities before planning."
+      }
+    }
+  ],
+  "description": "CMU can work well for a durable privacy or perimeter wall, but the design should match the required height, openings, footing, reinforcement, drainage, access,"
+}

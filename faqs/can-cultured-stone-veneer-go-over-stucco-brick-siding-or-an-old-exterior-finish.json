@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-cultured-stone-veneer-go-over-stucco-brick-siding-or-an-old-exterior-finish",
+  "name": "Can cultured stone veneer go over stucco, brick, siding, or an old exterior finish?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can cultured stone veneer go over stucco, brick, siding, or an old exterior finish?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Cultured stone veneer can be installed over some existing surfaces, but the existing finish must be sound, clean, properly attached, and compatible with the planned assembly. Painting, loose stucco, deteriorated brick, siding, or contaminated surfaces may require removal or additional preparation. Key factors include adhesion, flatness, moisture behind the finish, wall framing, transitions, and the manufacturer’s approved installation method. Show the contractor every layer, previous repair, and known leak before the estimate. A small test or exposed inspection area may be more informative than judging the surface from across the room. All American Masonry can evaluate masonry, brick, block, stucco-related backing, and other conditions before recommending whether to overlay, remove, or repair.",
+        "@type": "Answer",
+        "description": "Sometimes, but only when the existing surface is sound, clean, stable, and compatible with the approved assembly. Loose stucco, painted surfaces, damaged brick, siding, hidden moisture, and uneven backing may require removal or repair first."
+      }
+    }
+  ],
+  "description": "Sometimes, but only when the existing surface is sound, clean, stable, and compatible with the approved assembly. Loose stucco, painted surfaces, damaged brick,"
+}

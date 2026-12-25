@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-i-save-money-by-reusing-my-existing-retaining-wall",
+  "name": "Can I save money by reusing my existing retaining wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I save money by reusing my existing retaining wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, an old retaining wall can sometimes be reused, but only after its base, alignment, drainage, masonry, and loading conditions are checked. Reusing the visible wall without confirming those elements can preserve the original failure problem. Context: A wall may look serviceable while the hidden backfill is saturated, the base has settled, or the drainage outlet is blocked. All American Masonry can assess whether selective repair, partial removal, or full rebuilding better fits the condition. Key factors: movement history; cracks and open joints; wall material; footing or base condition; water behind the wall; planned changes above it. Practical guidance: Do not add a fence, fill, patio, driveway, or heavy planting bed above the wall until it is evaluated. Provide records or photos of earlier work if available. A reuse decision should explain what is being retained and how the hidden portions will be verified.",
+        "@type": "Answer",
+        "description": "Possibly, but only if the existing base, alignment, drainage, masonry, and loads are sound. Reusing a wall without checking hidden conditions can preserve the original failure. Have All American Masonry identify what can safely remain, what must be opened or removed, and how water will be controlled."
+      }
+    }
+  ],
+  "description": "Possibly, but only if the existing base, alignment, drainage, masonry, and loads are sound. Reusing a wall without checking hidden conditions can preserve the o"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/why-did-my-cinder-block-wall-crack-again-after-i-already-paid-to-repair-it",
+  "name": "Why did my cinder block wall crack again after I already paid to repair it?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why did my cinder block wall crack again after I already paid to repair it?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A previous repair that cracked again often indicates that the visible damage was treated without correcting movement, water, incompatible materials, or inadequate preparation. It may also reflect new impact, seasonal soil change, or a repair that was applied under unsuitable conditions.\n\nThe next assessment should document the old repair, determine whether the crack is active, and inspect nearby blocks, joints, base, caps, and drainage. Removing all old material is not always necessary, but loose or incompatible material should not be built over blindly.\n\nKey factors include:\n- Time between the repair and recurrence\n- Same location versus new cracks nearby\n- Water, freezing, irrigation, or settlement changes\n- Product or mortar used in the prior work\n\nShare invoices, product names, photographs, and dates if available. All American Masonry can evaluate recurring CMU damage and explain whether the next step is repointing, unit replacement, rebuilding, or source correction.",
+        "@type": "Answer",
+        "description": "Recurring cracks usually mean movement, water, incompatible materials, poor preparation, or another cause was not corrected—or new movement occurred. Save prior invoices and product information, photograph the recurrence, and compare its location with the original damage. The next repair should address the cause, not just cover the line."
+      }
+    }
+  ],
+  "description": "Recurring cracks usually mean movement, water, incompatible materials, poor preparation, or another cause was not corrected—or new movement occurred. Save prior"
+}

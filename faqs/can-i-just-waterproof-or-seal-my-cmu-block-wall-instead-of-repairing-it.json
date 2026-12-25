@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-i-just-waterproof-or-seal-my-cmu-block-wall-instead-of-repairing-it",
+  "name": "Can I just waterproof or seal my CMU block wall instead of repairing it?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I just waterproof or seal my CMU block wall instead of repairing it?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Sealing can reduce water absorption, but it does not correct a moving wall, defective footing, inadequate drainage, or major cracks. The product and preparation should match the masonry condition, exposure, and desired appearance; trapping moisture can worsen problems in some assemblies. Repair open joints and resolve runoff, irrigation, or soil contact before applying a coating. Ask for the surface-preparation method, product suitability, expected maintenance, and how existing efflorescence or damaged blocks will be handled. All American Masonry provides masonry repair and sealing as part of a broader condition-based assessment.",
+        "@type": "Answer",
+        "description": "Sealing helps limit water absorption but cannot fix movement, a failing footing, poor drainage, or displaced blocks. Correct water sources and repair damaged joints or masonry first; use a compatible, appropriately prepared coating rather than covering unresolved problems."
+      }
+    }
+  ],
+  "description": "Sealing helps limit water absorption but cannot fix movement, a failing footing, poor drainage, or displaced blocks. Correct water sources and repair damaged jo"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-i-decide-whether-to-repair-an-old-retaining-wall-or-replace-it",
+  "name": "How do I decide whether to repair an old retaining wall or replace it?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I decide whether to repair an old retaining wall or replace it?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "An existing wall may be worth preserving when its alignment, base, drainage, and masonry remain sound and the damage is localized. Rebuilding is often more practical when movement is widespread, the foundation is unstable, drainage cannot be corrected without removal, or the wall no longer fits the site’s loads and grades. Compare the expected service life, disruption, access, disposal, appearance, and future maintenance—not only today’s price. Ask for the reason behind each proposed repair and what evidence supports it. All American Masonry can discuss repair, partial rebuilding, block, brick, stone, mortar matching, and sealing options within the observed masonry conditions.",
+        "@type": "Answer",
+        "description": "Preserve a wall when movement is limited and its base, drainage, alignment, and masonry remain sound. Rebuild when movement is widespread, drainage cannot be corrected in place, the base is unstable, or current loads exceed the wall’s suitability. Compare disruption, disposal, appearance, maintenance, and expected durability—not price alone."
+      }
+    }
+  ],
+  "description": "Preserve a wall when movement is limited and its base, drainage, alignment, and masonry remain sound. Rebuild when movement is widespread, drainage cannot be co"
+}

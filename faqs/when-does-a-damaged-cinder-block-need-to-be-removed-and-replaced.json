@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/when-does-a-damaged-cinder-block-need-to-be-removed-and-replaced",
+  "name": "When does a damaged cinder block need to be removed and replaced?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "When does a damaged cinder block need to be removed and replaced?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Replacing a damaged block is usually more durable than covering a broken face with mortar, but it is not suitable for every crack. A mason must determine whether the unit is structurally or cosmetically damaged and whether surrounding joints, reinforcement, footing, or adjacent blocks are also affected.\n\nLocalized replacement generally involves removing the damaged unit without unnecessarily disturbing sound masonry, preparing the opening, installing a compatible block, and tooling the new mortar joints. Matching the existing size, face texture, color, and mortar appearance can affect the final result.\n\nKey factors include:\n- Whether the block is cracked through, crushed, spalled, or merely stained\n- Access to both sides of the wall\n- Availability of a matching CMU\n- Paint, coating, cap, and joint conditions around the repair\n\nProvide close-up and wide photos plus block dimensions before requesting an estimate. All American Masonry handles CMU repair and can discuss matching options for older Reno-area walls.",
+        "@type": "Answer",
+        "description": "A block may need replacement when it is cracked through, crushed, badly spalled, or no longer supports sound mortar joints. The surrounding masonry and cause of damage must also be checked. Matching block size, face texture, mortar color, paint, and cap details helps the repair blend with the existing wall."
+      }
+    }
+  ],
+  "description": "A block may need replacement when it is cracked through, crushed, badly spalled, or no longer supports sound mortar joints. The surrounding masonry and cause of"
+}

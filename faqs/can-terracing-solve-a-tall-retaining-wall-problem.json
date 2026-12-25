@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-terracing-solve-a-tall-retaining-wall-problem",
+  "name": "Can terracing solve a tall retaining-wall problem?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can terracing solve a tall retaining-wall problem?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Terracing can reduce the height of individual wall faces, but it does not automatically eliminate structural, drainage, or permit concerns. The walls must be evaluated together because upper tiers can place soil and water loads on lower tiers. Context: Washoe County plan materials address retaining and rockery walls, combined heights, setbacks, and easements, so a stepped layout should be discussed with the applicable authority. Terraces also need enough horizontal separation, safe access, and a drainage plan that does not discharge onto a lower wall. Key factors: total rise and run; distance between tiers; soil stability; irrigation; pedestrian access; loads above and below. Practical guidance: Sketch the entire slope, not just one tier, and show fences, paths, patios, and planting areas. Ask whether the proposed layout changes excavation, reinforcement, or material quantities. All American Masonry can evaluate a terraced masonry concept as a complete site feature rather than isolated short walls.",
+        "@type": "Answer",
+        "description": "Terracing may reduce individual wall heights, but the tiers still interact through soil, water, and surcharge loads. Review total rise, tier spacing, drainage, access, setbacks, and local requirements together. A stepped layout is not automatically permit-free or structurally simpler."
+      }
+    }
+  ],
+  "description": "Terracing may reduce individual wall heights, but the tiers still interact through soil, water, and surcharge loads. Review total rise, tier spacing, drainage,"
+}

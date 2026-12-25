@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/if-only-three-blocks-are-broken-do-i-really-need-a-whole-new-wall",
+  "name": "If only three blocks are broken, do I really need a whole new wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "If only three blocks are broken, do I really need a whole new wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A damaged block does not always need full-wall replacement. If the surrounding wall is stable and the damage is localized, a contractor may remove and replace selected units, repair joints, or rebuild a limited section. The decision changes when cracks connect across courses, reinforcement is affected, blocks are displaced, or the footing and drainage are involved. Photograph both sides, measure the damaged area, and identify whether the block is cracked, spalled, hollow, or merely stained. All American Masonry can compare localized block repair with partial rebuilding for residential and commercial CMU walls.",
+        "@type": "Answer",
+        "description": "Usually not, if the surrounding wall is stable and the damage is truly localized. The contractor should check connected cracks, displacement, reinforcement, footing, drainage, and material matching before limiting the repair to selected blocks."
+      }
+    }
+  ],
+  "description": "Usually not, if the surrounding wall is stable and the damage is truly localized. The contractor should check connected cracks, displacement, reinforcement, foo"
+}

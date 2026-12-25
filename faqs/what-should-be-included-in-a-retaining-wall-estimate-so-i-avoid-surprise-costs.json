@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-be-included-in-a-retaining-wall-estimate-so-i-avoid-surprise-costs",
+  "name": "What should be included in a retaining-wall estimate so I avoid surprise costs?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should be included in a retaining-wall estimate so I avoid surprise costs?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A wall estimate should include more than the visible block or stone. Ask whether it covers layout, excavation, demolition, disposal, base preparation, drainage, reinforcement, masonry, caps, backfill, compaction, grading, cleanup, and restoration of disturbed areas. Context: Narrow access, rocky excavation, buried concrete, utility conflicts, and existing-wall failure can create costs that a face-only quote omits. A complete scope also clarifies who handles permits, engineering coordination, inspections, and landscape or fence removal. Key factors: quantities and measurements; material and finish; access assumptions; drainage outlet; disposal; exclusions; change-order process. Practical guidance: Give All American Masonry full-site photos, approximate dimensions, and a list of connected work such as steps, patios, or outdoor features. Read the exclusions before comparing bids. The best estimate makes assumptions visible before excavation begins.",
+        "@type": "Answer",
+        "description": "Look for excavation, demolition, disposal, base preparation, drainage, reinforcement, masonry, caps, backfill, compaction, grading, cleanup, access assumptions, exclusions, and change-order terms. Also clarify responsibility for approvals, utility conflicts, inspections, and restoration. A complete scope is more useful than a low face-material price."
+      }
+    }
+  ],
+  "description": "Look for excavation, demolition, disposal, base preparation, drainage, reinforcement, masonry, caps, backfill, compaction, grading, cleanup, access assumptions,"
+}

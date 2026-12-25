@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-happens-if-i-change-the-height-gate-or-finish-after-cmu-wall-work-starts",
+  "name": "What happens if I change the height, gate, or finish after CMU wall work starts?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What happens if I change the height, gate, or finish after CMU wall work starts?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Changes after block installation can be expensive because the footing, reinforcement, openings, caps, and finish are coordinated as one system. Moving a gate, adding an opening, changing wall height, relocating a light, or switching from exposed block to veneer may require demolition or redesign. Context: Some changes are simple before excavation; others become disruptive once steel, grout, or caps are in place. A clear preconstruction layout reduces avoidable rework. Key factors: • Final wall alignment and height • Gate, utility, lighting, and irrigation locations • Finish and cap selection • Responsibility for owner-requested changes Practical guidance: Approve a marked layout and material selections before work begins, and ask how written change orders will be handled. All American Masonry can review the full masonry scope during consultation so related features are coordinated early.",
+        "@type": "Answer",
+        "description": "Late changes can require demolition, altered reinforcement, new caps, or finish rework because the wall is built as a coordinated system. Finalize alignment, height, openings, gates, utilities, lighting, and finishes before excavation, and require written pricing and schedule impacts for any change."
+      }
+    }
+  ],
+  "description": "Late changes can require demolition, altered reinforcement, new caps, or finish rework because the wall is built as a coordinated system. Finalize alignment, he"
+}

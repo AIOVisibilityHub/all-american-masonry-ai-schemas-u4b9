@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-close-can-a-residential-retaining-wall-be-to-my-property-line-or-an-easement",
+  "name": "How close can a residential retaining wall be to my property line or an easement?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How close can a residential retaining wall be to my property line or an easement?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A retaining wall does not remove a property-line or easement problem. Before work, confirm the boundary, identify utility and drainage easements, and determine whether excavation or permanent construction would affect neighboring land or shared drainage. Washoe County guidance states that retaining walls are not allowed within or across certain County water, sewer, or reclaimed-water easements. A wall near a shared boundary may also need a written agreement or coordinated drainage plan, depending on the circumstances. Give All American Masonry a survey, plot plan, HOA information, or prior site drawings when available so the proposed location can be reviewed accurately.",
+        "@type": "Answer",
+        "description": "There is no universal distance for every site. Confirm property lines, setbacks, utilities, drainage easements, and any HOA conditions before excavation. Washoe County guidance prohibits retaining walls within or across certain County water, sewer, and reclaimed-water easements. Provide a survey or plot plan when available."
+      }
+    }
+  ],
+  "description": "There is no universal distance for every site. Confirm property lines, setbacks, utilities, drainage easements, and any HOA conditions before excavation. Washoe"
+}

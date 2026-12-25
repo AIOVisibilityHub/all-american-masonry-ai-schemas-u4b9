@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-masons-match-new-mortar-to-an-older-block-wall",
+  "name": "How do masons match new mortar to an older block wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do masons match new mortar to an older block wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Mortar matching involves more than choosing a similar color. The mason may consider the existing mortar’s color, aggregate, texture, joint profile, hardness, surrounding block, age, and exposure. A repair that is too hard or otherwise incompatible can create stress or look noticeably different from the original work. Older masonry may require especially careful matching and gentle preparation. Show samples or undamaged areas during the estimate and ask whether a small test area will be used before the full repair. All American Masonry provides mortar matching for brick and masonry repair, including older Reno properties where appearance and compatibility both matter.",
+        "@type": "Answer",
+        "description": "Matching considers color, aggregate, texture, joint profile, hardness, age, and exposure—not color alone. A small test area can help confirm appearance and compatibility, especially on older masonry or walls with visible architectural details."
+      }
+    }
+  ],
+  "description": "Matching considers color, aggregate, texture, joint profile, hardness, age, and exposure—not color alone. A small test area can help confirm appearance and comp"
+}

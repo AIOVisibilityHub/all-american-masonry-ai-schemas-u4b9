@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/why-are-retaining-wall-estimates-so-different-from-one-contractor-to-another",
+  "name": "Why are retaining-wall estimates so different from one contractor to another?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why are retaining-wall estimates so different from one contractor to another?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Retaining-wall cost depends on length, exposed height, material, excavation, drainage, foundation work, access, demolition, disposal, grading, and permitting or design needs. A low decorative wall and a wall supporting a driveway are not comparable scopes even if their lengths match. The cheapest initial quote may exclude the drainage or base work that prevents early movement. Request an itemized estimate showing wall material, footing or base, reinforcement if applicable, drainage, demolition, disposal, grading, and exclusions. Share accurate measurements and disclose prior failures, irrigation leaks, slope changes, and structures or pavement above the wall so All American Masonry can price the actual conditions.",
+        "@type": "Answer",
+        "description": "Quotes vary because excavation, drainage, demolition, access, soil, wall height, material, grading, and loads above the wall may differ. Compare itemized scopes rather than totals alone. Make sure each proposal states whether it includes drainage, base work, disposal, permits, grading, and landscape restoration."
+      }
+    }
+  ],
+  "description": "Quotes vary because excavation, drainage, demolition, access, soil, wall height, material, grading, and loads above the wall may differ. Compare itemized scopes"
+}

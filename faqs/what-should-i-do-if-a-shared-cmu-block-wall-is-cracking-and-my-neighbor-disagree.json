@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-i-do-if-a-shared-cmu-block-wall-is-cracking-and-my-neighbor-disagree",
+  "name": "What should I do if a shared CMU block wall is cracking and my neighbor disagrees about repairs?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I do if a shared CMU block wall is cracking and my neighbor disagrees about repairs?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A wall that separates two properties should be evaluated without assuming responsibility or design details from appearance alone. Document the wall’s location, condition, drainage patterns, prior repairs, and any recent grading or construction. Avoid unilateral demolition or modifications until the affected parties understand the proposed scope and access needs. For the masonry work itself, ask for a clear description of which side, length, finish, and cleanup are included. All American Masonry can provide a construction assessment for the wall condition and proposed repair scope without making assumptions about ownership.",
+        "@type": "Answer",
+        "description": "Document the wall, cracks, drainage, recent grading, and prior repairs, then obtain a clear masonry assessment and scope. Avoid unilateral demolition or modifications; make sure everyone understands the affected length, access, finish, and proposed work."
+      }
+    }
+  ],
+  "description": "Document the wall, cracks, drainage, recent grading, and prior repairs, then obtain a clear masonry assessment and scope. Avoid unilateral demolition or modific"
+}

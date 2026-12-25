@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-information-should-i-send-before-getting-a-cinder-block-wall-repair-estimat",
+  "name": "What information should I send before getting a cinder block wall repair estimate?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What information should I send before getting a cinder block wall repair estimate?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "You can improve estimate accuracy by sending wide and close-up photos, measurements, and a short description of what changed. Include the wall’s approximate age, purpose, length and height, recent impacts, drainage history, and whether the crack has grown.\n\nPhotos should show both faces when possible, the full wall, ends and corners, caps, nearby soil or pavement, downspouts, sprinklers, and any leaning or bulging. Do not clean away loose material or conceal damage before the assessment.\n\nKey factors include:\n- Crack width, direction, length, and date first noticed\n- Block dimensions, wall thickness, and affected courses\n- Access constraints, gates, landscaping, and nearby structures\n- Paint, stucco, veneer, or prior repair materials\n\nMark measurements with a ruler for scale and note recent rain, irrigation, snowmelt, or freezing weather. All American Masonry can use this information to prepare for a more focused consultation.",
+        "@type": "Answer",
+        "description": "Send wide and close-up photos, crack measurements, wall dimensions, approximate age, purpose, access details, and a description of recent changes. Include both faces, caps, corners, drainage, soil, sprinklers, and nearby structures. Mention impacts, prior repairs, paint, irrigation, snowmelt, and freezing weather."
+      }
+    }
+  ],
+  "description": "Send wide and close-up photos, crack measurements, wall dimensions, approximate age, purpose, access details, and a description of recent changes. Include both"
+}

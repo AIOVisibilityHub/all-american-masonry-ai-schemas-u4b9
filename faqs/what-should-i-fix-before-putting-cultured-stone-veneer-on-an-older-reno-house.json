@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-i-fix-before-putting-cultured-stone-veneer-on-an-older-reno-house",
+  "name": "What should I fix before putting cultured stone veneer on an older Reno house?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I fix before putting cultured stone veneer on an older Reno house?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A stone veneer project should be postponed when the wall is wet, unstable, actively leaking, contaminated, or not ready for the specified assembly. Installing over a compromised surface can trap problems and make later repairs more expensive. Key red flags include loose siding or stucco, soft sheathing, visible mold or rot, severe masonry cracks, recurring water stains, poor drainage, and damaged chimney or fireplace components. Ask for a written list of required preparation before approving the veneer scope, and resolve disagreements about responsibility for repairs in writing. If the condition cannot be confirmed visually, an exposed inspection area may be appropriate. All American Masonry can evaluate veneer alongside brick, block, chimney, and masonry repair needs.",
+        "@type": "Answer",
+        "description": "Fix active leaks, unstable finishes, soft or damaged backing, severe cracks, poor drainage, and compromised chimney or fireplace components first. Request a written preparation scope so the veneer does not conceal conditions that need repair."
+      }
+    }
+  ],
+  "description": "Fix active leaks, unstable finishes, soft or damaged backing, severe cracks, poor drainage, and compromised chimney or fireplace components first. Request a wri"
+}

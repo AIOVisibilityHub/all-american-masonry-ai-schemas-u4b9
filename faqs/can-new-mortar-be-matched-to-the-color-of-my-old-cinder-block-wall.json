@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-new-mortar-be-matched-to-the-color-of-my-old-cinder-block-wall",
+  "name": "Can new mortar be matched to the color of my old cinder block wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can new mortar be matched to the color of my old cinder block wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, mortar color can often be matched closely, but an invisible repair is not guaranteed. Existing mortar changes with age, weather, staining, paint, repairs, and exposure, while newly installed mortar begins with a different appearance and may change as it cures.\n\nA good match considers color, aggregate, joint profile, tooling, depth, and the surrounding block surface. Test areas or comparison samples can help set realistic expectations before a larger repair.\n\nKey factors include:\n- Original mortar composition and weathering\n- Whether joints are painted, stained, or sealed\n- Sun exposure and differences between wall faces\n- Availability of compatible local materials\n\nKeep representative samples or photographs of the original wall and identify which areas are most visible. All American Masonry provides mortar matching and masonry restoration services for older Reno-area properties.",
+        "@type": "Answer",
+        "description": "New mortar can often be matched closely, but age, weathering, coatings, aggregate, joint profile, and sun exposure affect the result. Compare samples before proceeding when appearance matters. All American Masonry handles mortar matching for older masonry and can distinguish visible finish work from structural repair."
+      }
+    }
+  ],
+  "description": "New mortar can often be matched closely, but age, weathering, coatings, aggregate, joint profile, and sun exposure affect the result. Compare samples before pro"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-my-long-retaining-wall-be-rebuilt-in-sections-instead-of-all-at-once",
+  "name": "Can my long retaining wall be rebuilt in sections instead of all at once?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can my long retaining wall be rebuilt in sections instead of all at once?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A wall can be rebuilt in stages only when the temporary condition remains stable and the construction sequence is planned carefully. Removing one section may transfer soil pressure to adjacent sections or expose the slope to runoff, so staged work is not automatically safer or cheaper. Key factors include wall length, slope angle, access, weather, drainage, temporary support, and whether the property can tolerate an open excavation. Ask how each stage will be protected and how water will be managed between visits. All American Masonry can discuss sequencing after reviewing the wall and surrounding site conditions.",
+        "@type": "Answer",
+        "description": "Possibly, but staged rebuilding depends on slope stability, drainage, access, temporary support, weather, and how adjacent sections share pressure. Ask for the sequence and protection plan before approving a partial approach."
+      }
+    }
+  ],
+  "description": "Possibly, but staged rebuilding depends on slope stability, drainage, access, temporary support, weather, and how adjacent sections share pressure. Ask for the"
+}

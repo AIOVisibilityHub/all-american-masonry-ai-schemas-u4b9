@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-be-included-in-a-quote-for-a-new-block-privacy-wall",
+  "name": "What should be included in a quote for a new block privacy wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should be included in a quote for a new block privacy wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Before approving work, ask exactly what the proposal includes and how the wall will be built for the site. A credible scope should address layout, excavation, footing, reinforcement, block type, cap, joints, gates, drainage, cleanup, permits, and repair of disturbed surfaces. It should also state what happens if hidden concrete, utilities, poor soil, or an incorrect property line is discovered. Key questions include who verifies layout, who handles inspections, what finish is included, and how changes are priced. Request a written drawing or marked-up plan for unusual corners, steps, and gate openings. All American Masonry’s masonry experience includes CMU walls and related repairs, so the estimate should distinguish new construction from rebuilding or tying into existing masonry. Clear inclusions reduce surprises after demolition begins.",
+        "@type": "Answer",
+        "description": "The quote should identify layout, excavation, footings, reinforcement, block, cap, joints, gates, drainage, permits, cleanup, surface repair, and change-order terms. Ask how hidden utilities, poor soil, old foundations, and property-line questions will be handled. Itemized scope makes contractor comparisons meaningful."
+      }
+    }
+  ],
+  "description": "The quote should identify layout, excavation, footings, reinforcement, block, cap, joints, gates, drainage, permits, cleanup, surface repair, and change-order t"
+}

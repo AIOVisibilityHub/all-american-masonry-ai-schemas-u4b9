@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-i-do-if-the-retaining-wall-is-shared-with-my-neighbor",
+  "name": "What should I do if the retaining wall is shared with my neighbor?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I do if the retaining wall is shared with my neighbor?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "If a retaining wall is on a shared boundary, first determine who owns it and whether the wall benefits or supports one property, both properties, or a shared slope. Avoid unilateral demolition, added height, new drainage discharge, or excavation that could affect the neighboring yard. Gather surveys, purchase documents, old photographs, prior estimates, and any written maintenance history before discussing the project. The construction plan should identify access, temporary soil support, drainage, and restoration on both sides. All American Masonry can inspect the masonry and prepare a scope, while ownership and property arrangements should be confirmed separately before work is authorized.",
+        "@type": "Answer",
+        "description": "Confirm ownership, the property line, drainage responsibilities, and whether the wall supports one or both properties before changing it. Do not demolish, raise, or excavate beside a shared wall without coordinating access and restoration. Surveys, old photos, prior estimates, and maintenance records can clarify the situation."
+      }
+    }
+  ],
+  "description": "Confirm ownership, the property line, drainage responsibilities, and whether the wall supports one or both properties before changing it. Do not demolish, raise"
+}

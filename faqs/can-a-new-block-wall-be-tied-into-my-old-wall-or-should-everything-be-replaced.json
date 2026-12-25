@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-a-new-block-wall-be-tied-into-my-old-wall-or-should-everything-be-replaced",
+  "name": "Can a new block wall be tied into my old wall, or should everything be replaced?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can a new block wall be tied into my old wall, or should everything be replaced?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Existing block can sometimes be extended, but the connection must be inspected rather than assumed to be sound. Differences in footing elevation, block size, age, settlement, mortar, reinforcement, and finish can cause a new section to crack or look mismatched. Key factors include whether the old wall is plumb, how it is founded, visible cracking, previous repairs, corner conditions, and the connection detail. Photograph both sides and expose only what the contractor recommends; unnecessary demolition can damage stable work. Ask whether the proposal includes a clean construction joint, matching cap, color blend, and repair of adjacent surfaces. All American Masonry’s repair, mortar-matching, and CMU experience can support a more informed choice between tying in, rebuilding an end, or replacing the full run.",
+        "@type": "Answer",
+        "description": "Either approach may work, but the existing wall must be checked for plumb, cracking, footing condition, settlement, block size, mortar, and reinforcement. A tie-in may save demolition, while replacement may provide a more consistent structure and appearance. Include the connection and finish match in writing."
+      }
+    }
+  ],
+  "description": "Either approach may work, but the existing wall must be checked for plumb, cracking, footing condition, settlement, block size, mortar, and reinforcement. A tie"
+}

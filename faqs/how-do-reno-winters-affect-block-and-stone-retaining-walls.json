@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-reno-winters-affect-block-and-stone-retaining-walls",
+  "name": "How do Reno winters affect block and stone retaining walls?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do Reno winters affect block and stone retaining walls?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Freeze-thaw conditions can cause movement when water enters joints, backfill, or porous materials and then expands during freezing. Durable performance depends on correct base preparation, drainage, compatible masonry materials, workmanship, and detailing suited to the site—not on a material label alone. Context: Reno and surrounding communities experience cold winters, seasonal snowmelt, hot summers, and variable soil and rock conditions. A wall that survives one season may still show problems if water remains trapped behind it. Key factors: water entry and discharge; wall exposure; material absorption and compatibility; settlement; cap and joint condition; irrigation practices. Practical guidance: Keep sprinklers and downspouts from discharging behind the wall, inspect after winter, and address open joints or new leaning early. Ask how the proposed block or stone system will manage water and movement. All American Masonry’s local masonry experience is relevant when matching new work to existing walls and nearby features.",
+        "@type": "Answer",
+        "description": "Freeze-thaw cycles can worsen movement when water enters joints, backfill, or porous materials and freezes. Drainage, base preparation, compatible materials, sound joints, and proper grading matter more than appearance alone. Keep irrigation and roof runoff away from the wall and inspect for new lean, cracks, or settlement after winter."
+      }
+    }
+  ],
+  "description": "Freeze-thaw cycles can worsen movement when water enters joints, backfill, or porous materials and freezes. Drainage, base preparation, compatible materials, so"
+}

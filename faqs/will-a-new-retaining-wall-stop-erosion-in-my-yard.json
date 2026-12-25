@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/will-a-new-retaining-wall-stop-erosion-in-my-yard",
+  "name": "Will a new retaining wall stop erosion in my yard?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will a new retaining wall stop erosion in my yard?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A retaining wall can protect a slope, but it cannot correct every grading or erosion problem by itself. If water continues to flow around the ends, over the top, or beneath the wall, the slope may keep eroding even when the masonry is sound. Site review should consider the wall, upper drainage, side returns, toe conditions, vegetation, and the destination of runoff. Record where soil is washing away and whether erosion occurs during storms, irrigation, or snowmelt. All American Masonry can evaluate the masonry portion and explain whether the scope should include drainage, grading, caps, or adjacent masonry features.",
+        "@type": "Answer",
+        "description": "It may help, but only when the wall is combined with proper grading, drainage, stable ends, and protection at its base. Water flowing over, around, or beneath the wall can continue eroding the slope. Identify when and where erosion occurs so the proposed wall addresses the whole water path, not just the visible washout."
+      }
+    }
+  ],
+  "description": "It may help, but only when the wall is combined with proper grading, drainage, stable ends, and protection at its base. Water flowing over, around, or beneath t"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-actually-happens-when-cultured-stone-veneer-is-installed",
+  "name": "What actually happens when cultured stone veneer is installed?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What actually happens when cultured stone veneer is installed?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The installation process typically begins with measuring the area and inspecting the backing, followed by surface preparation, moisture protection, metal lath, a scratch coat, mortar, stone placement, and joint finishing. Manufacturer instructions commonly identify a sequence involving sheathing, water-resistive barrier, lath, scratch coat, setting bed, veneer, and mortar joints. The exact assembly changes with masonry, concrete, framed walls, fireplaces, and interior applications. Key factors include wall condition, corners and returns, control joints, flashing, penetrations, selected stone profile, and whether trim must be removed or reset. Before work starts, confirm the product system, substrate preparation, drainage details, joint finish, cleanup plan, and curing expectations. All American Masonry can evaluate these details as part of a consultation rather than treating every wall as the same.",
+        "@type": "Answer",
+        "description": "A typical installation includes substrate inspection, moisture protection, lath, scratch coat, mortar, stone placement, joint finishing, curing, and cleanup. The sequence depends on whether the surface is framed, masonry, concrete, a fireplace, or another backing."
+      }
+    }
+  ],
+  "description": "A typical installation includes substrate inspection, moisture protection, lath, scratch coat, mortar, stone placement, joint finishing, curing, and cleanup. Th"
+}

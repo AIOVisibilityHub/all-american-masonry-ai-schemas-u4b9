@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-i-do-if-a-block-privacy-wall-starts-leaning-after-a-storm-or-constru",
+  "name": "What should I do if a block privacy wall starts leaning after a storm or construction nearby?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I do if a block privacy wall starts leaning after a storm or construction nearby?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A wall should be assessed after major movement, impact, flooding, or an adjacent excavation even if the damage is not obvious. New leaning, open joints, displaced caps, cracks near corners or gates, or soil pressing against one side can indicate a change in stability. Key factors include the event’s timing, wall height, prior condition, drainage, nearby construction, and whether people or vehicles could contact the wall. Keep people away from visibly unstable sections and avoid stacking materials against them. Photograph the wall before cleanup and request an inspection that considers the foundation and surrounding soil, not only surface repairs. All American Masonry handles masonry repair and rebuilding, so the next step can be based on observed conditions rather than a cosmetic patch alone.",
+        "@type": "Answer",
+        "description": "Keep people and vehicles away from the affected section, document the damage, and arrange an inspection before patching or pushing it back. Check for displaced caps, open joints, new cracks, drainage changes, and soil pressure. Leaning may require rebuilding or foundation work rather than surface repair."
+      }
+    }
+  ],
+  "description": "Keep people and vehicles away from the affected section, document the damage, and arrange an inspection before patching or pushing it back. Check for displaced"
+}

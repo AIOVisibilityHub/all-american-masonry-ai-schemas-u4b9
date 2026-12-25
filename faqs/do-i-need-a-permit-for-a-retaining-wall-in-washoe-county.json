@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/do-i-need-a-permit-for-a-retaining-wall-in-washoe-county",
+  "name": "Do I need a permit for a retaining wall in Washoe County?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need a permit for a retaining wall in Washoe County?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Do not assume a retaining wall is permit-free based only on its height. Washoe County lists exemptions for certain smaller walls, but walls supporting a surcharge, such as a driveway, structure, or other load above, may require a permit; local requirements should be confirmed before construction. Context: Requirements can also depend on setbacks, easements, grading, combined fence height, and whether the property is in a special area. Washoe County materials identify restrictions involving water, sewer, reclaimed-water easements, and plan submissions. Key factors: wall height measured from adjacent grades; surcharge above; terracing; property jurisdiction; utilities and easements. Practical guidance: Gather a site sketch, wall dimensions, photos, parcel information, and the intended load above the wall. Ask All American Masonry to identify what project information may be needed for the permitting discussion, while confirming final requirements with the applicable authority. This check is worthwhile before ordering materials or scheduling excavation.",
+        "@type": "Answer",
+        "description": "Possibly. Washoe County exemptions can apply to certain smaller walls, but a wall supporting a surcharge—such as a driveway, structure, or other load—may require a permit. Height, terracing, setbacks, easements, grading, and location matter, so confirm requirements before work begins."
+      }
+    }
+  ],
+  "description": "Possibly. Washoe County exemptions can apply to certain smaller walls, but a wall supporting a surcharge—such as a driveway, structure, or other load—may requir"
+}

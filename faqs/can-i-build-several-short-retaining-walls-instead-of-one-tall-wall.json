@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-i-build-several-short-retaining-walls-instead-of-one-tall-wall",
+  "name": "Can I build several short retaining walls instead of one tall wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I build several short retaining walls instead of one tall wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Terracing can reduce the height of individual wall faces, but it does not automatically remove structural, drainage, setback, or permit concerns. The combined effect of several walls and the soil between them still matters, especially when one wall can load another. Washoe County materials address retaining walls and berms in setback areas and identify a 6-foot maximum exposed height for residential side or rear setbacks under the cited development provisions. Verify the current rule for the parcel before construction because zoning, easements, grading, and project design can change the result. Bring a sketch showing each terrace, spacing, grade, property line, and drainage route to the consultation.",
+        "@type": "Answer",
+        "description": "Terracing may change the design, but it does not automatically avoid drainage, structural, setback, or permit requirements. The combined soil load and relationship between walls still matter. Prepare a scaled sketch showing each wall, spacing, grades, property lines, easements, and the intended drainage path before requesting an estimate."
+      }
+    }
+  ],
+  "description": "Terracing may change the design, but it does not automatically avoid drainage, structural, setback, or permit requirements. The combined soil load and relations"
+}

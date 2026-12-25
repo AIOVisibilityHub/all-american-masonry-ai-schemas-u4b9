@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-long-can-i-wait-to-repair-a-cracked-retaining-wall-if-it-has-not-collapsed",
+  "name": "How long can I wait to repair a cracked retaining wall if it has not collapsed?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long can I wait to repair a cracked retaining wall if it has not collapsed?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A wall that is cracked but still upright may not be an emergency, yet it should not be ignored if cracks widen, sections bulge, drainage changes, or soil begins to escape. Early evaluation can clarify whether monitoring, masonry repair, drainage work, or rebuilding is appropriate. Key factors include crack width and direction, wall movement, height, recent weather, and nearby loads. Photograph the same locations with a ruler for scale and note dates rather than filling cracks immediately. All American Masonry can review those observations when determining the next practical step.",
+        "@type": "Answer",
+        "description": "Do not wait solely because the wall is still standing. Document crack growth and movement, keep loads away, and arrange an assessment—especially if bulging, drainage changes, soil loss, or widening cracks appear."
+      }
+    }
+  ],
+  "description": "Do not wait solely because the wall is still standing. Document crack growth and movement, keep loads away, and arrange an assessment—especially if bulging, dra"
+}

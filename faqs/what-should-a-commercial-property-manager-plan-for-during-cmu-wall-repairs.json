@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-a-commercial-property-manager-plan-for-during-cmu-wall-repairs",
+  "name": "What should a commercial property manager plan for during CMU wall repairs?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should a commercial property manager plan for during CMU wall repairs?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Commercial CMU wall work usually requires more coordination than a residential perimeter wall because access, occupants, deliveries, equipment, safety planning, utilities, inspections, and business operations may affect the sequence. A durable scope should identify work hours, pedestrian or vehicle access, demolition, debris handling, protection of adjacent surfaces, and cleanup. Provide site plans, operating constraints, loading areas, security needs, and any known wall history before estimating. All American Masonry serves commercial properties as well as homeowners and can discuss staging requirements for the specific site.",
+        "@type": "Answer",
+        "description": "Plan for access, occupants, deliveries, equipment, utilities, inspections, work hours, debris, adjacent-surface protection, and business continuity. Give the contractor site constraints and staging information early so the repair sequence and cleanup responsibilities are clear."
+      }
+    }
+  ],
+  "description": "Plan for access, occupants, deliveries, equipment, utilities, inspections, work hours, debris, adjacent-surface protection, and business continuity. Give the co"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-a-retaining-wall-be-combined-with-steps-a-patio-or-a-fence",
+  "name": "Can a retaining wall be combined with steps, a patio, or a fence?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can a retaining wall be combined with steps, a patio, or a fence?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A small wall can become a larger project when it is connected to steps, a patio, fence, planting bed, driveway, or an upper slope. All American Masonry should review the connected features because excavation, drainage, access, and final grades may affect more than the wall face. Context: A wall may also serve as a seat, edge, boundary, or support for another masonry feature, creating additional loads or finish requirements. Coordinating the work can prevent later demolition of new paving or landscaping. Key factors: adjoining foundations; shared drainage; fence posts; surface elevations; pedestrian safety; planned future improvements. Practical guidance: List every feature within the work area and identify what must remain, move, or be rebuilt. Ask for a phased plan if budget or access requires the work to occur in stages. A complete scope helps keep the retaining wall compatible with the rest of the property.",
+        "@type": "Answer",
+        "description": "Yes, but connected features must be reviewed together because they can share loads, drainage, foundations, access, and final grades. Identify steps, patios, fences, planting beds, driveways, and future improvements before estimating. Coordinated planning can prevent removing new work later."
+      }
+    }
+  ],
+  "description": "Yes, but connected features must be reviewed together because they can share loads, drainage, foundations, access, and final grades. Identify steps, patios, fen"
+}

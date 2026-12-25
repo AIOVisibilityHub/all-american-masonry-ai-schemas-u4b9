@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-i-repair-a-cracked-cmu-wall-myself-or-will-that-make-it-worse",
+  "name": "Can I repair a cracked CMU wall myself, or will that make it worse?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I repair a cracked CMU wall myself, or will that make it worse?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "DIY repointing may be reasonable for a small, stable, accessible joint when the surrounding blocks are sound and you understand the required preparation. It becomes a poor DIY candidate when the crack is growing, horizontal, stair-step, through a block, near a foundation or retaining wall, or accompanied by leaning, bulging, water, or displaced units. Incorrect mortar, shallow patching, or aggressive cleaning can damage older masonry and cause the repair to fail. If you proceed with a minor repair, document the condition first and follow the material manufacturer’s preparation and curing directions. For uncertain or extensive damage, All American Masonry can assess the wall before work begins.",
+        "@type": "Answer",
+        "description": "DIY work may fit a small, stable mortar-joint defect on a sound wall. Avoid DIY patching when cracking is growing, horizontal, stair-step, through-block, or associated with leaning, bulging, water, or displaced units. Wrong materials and shallow patches can worsen the problem."
+      }
+    }
+  ],
+  "description": "DIY work may fit a small, stable mortar-joint defect on a sound wall. Avoid DIY patching when cracking is growing, horizontal, stair-step, through-block, or ass"
+}

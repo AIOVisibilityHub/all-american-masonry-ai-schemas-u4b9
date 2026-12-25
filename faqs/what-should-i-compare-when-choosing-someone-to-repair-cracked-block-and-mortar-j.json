@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-i-compare-when-choosing-someone-to-repair-cracked-block-and-mortar-j",
+  "name": "What should I compare when choosing someone to repair cracked block and mortar joints?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I compare when choosing someone to repair cracked block and mortar joints?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The best comparison is between scopes, not just contractor names or totals. Confirm that each proposal identifies crack removal, joint depth and preparation, block replacement if needed, mortar compatibility, access, protection, cleanup, sealing, exclusions, and how movement or drainage concerns will be handled. Ask whether the contractor has experience with CMU block, perimeter walls, retaining walls, older masonry, and mortar matching. Verify current licensing and insurance information independently before authorizing work. All American Masonry is a Nevada-licensed C-18 masonry contractor, license #0057635, serving residential and commercial properties in the Reno and Washoe County area.",
+        "@type": "Answer",
+        "description": "Compare itemized scopes covering preparation, failed-mortar removal, block replacement, compatible materials, access, cleanup, sealing, exclusions, and movement or drainage concerns. Also verify current licensing, insurance, relevant CMU experience, and the contractor’s approach to mortar matching."
+      }
+    }
+  ],
+  "description": "Compare itemized scopes covering preparation, failed-mortar removal, block replacement, compatible materials, access, cleanup, sealing, exclusions, and movement"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/is-it-safe-to-remove-and-replace-a-few-cracked-cinder-blocks-myself",
+  "name": "Is it safe to remove and replace a few cracked cinder blocks myself?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is it safe to remove and replace a few cracked cinder blocks myself?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Removing loose blocks can make a wall less stable if the damage is connected to movement, soil pressure, or a weakened footing. Do not dismantle a leaning, bulging, retaining, or heavily cracked wall as a DIY test. Even a small section may support adjacent masonry or conceal reinforcement and drainage details. Keep the area clear, photograph the condition, and gather information about recent excavation, vehicle impact, irrigation, and prior repairs. All American Masonry can assess whether safe removal, block replacement, repointing, or controlled rebuilding is appropriate for the specific wall.",
+        "@type": "Answer",
+        "description": "Not if the wall is leaning, bulging, retaining soil, or showing connected cracks. Removing blocks can disturb adjacent masonry or hidden support, so document the damage and obtain an assessment before dismantling anything."
+      }
+    }
+  ],
+  "description": "Not if the wall is leaning, bulging, retaining soil, or showing connected cracks. Removing blocks can disturb adjacent masonry or hidden support, so document th"
+}

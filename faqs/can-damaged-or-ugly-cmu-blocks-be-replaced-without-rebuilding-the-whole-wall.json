@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-damaged-or-ugly-cmu-blocks-be-replaced-without-rebuilding-the-whole-wall",
+  "name": "Can damaged or ugly CMU blocks be replaced without rebuilding the whole wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can damaged or ugly CMU blocks be replaced without rebuilding the whole wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Block discoloration, chipped faces, and small surface defects do not always mean the entire wall is failing. The right response depends on whether damage is cosmetic, caused by impact, associated with saturation and freeze-thaw exposure, or connected to movement. Loose material should not simply be painted over because the coating may conceal worsening damage. Photograph affected areas, note whether damage is concentrated near grade or openings, and check for water sources. All American Masonry can assess masonry repair, sealing, or localized replacement based on the observed condition.",
+        "@type": "Answer",
+        "description": "Often, localized block replacement or surface repair is possible when the wall remains stable and damage is limited. Widespread movement, poor support, or continuing water problems may require more extensive rebuilding, so inspect the cause before refinishing."
+      }
+    }
+  ],
+  "description": "Often, localized block replacement or surface repair is possible when the wall remains stable and damage is limited. Widespread movement, poor support, or conti"
+}

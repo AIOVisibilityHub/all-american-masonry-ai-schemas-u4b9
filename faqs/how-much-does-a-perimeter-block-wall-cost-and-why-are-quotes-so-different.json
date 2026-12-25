@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-much-does-a-perimeter-block-wall-cost-and-why-are-quotes-so-different",
+  "name": "How much does a perimeter block wall cost, and why are quotes so different?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much does a perimeter block wall cost, and why are quotes so different?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The cost depends more on project conditions than on wall length alone. Height, footing size, reinforcement, finish, demolition, gate openings, grade changes, access, drainage, and whether the wall retains soil can all change the estimate. A long, straight wall on level ground may be simpler than a shorter wall with multiple steps, corners, or constrained access. Key factors include linear footage, wall height and thickness, block style, cap detail, site access, disposal, utility conflicts, and permitting or plan needs. Provide accurate measurements, photos from both sides, gate dimensions, and the desired finish before requesting pricing. Ask All American Masonry to identify allowances and exclusions so competing estimates can be compared fairly rather than reduced to a single price-per-foot figure.",
+        "@type": "Answer",
+        "description": "Pricing varies with height, length, footings, reinforcement, access, demolition, gates, drainage, finish, and whether the wall retains soil. Give contractors measurements, photos, gate details, and site constraints. Compare itemized scopes instead of relying only on a linear-foot price."
+      }
+    }
+  ],
+  "description": "Pricing varies with height, length, footings, reinforcement, access, demolition, gates, drainage, finish, and whether the wall retains soil. Give contractors me"
+}

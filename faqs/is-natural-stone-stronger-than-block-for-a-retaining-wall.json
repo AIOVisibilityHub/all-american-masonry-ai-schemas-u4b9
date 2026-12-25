@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/is-natural-stone-stronger-than-block-for-a-retaining-wall",
+  "name": "Is natural stone stronger than block for a retaining wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is natural stone stronger than block for a retaining wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Natural stone can be a strong choice when its size, shape, base, drainage, and overall wall system suit the site. Stone is not automatically stronger than block; irregular pieces can make alignment, backfill, joints, corners, and repairs more complex. Context: The right stone depends on the wall’s height, geometry, available footing, desired finish, local material availability, and relationship to existing masonry. A decorative veneer is also different from a structural stone wall, so the scope should state which system is proposed. Key factors: structural role; stone size and weight; wall batter or setback; water management; cap and corner details; future replacement matching. Practical guidance: Ask to see the proposed stone type and a description of how the wall carries soil pressure. Confirm whether the stone is structural or a finish over another wall system. All American Masonry can discuss natural and cultured stone work alongside block and repair options.",
+        "@type": "Answer",
+        "description": "Not automatically. Strength and durability depend on the complete system: base, drainage, wall geometry, backfill, reinforcement, material compatibility, and workmanship. Natural stone can offer a distinctive finish, while block can provide consistent courses. Confirm whether proposed stone is structural or decorative veneer."
+      }
+    }
+  ],
+  "description": "Not automatically. Strength and durability depend on the complete system: base, drainage, wall geometry, backfill, reinforcement, material compatibility, and wo"
+}

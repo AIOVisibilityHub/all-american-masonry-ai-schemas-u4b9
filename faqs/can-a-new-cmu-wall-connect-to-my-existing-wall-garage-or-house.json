@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-a-new-cmu-wall-connect-to-my-existing-wall-garage-or-house",
+  "name": "Can a new CMU wall connect to my existing wall, garage, or house?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can a new CMU wall connect to my existing wall, garage, or house?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A new CMU wall can sometimes meet an existing wall, garage, house, or foundation, but the connection must be planned rather than improvised. Depending on movement, loads, and the condition of the existing structure, the design may call for a deliberate joint, compatible flashing or sealant, or a documented structural connection. Context: Rigidly tying new masonry to old work can transfer movement and create cracking if the two parts behave differently. The existing footing may also be unsuitable for the new wall. Key factors: • Condition, width, and depth of the existing support • Whether the old and new walls carry different loads • Water entry at the junction • Settlement and movement between structures Practical guidance: Photograph and disclose the existing wall or foundation before demolition or construction. Ask the contractor to identify the connection detail and explain how water and movement will be handled. All American Masonry’s repair and restoration experience is relevant when new CMU must meet older masonry.",
+        "@type": "Answer",
+        "description": "Sometimes, but the connection must account for existing support, different loads, movement, and water entry. The solution may use a planned joint, sealant, flashing, or a documented connection; never assume the old footing can support the new masonry without inspection."
+      }
+    }
+  ],
+  "description": "Sometimes, but the connection must account for existing support, different loads, movement, and water entry. The solution may use a planned joint, sealant, flas"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/is-it-cheaper-to-repair-a-cmu-wall-or-tear-it-down-and-rebuild-it",
+  "name": "Is it cheaper to repair a CMU wall or tear it down and rebuild it?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is it cheaper to repair a CMU wall or tear it down and rebuild it?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A wall may be repairable when damage is localized, the wall remains plumb, the footing is stable, and the cause can be corrected. Replacement becomes more likely when large sections have shifted, the wall is substantially leaning or bulging, blocks are badly deteriorated, or the base cannot support a durable repair. A low initial price can be poor value if it leaves water pressure or foundation movement unresolved. Ask for the reason behind the recommendation, the area included, and what condition would trigger additional work. All American Masonry can compare repair and rebuild approaches for a specific CMU wall.",
+        "@type": "Answer",
+        "description": "Repair is usually more practical when damage is localized and the footing is sound. Rebuilding may offer better value when the wall has widespread movement, a failing base, severe deterioration, or unresolved drainage problems. Compare durability and scope, not only the initial price."
+      }
+    }
+  ],
+  "description": "Repair is usually more practical when damage is localized and the footing is sound. Rebuilding may offer better value when the wall has widespread movement, a f"
+}

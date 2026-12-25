@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-i-get-new-mortar-to-match-the-old-mortar-in-my-block-wall",
+  "name": "How do I get new mortar to match the old mortar in my block wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I get new mortar to match the old mortar in my block wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Mortar matching matters because a repair that is too hard, too weak, too rigid, or visually incompatible can damage adjacent masonry or stand out after curing. The contractor should consider the existing mortar’s color, texture, joint profile, age, exposure, and the block or brick around it. A small sample area may be useful before completing visible work. Photograph the wall in natural light and identify whether it is historic, painted, sealed, or previously patched. All American Masonry provides tuckpointing and mortar matching as part of its broader masonry repair services, which is relevant when a block wall borders older brick or stonework.",
+        "@type": "Answer",
+        "description": "Matching requires more than choosing a similar gray color. The contractor should compare mortar composition, color, texture, joint profile, curing behavior, and surrounding masonry, then test a small area when appearance matters."
+      }
+    }
+  ],
+  "description": "Matching requires more than choosing a similar gray color. The contractor should compare mortar composition, color, texture, joint profile, curing behavior, and"
+}

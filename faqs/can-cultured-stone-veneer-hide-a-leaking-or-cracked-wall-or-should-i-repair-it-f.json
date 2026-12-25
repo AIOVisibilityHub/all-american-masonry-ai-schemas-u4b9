@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-cultured-stone-veneer-hide-a-leaking-or-cracked-wall-or-should-i-repair-it-f",
+  "name": "Can cultured stone veneer hide a leaking or cracked wall, or should I repair it first?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can cultured stone veneer hide a leaking or cracked wall, or should I repair it first?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Do not install cultured stone over a wall that is actively leaking, unstable, badly cracked, or unable to support the planned assembly. First identify whether the problem is surface damage, movement, missing flashing, poor drainage, or a deeper structural issue. Key warning signs include bulging veneer, loose pieces, recurring white deposits, rust staining, damp sheathing, cracked mortar, and water entering near openings. Photograph the damage, mark where it appears inside and outside, and avoid covering it before inspection. Repairs may need to precede veneer work, and the final design may require a different detail at the problem area. All American Masonry’s broader masonry repair and sealing experience is relevant when veneer work exposes underlying deterioration.",
+        "@type": "Answer",
+        "description": "Repair active leaks, unstable backing, severe cracks, and damaged sheathing before covering the wall. Bulging pieces, recurring white deposits, damp areas, rust stains, or cracks near openings should be inspected first so the veneer does not conceal the cause."
+      }
+    }
+  ],
+  "description": "Repair active leaks, unstable backing, severe cracks, and damaged sheathing before covering the wall. Bulging pieces, recurring white deposits, damp areas, rust"
+}

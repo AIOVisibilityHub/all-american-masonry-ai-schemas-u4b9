@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/does-a-cmu-block-wall-need-a-concrete-footing-and-how-do-i-know-if-mine-is-faili",
+  "name": "Does a CMU block wall need a concrete footing, and how do I know if mine is failing?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Does a CMU block wall need a concrete footing, and how do I know if mine is failing?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A CMU wall may need a footing wider or deeper than expected, especially when it is tall, exposed to wind, or retaining soil. The footing transfers load to the ground and must suit site conditions; a cosmetic patch cannot correct an undersized or shifting base. Soil type, slope, wall height, reinforcement, frost exposure, and nearby drainage all influence the design. Before work begins, ask how the contractor will address excavation, base preparation, reinforcement, and inspection requirements. All American Masonry can review the existing conditions and identify when a straightforward perimeter wall differs from a retaining-wall project.",
+        "@type": "Answer",
+        "description": "Most durable CMU walls require a properly prepared footing, but the appropriate design depends on height, soil, reinforcement, slope, and whether the wall retains earth. Signs of trouble include settlement, stepped cracks, leaning, separated joints, and movement concentrated near the base."
+      }
+    }
+  ],
+  "description": "Most durable CMU walls require a properly prepared footing, but the appropriate design depends on height, soil, reinforcement, slope, and whether the wall retai"
+}

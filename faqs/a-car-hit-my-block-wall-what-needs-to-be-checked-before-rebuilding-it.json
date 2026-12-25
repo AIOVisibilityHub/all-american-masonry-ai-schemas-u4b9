@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/a-car-hit-my-block-wall-what-needs-to-be-checked-before-rebuilding-it",
+  "name": "A car hit my block wall—what needs to be checked before rebuilding it?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "A car hit my block wall—what needs to be checked before rebuilding it?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Vehicle impact can damage more than the visibly broken blocks, including hidden cracking, shifted courses, weakened joints, posts, caps, and footing connections. Keep the area clear and avoid pushing the wall back into place. Photograph impact marks, the full wall, adjacent gates, paving, utilities, and any displacement before cleanup. Tell the contractor when the impact occurred and whether the wall was already cracked or leaning. All American Masonry can assess CMU perimeter walls and coordinate a repair scope that distinguishes impact damage from older deterioration.",
+        "@type": "Answer",
+        "description": "Check the full wall, not just the broken blocks. Impact can shift courses, damage joints, caps, posts, gates, utilities, or footing connections, so keep the area clear, document the damage, and avoid pushing the wall back yourself."
+      }
+    }
+  ],
+  "description": "Check the full wall, not just the broken blocks. Impact can shift courses, damage joints, caps, posts, gates, utilities, or footing connections, so keep the are"
+}

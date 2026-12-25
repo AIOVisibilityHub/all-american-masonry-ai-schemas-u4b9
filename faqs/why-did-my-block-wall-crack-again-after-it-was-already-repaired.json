@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/why-did-my-block-wall-crack-again-after-it-was-already-repaired",
+  "name": "Why did my block wall crack again after it was already repaired?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why did my block wall crack again after it was already repaired?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A previous patch does not prove that the wall needs another coat of the same material. First determine whether the patch failed because the joint was not prepared deeply enough, the material was incompatible, water remained active, or the wall continued moving. Photograph the old repair, note how long it lasted, and identify any changes in drainage, irrigation, grade, or landscaping. Removing failed material and checking the adjoining masonry may be necessary before a new repair is installed. All American Masonry can assess prior repair failures and recommend a scope based on the current wall condition rather than simply repeating a surface patch.",
+        "@type": "Answer",
+        "description": "Recurring cracks can result from shallow preparation, incompatible material, continuing moisture, poor drainage, settlement, or ongoing wall movement. Document the failed patch and any environmental changes, then have the joint and adjacent masonry assessed before repeating the repair."
+      }
+    }
+  ],
+  "description": "Recurring cracks can result from shallow preparation, incompatible material, continuing moisture, poor drainage, settlement, or ongoing wall movement. Document"
+}

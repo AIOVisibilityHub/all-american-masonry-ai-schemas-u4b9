@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-if-my-backyard-or-side-yard-has-almost-no-access-for-building-a-cmu-wall",
+  "name": "What if my backyard or side yard has almost no access for building a CMU wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What if my backyard or side yard has almost no access for building a CMU wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A new wall needs enough room for safe excavation, footing work, block delivery, mortar handling, reinforcement, grout placement, and cleanup. Tight side yards, parked vehicles, landscaping, pools, overhead lines, and occupied commercial areas can require smaller equipment, staged deliveries, protection, or hand work. Context: Access limitations can change the schedule and estimate even when the wall itself is short. Work near a home or shared driveway also requires a plan for dust, debris, pedestrian movement, and temporary access. Key factors: • Gate width and equipment route • Storage area for block, sand, cement, and steel • Protection of paving and landscaping • Temporary fencing, parking, and daily cleanup Practical guidance: Remove movable obstacles and identify fragile landscaping or irrigation before the site visit. Ask how materials will arrive, where spoil will go, and whether access must remain open during construction. All American Masonry emphasizes clean job sites as part of its masonry service approach.",
+        "@type": "Answer",
+        "description": "Limited access may require hand work, smaller equipment, staged deliveries, surface protection, or temporary access changes. Before estimating, identify gate widths, landscaping, utilities, parking, and areas that must stay open. Ask how materials, spoil, debris, and daily cleanup will be handled."
+      }
+    }
+  ],
+  "description": "Limited access may require hand work, smaller equipment, staged deliveries, surface protection, or temporary access changes. Before estimating, identify gate wi"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-i-install-cultured-stone-veneer-myself-to-save-money",
+  "name": "Can I install cultured stone veneer myself to save money?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I install cultured stone veneer myself to save money?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "DIY veneer work can look straightforward but still fail when the substrate, moisture details, corners, joints, or curing are handled incorrectly. Manufacturer instructions specify multiple installation layers and warn about freeze-thaw-related damage under adverse conditions. Key difficulties include accurate layout, safe material handling, lath and scratch-coat preparation, flashing, consistent mortar joints, cutting, and protecting fresh work. If the wall has openings, height, existing damage, a fireplace, or complicated transitions, professional assessment becomes more valuable. If considering DIY, first obtain the exact product instructions, confirm the backing, and practice the layout before buying materials. All American Masonry can handle projects where masonry preparation, repair, or local weather exposure makes a simple surface project more complicated.",
+        "@type": "Answer",
+        "description": "DIY may be feasible for a simple, low-risk area, but failures often involve backing, moisture protection, lath, corners, joints, curing, or freeze-thaw exposure. Get the exact product instructions and have complicated walls, openings, fireplaces, or repairs assessed professionally."
+      }
+    }
+  ],
+  "description": "DIY may be feasible for a simple, low-risk area, but failures often involve backing, moisture protection, lath, corners, joints, curing, or freeze-thaw exposure"
+}

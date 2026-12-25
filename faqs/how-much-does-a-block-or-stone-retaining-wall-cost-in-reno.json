@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-much-does-a-block-or-stone-retaining-wall-cost-in-reno",
+  "name": "How much does a block or stone retaining wall cost in Reno?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much does a block or stone retaining wall cost in Reno?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The price cannot be responsibly estimated from wall length alone. All American Masonry would need to review the wall height, material, excavation, access, drainage, reinforcement, demolition, disposal, and finish before preparing an estimate. Context: A short decorative wall on open level ground is a different project from a tall wall holding a driveway or sloped yard. Existing failure, buried utilities, rocky soil, narrow side access, and difficult hauling can change the work substantially. Key factors: square footage of exposed wall; need for a footing or engineered details; drainage pipe and clean aggregate; removal of an old wall; grading and restoration. Practical guidance: Request an itemized scope that separates demolition, base work, drainage, masonry, caps, grading, and cleanup. Provide measurements, photos, property access details, and the location of downspouts and irrigation. Comparing complete scopes is more useful than comparing a single per-foot number.",
+        "@type": "Answer",
+        "description": "Retaining-wall cost depends on height, length, material, excavation, access, drainage, reinforcement, demolition, and site restoration. Request an itemized estimate rather than a per-foot guess. Photos, dimensions, slope information, and details about vehicles, structures, irrigation, and existing damage help All American Masonry assess the scope."
+      }
+    }
+  ],
+  "description": "Retaining-wall cost depends on height, length, material, excavation, access, drainage, reinforcement, demolition, and site restoration. Request an itemized esti"
+}

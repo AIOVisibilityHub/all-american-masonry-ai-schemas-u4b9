@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-a-block-that-is-cracked-through-the-face-be-patched-or-does-it-need-replacem",
+  "name": "Can a block that is cracked through the face be patched, or does it need replacement?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can a block that is cracked through the face be patched, or does it need replacement?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A crack that crosses the block itself is not the same as a joint-only crack. It may reflect impact, movement, moisture-related deterioration, thermal effects, or another condition that requires inspection before patching. If the block face is merely chipped and the unit remains sound, a localized repair may be possible; if the unit is split, displaced, or part of a moving pattern, replacement or additional corrective work may be needed. Photograph the block, adjacent joints, corners, openings, and wall alignment. All American Masonry can evaluate CMU units and mortar together rather than treating the visible line in isolation.",
+        "@type": "Answer",
+        "description": "A chipped but sound block may be repairable, while a split, displaced, or repeatedly cracking block may need replacement or broader correction. Because through-block cracks can indicate movement or other causes, photograph surrounding joints and wall alignment before patching."
+      }
+    }
+  ],
+  "description": "A chipped but sound block may be repairable, while a split, displaced, or repeatedly cracking block may need replacement or broader correction. Because through-"
+}

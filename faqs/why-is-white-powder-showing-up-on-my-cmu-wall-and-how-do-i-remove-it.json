@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/why-is-white-powder-showing-up-on-my-cmu-wall-and-how-do-i-remove-it",
+  "name": "Why is white powder showing up on my CMU wall, and how do I remove it?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why is white powder showing up on my CMU wall, and how do I remove it?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Efflorescence is a powdery white deposit caused by salts carried toward the surface by moisture. Cleaning the deposit may improve appearance, but it will often return if water continues entering the wall. Identify runoff, irrigation overspray, damp soil, open joints, and inadequate drainage before choosing a cleaner or sealer. Do not aggressively pressure-wash damaged masonry without understanding its condition. All American Masonry can assess efflorescence alongside masonry repair and sealing so the visible symptom is not treated as the entire problem.",
+        "@type": "Answer",
+        "description": "White powder is commonly efflorescence, where moisture carries salts to the masonry surface. Clean it cautiously, but also correct water entry, irrigation, grading, or open joints; otherwise the deposit may return."
+      }
+    }
+  ],
+  "description": "White powder is commonly efflorescence, where moisture carries salts to the masonry surface. Clean it cautiously, but also correct water entry, irrigation, grad"
+}

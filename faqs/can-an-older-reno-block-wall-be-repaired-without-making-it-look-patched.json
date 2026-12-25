@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-an-older-reno-block-wall-be-repaired-without-making-it-look-patched",
+  "name": "Can an older Reno block wall be repaired without making it look patched?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can an older Reno block wall be repaired without making it look patched?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A wall’s age does not by itself determine whether it can be repaired, but older masonry may require closer attention to mortar compatibility, previous alterations, hidden deterioration, and visual matching. Historic brick or stone adjoining a block wall can be damaged by aggressive cleaning or unsuitable mortar. Preserve photographs, known construction dates, prior repair records, and any original materials before work begins. Ask for a sample match and a method that protects sound surrounding masonry. All American Masonry performs historic brick and stone restoration as well as block-wall repair, which is useful when an older Reno property has mixed masonry construction.",
+        "@type": "Answer",
+        "description": "Often, yes, but older walls may require careful mortar matching, gentle preparation, compatible materials, and attention to adjoining brick or stone. Share historical photos and prior repair information, and request a sample area before visible work is completed."
+      }
+    }
+  ],
+  "description": "Often, yes, but older walls may require careful mortar matching, gentle preparation, compatible materials, and attention to adjoining brick or stone. Share hist"
+}

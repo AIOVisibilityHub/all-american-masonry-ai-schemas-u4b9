@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-a-new-cmu-wall-be-built-on-my-existing-concrete-slab-or-footing",
+  "name": "Can a new CMU wall be built on my existing concrete slab or footing?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can a new CMU wall be built on my existing concrete slab or footing?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Existing concrete may be usable, but only after its size, condition, levelness, reinforcement, location, and capacity are checked against the new wall. A slab intended for a patio or walkway is not automatically an adequate footing for masonry. Context: Cracks, settlement, inadequate width, frost-related movement, missing dowels, or an edge too close to the proposed wall can make reuse unsuitable. Cutting or removing part of the slab may be necessary. Key factors: • Existing thickness and reinforcement • Settlement, cracking, and drainage • Wall height, thickness, and loads • Connection between old concrete and new masonry Practical guidance: Show the contractor the full slab and any available plans before assuming it can remain. Request that the estimate state whether the existing concrete is being reused, modified, or replaced, and what hidden-condition costs could apply. All American Masonry can evaluate the masonry scope while identifying when existing support needs further review.",
+        "@type": "Answer",
+        "description": "Sometimes, but the existing concrete must be checked for thickness, width, levelness, cracking, settlement, reinforcement, and capacity. A patio slab is not automatically a suitable wall footing. Have the contractor state in writing whether the support will be reused, modified, or replaced."
+      }
+    }
+  ],
+  "description": "Sometimes, but the existing concrete must be checked for thickness, width, levelness, cracking, settlement, reinforcement, and capacity. A patio slab is not aut"
+}

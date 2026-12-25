@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/does-a-stair-step-crack-always-mean-my-foundation-is-failing",
+  "name": "Does a stair-step crack always mean my foundation is failing?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Does a stair-step crack always mean my foundation is failing?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Do not assume the crack is caused by foundation settlement just because it forms a stair-step pattern. That pattern can be associated with movement, but the diagnosis also depends on width, change over time, block displacement, footing conditions, water, grading, and whether the wall is actually moving. Record its shape and growth, inspect from a safe distance, and avoid sealing it until the condition is reviewed. If the wall is leaning, bowing, or separating, prioritize assessment over appearance. All American Masonry can inspect masonry conditions and explain when the visible crack calls for repair, monitoring, or additional evaluation.",
+        "@type": "Answer",
+        "description": "No. Stair-step cracking can reflect movement, but the meaning depends on growth, width, displaced blocks, wall alignment, footing conditions, water, and grading. Document the pattern and avoid sealing it until the cause and stability are reviewed."
+      }
+    }
+  ],
+  "description": "No. Stair-step cracking can reflect movement, but the meaning depends on growth, width, displaced blocks, wall alignment, footing conditions, water, and grading"
+}

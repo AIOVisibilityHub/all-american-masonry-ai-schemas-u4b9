@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-an-old-cmu-block-wall-be-repaired-or-does-it-need-to-be-rebuilt",
+  "name": "Can an old CMU block wall be repaired, or does it need to be rebuilt?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can an old CMU block wall be repaired, or does it need to be rebuilt?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Yes, an older CMU wall can often be repaired, but the correct method depends on whether the blocks, mortar joints, footing, or drainage system caused the failure. Repointing may address deteriorated joints, while displaced blocks may require partial dismantling and rebuilding. A wall that retains soil needs a different assessment from a freestanding perimeter wall. Important factors include whether the wall is plumb, whether cracks pass through blocks, signs of water staining, and whether the footing has shifted. Gather photos, approximate dimensions, repair history, and any information about prior irrigation or grading changes. All American Masonry can evaluate existing block walls across Reno, Sparks, and Washoe County and explain whether repair or replacement is the more durable option.",
+        "@type": "Answer",
+        "description": "Many older CMU walls can be repaired, but rebuilding may be necessary when blocks have shifted, the footing has moved, or drainage has created continuing pressure. An inspection should identify the cause before choosing repointing, partial rebuilding, or full replacement."
+      }
+    }
+  ],
+  "description": "Many older CMU walls can be repaired, but rebuilding may be necessary when blocks have shifted, the footing has moved, or drainage has created continuing pressu"
+}

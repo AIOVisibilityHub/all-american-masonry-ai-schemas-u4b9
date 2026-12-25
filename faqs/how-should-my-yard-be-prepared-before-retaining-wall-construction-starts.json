@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-should-my-yard-be-prepared-before-retaining-wall-construction-starts",
+  "name": "How should my yard be prepared before retaining-wall construction starts?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How should my yard be prepared before retaining-wall construction starts?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A good retaining-wall project protects drainage and nearby masonry during construction instead of waiting for final cleanup. Before work starts, the contractor should identify downspouts, irrigation, utilities, access routes, material staging, demolition limits, and the discharge path for collected water. Context: Excavation can expose old foundations, disturb paving, or temporarily change runoff, especially on sloped lots. The finished wall also needs grading that sends surface water away rather than toward the backfill. Key factors: weather and snowmelt; temporary erosion control; equipment route; protection of patios and driveways; soil stockpiles; final grade and planting restoration. Practical guidance: Remove fragile items, disclose irrigation and hidden drains, and photograph adjacent surfaces before demolition. Ask how the site will be secured overnight and how excess soil will be handled. All American Masonry can coordinate retaining-wall work with related patios, steps, caps, and other masonry details when included in the scope.",
+        "@type": "Answer",
+        "description": "Identify utilities, irrigation, downspouts, property lines, access routes, staging areas, fragile paving, demolition limits, and the final drainage outlet. Remove movable items and photograph adjacent surfaces. Ask how temporary runoff, soil stockpiles, overnight security, and final grading will be handled."
+      }
+    }
+  ],
+  "description": "Identify utilities, irrigation, downspouts, property lines, access routes, staging areas, fragile paving, demolition limits, and the final drainage outlet. Remo"
+}

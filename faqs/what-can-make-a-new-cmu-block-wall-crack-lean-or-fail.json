@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-can-make-a-new-cmu-block-wall-crack-lean-or-fail",
+  "name": "What can make a new CMU block wall crack, lean, or fail?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What can make a new CMU block wall crack, lean, or fail?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The most common problems are poor foundation preparation, inadequate reinforcement, uncontrolled water, weak joints, misplaced alignment, and building on unstable or unsuitable ground. Cracks, leaning, staining, loose caps, and separation at gates or adjoining structures often trace back to design or installation details rather than the block itself. Context: Northern Nevada’s temperature swings, dry soil, occasional freezing conditions, wind, and site drainage make preparation especially important. A retaining wall has additional pressure and water-management demands. Key factors: • Footing and soil conditions • Steel and grout placement • Control or movement joints • Coping, flashing, drainage, and grade Practical guidance: Before approving the scope, ask what conditions would require a change in plan and how hidden conditions will be documented. All American Masonry can assess existing site conditions before recommending a new CMU approach.",
+        "@type": "Answer",
+        "description": "Typical causes include inadequate footing preparation, insufficient reinforcement, poor drainage, unstable soil, weak joints, missing movement provisions, and improper connections. Slope, freeze-thaw exposure, gates, and retained soil can increase risk, so the wall should be planned for its actual site conditions."
+      }
+    }
+  ],
+  "description": "Typical causes include inadequate footing preparation, insufficient reinforcement, poor drainage, unstable soil, weak joints, missing movement provisions, and i"
+}

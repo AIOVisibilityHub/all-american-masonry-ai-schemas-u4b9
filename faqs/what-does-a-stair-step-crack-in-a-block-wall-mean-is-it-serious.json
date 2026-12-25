@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-does-a-stair-step-crack-in-a-block-wall-mean-is-it-serious",
+  "name": "What does a stair-step crack in a block wall mean—is it serious?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What does a stair-step crack in a block wall mean—is it serious?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Stair-step cracks often follow mortar joints because the wall is responding to settlement, footing movement, soil pressure, or moisture-related changes. They are not automatically structural, but a growing pattern, visible displacement, or repeated reopening deserves an on-site review before repointing. Check downspouts, irrigation, grading, and areas where water collects near the wall, while avoiding excavation beside the footing. Photograph the full wall and close-ups, measure the widest point, and record whether the pattern changes after storms or freezing weather. All American Masonry can evaluate the masonry and identify whether mortar repair, drainage correction, block replacement, or a larger repair plan is warranted.",
+        "@type": "Answer",
+        "description": "A stair-step crack can reflect settlement, footing movement, soil pressure, or moisture. If it is growing, displaced, or reopening, do not simply repoint it; document the pattern and have the wall assessed with its drainage and foundation conditions."
+      }
+    }
+  ],
+  "description": "A stair-step crack can reflect settlement, footing movement, soil pressure, or moisture. If it is growing, displaced, or reopening, do not simply repoint it; do"
+}

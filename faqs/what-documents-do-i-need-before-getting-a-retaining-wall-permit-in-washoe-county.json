@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-documents-do-i-need-before-getting-a-retaining-wall-permit-in-washoe-county",
+  "name": "What documents do I need before getting a retaining-wall permit in Washoe County?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What documents do I need before getting a retaining-wall permit in Washoe County?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A permit or review process may require a plot plan, wall dimensions, grades, easements, drainage details, and information about nearby structures or utilities. Washoe County engineering materials emphasize positive drainage away from structures and identify drainage documentation or interceptor-swale requirements for certain conditions. The exact submittal depends on the jurisdiction, wall design, location, and whether the work affects grading or public areas. Prepare a site sketch, property survey if available, photos, wall measurements, and a description of retained soil and loads. All American Masonry can help identify the construction information needed for its scope, but the approving agency determines current requirements.",
+        "@type": "Answer",
+        "description": "Potential submittal information includes a site or plot plan, wall length and height, grades, property lines, easements, drainage, nearby structures, utilities, and added loads. Requirements vary by jurisdiction and project conditions. Prepare photos, measurements, a survey if available, and a clear description of what the wall supports."
+      }
+    }
+  ],
+  "description": "Potential submittal information includes a site or plot plan, wall length and height, grades, property lines, easements, drainage, nearby structures, utilities,"
+}

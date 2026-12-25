@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/could-my-driveway-or-landscaping-be-causing-my-retaining-wall-to-fail",
+  "name": "Could my driveway or landscaping be causing my retaining wall to fail?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Could my driveway or landscaping be causing my retaining wall to fail?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A retaining wall near a driveway, parking area, pool, building, or heavily used yard deserves closer evaluation because added weight above the wall increases the demand on its structure and foundation. Even landscaping features and stored materials can matter if they sit close to the top. Key factors include distance from the edge, slope, wall height, soil type, drainage, and whether the load is permanent or temporary. Move avoidable heavy loads away from the wall and disclose them before the estimate. All American Masonry can include surrounding masonry and site conditions in the discussion rather than treating the wall face in isolation.",
+        "@type": "Answer",
+        "description": "Yes. Driveways, structures, pools, vehicles, stored materials, and some landscaping can add load near the wall. Tell the contractor what sits above it and how close it is so the repair or rebuild scope accounts for that pressure."
+      }
+    }
+  ],
+  "description": "Yes. Driveways, structures, pools, vehicles, stored materials, and some landscaping can add load near the wall. Tell the contractor what sits above it and how c"
+}

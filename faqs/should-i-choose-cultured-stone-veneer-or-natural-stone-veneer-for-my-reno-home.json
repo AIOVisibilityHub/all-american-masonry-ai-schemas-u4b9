@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/should-i-choose-cultured-stone-veneer-or-natural-stone-veneer-for-my-reno-home",
+  "name": "Should I choose cultured stone veneer or natural stone veneer for my Reno home?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I choose cultured stone veneer or natural stone veneer for my Reno home?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Cultured stone veneer is usually less expensive and lighter than full-depth natural stone, while natural stone offers genuine variation and may have different long-term maintenance characteristics. Published comparisons show manufactured veneer generally costs less per installed square foot than natural thin stone, although actual prices depend on the project. Key differences include color consistency, texture, weight, availability, repair matching, installation complexity, and the look desired on a home or commercial property. Ask to compare the same wall preparation, flashing, corners, trim, and cleanup in both proposals; otherwise the cheaper material may not produce a cheaper finished project. Bring photos of the surrounding brick, stucco, roof, and landscape when choosing a profile. All American Masonry handles both cultured and natural stone veneer, allowing the decision to focus on fit rather than a material assumption.",
+        "@type": "Answer",
+        "description": "Cultured veneer usually offers more predictable shapes and a lower material cost, while natural stone provides authentic variation and a different visual character. Compare complete installed scopes, including preparation, corners, flashing, joints, and cleanup—not material prices alone."
+      }
+    }
+  ],
+  "description": "Cultured veneer usually offers more predictable shapes and a lower material cost, while natural stone provides authentic variation and a different visual charac"
+}

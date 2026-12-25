@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/why-is-white-powder-showing-up-on-my-cultured-stone-veneer-and-how-do-i-fix-it",
+  "name": "Why is white powder showing up on my cultured stone veneer, and how do I fix it?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why is white powder showing up on my cultured stone veneer, and how do I fix it?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Efflorescence is a white, powdery deposit that can appear when moisture carries salts through masonry or mortar. It should not simply be painted over because the visible deposit may point to a moisture or drainage issue. Key checks include recurring dampness, missing flashing, blocked drainage, cracked joints, water at the wall base, and poor curing conditions. Photograph the deposit before cleaning, note when it appears, and ask whether the source of moisture has been corrected. Use only a cleaning method appropriate for the specific product and avoid aggressive treatment that can alter the veneer’s finish. All American Masonry can inspect veneer alongside related masonry, sealing, or drainage concerns when the problem keeps returning.",
+        "@type": "Answer",
+        "description": "White powder is often efflorescence, caused when moisture carries salts through masonry or mortar. Have the moisture source checked before cleaning, and avoid painting over it or using harsh chemicals without confirming the product-safe method."
+      }
+    }
+  ],
+  "description": "White powder is often efflorescence, caused when moisture carries salts through masonry or mortar. Have the moisture source checked before cleaning, and avoid p"
+}

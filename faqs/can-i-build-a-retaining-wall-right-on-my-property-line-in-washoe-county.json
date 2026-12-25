@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-i-build-a-retaining-wall-right-on-my-property-line-in-washoe-county",
+  "name": "Can I build a retaining wall right on my property line in Washoe County?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I build a retaining wall right on my property line in Washoe County?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A wall beside a property line requires early attention to access, setbacks, drainage discharge, easements, and who owns or maintains the affected area. The wall should not be designed around a boundary assumption that has not been verified. Context: Washoe County materials identify restrictions involving water, sewer, reclaimed-water easements, setbacks, and retaining-wall locations. Construction may require temporary access or excavation beyond the finished face, and runoff must not be redirected onto a neighboring property. Key factors: surveyed boundary; utility and drainage easements; wall and footing location; construction access; fence attachment; maintenance responsibility. Practical guidance: Gather your parcel information, existing survey if available, fence location, and neighbor-facing photos before requesting an estimate. Tell All American Masonry about access limitations at the first visit. Confirm applicable planning and building requirements before committing to a boundary-adjacent design.",
+        "@type": "Answer",
+        "description": "Do not assume you can place the wall or its footing directly on a property line. Verify boundaries, setbacks, utility and drainage easements, access for excavation, and where runoff will go. Washoe County materials identify restrictions involving easements and retaining-wall locations. Confirm requirements before construction."
+      }
+    }
+  ],
+  "description": "Do not assume you can place the wall or its footing directly on a property line. Verify boundaries, setbacks, utility and drainage easements, access for excavat"
+}

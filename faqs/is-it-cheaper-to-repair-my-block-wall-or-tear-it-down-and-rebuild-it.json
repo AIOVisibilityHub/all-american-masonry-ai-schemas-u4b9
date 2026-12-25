@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/is-it-cheaper-to-repair-my-block-wall-or-tear-it-down-and-rebuild-it",
+  "name": "Is it cheaper to repair my block wall or tear it down and rebuild it?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is it cheaper to repair my block wall or tear it down and rebuild it?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Repair is usually reasonable when the wall remains aligned, damage is localized, the footing is sound, and the cause can be controlled. Rebuilding becomes more likely when multiple areas are displaced, blocks are badly deteriorated, the wall has inadequate support, or previous patches repeatedly failed. Retaining walls require special attention to soil pressure and drainage because repairing the face alone may not resolve the load behind it. Ask the contractor to explain what evidence supports repair versus replacement and which hidden conditions could change the scope. All American Masonry handles CMU perimeter walls and retaining-wall masonry, allowing the recommendation to account for the complete wall assembly.",
+        "@type": "Answer",
+        "description": "Repair makes sense when damage is localized and the wall is stable; rebuilding may be better when sections are displaced, the footing is inadequate, or patches keep failing. Compare the cause, drainage, support, access, and expected service life—not just the upfront price."
+      }
+    }
+  ],
+  "description": "Repair makes sense when damage is localized and the wall is stable; rebuilding may be better when sections are displaced, the footing is inadequate, or patches"
+}

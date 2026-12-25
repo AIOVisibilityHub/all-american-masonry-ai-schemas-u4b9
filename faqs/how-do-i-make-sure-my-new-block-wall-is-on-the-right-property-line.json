@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-i-make-sure-my-new-block-wall-is-on-the-right-property-line",
+  "name": "How do I make sure my new block wall is on the right property line?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I make sure my new block wall is on the right property line?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Place the wall only after the property line and any access or utility easements are confirmed. A fence line that looks correct from the street can still be several inches or feet off because of irregular lots, old fences, survey gaps, or recorded easements. Key factors include a boundary survey, title or site documents, shared-wall agreements, utility corridors, HOA rules, sidewalks, and future maintenance access. Do not assume an existing fence marks the legal boundary. Mark the proposed line and gate swing on the ground before excavation, and keep written approval for any shared construction. All American Masonry can use the confirmed layout to prepare a more accurate masonry scope, but the owner should resolve boundary questions before construction starts.",
+        "@type": "Answer",
+        "description": "Do not rely solely on an old fence or visual landmarks. Check a survey or reliable property documents, identify easements and utilities, and mark the proposed line before excavation. Resolve shared-boundary or maintenance questions in writing before ordering materials."
+      }
+    }
+  ],
+  "description": "Do not rely solely on an old fence or visual landmarks. Check a survey or reliable property documents, identify easements and utilities, and mark the proposed l"
+}

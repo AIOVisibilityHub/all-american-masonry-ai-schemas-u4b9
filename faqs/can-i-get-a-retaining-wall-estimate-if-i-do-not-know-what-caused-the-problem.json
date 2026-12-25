@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-i-get-a-retaining-wall-estimate-if-i-do-not-know-what-caused-the-problem",
+  "name": "Can I get a retaining wall estimate if I do not know what caused the problem?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I get a retaining wall estimate if I do not know what caused the problem?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "You can request a consultation without knowing the exact cause of the wall failure. Start with clear photographs, approximate dimensions, visible movement, material type, recent water issues, and what lies above or below the wall. The contractor can then determine what needs to be examined on site. Key factors include whether the wall is safe to approach, access, drainage, prior repairs, and your desired outcome. Avoid promising a cosmetic fix before the wall is inspected, and ask what information would make the estimate more complete. All American Masonry offers consultations for masonry and retaining-wall concerns during its listed Monday-through-Saturday business hours.",
+        "@type": "Answer",
+        "description": "Yes. Provide photos, approximate dimensions, material type, visible movement, water history, prior repairs, access details, and what is above the wall. The cause can be assessed during the site consultation."
+      }
+    }
+  ],
+  "description": "Yes. Provide photos, approximate dimensions, material type, visible movement, water history, prior repairs, access details, and what is above the wall. The caus"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-tuckpointing-fix-my-retaining-wall-or-is-that-only-for-cosmetic-cracks",
+  "name": "Can tuckpointing fix my retaining wall, or is that only for cosmetic cracks?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can tuckpointing fix my retaining wall, or is that only for cosmetic cracks?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Repointing can restore deteriorated mortar joints when the wall remains stable and the underlying masonry is sound. It will not correct a leaning wall, soil pressure, failed footing, saturated backfill, or movement caused by drainage. The repair should use compatible mortar and remove damaged material to an appropriate depth without harming adjacent units. Ask whether loose blocks or stones, caps, flashing-like details, sealing, and drainage also need attention. All American Masonry’s tuckpointing, mortar matching, brick, block, and stone experience is relevant when a retaining wall combines structural masonry with visible joint deterioration.",
+        "@type": "Answer",
+        "description": "Tuckpointing can help when mortar joints are deteriorated but the wall is stable and the masonry is sound. It will not fix leaning, soil pressure, failed drainage, or base movement. The scope should check loose units, caps, compatible mortar, water management, and whether movement is still occurring."
+      }
+    }
+  ],
+  "description": "Tuckpointing can help when mortar joints are deteriorated but the wall is stable and the masonry is sound. It will not fix leaning, soil pressure, failed draina"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-much-does-retaining-wall-repair-or-rebuilding-usually-cost-when-my-budget-is",
+  "name": "How much does retaining wall repair or rebuilding usually cost when my budget is limited?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much does retaining wall repair or rebuilding usually cost when my budget is limited?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Retaining-wall pricing cannot be estimated reliably from length alone. A site-specific estimate should account for demolition, excavation, drainage, footing or base preparation, materials, reinforcement, access, disposal, and restoration of the adjacent grade. A short wall with difficult equipment access can cost more to rebuild than a longer, easily reached wall. Key factors include height, total face area, material, soil retained, surcharge loads, and whether the existing wall can remain in place. Request a written scope that separates repair, drainage, rebuilding, cleanup, and possible allowances for concealed damage. For All American Masonry, sharing photographs, approximate dimensions, material type, and the wall’s location in Reno, Sparks, or nearby Washoe County can make the initial discussion more productive.",
+        "@type": "Answer",
+        "description": "Cost depends on height, length, material, access, excavation, drainage, footing condition, and disposal—not length alone. Ask for a written scope separating repair, drainage, rebuilding, cleanup, and possible concealed conditions."
+      }
+    }
+  ],
+  "description": "Cost depends on height, length, material, access, excavation, drainage, footing condition, and disposal—not length alone. Ask for a written scope separating rep"
+}

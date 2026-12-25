@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/does-a-short-retaining-wall-need-engineering-or-special-design-if-it-holds-back",
+  "name": "Does a short retaining wall need engineering or special design if it holds back a steep slope?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Does a short retaining wall need engineering or special design if it holds back a steep slope?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A short exposed wall may still require a stronger solution if it holds back a steep slope, supports a driveway, or sits near a building. Height should be measured consistently from the relevant grades, and terraced walls should be considered as part of the site rather than isolated pieces. Additional factors include soil type, groundwater, drainage, wall length, footing conditions, and surcharge loads. Measure both the visible face and the grade behind it, and photograph the full slope rather than only the damaged section. All American Masonry can use those details to determine whether a masonry repair, rebuild, or broader retaining system assessment is appropriate.",
+        "@type": "Answer",
+        "description": "Possibly. A short wall can face substantial pressure when it supports a steep slope, driveway, structure, or saturated soil. Height, slope, soil, drainage, length, base, and added loads all matter. Measure the wall and surrounding grades, then ask for a site-specific review rather than relying on height alone."
+      }
+    }
+  ],
+  "description": "Possibly. A short wall can face substantial pressure when it supports a steep slope, driveway, structure, or saturated soil. Height, slope, soil, drainage, leng"
+}

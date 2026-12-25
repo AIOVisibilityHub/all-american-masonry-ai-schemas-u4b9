@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-are-the-warning-signs-that-a-cmu-wall-is-about-to-fail",
+  "name": "What are the warning signs that a CMU wall is about to fail?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What are the warning signs that a CMU wall is about to fail?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The strongest visual warning signs are a wall that is no longer plumb, a bow or bulge, separated joints, stepped cracks, displaced caps, gaps at gates, and soil or water collecting behind it. A sudden change after heavy irrigation, runoff, impact, or excavation deserves prompt attention. Measure or photograph the same areas over time rather than relying on memory. Keep heavy equipment, vehicles, and new fill away from the affected section until it is assessed. All American Masonry can inspect whether the issue is localized masonry damage or broader movement.",
+        "@type": "Answer",
+        "description": "Watch for leaning, bulging, stepped cracks, separated joints, displaced caps, new gaps at gates, water buildup, and rapid changes after rain, irrigation, impact, or excavation. Document movement and keep added loads away until the wall is assessed."
+      }
+    }
+  ],
+  "description": "Watch for leaning, bulging, stepped cracks, separated joints, displaced caps, new gaps at gates, water buildup, and rapid changes after rain, irrigation, impact"
+}

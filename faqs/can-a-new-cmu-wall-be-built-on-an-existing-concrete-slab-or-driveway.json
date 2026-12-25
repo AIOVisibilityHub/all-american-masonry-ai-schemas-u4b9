@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-a-new-cmu-wall-be-built-on-an-existing-concrete-slab-or-driveway",
+  "name": "Can a new CMU wall be built on an existing concrete slab or driveway?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can a new CMU wall be built on an existing concrete slab or driveway?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A block wall can sometimes be built over or near existing paving, but the result depends on whether the surface is stable, level, properly supported, and compatible with the new footing. Concrete slabs, asphalt, settlement, drainage, utilities, and access can all affect the plan. Removing or cutting paving may be necessary to reach sound soil or construct a proper base. Before approving a proposal, ask whether demolition, disposal, paving restoration, and grade transitions are included. All American Masonry can review the existing hardscape and explain how it affects a new or rebuilt wall.",
+        "@type": "Answer",
+        "description": "Sometimes, but only after checking slab stability, level, drainage, utilities, loads, and footing requirements. The project may need paving removal or cutting, plus restoration afterward, so confirm whether demolition and surface repairs are included."
+      }
+    }
+  ],
+  "description": "Sometimes, but only after checking slab stability, level, drainage, utilities, loads, and footing requirements. The project may need paving removal or cutting,"
+}

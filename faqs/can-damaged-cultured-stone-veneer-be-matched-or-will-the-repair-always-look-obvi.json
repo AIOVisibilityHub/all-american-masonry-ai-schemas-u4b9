@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-damaged-cultured-stone-veneer-be-matched-or-will-the-repair-always-look-obvi",
+  "name": "Can damaged cultured stone veneer be matched, or will the repair always look obvious?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can damaged cultured stone veneer be matched, or will the repair always look obvious?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Small repairs can be difficult to match because cultured stone colors, molds, textures, and joint finishes may change between production runs. Start by identifying the original product and keeping a loose piece, box label, invoice, or installation photo if available. Key factors include the manufacturer, profile, color blend, piece size, corner units, mortar color, sun exposure, and weathering. Do not assume a visually similar sample will blend once installed beside older veneer. Ask for a test area or sample comparison before approving a larger repair, and clarify whether the scope includes removing unstable pieces and correcting the backing. All American Masonry can assess whether spot repair, partial replacement, or a broader rework is the more practical option.",
+        "@type": "Answer",
+        "description": "A close match is possible, but exact blending depends on the original manufacturer, profile, color mix, corner pieces, mortar, and weathering. Save product information or loose pieces, and request a sample or test area before approving the repair."
+      }
+    }
+  ],
+  "description": "A close match is possible, but exact blending depends on the original manufacturer, profile, color mix, corner pieces, mortar, and weathering. Save product info"
+}

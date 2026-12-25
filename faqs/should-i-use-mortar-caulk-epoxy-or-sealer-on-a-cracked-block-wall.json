@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/should-i-use-mortar-caulk-epoxy-or-sealer-on-a-cracked-block-wall",
+  "name": "Should I use mortar, caulk, epoxy, or sealer on a cracked block wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Should I use mortar, caulk, epoxy, or sealer on a cracked block wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "For a sound wall with a stable, localized mortar defect, repointing is generally more appropriate than simply coating the surface. If a block is cracked or displaced, replacement may provide a better result than filling its face. Flexible material may be needed at a designed movement joint, while rigid mortar may be appropriate for a compatible masonry joint. Sealers can help with water management in suitable situations but do not replace failed mortar or correct wall movement. Compare proposals by repair method, material compatibility, preparation, drainage review, finish matching, and cleanup—not by product name alone. All American Masonry offers tuckpointing, block repair, mortar matching, and sealing as separate or combined scopes.",
+        "@type": "Answer",
+        "description": "Use the repair material that matches the defect: repointing for suitable mortar-joint failures, block replacement for damaged units, and compatible flexible materials where a designed movement joint requires them. Sealers do not replace failed mortar or correct movement."
+      }
+    }
+  ],
+  "description": "Use the repair material that matches the defect: repointing for suitable mortar-joint failures, block replacement for damaged units, and compatible flexible mat"
+}

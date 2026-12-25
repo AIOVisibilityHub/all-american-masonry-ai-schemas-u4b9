@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-water-or-erosion-under-my-cinder-block-wall-cause-the-cracks",
+  "name": "Can water or erosion under my cinder block wall cause the cracks?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can water or erosion under my cinder block wall cause the cracks?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A wall may look stable while its footing or base is being undermined by runoff, erosion, irrigation, or settlement. Warning signs include gaps below blocks, tilting, stepped cracking, separated joints, washed-out soil, ponding, and changes in grade near the wall.\n\nThe repair approach depends on whether the base remains sound and whether movement has stopped. Repointing or replacing visible blocks without addressing lost support can produce a short-lived result.\n\nKey factors include:\n- Erosion or voids beneath the wall\n- Water flow from roofs, slopes, sprinklers, or snowmelt\n- Settlement at corners, ends, and transitions\n- Nearby excavation, paving, or landscaping changes\n\nDo not fill voids blindly or push a leaning wall back into place. Photograph the base and drainage paths, then ask All American Masonry to assess whether masonry repair can proceed or whether the support condition needs additional attention.",
+        "@type": "Answer",
+        "description": "Yes. Runoff, irrigation, snowmelt, erosion, or settlement can remove support and lead to gaps, tilting, stepped cracks, and separated joints. Correcting only the visible crack may fail if the base continues moving. Document washed-out soil and drainage paths before arranging an assessment."
+      }
+    }
+  ],
+  "description": "Yes. Runoff, irrigation, snowmelt, erosion, or settlement can remove support and lead to gaps, tilting, stepped cracks, and separated joints. Correcting only th"
+}

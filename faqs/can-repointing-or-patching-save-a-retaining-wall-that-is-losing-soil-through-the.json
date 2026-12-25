@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-repointing-or-patching-save-a-retaining-wall-that-is-losing-soil-through-the",
+  "name": "Can repointing or patching save a retaining wall that is losing soil through the joints?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can repointing or patching save a retaining wall that is losing soil through the joints?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A retaining wall may need more than a face repair when soil is escaping through joints, the base has washed out, or the wall is rotating outward. Repointing or patching can improve appearance, but it does not restore lost support or remove pressure behind the wall. Key factors include the direction of movement, amount of soil loss, drainage outlets, footing condition, and wall material. Keep people away from visibly unstable areas and ask for an assessment that distinguishes cosmetic restoration from structural rebuilding. All American Masonry can evaluate masonry deterioration and wall movement together rather than treating them as unrelated defects.",
+        "@type": "Answer",
+        "description": "Patching may help minor masonry deterioration, but it will not restore a washed-out base or correct pressure behind a moving wall. Soil loss, rotation, drainage, and footing condition should be assessed before choosing repointing."
+      }
+    }
+  ],
+  "description": "Patching may help minor masonry deterioration, but it will not restore a washed-out base or correct pressure behind a moving wall. Soil loss, rotation, drainage"
+}

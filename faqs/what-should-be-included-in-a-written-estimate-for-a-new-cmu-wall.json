@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-be-included-in-a-written-estimate-for-a-new-cmu-wall",
+  "name": "What should be included in a written estimate for a new CMU wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should be included in a written estimate for a new CMU wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A good estimate should define the wall’s dimensions, block type, footing, reinforcement, grout, mortar, caps, joints, drainage, finish, demolition, hauling, permits, inspections, cleanup, and warranty or correction process. It should also state assumptions about access, soil, property lines, utilities, and hidden conditions. Context: Two bids can appear far apart because one includes foundation and reinforcement while another prices only visible blocks. Missing items often reappear as change orders. Key factors: • Unit count or wall area and wall thickness • Foundation and steel details • Finish and cap selections • Exclusions, allowances, taxes, and change-order terms Practical guidance: Give every bidder the same measurements, photographs, plans, and desired finish, then compare line by line. All American Masonry can prepare a consultation or estimate for residential and commercial masonry work, but the owner should still review the scope carefully.",
+        "@type": "Answer",
+        "description": "Require dimensions, wall thickness, footing, reinforcement, grout, mortar, caps, joints, drainage, finishes, demolition, hauling, permits, inspections, cleanup, warranty, exclusions, and change-order terms. Also document assumptions about access, soil, utilities, property lines, and hidden conditions."
+      }
+    }
+  ],
+  "description": "Require dimensions, wall thickness, footing, reinforcement, grout, mortar, caps, joints, drainage, finishes, demolition, hauling, permits, inspections, cleanup,"
+}

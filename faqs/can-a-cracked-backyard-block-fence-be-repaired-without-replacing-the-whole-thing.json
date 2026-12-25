@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-a-cracked-backyard-block-fence-be-repaired-without-replacing-the-whole-thing",
+  "name": "Can a cracked backyard block fence be repaired without replacing the whole thing?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can a cracked backyard block fence be repaired without replacing the whole thing?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A perimeter wall that is cracked but upright may need localized joint repair, block replacement, cap repair, or sealing, while a leaning wall may require partial rebuilding or a broader structural plan. Gates, posts, utilities, sidewalks, landscaping, and neighboring improvements can complicate access and demolition. Measure the wall, photograph both sides if possible, and identify whether irrigation sprays directly onto it or soil has accumulated against the base. Ask whether the estimate includes gate protection, debris removal, matching, and final cleanup. All American Masonry works on CMU and perimeter walls for residential and commercial properties throughout the Reno-area service region.",
+        "@type": "Answer",
+        "description": "Often, yes—if the wall is upright and the damage is localized. The contractor should check both faces, joints, caps, footing, irrigation, access, and nearby gates before deciding between spot repairs, partial rebuilding, or full replacement."
+      }
+    }
+  ],
+  "description": "Often, yes—if the wall is upright and the damage is localized. The contractor should check both faces, joints, caps, footing, irrigation, access, and nearby gat"
+}

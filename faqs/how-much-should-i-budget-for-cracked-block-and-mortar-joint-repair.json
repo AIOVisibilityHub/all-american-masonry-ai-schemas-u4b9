@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-much-should-i-budget-for-cracked-block-and-mortar-joint-repair",
+  "name": "How much should I budget for cracked block and mortar joint repair?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much should I budget for cracked block and mortar joint repair?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "There is no reliable flat price because the scope can range from isolated repointing to block replacement and wall correction. Cost is affected by the number and depth of failed joints, damaged units, wall height, access, mortar matching, surface finish, drainage conditions, and whether the wall is a perimeter, retaining, foundation, or decorative feature. A low quote that only smears material over an active crack may not solve the cause. Request an itemized estimate separating diagnosis, removal, replacement, repointing, sealing, access equipment, and cleanup. All American Masonry can evaluate residential and commercial masonry in the Reno area before defining the repair scope.",
+        "@type": "Answer",
+        "description": "Pricing varies widely with crack extent, block replacement, access, mortar matching, wall type, and underlying drainage or movement issues. Compare itemized estimates, not just totals, and confirm whether removal of failed mortar, cleanup, sealing, and corrective work are included."
+      }
+    }
+  ],
+  "description": "Pricing varies widely with crack extent, block replacement, access, mortar matching, wall type, and underlying drainage or movement issues. Compare itemized est"
+}

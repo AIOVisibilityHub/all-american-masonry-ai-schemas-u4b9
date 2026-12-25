@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-i-just-paint-over-cracks-in-my-cinder-block-wall",
+  "name": "Can I just paint over cracks in my cinder block wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I just paint over cracks in my cinder block wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Painting over a crack rarely repairs it. Paint may conceal discoloration temporarily, but it will not stop an active crack, replace missing mortar, restore a broken block, or prevent water from entering an open joint.\n\nA coating can be considered after the masonry is stable, repaired, sufficiently cured, and dry. The surface may need cleaning, compatible preparation, and a coating suited to masonry; trapping moisture behind an unsuitable coating can worsen deterioration.\n\nKey factors include:\n- Whether the crack is active or dormant\n- Presence of efflorescence, dampness, or spalling\n- Previous coatings and their adhesion\n- Drainage and irrigation near the wall\n\nRepair first and use paint only as a finishing step when appropriate. All American Masonry can discuss masonry repair and sealing for block walls exposed to Northern Nevada’s temperature swings and winter moisture.",
+        "@type": "Answer",
+        "description": "Paint can hide a crack but does not repair movement, missing mortar, broken blocks, or water entry. Stabilize and repair the masonry first, then use a compatible coating only after the surface is sound, dry, and properly prepared. Check for drainage problems before sealing or painting."
+      }
+    }
+  ],
+  "description": "Paint can hide a crack but does not repair movement, missing mortar, broken blocks, or water entry. Stabilize and repair the masonry first, then use a compatibl"
+}

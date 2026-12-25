@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-an-old-cinder-block-wall-be-repaired-without-making-the-patch-obvious",
+  "name": "Can an old cinder block wall be repaired without making the patch obvious?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can an old cinder block wall be repaired without making the patch obvious?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Old cinder block walls can often be repaired, but age changes the decision because mortar, block sizes, coatings, caps, and previous repairs may no longer match current materials. Historic or visually prominent masonry benefits from careful documentation before demolition.\n\nThe contractor should distinguish original material from later patches and avoid removing sound masonry unnecessarily. Mortar matching, face texture, color, joint profile, and compatible repair materials may matter as much as strength and appearance.\n\nKey factors include:\n- Approximate construction date and previous alterations\n- Original block dimensions, texture, and mortar color\n- Paint, stucco, veneer, or sealers on the wall\n- Evidence of settlement, water entry, or repeated patching\n\nProvide old photographs if available and identify areas that must retain their appearance. All American Masonry performs mortar matching and historic brick and stone restoration in addition to CMU repair.",
+        "@type": "Answer",
+        "description": "Often, yes, but an inconspicuous repair depends on matching block size, face texture, mortar color, joint profile, caps, and existing coatings. Photograph the wall, locate previous repairs, and provide old images if available. Removing only unsound material generally gives a better visual result than broad resurfacing."
+      }
+    }
+  ],
+  "description": "Often, yes, but an inconspicuous repair depends on matching block size, face texture, mortar color, joint profile, caps, and existing coatings. Photograph the w"
+}

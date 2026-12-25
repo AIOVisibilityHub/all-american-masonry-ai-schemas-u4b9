@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-if-my-cracked-block-wall-sits-right-on-the-property-line",
+  "name": "What if my cracked block wall sits right on the property line?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What if my cracked block wall sits right on the property line?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "If a wall is on or near a property boundary, confirm the work area, access, gates, landscaping, and any shared features before demolition or rebuilding. A contractor can assess the masonry, but the property owner should provide accurate boundary information and permission for any needed access. Do not assume a damaged shared wall can be altered from one side without coordination. Photograph both faces when possible, mark the proposed repair area, and identify irrigation or utilities close to the wall. All American Masonry can define the masonry scope clearly so the owner can resolve site-access and property questions before work begins.",
+        "@type": "Answer",
+        "description": "Confirm the work area, access rights, shared features, utilities, and landscaping before demolition or rebuilding. Provide boundary information and coordinate with affected property owners; the masonry scope should clearly identify what will be repaired and from which side."
+      }
+    }
+  ],
+  "description": "Confirm the work area, access rights, shared features, utilities, and landscaping before demolition or rebuilding. Provide boundary information and coordinate w"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-i-know-if-my-retaining-wall-needs-repair-or-a-complete-rebuild",
+  "name": "How do I know if my retaining wall needs repair or a complete rebuild?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I know if my retaining wall needs repair or a complete rebuild?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A retaining wall can sometimes be repaired when the foundation remains stable and the damage is limited to a small section, loose masonry, blocked drainage, or localized cracking. Rebuilding is more likely when the wall has a pronounced lean, widespread bulging, a failed base, repeated movement, or missing structural support. The visible damage alone does not determine the answer because water trapped behind the wall can make a sound-looking repair fail again. Key factors include wall height, length, material, access, soil conditions, drainage, and nearby driveways or structures. Ask for the cause of failure—not just the proposed surface fix—and request an explanation of what will happen behind the face. All American Masonry handles both masonry repairs and retaining-wall rebuild scopes for properties in its service area.",
+        "@type": "Answer",
+        "description": "Repair may work when the base is sound and movement is limited. A rebuild is more likely when the wall leans substantially, bulges across several sections, has a failed footing, or lacks adequate drainage and structural support."
+      }
+    }
+  ],
+  "description": "Repair may work when the base is sound and movement is limited. A rebuild is more likely when the wall leans substantially, bulges across several sections, has"
+}

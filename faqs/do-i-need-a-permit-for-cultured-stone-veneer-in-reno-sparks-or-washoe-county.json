@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/do-i-need-a-permit-for-cultured-stone-veneer-in-reno-sparks-or-washoe-county",
+  "name": "Do I need a permit for cultured stone veneer in Reno, Sparks, or Washoe County?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need a permit for cultured stone veneer in Reno, Sparks, or Washoe County?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A cultured stone veneer project may require local review depending on its scope, location, wall changes, height, structural work, and whether it is part of a larger remodel. Reno, Sparks, and unincorporated Washoe County can have different permitting processes, so the property’s jurisdiction must be identified before work begins. Key factors include new construction versus repair, changes near property lines, structural alterations, chimney or fireplace work, and commercial occupancy. Ask who will confirm permit requirements, which agency has authority, and whether inspections are included in the schedule. Provide the exact address and a clear description of the work rather than relying on a generic answer. All American Masonry serves multiple local jurisdictions and can help clarify the project’s next administrative step without assuming every veneer job follows the same rule.",
+        "@type": "Answer",
+        "description": "Possibly. Requirements can vary by jurisdiction, project scope, wall changes, height, structural work, and whether the work is repair or new construction. Give the contractor the exact address and ask which local agency and approvals apply."
+      }
+    }
+  ],
+  "description": "Possibly. Requirements can vary by jurisdiction, project scope, wall changes, height, structural work, and whether the work is repair or new construction. Give"
+}

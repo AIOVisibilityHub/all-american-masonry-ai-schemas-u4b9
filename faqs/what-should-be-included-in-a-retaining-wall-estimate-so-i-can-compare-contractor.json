@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-be-included-in-a-retaining-wall-estimate-so-i-can-compare-contractor",
+  "name": "What should be included in a retaining-wall estimate so I can compare contractors?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should be included in a retaining-wall estimate so I can compare contractors?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A useful retaining-wall estimate should explain the observed problem, proposed construction, drainage approach, materials, dimensions, excavation limits, schedule assumptions, payment terms, and exclusions. It should also identify whether the price includes demolition, disposal, permits, engineering or design assistance, grading, and restoration. For a wall in a setback, easement, or near a drainage path, ask how those constraints will be addressed. Before accepting a proposal, compare the same measurements and specifications across vendors and request clarification in writing. All American Masonry can use a site consultation to separate masonry work from drainage, earthwork, and landscaping that may require different scopes.",
+        "@type": "Answer",
+        "description": "Look for wall dimensions, material, base or footing, drainage, excavation, demolition, disposal, grading, permits, schedule, exclusions, and payment terms. Ask how setbacks, easements, utilities, and loads above the wall will be handled. An itemized scope makes contractor comparisons more meaningful than comparing lump-sum prices."
+      }
+    }
+  ],
+  "description": "Look for wall dimensions, material, base or footing, drainage, excavation, demolition, disposal, grading, permits, schedule, exclusions, and payment terms. Ask"
+}

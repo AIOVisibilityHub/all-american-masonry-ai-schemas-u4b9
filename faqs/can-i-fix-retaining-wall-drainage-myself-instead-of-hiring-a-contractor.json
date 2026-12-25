@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-i-fix-retaining-wall-drainage-myself-instead-of-hiring-a-contractor",
+  "name": "Can I fix retaining-wall drainage myself instead of hiring a contractor?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I fix retaining-wall drainage myself instead of hiring a contractor?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "You may be able to improve surface drainage yourself when the issue is minor and no excavation near the wall is needed, but structural symptoms call for professional assessment. A swale, downspout extension, or irrigation adjustment can help only when it safely sends water to an approved discharge area without eroding another property or the wall base. Never excavate behind a leaning wall or cut into its base as a first step. Document where water comes from, where it collects, and what happens after rain or irrigation. All American Masonry can help distinguish masonry repair from drainage work that may require broader site coordination.",
+        "@type": "Answer",
+        "description": "Minor surface-water changes may be manageable when they do not disturb the wall or create erosion, but a leaning, cracked, bulging, or tall wall should be assessed professionally. Do not excavate behind the wall or its base casually. First document water sources, pooling, irrigation, downspouts, and discharge conditions."
+      }
+    }
+  ],
+  "description": "Minor surface-water changes may be manageable when they do not disturb the wall or create erosion, but a leaning, cracked, bulging, or tall wall should be asses"
+}

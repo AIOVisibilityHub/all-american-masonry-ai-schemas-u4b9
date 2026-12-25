@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-i-build-a-tall-block-wall-next-to-my-driveway-or-corner-lot-in-reno",
+  "name": "Can I build a tall block wall next to my driveway or corner lot in Reno?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I build a tall block wall next to my driveway or corner lot in Reno?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A wall beside a driveway or road needs extra attention to visibility, vehicle clearance, gate swing, and impact exposure. In Reno, wall standards include location and sight-line considerations, and corner or driveway placement can affect what is allowed. Key factors include distance from the road, corner geometry, driveway width, turning movements, gate hardware, snow storage, and nearby sidewalks. Photograph the approach from both driving directions and measure where vehicles actually turn. Keep the design from creating a blind exit or narrowing the usable driveway. All American Masonry can incorporate CMU walls and masonry gate structures, but the final placement should be checked against the applicable city or county requirements before construction.",
+        "@type": "Answer",
+        "description": "Possibly, but driveway and corner locations may be affected by height, setbacks, visibility, sidewalks, gate swing, and vehicle clearance. Photograph the approach, measure turning space, and confirm the applicable Reno or county standards before construction. A wall that blocks sightlines may need redesign."
+      }
+    }
+  ],
+  "description": "Possibly, but driveway and corner locations may be affected by height, setbacks, visibility, sidewalks, gate swing, and vehicle clearance. Photograph the approa"
+}

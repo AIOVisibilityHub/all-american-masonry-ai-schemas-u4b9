@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-changes-when-a-commercial-building-needs-cultured-stone-veneer-instead-of-a",
+  "name": "What changes when a commercial building needs cultured stone veneer instead of a house?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What changes when a commercial building needs cultured stone veneer instead of a house?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Veneer on a commercial building requires the same moisture and substrate discipline as residential work, plus coordination with access, occupants, deliveries, signage, and business hours. The correct scope may also depend on wall height, facade transitions, public-facing areas, and the project’s review process. Key planning items include phasing, pedestrian protection, staging, material storage, cleanup, tenant communication, and after-hours restrictions. Provide drawings or photos, dimensions, access limitations, and the desired completion window before requesting an estimate. Ask how unexpected backing repairs will be documented so the schedule and budget remain understandable. All American Masonry serves commercial properties as well as homes across Reno, Sparks, and Washoe County.",
+        "@type": "Answer",
+        "description": "Commercial veneer work adds coordination for access, occupants, staging, signage, deliveries, cleanup, wall height, and phased scheduling. Share drawings, photos, access limits, and business-hour restrictions early, and require written procedures for concealed repairs."
+      }
+    }
+  ],
+  "description": "Commercial veneer work adds coordination for access, occupants, staging, signage, deliveries, cleanup, wall height, and phased scheduling. Share drawings, photo"
+}

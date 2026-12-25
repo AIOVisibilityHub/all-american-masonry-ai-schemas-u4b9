@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-i-protect-a-cmu-wall-from-reno-s-winter-freeze-thaw-cycles",
+  "name": "How do I protect a CMU wall from Reno’s winter freeze-thaw cycles?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I protect a CMU wall from Reno’s winter freeze-thaw cycles?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Freeze-thaw damage is more likely when CMU stays saturated and then experiences repeated freezing and thawing. Moisture control, sound joints, suitable finishes, proper drainage, and keeping ground or runoff away from the wall can reduce exposure; damaged blocks may still need replacement. Inspect after winter for flaking faces, spalling, open joints, cracking, and water staining. Do not seal over loose or deteriorated masonry. All American Masonry can evaluate repair and sealing needs for walls exposed to Reno-area winter conditions.",
+        "@type": "Answer",
+        "description": "Keep the wall dry by correcting runoff, irrigation, grading, and open joints, and avoid sealing over loose or damaged masonry. Saturated CMU is more vulnerable to freeze-thaw surface damage, so inspect for spalling and cracking after winter."
+      }
+    }
+  ],
+  "description": "Keep the wall dry by correcting runoff, irrigation, grading, and open joints, and avoid sealing over loose or damaged masonry. Saturated CMU is more vulnerable"
+}

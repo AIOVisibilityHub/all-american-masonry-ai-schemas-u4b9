@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/where-should-water-from-behind-my-retaining-wall-go",
+  "name": "Where should water from behind my retaining wall go?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Where should water from behind my retaining wall go?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Retaining-wall drainage should move water away from the wall without creating erosion, flooding, or a new problem downhill. Depending on the site, the solution may involve surface grading, an interceptor swale, free-draining backfill, a perforated collection pipe, outlets, downspout changes, or erosion protection. Washoe County materials call for drainage facilities to carry water to an acceptable drainage way and identify interceptor swales above certain retaining walls and cut slopes. Do not discharge concentrated flow onto a neighbor’s property, a footing, or an unprotected slope. Show the contractor roof runoff, irrigation lines, low points, and the intended discharge area before finalizing the scope.",
+        "@type": "Answer",
+        "description": "Water should be collected and discharged to an approved, stable drainage area without eroding the wall base, slope, street, or neighboring property. Solutions may include grading, interceptor swales, free-draining backfill, collection pipe, outlets, and erosion protection. Identify roof runoff, irrigation, low points, and the proposed discharge route first."
+      }
+    }
+  ],
+  "description": "Water should be collected and discharged to an approved, stable drainage area without eroding the wall base, slope, street, or neighboring property. Solutions m"
+}

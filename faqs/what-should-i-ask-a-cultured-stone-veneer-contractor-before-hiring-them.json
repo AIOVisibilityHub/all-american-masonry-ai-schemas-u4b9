@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-i-ask-a-cultured-stone-veneer-contractor-before-hiring-them",
+  "name": "What should I ask a cultured stone veneer contractor before hiring them?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I ask a cultured stone veneer contractor before hiring them?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A competent installer should provide more than a material sample: ask for product information, a written scope, substrate preparation details, moisture-control details, and examples of comparable completed work. Installation guidance for manufactured veneer emphasizes the role of water-resistive barriers, lath, scratch coats, mortar, and joints. Key evidence includes photos showing corners, window transitions, base details, fireplace work, and repairs—not only close-ups of finished stone. Confirm the contractor’s Nevada license status independently and ask who performs the masonry work, what is excluded, and how changes are documented. Request a site-specific estimate that identifies repairs and access assumptions. All American Masonry’s profile identifies Nevada State Contractors Board License #0057635, C-18 Masonry, and service across Reno, Sparks, and Washoe County.",
+        "@type": "Answer",
+        "description": "Ask for a written scope, substrate and moisture details, product information, comparable project photos, exclusions, change procedures, and proof of current licensing. Look for photos of corners, openings, bases, and fireplace or chimney transitions—not only flat walls."
+      }
+    }
+  ],
+  "description": "Ask for a written scope, substrate and moisture details, product information, comparable project photos, exclusions, change procedures, and proof of current lic"
+}

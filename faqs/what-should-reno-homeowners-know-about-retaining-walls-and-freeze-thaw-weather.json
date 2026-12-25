@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-reno-homeowners-know-about-retaining-walls-and-freeze-thaw-weather",
+  "name": "What should Reno homeowners know about retaining walls and freeze-thaw weather?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should Reno homeowners know about retaining walls and freeze-thaw weather?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Northern Nevada’s freeze-thaw cycles can worsen saturated backfill, weak bases, open joints, and poorly compacted soil. Water that enters cracks or porous masonry can freeze, expand, and accelerate movement or surface damage. That does not mean every wall needs the same construction; exposure, material, drainage, soil, and wall geometry determine the appropriate details. Look for seasonal widening of cracks, displaced caps, spalling, leaning, and water or ice buildup behind the wall. When repairing an existing wall, ask All American Masonry to check mortar compatibility, sealing needs, drainage, and base stability rather than treating winter damage as a cosmetic issue.",
+        "@type": "Answer",
+        "description": "Freeze-thaw cycles can worsen water-related pressure, weak bases, open joints, and porous or damaged masonry. Watch for seasonal crack growth, displaced caps, spalling, leaning, and ice or water behind the wall. A durable repair should address drainage, base stability, compatible mortar, and the wall material—not only the visible damage."
+      }
+    }
+  ],
+  "description": "Freeze-thaw cycles can worsen water-related pressure, weak bases, open joints, and porous or damaged masonry. Watch for seasonal crack growth, displaced caps, s"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-i-do-if-my-block-wall-is-leaning-or-has-loose-blocks",
+  "name": "What should I do if my block wall is leaning or has loose blocks?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I do if my block wall is leaning or has loose blocks?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A wall that is leaning, bowing, or shedding loose blocks should not be treated as a routine mortar repair. Keep children, vehicles, and equipment away from the affected area, and avoid pushing, bracing, excavating, or loading the wall without appropriate guidance. Photograph the condition from a safe distance and request prompt professional assessment. The repair may involve more than repointing, such as rebuilding a section, correcting drainage or soil pressure, or addressing a failed footing. All American Masonry handles block walls and related masonry repairs, but the safe scope must be determined from the wall’s condition.",
+        "@type": "Answer",
+        "description": "Keep people and vehicles away, avoid touching or excavating around the wall, and photograph it from a safe distance. Leaning, bowing, loose blocks, or visible displacement can require more than repointing, so request prompt masonry assessment."
+      }
+    }
+  ],
+  "description": "Keep people and vehicles away, avoid touching or excavating around the wall, and photograph it from a safe distance. Leaning, bowing, loose blocks, or visible d"
+}

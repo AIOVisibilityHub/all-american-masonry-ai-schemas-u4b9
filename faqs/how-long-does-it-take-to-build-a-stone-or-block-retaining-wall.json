@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-long-does-it-take-to-build-a-stone-or-block-retaining-wall",
+  "name": "How long does it take to build a stone or block retaining wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does it take to build a stone or block retaining wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The construction time depends on wall size, demolition, excavation, access, material, drainage, weather, and any required review or design work. All American Masonry can provide a project-specific sequence after seeing the site rather than promising a fixed duration from a photograph. Context: Work may include layout, excavation, base preparation, drainage, reinforcement, masonry placement, caps, backfill, grading, and cleanup. Each stage can be affected by hard ground, buried obstructions, limited access, rain, freezing temperatures, and material availability. Key factors: total wall area; number of corners and steps; replacement versus new construction; equipment access; inspection or approval milestones. Practical guidance: Ask what must happen before masonry begins and which events could pause the work. Remove movable items and identify utility, irrigation, and drainage lines before the start date. A clear sequence helps coordinate landscaping, fencing, and driveway work.",
+        "@type": "Answer",
+        "description": "Timing depends on wall size, demolition, excavation, access, drainage, material, weather, and any required approvals. The work may include base preparation, drainage, reinforcement, masonry, caps, backfill, grading, and cleanup. All American Masonry can outline the sequence and likely schedule after reviewing the property."
+      }
+    }
+  ],
+  "description": "Timing depends on wall size, demolition, excavation, access, drainage, material, weather, and any required approvals. The work may include base preparation, dra"
+}

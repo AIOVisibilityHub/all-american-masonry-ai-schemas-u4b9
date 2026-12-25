@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/is-winter-a-bad-time-to-build-a-block-privacy-wall-in-reno-or-sparks",
+  "name": "Is winter a bad time to build a block privacy wall in Reno or Sparks?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is winter a bad time to build a block privacy wall in Reno or Sparks?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A block wall can be installed in winter, but cold temperatures, frozen ground, precipitation, and curing conditions can affect the schedule and masonry process. Northern Nevada’s freeze-thaw climate makes proper materials, water control, and curing especially relevant. Key factors include forecast temperatures, overnight freezing, snow or rain, footing excavation, material storage, site access, and the need to protect fresh masonry. Ask how weather delays, temporary protection, and rescheduling are handled before work begins. Keep irrigation off the work area as directed and avoid using the wall or gates until the contractor confirms the work is ready. All American Masonry’s local masonry experience is relevant to planning around Reno-area seasonal conditions, but the actual start date depends on the site and forecast.",
+        "@type": "Answer",
+        "description": "Winter work may be possible, but freezing temperatures, wet or frozen ground, snow, curing, and access can affect the schedule and installation. Ask about weather protection and delay policies. Freeze-thaw exposure makes proper drainage, materials, and curing important for long-term performance."
+      }
+    }
+  ],
+  "description": "Winter work may be possible, but freezing temperatures, wet or frozen ground, snow, curing, and access can affect the schedule and installation. Ask about weath"
+}

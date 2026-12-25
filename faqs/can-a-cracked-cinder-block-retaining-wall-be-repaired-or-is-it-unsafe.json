@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-a-cracked-cinder-block-retaining-wall-be-repaired-or-is-it-unsafe",
+  "name": "Can a cracked cinder block retaining wall be repaired, or is it unsafe?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can a cracked cinder block retaining wall be repaired, or is it unsafe?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A retaining wall requires more than a cosmetic crack repair because soil and water behind it can create substantial pressure. Repairing the face without addressing drainage, footing movement, reinforcement, or wall geometry may allow the same failure to return.\n\nA professional should assess whether the wall is leaning, bulging, sliding, cracking horizontally, or showing displaced courses. Depending on the extent, the solution may include localized masonry work, rebuilding, drainage improvements, or evaluation by an appropriate design professional.\n\nKey factors include:\n- Wall height and amount of retained soil\n- Drainage, saturated ground, and runoff\n- Leaning, bulging, settlement, or displaced caps\n- Loads such as vehicles, structures, or stored materials nearby\n\nKeep people and heavy equipment away from visibly unstable areas. All American Masonry handles masonry repair and retaining-wall work and can explain when the observed condition exceeds a simple patch.",
+        "@type": "Answer",
+        "description": "A retaining wall needs an assessment of soil pressure, drainage, footing, wall movement, and nearby loads—not just crack filling. Leaning, bulging, horizontal cracking, or displaced courses may require rebuilding or further technical evaluation. Keep people away from visibly unstable areas until the condition is reviewed."
+      }
+    }
+  ],
+  "description": "A retaining wall needs an assessment of soil pressure, drainage, footing, wall movement, and nearby loads—not just crack filling. Leaning, bulging, horizontal c"
+}

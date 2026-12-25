@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-if-there-are-irrigation-lines-or-utilities-where-i-want-the-block-wall",
+  "name": "What if there are irrigation lines or utilities where I want the block wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What if there are irrigation lines or utilities where I want the block wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A block wall should not be installed over an unverified irrigation line, gas line, electrical conduit, or drainage route. Excavation can damage buried services, and relocating them after footings are placed can add cost and delay. Key factors include utility markings, landscape lighting, irrigation sleeves, septic or private drainage, old footing remnants, and access for equipment. Mark visible valves, cleanouts, meters, and drainage outlets before the site visit, and disclose any additions or past repairs that are not shown on plans. Have utility locations confirmed through the appropriate local process before digging. All American Masonry can then plan excavation and wall placement around known conflicts instead of discovering them after demolition or concrete work begins.",
+        "@type": "Answer",
+        "description": "Identify and confirm buried utilities, irrigation, drainage, meters, cleanouts, and old footings before excavation. Mark visible components and disclose past additions or repairs. The wall line, footing depth, or irrigation layout may need adjustment, and resolving conflicts early is usually less disruptive."
+      }
+    }
+  ],
+  "description": "Identify and confirm buried utilities, irrigation, drainage, meters, cleanouts, and old footings before excavation. Mark visible components and disclose past ad"
+}

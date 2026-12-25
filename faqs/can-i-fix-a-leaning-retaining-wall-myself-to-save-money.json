@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-i-fix-a-leaning-retaining-wall-myself-to-save-money",
+  "name": "Can I fix a leaning retaining wall myself to save money?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can I fix a leaning retaining wall myself to save money?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "DIY work is most appropriate for minor surface cleanup or documenting conditions, not for excavating beside a leaning or tall retaining wall. Removing soil can reduce support suddenly, and adding blocks or concrete without correcting drainage and the base may hide a worsening failure. Key factors include wall height, movement, nearby utilities, access, soil stability, and the consequence of a collapse. Keep children and equipment away, avoid altering drainage, and obtain a professional assessment before dismantling anything. All American Masonry can help determine whether the condition is a limited masonry repair or requires coordinated rebuilding.",
+        "@type": "Answer",
+        "description": "DIY work can be unsafe when a wall is leaning, tall, or retaining a slope. Do not excavate or dismantle it before evaluation; surface repairs may fail if drainage, footing, or soil pressure remain unresolved."
+      }
+    }
+  ],
+  "description": "DIY work can be unsafe when a wall is leaning, tall, or retaining a slope. Do not excavate or dismantle it before evaluation; surface repairs may fail if draina"
+}

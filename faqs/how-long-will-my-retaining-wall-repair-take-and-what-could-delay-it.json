@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-long-will-my-retaining-wall-repair-take-and-what-could-delay-it",
+  "name": "How long will my retaining wall repair take, and what could delay it?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long will my retaining wall repair take, and what could delay it?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A retaining-wall project may take from a short repair visit to several weeks for demolition, excavation, drainage work, rebuilding, and site restoration. Weather, material availability, access, hidden footing problems, and any required design or review can extend the schedule. The physical masonry work is only one part of the process. Key factors include wall size, whether the property is occupied, equipment access, soil stability, and the season in Northern Nevada. Before scheduling, ask what must happen first, how the exposed soil will be protected, and what conditions could pause work. All American Masonry’s consultation process can help identify whether the scope is a repair or a rebuild before a start date is discussed.",
+        "@type": "Answer",
+        "description": "A small repair may be brief, while a rebuild can require demolition, excavation, drainage, masonry, and restoration over a longer schedule. Access, weather, concealed damage, materials, and required project review can affect timing."
+      }
+    }
+  ],
+  "description": "A small repair may be brief, while a rebuild can require demolition, excavation, drainage, masonry, and restoration over a longer schedule. Access, weather, con"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-much-does-block-wall-repair-cost-if-i-only-have-a-few-cracked-blocks",
+  "name": "How much does block wall repair cost if I only have a few cracked blocks?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How much does block wall repair cost if I only have a few cracked blocks?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The cost cannot be determined reliably from a crack photo alone because the scope may range from repointing a few joints to replacing blocks, correcting drainage, rebuilding a section, or stabilizing a retaining wall. Wall length, height, access, reinforcement, finish matching, demolition, disposal, and the cause of movement all affect the estimate. Ask for the repair area, preparation work, drainage assumptions, materials, cleanup, and exclusions to be listed separately. Provide measurements, photos, wall age if known, and any history of prior repairs or water problems. All American Masonry offers consultations and estimates for residential and commercial masonry projects in its Northern Nevada service area.",
+        "@type": "Answer",
+        "description": "A few cracked blocks may cost far less than rebuilding a moving or water-loaded wall, but no reliable price can be given without seeing access, damage depth, drainage, and matching requirements. Request a written scope separating masonry repair, demolition, drainage, disposal, and finish work."
+      }
+    }
+  ],
+  "description": "A few cracked blocks may cost far less than rebuilding a moving or water-loaded wall, but no reliable price can be given without seeing access, damage depth, dr"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-an-old-brick-or-stone-retaining-wall-be-rebuilt-so-the-new-section-matches",
+  "name": "Can an old brick or stone retaining wall be rebuilt so the new section matches?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can an old brick or stone retaining wall be rebuilt so the new section matches?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Matching an existing brick, block, or stone wall may be possible, but an exact match is not guaranteed when the original material is discontinued, weathered, or installed with a different mortar. A good match considers color, size, texture, joint profile, and how new work will meet the old section. Key factors include the wall’s age, exposure, available replacement material, and whether repointing or partial rebuilding is appropriate. Keep sample pieces or photographs if available, and ask to approve a material sample before a larger rebuild. All American Masonry’s masonry experience includes brick, CMU block, natural stone, and veneer work, so material compatibility can be addressed during planning.",
+        "@type": "Answer",
+        "description": "Often, a close match is possible, but exact color and texture may be difficult with aged or discontinued materials. Compare samples and discuss joint style, mortar, section boundaries, and whether partial rebuilding will look consistent."
+      }
+    }
+  ],
+  "description": "Often, a close match is possible, but exact color and texture may be difficult with aged or discontinued materials. Compare samples and discuss joint style, mor"
+}

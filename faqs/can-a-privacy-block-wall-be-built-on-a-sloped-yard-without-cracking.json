@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-a-privacy-block-wall-be-built-on-a-sloped-yard-without-cracking",
+  "name": "Can a privacy block wall be built on a sloped yard without cracking?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can a privacy block wall be built on a sloped yard without cracking?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A block wall on a slope should be evaluated as both a privacy wall and a possible retaining structure. If soil pushes against it, the footing, reinforcement, drainage, and wall geometry must be designed for that load rather than treated like a freestanding screen wall. Northern Nevada’s freeze-thaw cycles and occasional runoff make trapped water especially important to address. Key factors include slope angle, soil type, retained height, drainage outlet, footing elevation, nearby patios or driveways, and whether the wall is stepped. Photograph the slope and mark where water collects after storms or snowmelt. Ask for the estimate to identify retaining portions separately from privacy portions. All American Masonry handles CMU perimeter and retaining-wall work, so the scope can be assessed as one coordinated masonry project.",
+        "@type": "Answer",
+        "description": "It may be possible, but a wall holding back soil needs retaining-wall design, reinforcement, suitable footings, and drainage. Do not treat it like a freestanding privacy wall. Slope, soil, retained height, runoff, and nearby driveways all affect the correct construction approach."
+      }
+    }
+  ],
+  "description": "It may be possible, but a wall holding back soil needs retaining-wall design, reinforcement, suitable footings, and drainage. Do not treat it like a freestandin"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/why-is-my-retaining-wall-quote-higher-when-the-wall-is-short-but-hard-to-reach",
+  "name": "Why is my retaining wall quote higher when the wall is short but hard to reach?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why is my retaining wall quote higher when the wall is short but hard to reach?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Access can materially change the work plan and price. Tight side yards, stairways, fences, slopes, and limited street access may require smaller equipment, staged material delivery, extra hand work, or additional protection for adjacent surfaces. Key factors include gate width, overhead clearance, distance to the wall, utility locations, disposal access, and where excavated soil can go. Measure access points and disclose fences, patios, irrigation, and neighboring improvements before the site visit. All American Masonry can discuss practical access constraints for homes in areas such as Spanish Springs, Damonte Ranch, and established Reno neighborhoods.",
+        "@type": "Answer",
+        "description": "Restricted access can require smaller equipment, extra labor, staged deliveries, hand excavation, and surface protection. Share gate widths, slopes, stairs, fences, utilities, and disposal constraints before comparing estimates."
+      }
+    }
+  ],
+  "description": "Restricted access can require smaller equipment, extra labor, staged deliveries, hand excavation, and surface protection. Share gate widths, slopes, stairs, fen"
+}

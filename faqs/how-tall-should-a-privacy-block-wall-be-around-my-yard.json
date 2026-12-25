@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-tall-should-a-privacy-block-wall-be-around-my-yard",
+  "name": "How tall should a privacy block wall be around my yard?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How tall should a privacy block wall be around my yard?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A wall can be built for privacy without making the yard feel closed in by varying height, adding openings where appropriate, stepping with the grade, or combining masonry with landscaping. The right balance depends on the sightlines you need to block and where light, views, and access must remain. Key factors include neighboring windows, patio use, prevailing views, gate placement, planting irrigation, front-yard visibility, and the wall’s appearance from both sides. Mark the lowest height that blocks the unwanted view before committing to a taller structure. Check whether a mixed wall-and-fence design changes permit or HOA review requirements. All American Masonry can combine CMU work with brick or stone veneer and related outdoor masonry, allowing privacy goals to be addressed without automatically using one uniform height everywhere.",
+        "@type": "Answer",
+        "description": "Use the minimum height that blocks the specific sightlines you need while preserving light, access, and an appropriate street appearance. Measure views from windows, patios, and neighboring areas, then account for grade, gates, landscaping, zoning, and HOA rules. Height also affects footings, cost, and appearance."
+      }
+    }
+  ],
+  "description": "Use the minimum height that blocks the specific sightlines you need while preserving light, access, and an appropriate street appearance. Measure views from win"
+}

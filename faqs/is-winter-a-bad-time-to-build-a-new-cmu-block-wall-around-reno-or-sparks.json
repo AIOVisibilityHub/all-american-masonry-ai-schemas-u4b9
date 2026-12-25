@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/is-winter-a-bad-time-to-build-a-new-cmu-block-wall-around-reno-or-sparks",
+  "name": "Is winter a bad time to build a new CMU block wall around Reno or Sparks?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is winter a bad time to build a new CMU block wall around Reno or Sparks?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A wall may be possible during colder months, but masonry work should be scheduled and protected according to actual temperature, moisture, wind, and curing conditions. Mortar, grout, footing concrete, and coatings can require different handling, and frost or freezing exposure can affect fresh work. Context: Northern Nevada weather can change quickly, so a winter plan should address material protection, temporary covers, heating if appropriate, and whether work pauses during unsuitable conditions. Rushing to meet a date can create more risk than delaying a placement. Key factors: • Forecast during masonry and curing • Protection from freezing, rain, and wind • Material storage and site access • Concrete, grout, mortar, and coating requirements Practical guidance: Ask how weather delays will be handled and what protection is included in the estimate. All American Masonry’s local experience in Reno-area conditions is relevant, but the final schedule should reflect the forecast and the wall’s specific materials.",
+        "@type": "Answer",
+        "description": "Winter construction may be feasible, but temperature, wind, moisture, curing, material protection, and site access must be managed. Ask how the contractor will protect fresh work, when work will pause, and how weather delays affect the schedule rather than forcing masonry into unsuitable conditions."
+      }
+    }
+  ],
+  "description": "Winter construction may be feasible, but temperature, wind, moisture, curing, material protection, and site access must be managed. Ask how the contractor will"
+}

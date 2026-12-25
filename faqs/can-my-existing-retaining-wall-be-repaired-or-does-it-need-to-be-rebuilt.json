@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-my-existing-retaining-wall-be-repaired-or-does-it-need-to-be-rebuilt",
+  "name": "Can my existing retaining wall be repaired, or does it need to be rebuilt?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can my existing retaining wall be repaired, or does it need to be rebuilt?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A repaired wall can be appropriate when the failure is localized and the foundation, alignment, drainage, and remaining masonry are sound. Replacement or rebuilding is more sensible when the wall has widespread leaning, bulging, settlement, failed base work, recurring water pressure, or extensive displaced material. Context: Repointing or replacing a few units cannot correct a wall that is moving because of inadequate support or trapped water. All American Masonry handles masonry repair and rebuilding, allowing the decision to be based on observed conditions. Key factors: extent and direction of movement; condition of joints and units; drainage performance; wall height and loads; access to the back of the wall. Practical guidance: Request a written explanation of what will be removed, what will remain, and how the underlying cause will be addressed. Ask whether temporary support or staged excavation is needed. A lower initial repair cost is not good value if the same failure mechanism remains.",
+        "@type": "Answer",
+        "description": "Localized damage may be repairable when the base, alignment, drainage, and surrounding masonry remain sound. Widespread leaning, bulging, settlement, or trapped water often points toward rebuilding. Ask All American Masonry to identify the failure cause, not just replace visible stones or patch cracks."
+      }
+    }
+  ],
+  "description": "Localized damage may be repairable when the base, alignment, drainage, and surrounding masonry remain sound. Widespread leaning, bulging, settlement, or trapped"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/do-i-need-approval-to-repair-or-rebuild-a-cinder-block-wall-in-reno-or-sparks",
+  "name": "Do I need approval to repair or rebuild a cinder block wall in Reno or Sparks?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need approval to repair or rebuild a cinder block wall in Reno or Sparks?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Cinder block wall repair may require local approval depending on the project’s scope, wall function, property conditions, and applicable requirements. A minor maintenance repair is not necessarily treated the same as rebuilding, altering height, replacing a retaining wall, or changing a structural element.\n\nThe safest approach is to describe the actual work to the relevant local permitting office or qualified contractor before starting. Keep any existing property drawings, prior approvals, wall dimensions, photos, and repair description available.\n\nKey factors include:\n- Whether the wall is retaining soil or supporting loads\n- Changes to height, footprint, drainage, or reinforcement\n- Property location within Reno, Sparks, or unincorporated Washoe County\n- Whether the work is repair, replacement, or new construction\n\nDo not assume a patch and a full rebuild have identical requirements. All American Masonry can help define the masonry scope and identify questions to raise with the applicable local authority.",
+        "@type": "Answer",
+        "description": "Requirements can differ for minor maintenance, rebuilding, retaining walls, height changes, and structural alterations. Confirm the scope with the applicable local authority before work begins, especially in Reno, Sparks, or unincorporated Washoe County. Have wall dimensions, photos, purpose, and a written repair description ready."
+      }
+    }
+  ],
+  "description": "Requirements can differ for minor maintenance, rebuilding, retaining walls, height changes, and structural alterations. Confirm the scope with the applicable lo"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/do-i-need-to-replace-the-cap-on-my-block-wall-or-can-it-just-be-sealed",
+  "name": "Do I need to replace the cap on my block wall, or can it just be sealed?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need to replace the cap on my block wall, or can it just be sealed?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A damaged cap can allow water to enter the wall and accelerate mortar or block deterioration, but replacing the cap alone may not solve movement or drainage problems below it. The repair should check cap joints, slope, overhang, loose units, wall alignment, and water paths. Preserve matching samples or photographs if the existing cap is unusual, especially on an older Reno property. Ask whether the scope includes resetting sound caps, replacing broken units, sealing joints, and protecting the wall from runoff. All American Masonry works with block, brick, natural stone, and cultured stone, which can help when a cap must coordinate with an existing masonry finish.",
+        "@type": "Answer",
+        "description": "Sealing may work for intact, stable caps, but loose, cracked, poorly sloped, or water-shedding caps may need resetting or replacement. The wall below should also be checked for moisture damage, movement, and compatible cap materials."
+      }
+    }
+  ],
+  "description": "Sealing may work for intact, stable caps, but loose, cracked, poorly sloped, or water-shedding caps may need resetting or replacement. The wall below should als"
+}

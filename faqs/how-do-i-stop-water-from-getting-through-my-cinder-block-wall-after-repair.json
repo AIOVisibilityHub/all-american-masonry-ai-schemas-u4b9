@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-i-stop-water-from-getting-through-my-cinder-block-wall-after-repair",
+  "name": "How do I stop water from getting through my cinder block wall after repair?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I stop water from getting through my cinder block wall after repair?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Water should be addressed before finalizing a block-wall repair. Moisture may enter through open joints, cracked blocks, porous masonry, poor caps, grading, irrigation, or pressure against the wall, and repeated wetting can contribute to deterioration during freezing conditions.\n\nThe repair may involve repointing, replacing damaged units, improving drainage, correcting runoff, repairing caps, or applying a suitable masonry treatment after the wall is sound. A waterproof coating alone may fail if water continues to collect behind the wall.\n\nKey factors include:\n- Downspouts, sprinklers, and grade near the wall\n- Damp interiors, staining, efflorescence, or frost damage\n- Retained soil and absence of drainage relief\n- Condition of caps, joints, and wall penetrations\n\nPhotograph wet areas after rain or irrigation and identify where water flows. All American Masonry can include masonry repair and sealing considerations when evaluating a block wall in Reno, Sparks, or Washoe County.",
+        "@type": "Answer",
+        "description": "Find and correct the water source before sealing the wall. Check downspouts, irrigation, grading, open joints, damaged caps, and soil pressure. Repair cracked masonry, allow it to cure, and then choose a compatible masonry treatment if appropriate; coating alone will not solve ongoing drainage problems."
+      }
+    }
+  ],
+  "description": "Find and correct the water source before sealing the wall. Check downspouts, irrigation, grading, open joints, damaged caps, and soil pressure. Repair cracked m"
+}

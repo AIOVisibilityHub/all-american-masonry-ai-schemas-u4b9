@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/will-reno-s-freezing-weather-make-my-block-wall-crack-again-after-repair",
+  "name": "Will Reno’s freezing weather make my block wall crack again after repair?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Will Reno’s freezing weather make my block wall crack again after repair?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Freeze-thaw exposure can worsen moisture-related cracking, spalling, and mortar loss, especially when water enters open joints or damaged block. Repair should remove unsound material, use compatible masonry materials, and reduce water absorption without trapping moisture where a breathable treatment is more appropriate. The right timing also depends on weather and whether mortar or sealants can cure properly. Before requesting an estimate, note exposed faces, missing caps, failing joints, and damage near the ground line. All American Masonry serves Northern Nevada properties where seasonal temperature swings make material compatibility, water control, and durable mortar matching relevant to the repair.",
+        "@type": "Answer",
+        "description": "Freeze-thaw cycles can worsen moisture-related block and mortar damage. A durable repair should address water entry, replace unsound material with compatible masonry products, and be scheduled when weather allows proper curing."
+      }
+    }
+  ],
+  "description": "Freeze-thaw cycles can worsen moisture-related block and mortar damage. A durable repair should address water entry, replace unsound material with compatible ma"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-information-should-i-send-before-asking-for-a-brick-accent-wall-estimate",
+  "name": "What information should I send before asking for a brick accent wall estimate?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What information should I send before asking for a brick accent wall estimate?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "You can request a brick accent wall estimate without finalizing every design choice, but better information produces a more useful scope. At minimum, provide location, approximate dimensions, photos, desired appearance, and whether the wall is interior, exterior, or near heat.\\n\\n**Context:** Product selection, access, corners, openings, existing damage, and nearby plumbing or electrical work can change preparation and labor. A contractor may need to inspect the site before confirming feasibility or price.\\n\\n**Key factors:**\\n- Wall measurements and ceiling height\\n- Brick, thin brick, stone-like alternative, or panel preference\\n- Existing cracks, moisture, paint, or texture\\n- Access, demolition, trim, outlets, and appliance locations\\n\\n**Practical guidance:** Include close and wide photos, a rough sketch, and any product links or samples you like. For All American Masonry, consultations and estimates can be requested during business hours, Monday through Saturday, 7:00 AM to 5:00 PM.\\n\\nClear project information helps the masonry contractor identify the right next step before materials are ordered.",
+        "@type": "Answer",
+        "description": "Send the wall’s location, approximate width and height, wide and close photos, desired brick style, and whether it is near water, a cooktop, or a fireplace. Mention cracks, moisture, outlets, trim, access, demolition, and any product samples."
+      }
+    }
+  ],
+  "description": "Send the wall’s location, approximate width and height, wide and close photos, desired brick style, and whether it is near water, a cooktop, or a fireplace. Men"
+}

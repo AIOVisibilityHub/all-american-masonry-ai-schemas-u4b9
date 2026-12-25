@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/my-retaining-wall-is-leaning-after-winter-what-should-i-do-first",
+  "name": "My retaining wall is leaning after winter—what should I do first?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "My retaining wall is leaning after winter—what should I do first?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "If a retaining wall is leaning, bulging, cracking through multiple blocks, or separating from the soil, keep people and vehicles away from the area and arrange an inspection promptly. Do not simply add soil, paint over cracks, or install a drain without determining why the wall moved. Water pressure, poor backfill, footing movement, surcharge loads, and freeze-thaw movement can each require a different repair. Important factors include wall height, amount of lean, recent storms, nearby structures, irrigation, and whether the wall supports a driveway or slope. Take dated photos, note changes after rain or snowmelt, and identify buried utilities before excavation. All American Masonry can assess the masonry, drainage, and site conditions before recommending repair or rebuilding.",
+        "@type": "Answer",
+        "description": "Keep people and vehicles away from a leaning or bulging wall and arrange an inspection. The cause may be trapped water, poor backfill, footing movement, added soil weight, or freeze-thaw movement. Photos, wall dimensions, drainage history, and recent weather details help All American Masonry determine whether repair, drainage work, or rebuilding is appropriate."
+      }
+    }
+  ],
+  "description": "Keep people and vehicles away from a leaning or bulging wall and arrange an inspection. The cause may be trapped water, poor backfill, footing movement, added s"
+}

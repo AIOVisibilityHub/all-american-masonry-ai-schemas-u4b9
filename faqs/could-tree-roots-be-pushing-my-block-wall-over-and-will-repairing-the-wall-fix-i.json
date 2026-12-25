@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/could-tree-roots-be-pushing-my-block-wall-over-and-will-repairing-the-wall-fix-i",
+  "name": "Could tree roots be pushing my block wall over, and will repairing the wall fix it?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Could tree roots be pushing my block wall over, and will repairing the wall fix it?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Trees and roots can contribute to wall movement, but removing a tree or root does not automatically repair the masonry and may create new soil or stability issues. The assessment should consider root location, wall footing, slope, irrigation, drainage, and whether the wall is actually moving. Do not cut major roots or excavate against the wall without understanding the likely effect. Photograph the tree, cracks, base of the wall, and any recent landscaping changes. All American Masonry can evaluate the masonry condition and explain what repair work may remain necessary after landscape-related causes are addressed.",
+        "@type": "Answer",
+        "description": "Roots may contribute to movement, but masonry repair alone may not resolve the cause. The wall, footing, slope, irrigation, drainage, and root location should be reviewed before cutting roots, removing soil, or rebuilding."
+      }
+    }
+  ],
+  "description": "Roots may contribute to movement, but masonry repair alone may not resolve the cause. The wall, footing, slope, irrigation, drainage, and root location should b"
+}

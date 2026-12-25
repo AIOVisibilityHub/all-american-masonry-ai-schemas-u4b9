@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/is-there-a-best-time-of-year-to-repair-or-build-a-retaining-wall-in-reno",
+  "name": "Is there a best time of year to repair or build a retaining wall in Reno?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Is there a best time of year to repair or build a retaining wall in Reno?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A retaining wall can often be repaired during cooler or warmer months, but the practical window depends on access, precipitation, ground conditions, mortar or concrete requirements, material availability, and the urgency of movement. Snowmelt and wet soil can reveal drainage problems but may complicate excavation. Hot, dry weather can affect dust, curing, and irrigation coordination. Plan ahead before seasonal landscaping, and do not delay an actively failing wall simply to wait for an ideal month. When contacting All American Masonry, mention recent weather, irrigation schedules, access restrictions, and any planned paving or planting.",
+        "@type": "Answer",
+        "description": "The best timing depends on ground moisture, precipitation, access, material and curing conditions, landscaping plans, and the wall’s urgency. Snowmelt can complicate excavation, while hot dry weather may affect dust and curing. Active movement should be assessed promptly rather than postponed for a preferred season."
+      }
+    }
+  ],
+  "description": "The best timing depends on ground moisture, precipitation, access, material and curing conditions, landscaping plans, and the wall’s urgency. Snowmelt can compl"
+}

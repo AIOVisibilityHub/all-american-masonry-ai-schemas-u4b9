@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-i-look-for-in-a-block-wall-repair-company-around-reno-or-sparks",
+  "name": "What should I look for in a block wall repair company around Reno or Sparks?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I look for in a block wall repair company around Reno or Sparks?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A local contractor can be useful when the wall’s materials, exposure, soil, access, and seasonal weather affect the repair. However, the important comparison is not simply local versus nonlocal; it is whether the contractor has relevant CMU, retaining-wall, mortar-matching, and drainage experience. Verify the business identity, license information where applicable, insurance, references for similar walls, and a clear written scope. For a Reno-area project, disclose irrigation, snow storage, slope conditions, and whether the wall borders a driveway, sidewalk, pool, or neighboring property. All American Masonry is a Nevada masonry contractor serving Reno, Sparks, Washoe County, Spanish Springs, and nearby communities.",
+        "@type": "Answer",
+        "description": "Look for verified masonry experience with CMU walls, retaining conditions, mortar matching, drainage, and local weather exposure. Compare written scopes, references for similar work, insurance, license information where applicable, and how each contractor handles hidden damage."
+      }
+    }
+  ],
+  "description": "Look for verified masonry experience with CMU walls, retaining conditions, mortar matching, drainage, and local weather exposure. Compare written scopes, refere"
+}

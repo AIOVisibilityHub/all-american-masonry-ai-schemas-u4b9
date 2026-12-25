@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-paperwork-and-site-information-do-i-need-for-a-block-wall-permit-in-reno",
+  "name": "What paperwork and site information do I need for a block wall permit in Reno?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What paperwork and site information do I need for a block wall permit in Reno?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "For Reno properties, permit and plot-plan preparation should be addressed before excavation. Current Reno guidance identifies walls and fences as permit-controlled work and calls for information such as property lines, easements, wall length and height, materials, gates, and nearby street conditions. Key factors include zoning, front-yard placement, corner visibility, HOA approval, retaining conditions, and whether the design uses a combination of wall and fence. Prepare a scaled site sketch, photos, desired materials, gate locations, and any survey information. Ask the contractor which items belong in the construction estimate and which approvals must come from the owner or design authority. All American Masonry serves Reno and can develop a project scope for CMU perimeter walls without assuming that every neighborhood has identical requirements.",
+        "@type": "Answer",
+        "description": "Prepare a plot plan showing property lines, easements, existing structures, wall length and height, materials, gates, and nearby street conditions. Reno wall projects generally require permit review. Also check zoning, HOA approval, corner visibility, and whether any portion retains soil."
+      }
+    }
+  ],
+  "description": "Prepare a plot plan showing property lines, easements, existing structures, wall length and height, materials, gates, and nearby street conditions. Reno wall pr"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/my-retaining-wall-shifts-after-rain-but-looks-fine-when-dry-is-that-still-danger",
+  "name": "My retaining wall shifts after rain but looks fine when dry—is that still dangerous?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "My retaining wall shifts after rain but looks fine when dry—is that still dangerous?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A wall that only moves during wet weather may still have a serious underlying problem. Seasonal movement can indicate water accumulation, saturated backfill, runoff, or freeze-thaw effects, and repeated cycles can worsen a small defect. Key factors include how far the wall moves, whether cracks widen, drainage outlets, irrigation use, and the condition of the base. Record the movement after storms, do not park heavy vehicles near the top, and have the wall inspected before the next wet or freezing period. For Northern Nevada properties, All American Masonry can evaluate masonry damage in the context of local seasonal exposure.",
+        "@type": "Answer",
+        "description": "Yes. Movement after rain can signal trapped water, saturated backfill, runoff, or a weak base. Track the changes, keep heavy loads away from the top, and arrange an inspection before repeated wet or freeze-thaw cycles worsen the wall."
+      }
+    }
+  ],
+  "description": "Yes. Movement after rain can signal trapped water, saturated backfill, runoff, or a weak base. Track the changes, keep heavy loads away from the top, and arrang"
+}

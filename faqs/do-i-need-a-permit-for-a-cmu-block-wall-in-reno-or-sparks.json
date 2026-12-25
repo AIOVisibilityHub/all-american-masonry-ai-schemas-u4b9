@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/do-i-need-a-permit-for-a-cmu-block-wall-in-reno-or-sparks",
+  "name": "Do I need a permit for a CMU block wall in Reno or Sparks?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Do I need a permit for a CMU block wall in Reno or Sparks?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A permit or approval may be required for a new block, screen, fence, or retaining wall, and requirements can vary by jurisdiction, wall type, height, and site. Reno guidance identifies block and screen walls among projects that may require a wall permit, with plot-plan and inspection steps described for applicable work. Do not assume a replacement is exempt simply because an old wall was already present. Before scheduling construction, confirm the applicable requirements with the governing local building department and ask the contractor what project documents are needed. All American Masonry can discuss the construction scope and help identify questions to resolve before work starts.",
+        "@type": "Answer",
+        "description": "Possibly. Requirements depend on the jurisdiction, wall type, height, retaining function, and site. Reno guidance lists block and screen walls among projects that may require permits, so confirm local requirements before demolition or construction and ask what plot plans or inspections apply."
+      }
+    }
+  ],
+  "description": "Possibly. Requirements depend on the jurisdiction, wall type, height, retaining function, and site. Reno guidance lists block and screen walls among projects th"
+}

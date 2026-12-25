@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-maintenance-does-a-new-cmu-block-wall-need-after-it-is-built",
+  "name": "What maintenance does a new CMU block wall need after it is built?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What maintenance does a new CMU block wall need after it is built?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A new CMU wall may need regular visual checks, prompt irrigation adjustments, joint or cap repairs, and occasional cleaning or sealing depending on its finish and exposure. Keep soil, mulch, sprinklers, and stored materials from trapping moisture against the wall or directing water through joints. Context: The maintenance plan differs for exposed block, painted or sealed masonry, stucco, and stone veneer. Cracks, leaning, open joints, displaced caps, or recurring damp areas should be addressed before damage spreads. Key factors: • Finish and sealant type • Irrigation and drainage patterns • Vegetation and soil contact • Impact from vehicles, gates, or equipment Practical guidance: Request care instructions and ask which conditions are covered by any workmanship warranty. All American Masonry also provides masonry repair and sealing services, which can be useful if maintenance issues later develop.",
+        "@type": "Answer",
+        "description": "Maintenance depends on the finish, but keep irrigation and soil from trapping water against the wall, inspect caps and joints, and address cracks, leaning, impact, or damp areas promptly. Request written care instructions and warranty terms, including recommendations for cleaning, sealing, and repairs."
+      }
+    }
+  ],
+  "description": "Maintenance depends on the finish, but keep irrigation and soil from trapping water against the wall, inspect caps and joints, and address cracks, leaning, impa"
+}

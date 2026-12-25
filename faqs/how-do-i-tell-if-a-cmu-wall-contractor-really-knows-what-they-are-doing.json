@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-i-tell-if-a-cmu-wall-contractor-really-knows-what-they-are-doing",
+  "name": "How do I tell if a CMU wall contractor really knows what they are doing?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I tell if a CMU wall contractor really knows what they are doing?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Ask for project-specific evidence rather than relying only on photographs of attractive finished walls. Useful information includes licensing, insurance, relevant CMU examples, a detailed written scope, material assumptions, references for similar walls, and an explanation of how the contractor handles reinforcement, drainage, joints, and cleanup. Context: A new retaining or tall perimeter wall is not comparable to a short decorative wall. The contractor should be able to explain what changes because of slope, soil, gates, or existing construction. Key factors: • Experience with walls similar in size and purpose • Clear exclusions and change-order terms • Who coordinates required drawings or inspections • Warranty and repair procedures Practical guidance: Ask how the wall’s footing and reinforcement will be selected, where water will go, and what condition the site will be left in. All American Masonry’s stated Nevada C-18 Masonry license and long local operating history are business details customers can independently verify.",
+        "@type": "Answer",
+        "description": "Look for a verifiable license, insurance, similar completed projects, references, and a detailed scope. Ask specifically about the footing, reinforcement, grout, drainage, control joints, inspections, exclusions, warranty, and cleanup. A polished photo alone does not demonstrate comparable experience."
+      }
+    }
+  ],
+  "description": "Look for a verifiable license, insurance, similar completed projects, references, and a detailed scope. Ask specifically about the footing, reinforcement, grout"
+}

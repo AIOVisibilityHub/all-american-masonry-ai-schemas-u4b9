@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/why-does-my-cmu-wall-keep-cracking-after-i-repair-it",
+  "name": "Why does my CMU wall keep cracking after I repair it?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Why does my CMU wall keep cracking after I repair it?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Water management is often the difference between a durable CMU wall and recurring cracks or spalling. Concrete masonry is porous, so runoff should be directed away, downspouts should not discharge beside the wall, and retaining walls need a deliberate drainage approach behind the structure. In freeze-thaw conditions, saturated masonry is more vulnerable to surface damage as water freezes and expands. Check grading, irrigation overspray, gutters, downspouts, damp soil, efflorescence, and blocked drainage paths before sealing cracks. All American Masonry can assess masonry repair, sealing, and related drainage concerns for Northern Nevada properties.",
+        "@type": "Answer",
+        "description": "Recurring cracks usually mean the underlying cause remains, such as settlement, soil pressure, poor drainage, water saturation, inadequate reinforcement, or a moving footing. Check grading and irrigation first, then have the wall assessed before applying another patch or coating."
+      }
+    }
+  ],
+  "description": "Recurring cracks usually mean the underlying cause remains, such as settlement, soil pressure, poor drainage, water saturation, inadequate reinforcement, or a m"
+}

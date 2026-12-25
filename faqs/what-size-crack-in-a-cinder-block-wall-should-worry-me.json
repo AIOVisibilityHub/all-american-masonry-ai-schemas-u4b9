@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-size-crack-in-a-cinder-block-wall-should-worry-me",
+  "name": "What size crack in a cinder block wall should worry me?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What size crack in a cinder block wall should worry me?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A thin crack is not automatically harmless, and a wide crack is not the only warning sign. Direction, location, progression, displaced masonry, water entry, and wall purpose provide more useful information than width alone.\n\nHairline dormant cracks in sound mortar may be suitable for sealing or repointing. Cracks that widen, cross blocks, form stair steps, run horizontally, or appear with leaning and bulging should be assessed before repair.\n\nKey factors include:\n- Whether the crack changes after rain, irrigation, or freezing weather\n- Whether it is in mortar or through a block\n- Whether the wall is retaining soil or supporting a load\n- Whether matching cracks appear on the opposite face\n\nUse a ruler or crack gauge in photographs and record dates rather than guessing from memory. All American Masonry can review the pattern and determine whether an on-site evaluation is warranted.",
+        "@type": "Answer",
+        "description": "Width alone does not determine seriousness. A stable hairline mortar crack may be minor, while a narrow stair-step, horizontal, through-block, widening, or displaced crack can signal movement. Record its size and progression, inspect for leaning or water, and obtain an assessment before patching."
+      }
+    }
+  ],
+  "description": "Width alone does not determine seriousness. A stable hairline mortar crack may be minor, while a narrow stair-step, horizontal, through-block, widening, or disp"
+}

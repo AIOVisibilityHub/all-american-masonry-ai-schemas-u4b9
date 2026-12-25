@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-i-do-first-if-i-find-a-crack-in-my-block-wall-tonight",
+  "name": "What should I do first if I find a crack in my block wall tonight?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I do first if I find a crack in my block wall tonight?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Start by photographing the crack, measuring its widest point, and checking whether blocks are displaced, the wall is leaning, or the crack is growing. Keep people away from a visibly unstable wall and arrange an inspection before filling anything. A crack limited to a stable mortar joint may need repointing, while a crack through blocks, horizontal cracking, stair-step patterns, or movement can indicate settlement, water pressure, or another underlying problem. Note whether damage is near a footing, corner, opening, retaining wall, or drainage outlet. Do not cover a changing crack because that can hide useful evidence. All American Masonry can assess block and mortar conditions across Reno, Sparks, and Washoe County and identify an appropriate repair scope.",
+        "@type": "Answer",
+        "description": "Photograph and measure the crack before touching it. Keep people away if the wall is leaning, bulging, or has displaced blocks. Stable cracks limited to mortar may be candidates for repointing, but growing, horizontal, stair-step, or through-block cracks should be assessed before they are filled."
+      }
+    }
+  ],
+  "description": "Photograph and measure the crack before touching it. Keep people away if the wall is leaning, bulging, or has displaced blocks. Stable cracks limited to mortar"
+}

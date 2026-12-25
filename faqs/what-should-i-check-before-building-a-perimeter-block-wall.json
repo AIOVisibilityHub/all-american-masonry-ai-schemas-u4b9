@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-should-i-check-before-building-a-perimeter-block-wall",
+  "name": "What should I check before building a perimeter block wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What should I check before building a perimeter block wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Start by confirming the property line, desired wall height, drainage conditions, and whether the wall is purely a privacy barrier or also retains soil. All American Masonry builds CMU perimeter walls for residential and commercial properties, but the design changes substantially when soil, slopes, gates, or vehicle impact are involved. A site review should identify access, utilities, easements, and nearby structures before demolition or excavation. Key factors include wall length, block finish, reinforcement, footing conditions, gate openings, and whether the wall crosses a lot line. Gather a survey or plot plan, photos, approximate dimensions, HOA materials, and any prior wall or drainage records. In Reno, wall construction generally requires permit review; Washoe County requirements vary by location and wall type. A professional estimate can separate ordinary privacy-wall work from retaining or structural work so the scope is clear.",
+        "@type": "Answer",
+        "description": "Confirm the property line, wall height, drainage, utilities, access, and whether the wall will retain soil. Gather a plot plan, photos, approximate dimensions, and HOA requirements. A site review can determine whether the project needs reinforced footings, special drainage, or permit documentation."
+      }
+    }
+  ],
+  "description": "Confirm the property line, wall height, drainage, utilities, access, and whether the wall will retain soil. Gather a plot plan, photos, approximate dimensions,"
+}

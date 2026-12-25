@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/my-retaining-wall-is-leaning-what-should-i-do-first",
+  "name": "My retaining wall is leaning—what should I do first?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "My retaining wall is leaning—what should I do first?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A leaning, bulging, cracked, or water-stained wall should be assessed before anyone adds soil, plants, or patching material. All American Masonry can inspect the block or stone, surrounding grade, drainage path, and visible foundation conditions to determine whether repair, partial rebuilding, or replacement is appropriate. Context: Retaining walls resist soil and water pressure, so cosmetic cracks may not be the only issue. In Northern Nevada, freeze-thaw movement, snowmelt, rocky soil, and poor drainage can worsen movement. Key factors: wall height and length; whether a driveway, structure, fence, or slope loads the area above; cracks, leaning, settlement, or displaced stones; accessible drainage outlets. Practical guidance: Photograph the wall from several angles, mark active crack growth, and keep people and vehicles away from an unstable area. Do not cover the face or excavate behind it before an assessment. A site visit can establish a sensible repair priority.",
+        "@type": "Answer",
+        "description": "Stop adding soil or weight near the wall and arrange an inspection. Leaning, bulging, cracking, and water stains can indicate drainage or structural problems that patching alone will not solve. Document the movement, keep traffic away from the area, and have All American Masonry assess whether the wall needs drainage work, rebuilding, or replacement."
+      }
+    }
+  ],
+  "description": "Stop adding soil or weight near the wall and arrange an inspection. Leaning, bulging, cracking, and water stains can indicate drainage or structural problems th"
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-drainage-work-should-be-done-behind-a-retaining-wall-during-a-rebuild",
+  "name": "What drainage work should be done behind a retaining wall during a rebuild?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What drainage work should be done behind a retaining wall during a rebuild?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Water should be managed behind and around the wall so it does not accumulate against the masonry or wash out the base. The appropriate solution may involve grading changes, a drainage layer, collection piping, outlets, or correction of irrigation and downspout discharge. Key factors include uphill runoff, soil type, wall material, outlet location, seasonal moisture, and whether excavation is possible. Do not seal visible joints as a substitute for diagnosing water movement, and do not redirect discharge onto a neighboring property. All American Masonry can incorporate drainage questions into the retaining-wall repair or rebuild assessment.",
+        "@type": "Answer",
+        "description": "Drainage work may include correcting grades, controlling runoff, improving the drainage zone, adding collection piping or outlets, and fixing irrigation or downspout discharge. The correct plan depends on soil, access, wall design, and water sources."
+      }
+    }
+  ],
+  "description": "Drainage work may include correcting grades, controlling runoff, improving the drainage zone, adding collection piping or outlets, and fixing irrigation or down"
+}

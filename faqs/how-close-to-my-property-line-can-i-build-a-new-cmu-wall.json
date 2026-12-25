@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-close-to-my-property-line-can-i-build-a-new-cmu-wall",
+  "name": "How close to my property line can I build a new CMU wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How close to my property line can I build a new CMU wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The wall should not be laid out until property-line information, setbacks, easements, utilities, access, and any shared-wall expectations are understood. A contractor can build to the requested line, but ownership and boundary assumptions should be confirmed by the property owner before construction. Context: A wall placed even slightly outside the intended alignment can create removal, redesign, gate, drainage, or neighbor-access problems. Reno, Sparks, and unincorporated Washoe County may also apply different standards. Key factors: • Survey or reliable boundary information • Utility lines and easements • Setbacks, corner visibility, and driveway sight lines • Who owns and maintains each side Practical guidance: Provide a survey or marked property corners when available, and disclose any neighbor agreement or HOA requirement. Ask the estimate to identify the assumed wall line and who is responsible for utility marking and approvals. All American Masonry can use verified site information to lay out the masonry scope more accurately.",
+        "@type": "Answer",
+        "description": "The answer depends on the parcel, jurisdiction, wall type, setbacks, easements, utilities, and visibility or access rules. Confirm the boundary and applicable requirements before layout. Give the contractor a survey or clearly marked alignment and document who owns and maintains the finished wall."
+      }
+    }
+  ],
+  "description": "The answer depends on the parcel, jurisdiction, wall type, setbacks, easements, utilities, and visibility or access rules. Confirm the boundary and applicable r"
+}

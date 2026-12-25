@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/my-retaining-wall-is-suddenly-leaning-what-should-i-do-first",
+  "name": "My retaining wall is suddenly leaning—what should I do first?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "My retaining wall is suddenly leaning—what should I do first?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "If a retaining wall is leaning, bulging, cracking through multiple courses, or pushing soil outward, keep people and vehicles away from the area and arrange an inspection promptly. Do not simply add mortar or reset visible blocks before the base and drainage are checked. Water pressure, poor footing, soil movement, and freeze-thaw cycles can all contribute to failure. Key factors include the wall’s height, amount of movement, material, drainage, and anything loading the soil above it. Photograph cracks and movement, note recent storms or irrigation problems, and avoid excavating beside the wall yourself. All American Masonry can assess whether targeted masonry repair or a more extensive rebuild is appropriate for Reno-area conditions.",
+        "@type": "Answer",
+        "description": "Keep people and vehicles away from the wall, photograph the movement, and arrange a professional inspection. Avoid adding mortar or resetting blocks until the footing, drainage, soil, and loads above the wall have been evaluated."
+      }
+    }
+  ],
+  "description": "Keep people and vehicles away from the wall, photograph the movement, and arrange a professional inspection. Avoid adding mortar or resetting blocks until the f"
+}

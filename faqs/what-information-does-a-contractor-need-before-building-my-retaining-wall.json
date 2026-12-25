@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/what-information-does-a-contractor-need-before-building-my-retaining-wall",
+  "name": "What information does a contractor need before building my retaining wall?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "What information does a contractor need before building my retaining wall?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "A sound retaining-wall plan starts with the loads and water, not the visible stone or block. All American Masonry can review the existing grade, wall dimensions, soil exposure, drainage paths, access, and intended finish before discussing construction. Context: Retaining walls may need a stable base, controlled backfill, drainage aggregate, an outlet or perforated pipe, reinforcement, setbacks, and appropriate caps. The exact approach changes with height, geometry, soil, and what the wall supports. Key factors: measured height at each step; wall length and corners; slope above and below; downspouts, irrigation, and snowmelt; nearby foundations, pavements, or fences. Practical guidance: Mark property lines and utilities, photograph the full slope, and note recurring wet spots or prior repairs. Tell the contractor about future plans such as a patio, driveway, fence, or planting bed. Complete site information reduces surprises during excavation.",
+        "@type": "Answer",
+        "description": "Provide wall length and height, slope photos, access details, drainage and irrigation locations, nearby structures, planned loads, property-line information, and any prior repairs. All American Masonry can then evaluate base preparation, drainage, reinforcement, material, excavation, and finish instead of pricing the face material alone."
+      }
+    }
+  ],
+  "description": "Provide wall length and height, slope photos, access details, drainage and irrigation locations, nearby structures, planned loads, property-line information, an"
+}

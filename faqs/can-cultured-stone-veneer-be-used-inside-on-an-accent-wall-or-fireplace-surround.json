@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/can-cultured-stone-veneer-be-used-inside-on-an-accent-wall-or-fireplace-surround",
+  "name": "Can cultured stone veneer be used inside on an accent wall or fireplace surround?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "Can cultured stone veneer be used inside on an accent wall or fireplace surround?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Cultured stone veneer can be used on interior feature walls, but the installation still depends on the surface, weight, moisture exposure, heat, and transition details. A living-room accent wall differs from a shower-adjacent wall, fireplace surround, or commercial interior. Key factors include substrate strength, indoor humidity, heat exposure, corner design, trim, electrical boxes, and whether the selected product is approved for the intended location. Decide the finished height and edge treatment before installation so outlets, baseboards, and adjoining finishes do not create awkward cuts. Ask for a sample in the room’s actual lighting because color can appear different indoors. All American Masonry’s fireplace, hearth, and interior masonry experience can be useful when the veneer is part of a larger feature.",
+        "@type": "Answer",
+        "description": "Yes, in many interior applications, but the backing, weight, heat exposure, moisture, trim, and product approval must fit the location. Plan outlet, baseboard, corner, and edge details before work begins, especially around a fireplace."
+      }
+    }
+  ],
+  "description": "Yes, in many interior applications, but the backing, weight, heat exposure, moisture, trim, and product approval must fit the location. Plan outlet, baseboard,"
+}

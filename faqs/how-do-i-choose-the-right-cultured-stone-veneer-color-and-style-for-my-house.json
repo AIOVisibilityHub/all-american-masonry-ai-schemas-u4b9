@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-do-i-choose-the-right-cultured-stone-veneer-color-and-style-for-my-house",
+  "name": "How do I choose the right cultured stone veneer color and style for my house?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How do I choose the right cultured stone veneer color and style for my house?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "The best color is the one that works with the home’s permanent materials and the lighting at the property, not merely the sample that looks attractive indoors. Compare samples beside roofing, stucco, brick, trim, concrete, landscaping, and nearby natural stone at different times of day. Key factors include undertones, joint color, stone size, pattern, corner pieces, sun exposure, dust, and whether the veneer covers a small accent or a large facade. Ask whether a blended pattern or a simpler profile will suit the scale of the wall and how replacement pieces may look later. Keep the approved sample and product information with the project records. All American Masonry can discuss cultured and natural stone options in relation to fireplaces, walls, patios, and other masonry features.",
+        "@type": "Answer",
+        "description": "Test samples beside the roof, stucco, brick, trim, concrete, and landscaping in morning and afternoon light. Consider stone scale, joint color, corner pieces, sun exposure, and future repair availability—not just the sample’s appearance indoors."
+      }
+    }
+  ],
+  "description": "Test samples beside the roof, stucco, brick, trim, concrete, and landscaping in morning and afternoon light. Consider stone scale, joint color, corner pieces, s"
+}

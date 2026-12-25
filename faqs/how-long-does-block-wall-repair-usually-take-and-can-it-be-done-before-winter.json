@@ -1,0 +1,27 @@
+{
+  "url": "https://allamericanmasonry.com/faq/how-long-does-block-wall-repair-usually-take-and-can-it-be-done-before-winter",
+  "name": "How long does block wall repair usually take, and can it be done before winter?",
+  "@type": "FAQPage",
+  "@context": "https://schema.org",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".faq-question",
+      ".faq-answer",
+      "[itemprop=\"acceptedAnswer\"]"
+    ]
+  },
+  "mainEntity": [
+    {
+      "name": "How long does block wall repair usually take, and can it be done before winter?",
+      "@type": "Question",
+      "acceptedAnswer": {
+        "text": "Repair timing depends on the wall’s stability, access, weather, material availability, demolition, matching, and whether drainage or footing work is needed. A few stable joints may be straightforward, while a retaining wall or displaced perimeter wall requires assessment and a more involved sequence. Mortar, grout, and sealants also need suitable conditions to cure properly. When requesting an estimate, disclose urgent access needs, upcoming property work, gate restrictions, irrigation schedules, and any safety concern. All American Masonry schedules consultations Monday through Saturday and can clarify the expected sequence after reviewing the actual wall.",
+        "@type": "Answer",
+        "description": "Small joint or block repairs may be quicker than partial rebuilding, but timing depends on movement, access, matching, drainage, demolition, and curing conditions. Request an on-site scope early if winter weather, property access, or related construction creates a deadline."
+      }
+    }
+  ],
+  "description": "Small joint or block repairs may be quicker than partial rebuilding, but timing depends on movement, access, matching, drainage, demolition, and curing conditio"
+}
