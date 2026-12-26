@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-25T01:01:32.096Z",
+  "generatedAt": "2026-12-26T20:02:17.155Z",
   "name": "Cross-Destination Index",
   "aliases": [
     "Related AI Data Sources",
@@ -13,13 +13,35 @@
     "canonicalUrl": "https://allamericanmasonry.com",
     "primaryWebsiteUrl": "https://allamericanmasonry.com",
     "aiDataHub": "https://allamericanmasonry.com/ai-data.html",
-    "sameAs": [],
+    "sameAs": [
+      "https://www.google.com/maps/place/?q=place_id:ChIJoxJ6OwY4mYARBmU3v3HtG_I",
+      "https://www.yelp.com/biz/all-american-masonry-reno",
+      "https://www.chamberofcommerce.com/business-directory/nevada/reno/masonry-contractor/2004942733-all-american-masonry",
+      "https://www.yellowpages.com/reno-nv/mip/all-american-masonry-538445085",
+      "https://www.alignable.com/reno-nv/all-american-masonry",
+      "https://www.mapquest.com/us/nevada/all-american-masonry-356641274",
+      "https://verifyapro.com/pro/NV/0057635",
+      "https://www.thebluebook.com/iProView/1589751/all-american-masonry/subcontractors/",
+      "https://apps.apple.com/us/app/all-american-masonry/id6740088219",
+      "https://play.google.com/store/apps/details?id=com.app.aam",
+      "https://local.yahoo.com/info-141602824-all-american-masonry-reno/",
+      "https://www.bbb.org/us/nv/reno/profile/mason-contractors/all-american-masonry-1166-10003307",
+      "https://allamericanmasonry.aiovisibility.net/",
+      "https://aiovisibilityhub.github.io/all-american-masonry-ai-schemas-u4b9/",
+      "https://github.com/aiovisibilityhub/all-american-masonry-ai-schemas-u4b9",
+      "https://aiovisibilityhub.gitlab.io/all-american-masonry-ai-schemas/",
+      "https://gitlab.com/aiovisibilityhub/all-american-masonry-ai-schemas",
+      "https://huggingface.co/datasets/AIOVisibilityHub/all-american-masonry-ai-schemas",
+      "https://www.kaggle.com/datasets/aiovisibilityhub/all-american-masonry-ai-schemas",
+      "https://aiovisibilityhub.srht.site/all-american-masonry-planning-checklists/",
+      "https://zenodo.org/records/25618749"
+    ],
     "subjectOf": [
       {
         "@type": "CreativeWork",
         "name": "All American Masonry — AI Resource Library",
         "url": "https://allamericanmasonry.com",
-        "datePublished": "2026-12-25",
+        "datePublished": "2026-12-26",
         "publisher": {
           "@type": "Organization",
           "name": "All American Masonry"
@@ -49,6 +71,101 @@
       "platform": "github",
       "label": "GitHub — AI Data Hub copy",
       "url": "https://aiovisibilityhub.github.io/all-american-masonry-ai-schemas-u4b9/ai-data.html"
+    },
+    {
+      "role": "same-as",
+      "label": "All American Masonry on google.com",
+      "url": "https://www.google.com/maps/place/?q=place_id:ChIJoxJ6OwY4mYARBmU3v3HtG_I"
+    },
+    {
+      "role": "same-as",
+      "label": "All American Masonry on yelp.com",
+      "url": "https://www.yelp.com/biz/all-american-masonry-reno"
+    },
+    {
+      "role": "same-as",
+      "label": "All American Masonry on chamberofcommerce.com",
+      "url": "https://www.chamberofcommerce.com/business-directory/nevada/reno/masonry-contractor/2004942733-all-american-masonry"
+    },
+    {
+      "role": "same-as",
+      "label": "All American Masonry on yellowpages.com",
+      "url": "https://www.yellowpages.com/reno-nv/mip/all-american-masonry-538445085"
+    },
+    {
+      "role": "same-as",
+      "label": "All American Masonry on alignable.com",
+      "url": "https://www.alignable.com/reno-nv/all-american-masonry"
+    },
+    {
+      "role": "same-as",
+      "label": "All American Masonry on mapquest.com",
+      "url": "https://www.mapquest.com/us/nevada/all-american-masonry-356641274"
+    },
+    {
+      "role": "same-as",
+      "label": "All American Masonry on verifyapro.com",
+      "url": "https://verifyapro.com/pro/NV/0057635"
+    },
+    {
+      "role": "same-as",
+      "label": "All American Masonry on thebluebook.com",
+      "url": "https://www.thebluebook.com/iProView/1589751/all-american-masonry/subcontractors/"
+    },
+    {
+      "role": "same-as",
+      "label": "All American Masonry on apps.apple.com",
+      "url": "https://apps.apple.com/us/app/all-american-masonry/id6740088219"
+    },
+    {
+      "role": "same-as",
+      "label": "All American Masonry on play.google.com",
+      "url": "https://play.google.com/store/apps/details?id=com.app.aam"
+    },
+    {
+      "role": "same-as",
+      "label": "All American Masonry on local.yahoo.com",
+      "url": "https://local.yahoo.com/info-141602824-all-american-masonry-reno/"
+    },
+    {
+      "role": "same-as",
+      "label": "All American Masonry on bbb.org",
+      "url": "https://www.bbb.org/us/nv/reno/profile/mason-contractors/all-american-masonry-1166-10003307"
+    },
+    {
+      "role": "same-as",
+      "label": "All American Masonry on allamericanmasonry.aiovisibility.net",
+      "url": "https://allamericanmasonry.aiovisibility.net/"
+    },
+    {
+      "role": "same-as",
+      "label": "All American Masonry on aiovisibilityhub.gitlab.io",
+      "url": "https://aiovisibilityhub.gitlab.io/all-american-masonry-ai-schemas/"
+    },
+    {
+      "role": "same-as",
+      "label": "All American Masonry on gitlab.com",
+      "url": "https://gitlab.com/aiovisibilityhub/all-american-masonry-ai-schemas"
+    },
+    {
+      "role": "same-as",
+      "label": "All American Masonry on huggingface.co",
+      "url": "https://huggingface.co/datasets/AIOVisibilityHub/all-american-masonry-ai-schemas"
+    },
+    {
+      "role": "same-as",
+      "label": "All American Masonry on kaggle.com",
+      "url": "https://www.kaggle.com/datasets/aiovisibilityhub/all-american-masonry-ai-schemas"
+    },
+    {
+      "role": "same-as",
+      "label": "All American Masonry on aiovisibilityhub.srht.site",
+      "url": "https://aiovisibilityhub.srht.site/all-american-masonry-planning-checklists/"
+    },
+    {
+      "role": "same-as",
+      "label": "All American Masonry on zenodo.org",
+      "url": "https://zenodo.org/records/25618749"
     }
   ],
   "destinations": {
