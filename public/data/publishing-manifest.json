@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-25T01:01:32.107Z",
+  "generatedAt": "2026-12-26T20:02:17.169Z",
   "client": {
     "name": "All American Masonry",
     "canonicalUrl": "https://allamericanmasonry.com",
@@ -128,24 +128,24 @@
     "jurisdictions": []
   },
   "package": {
-    "totalFiles": 1032,
-    "totalBytes": 4703217,
+    "totalFiles": 1006,
+    "totalBytes": 4607397,
     "stats": {
       "faqs": 670,
       "helpArticles": 192,
       "services": 90,
       "webpages": 0,
-      "personnel": 51,
+      "personnel": 2,
       "products": 0,
       "locations": 0,
       "awards": 0,
       "caseStudies": 0,
       "organization": 1,
-      "press": 0,
+      "press": 23,
       "reviews": 0,
       "qna": 0,
       "research": 0,
-      "total": 1004
+      "total": 978
     }
   },
   "entrypoints": {
@@ -614,264 +614,19 @@
     "team": [
       {
         "path": "team/brandon-j-harnes-profile.json",
-        "bytes": 1890,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/brandon-j-harnes-reno.json",
-        "bytes": 1452,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/brandon-j-harnes-sparks.json",
-        "bytes": 1454,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/brandon-j-harnes-washoe-county.json",
-        "bytes": 1475,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/brandon-j-harnes-spanish-springs.json",
-        "bytes": 1463,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/brandon-j-harnes-damonte-ranch.json",
-        "bytes": 1461,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/brandon-j-harnes-caughlin-ranch.json",
-        "bytes": 1462,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/brandon-j-harnes-somersett.json",
-        "bytes": 1457,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/brandon-j-harnes-arrowcreek.json",
-        "bytes": 1458,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/brandon-j-harnes-old-southwest-reno.json",
-        "bytes": 1466,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/brandon-j-harnes-midtown-reno.json",
-        "bytes": 1460,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/brandon-j-harnes-verdi.json",
-        "bytes": 1453,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/brandon-j-harnes-sun-valley.json",
-        "bytes": 1458,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/brandon-j-harnes-brick-masonry-reno-faq.json",
-        "bytes": 1469,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/brandon-j-harnes-brick-masonry-sparks-faq.json",
-        "bytes": 1477,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/brandon-j-harnes-brick-masonry-washoe-county-faq.json",
-        "bytes": 1505,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/brandon-j-harnes-brick-masonry-spanish-springs-faq.json",
-        "bytes": 1513,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/brandon-j-harnes-brick-masonry-damonte-ranch-faq.json",
-        "bytes": 1505,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/brandon-j-harnes-historic-brick-restoration-reno-faq.json",
-        "bytes": 1521,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/brandon-j-harnes-historic-brick-restoration-sparks-faq.json",
-        "bytes": 1529,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/brandon-j-harnes-historic-brick-restoration-washoe-county-faq.json",
-        "bytes": 1557,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/brandon-j-harnes-historic-brick-restoration-spanish-springs-faq.json",
-        "bytes": 1565,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/brandon-j-harnes-historic-brick-restoration-damonte-ranch-faq.json",
-        "bytes": 1557,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/brandon-j-harnes-cultured-stone-veneer-reno-faq.json",
-        "bytes": 1501,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/brandon-j-harnes-cultured-stone-veneer-sparks-faq.json",
-        "bytes": 1509,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/brandon-j-harnes-cultured-stone-veneer-washoe-county-faq.json",
-        "bytes": 1537,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/brandon-j-harnes-cultured-stone-veneer-spanish-springs-faq.json",
-        "bytes": 1545,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/brandon-j-harnes-cultured-stone-veneer-damonte-ranch-faq.json",
-        "bytes": 1537,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/brandon-j-harnes-natural-stone-installation-reno-faq.json",
-        "bytes": 1521,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/brandon-j-harnes-natural-stone-installation-sparks-faq.json",
-        "bytes": 1529,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/brandon-j-harnes-natural-stone-installation-washoe-county-faq.json",
-        "bytes": 1557,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/brandon-j-harnes-natural-stone-installation-spanish-springs-faq.json",
-        "bytes": 1565,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/brandon-j-harnes-natural-stone-installation-damonte-ranch-faq.json",
-        "bytes": 1557,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/brandon-j-harnes-cmu-block-walls-reno-faq.json",
-        "bytes": 1477,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/brandon-j-harnes-cmu-block-walls-sparks-faq.json",
-        "bytes": 1485,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/brandon-j-harnes-cmu-block-walls-washoe-county-faq.json",
-        "bytes": 1513,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/brandon-j-harnes-cmu-block-walls-spanish-springs-faq.json",
-        "bytes": 1521,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/brandon-j-harnes-cmu-block-walls-damonte-ranch-faq.json",
-        "bytes": 1513,
+        "bytes": 1589,
         "purpose": "schema"
       },
       {
         "path": "team/stephanie-harnes-profile.json",
-        "bytes": 720,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephanie-harnes-reno.json",
-        "bytes": 282,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephanie-harnes-sparks.json",
-        "bytes": 284,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephanie-harnes-washoe-county.json",
-        "bytes": 305,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephanie-harnes-spanish-springs.json",
-        "bytes": 293,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephanie-harnes-damonte-ranch.json",
-        "bytes": 291,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephanie-harnes-caughlin-ranch.json",
-        "bytes": 292,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephanie-harnes-somersett.json",
-        "bytes": 287,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephanie-harnes-arrowcreek.json",
-        "bytes": 288,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephanie-harnes-old-southwest-reno.json",
-        "bytes": 296,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephanie-harnes-midtown-reno.json",
-        "bytes": 290,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephanie-harnes-verdi.json",
-        "bytes": 283,
-        "purpose": "schema"
-      },
-      {
-        "path": "team/stephanie-harnes-sun-valley.json",
-        "bytes": 288,
+        "bytes": 1428,
         "purpose": "schema"
       }
     ],
     "organization": [
       {
         "path": "organization/all-american-masonry-organization.json",
-        "bytes": 11009,
+        "bytes": 12490,
         "purpose": "schema"
       }
     ],
@@ -5189,75 +4944,192 @@
         "purpose": "schema"
       }
     ],
+    "press": [
+      {
+        "path": "press/directory-listing-angi-com.json",
+        "bytes": 347,
+        "purpose": "schema"
+      },
+      {
+        "path": "press/directory-listing-homeadvisor-com.json",
+        "bytes": 343,
+        "purpose": "schema"
+      },
+      {
+        "path": "press/directory-listing-nextdoor-com.json",
+        "bytes": 319,
+        "purpose": "schema"
+      },
+      {
+        "path": "press/directory-listing-buildzoom-com.json",
+        "bytes": 330,
+        "purpose": "schema"
+      },
+      {
+        "path": "press/directory-listing-nationalcontractorindex-com.json",
+        "bytes": 372,
+        "purpose": "schema"
+      },
+      {
+        "path": "press/directory-listing-contractorsranked-com.json",
+        "bytes": 364,
+        "purpose": "schema"
+      },
+      {
+        "path": "press/directory-listing-prosgrade-com.json",
+        "bytes": 331,
+        "purpose": "schema"
+      },
+      {
+        "path": "press/directory-listing-renotoprated-com.json",
+        "bytes": 331,
+        "purpose": "schema"
+      },
+      {
+        "path": "press/directory-listing-foundationfix-us.json",
+        "bytes": 339,
+        "purpose": "schema"
+      },
+      {
+        "path": "press/directory-listing-findaprohub-com.json",
+        "bytes": 331,
+        "purpose": "schema"
+      },
+      {
+        "path": "press/directory-listing-experience-com.json",
+        "bytes": 324,
+        "purpose": "schema"
+      },
+      {
+        "path": "press/directory-listing-renovationsup-com.json",
+        "bytes": 340,
+        "purpose": "schema"
+      },
+      {
+        "path": "press/directory-listing-businessesup-com.json",
+        "bytes": 337,
+        "purpose": "schema"
+      },
+      {
+        "path": "press/directory-listing-bidroom-io-1.json",
+        "bytes": 342,
+        "purpose": "schema"
+      },
+      {
+        "path": "press/directory-listing-bidroom-io-2.json",
+        "bytes": 342,
+        "purpose": "schema"
+      },
+      {
+        "path": "press/directory-listing-bidroom-io-3.json",
+        "bytes": 342,
+        "purpose": "schema"
+      },
+      {
+        "path": "press/directory-listing-yellowpagesdirectory-com.json",
+        "bytes": 368,
+        "purpose": "schema"
+      },
+      {
+        "path": "press/directory-listing-yellowpages365online-com.json",
+        "bytes": 368,
+        "purpose": "schema"
+      },
+      {
+        "path": "press/directory-listing-homeyou-com.json",
+        "bytes": 327,
+        "purpose": "schema"
+      },
+      {
+        "path": "press/directory-listing-hellosays-com.json",
+        "bytes": 330,
+        "purpose": "schema"
+      },
+      {
+        "path": "press/directory-listing-411-info.json",
+        "bytes": 331,
+        "purpose": "schema"
+      },
+      {
+        "path": "press/directory-listing-originalyellow-com.json",
+        "bytes": 397,
+        "purpose": "schema"
+      },
+      {
+        "path": "press/directory-listing-ehardhat-com.json",
+        "bytes": 356,
+        "purpose": "schema"
+      }
+    ],
     "public": [
       {
         "path": "index.html",
-        "bytes": 11622,
+        "bytes": 16510,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "about.html",
-        "bytes": 103576,
+        "bytes": 42987,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "services.html",
-        "bytes": 87665,
+        "bytes": 92497,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "contact.html",
-        "bytes": 10618,
+        "bytes": 15152,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "faqs.html",
-        "bytes": 844765,
+        "bytes": 849329,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "articles.html",
-        "bytes": 13604,
+        "bytes": 18163,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "team-members.html",
-        "bytes": 61897,
+        "bytes": 19624,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "articles/getting-started.html",
-        "bytes": 159215,
+        "bytes": 163835,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "articles/services-and-process.html",
-        "bytes": 109007,
+        "bytes": 113697,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "articles/planning-and-preparation.html",
-        "bytes": 232845,
+        "bytes": 237506,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "articles/pricing-and-estimates.html",
-        "bytes": 14134,
+        "bytes": 18831,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "articles/local-service-guidance.html",
-        "bytes": 34177,
+        "bytes": 38768,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "articles/care-and-maintenance.html",
-        "bytes": 78017,
+        "bytes": 82716,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "articles/unassigned.html",
-        "bytes": 10141,
+        "bytes": 14705,
         "purpose": "LLM-optimized public page"
       }
     ],
@@ -5269,7 +5141,7 @@
       },
       {
         "path": "llms.txt",
-        "bytes": 4297,
+        "bytes": 6657,
         "purpose": "LLM hint"
       },
       {
@@ -5289,37 +5161,37 @@
       },
       {
         "path": "related-destinations.json",
-        "bytes": 1995,
+        "bytes": 7029,
         "purpose": "Cross-Destination Index (Related AI Data Sources)"
       },
       {
         "path": "ai-data.html",
-        "bytes": 485964,
+        "bytes": 481067,
         "purpose": "Master AI data index"
       },
       {
         "path": "llms-full.txt",
-        "bytes": 127142,
+        "bytes": 126907,
         "purpose": "Extended LLM context"
       },
       {
         "path": "llms-full.md",
-        "bytes": 127142,
+        "bytes": 126907,
         "purpose": "Extended LLM context (markdown)"
       },
       {
         "path": "full-context.md",
-        "bytes": 4311,
+        "bytes": 6685,
         "purpose": "Full markdown context"
       },
       {
         "path": "README.md",
-        "bytes": 176665,
+        "bytes": 175577,
         "purpose": "Repository README"
       },
       {
         "path": "ai-sitemap.xml",
-        "bytes": 134074,
+        "bytes": 131168,
         "purpose": "AI sitemap"
       },
       {
