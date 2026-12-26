@@ -1,0 +1,15 @@
+{
+  "url": "https://www.experience.com/reviews/all-22241979",
+  "@type": "NewsArticle",
+  "about": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Directory listing – experience.com",
+  "publisher": {
+    "name": "experience.com",
+    "@type": "Organization"
+  }
+}

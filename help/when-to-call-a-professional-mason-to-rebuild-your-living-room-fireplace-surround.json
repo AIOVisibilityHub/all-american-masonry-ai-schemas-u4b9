@@ -1,68 +1,16 @@
 {
-  "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "When to Call a Professional Mason to Rebuild Your Living Room Fireplace Surround",
   "author": {
-    "@type": "Organization",
-    "name": "All American Masonry"
-  },
-  "publisher": {
-    "@type": "Organization",
     "name": "All American Masonry",
-    "url": "https://allamericanmasonry.com"
+    "@type": "Organization"
   },
-  "articleBody": "A fireplace should serve as a safe, stunning focal point in your home, but aging materials and improper original builds can create structural or thermal issues. Knowing when cosmetic fixes are no longer enough helps you protect your home before minor flaws turn into expensive interior repairs.\n\nVisible signs that warrant a professional evaluation include:\n- Cracked or separating stone and tile facing pulling away from wall framing.\n- Crumbling or sandy mortar joints along the surround or hearth extension.\n- Smoke staining across the wall above the firebox, indicating drafting or clearance issues.\n- Loose hearth stones that shift underfoot or fail to support heavy decor.\n- Gaps between the firebox edge and the facing that expose interior combustible framing.\n\nQuestions to Ask Before You Decide\nBefore hiring a contractor to redo your surround, verify their specialty license classification, check if they carry active workers' compensation, and ask how they manage dust control inside occupied rooms. A licensed masonry contractor understands weight loads on flooring joists and fire code clearances far better than a general handyman.\n\nWhen Professional Guidance Helps\nAttempting to glue new stone over failing plaster or loose masonry often leads to cracked faces within months. Professional masons strip problem layers down to sound backing, install proper vapor and heat barriers, and set durable materials built to last.\n\nReady to rebuild your living room fireplace surround? Contact All American Masonry at (775) 673-3854 or visit allamericanmasonry.com to arrange your on-site estimate across Washoe County.",
-  "areaServed": [
-    {
-      "@type": "City",
-      "name": "Reno"
-    },
-    {
-      "@type": "City",
-      "name": "Sparks"
-    },
-    {
-      "@type": "AdministrativeArea",
-      "name": "Washoe County"
-    },
-    {
-      "@type": "City",
-      "name": "Spanish Springs"
-    },
-    {
-      "@type": "City",
-      "name": "Damonte Ranch"
-    },
-    {
-      "@type": "City",
-      "name": "Caughlin Ranch"
-    },
-    {
-      "@type": "City",
-      "name": "Somersett"
-    },
-    {
-      "@type": "City",
-      "name": "ArrowCreek"
-    },
-    {
-      "@type": "City",
-      "name": "Old Southwest Reno"
-    },
-    {
-      "@type": "City",
-      "name": "Midtown Reno"
-    },
-    {
-      "@type": "City",
-      "name": "Verdi"
-    },
-    {
-      "@type": "City",
-      "name": "Sun Valley"
-    }
-  ],
-  "datePublished": "2026-12-25",
+  "@context": "https://schema.org",
+  "headline": "When to Call a Professional Mason to Rebuild Your Living Room Fireplace Surround",
+  "publisher": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
   "speakable": {
     "@type": "SpeakableSpecification",
     "cssSelector": [
@@ -70,5 +18,57 @@
       ".article-summary",
       "article p:first-of-type"
     ]
-  }
+  },
+  "areaServed": [
+    {
+      "name": "Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Sparks",
+      "@type": "City"
+    },
+    {
+      "name": "Washoe County",
+      "@type": "AdministrativeArea"
+    },
+    {
+      "name": "Spanish Springs",
+      "@type": "City"
+    },
+    {
+      "name": "Damonte Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Caughlin Ranch",
+      "@type": "City"
+    },
+    {
+      "name": "Somersett",
+      "@type": "City"
+    },
+    {
+      "name": "ArrowCreek",
+      "@type": "City"
+    },
+    {
+      "name": "Old Southwest Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Midtown Reno",
+      "@type": "City"
+    },
+    {
+      "name": "Verdi",
+      "@type": "City"
+    },
+    {
+      "name": "Sun Valley",
+      "@type": "City"
+    }
+  ],
+  "articleBody": "A fireplace should serve as a safe, stunning focal point in your home, but aging materials and improper original builds can create structural or thermal issues. Knowing when cosmetic fixes are no longer enough helps you protect your home before minor flaws turn into expensive interior repairs.\n\nVisible signs that warrant a professional evaluation include:\n- Cracked or separating stone and tile facing pulling away from wall framing.\n- Crumbling or sandy mortar joints along the surround or hearth extension.\n- Smoke staining across the wall above the firebox, indicating drafting or clearance issues.\n- Loose hearth stones that shift underfoot or fail to support heavy decor.\n- Gaps between the firebox edge and the facing that expose interior combustible framing.\n\nQuestions to Ask Before You Decide\nBefore hiring a contractor to redo your surround, verify their specialty license classification, check if they carry active workers' compensation, and ask how they manage dust control inside occupied rooms. A licensed masonry contractor understands weight loads on flooring joists and fire code clearances far better than a general handyman.\n\nWhen Professional Guidance Helps\nAttempting to glue new stone over failing plaster or loose masonry often leads to cracked faces within months. Professional masons strip problem layers down to sound backing, install proper vapor and heat barriers, and set durable materials built to last.\n\nReady to rebuild your living room fireplace surround? Contact All American Masonry at (775) 673-3854 or visit allamericanmasonry.com to arrange your on-site estimate across Washoe County.",
+  "datePublished": "2026-12-25"
 }

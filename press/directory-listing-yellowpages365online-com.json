@@ -1,0 +1,15 @@
+{
+  "url": "https://www.yellowpages365online.com/reno/category/all-american-masonry",
+  "@type": "NewsArticle",
+  "about": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Directory listing – yellowpages365online.com",
+  "publisher": {
+    "name": "yellowpages365online.com",
+    "@type": "Organization"
+  }
+}

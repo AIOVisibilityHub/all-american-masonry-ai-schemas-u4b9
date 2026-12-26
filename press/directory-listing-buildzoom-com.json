@@ -1,0 +1,15 @@
+{
+  "url": "https://www.buildzoom.com/contractor/all-around-masonry",
+  "@type": "NewsArticle",
+  "about": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Directory listing – buildzoom.com",
+  "publisher": {
+    "name": "buildzoom.com",
+    "@type": "Organization"
+  }
+}

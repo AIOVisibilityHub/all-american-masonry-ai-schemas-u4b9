@@ -1,0 +1,15 @@
+{
+  "url": "https://nextdoor.com/pages/all-around-masonry/",
+  "@type": "NewsArticle",
+  "about": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Directory listing – nextdoor.com",
+  "publisher": {
+    "name": "nextdoor.com",
+    "@type": "Organization"
+  }
+}

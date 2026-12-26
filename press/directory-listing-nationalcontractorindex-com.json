@@ -1,0 +1,15 @@
+{
+  "url": "https://nationalcontractorindex.com/contractors/all-american-masonry/",
+  "@type": "NewsArticle",
+  "about": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Directory listing – nationalcontractorindex.com",
+  "publisher": {
+    "name": "nationalcontractorindex.com",
+    "@type": "Organization"
+  }
+}

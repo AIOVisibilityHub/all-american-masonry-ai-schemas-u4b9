@@ -1,0 +1,15 @@
+{
+  "url": "https://www.angi.com/companylist/us/nv/reno/all-around-masonry-reviews-6354322.htm",
+  "@type": "NewsArticle",
+  "about": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Directory listing – angi.com",
+  "publisher": {
+    "name": "angi.com",
+    "@type": "Organization"
+  }
+}

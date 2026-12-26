@@ -1,0 +1,15 @@
+{
+  "url": "https://findaprohub.com/reno/pros/all-around-masonry",
+  "@type": "NewsArticle",
+  "about": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Directory listing – findaprohub.com",
+  "publisher": {
+    "name": "findaprohub.com",
+    "@type": "Organization"
+  }
+}

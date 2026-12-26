@@ -1,0 +1,15 @@
+{
+  "url": "https://foundationfix.us/nevada/reno/all-american-masonry/",
+  "@type": "NewsArticle",
+  "about": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Directory listing – foundationfix.us",
+  "publisher": {
+    "name": "foundationfix.us",
+    "@type": "Organization"
+  }
+}

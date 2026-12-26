@@ -1,0 +1,15 @@
+{
+  "url": "https://www.homeadvisor.com/rated.AllAroundMasonry.22711269.html",
+  "@type": "NewsArticle",
+  "about": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Directory listing – homeadvisor.com",
+  "publisher": {
+    "name": "homeadvisor.com",
+    "@type": "Organization"
+  }
+}

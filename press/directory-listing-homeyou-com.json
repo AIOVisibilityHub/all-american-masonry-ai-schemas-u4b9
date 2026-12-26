@@ -1,0 +1,15 @@
+{
+  "url": "https://www.homeyou.com/all-around-masonry-sun-valley-nv",
+  "@type": "NewsArticle",
+  "about": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Directory listing – homeyou.com",
+  "publisher": {
+    "name": "homeyou.com",
+    "@type": "Organization"
+  }
+}

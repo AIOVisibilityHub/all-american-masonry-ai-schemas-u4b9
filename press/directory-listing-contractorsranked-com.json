@@ -1,0 +1,15 @@
+{
+  "url": "https://www.contractorsranked.com/contractor/reno-nv/all-american-masonry",
+  "@type": "NewsArticle",
+  "about": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Directory listing – contractorsranked.com",
+  "publisher": {
+    "name": "contractorsranked.com",
+    "@type": "Organization"
+  }
+}

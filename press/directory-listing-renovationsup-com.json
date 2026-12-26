@@ -1,0 +1,15 @@
+{
+  "url": "https://www.renovationsup.com/134498/all-american-masonry",
+  "@type": "NewsArticle",
+  "about": {
+    "url": "https://allamericanmasonry.com",
+    "name": "All American Masonry",
+    "@type": "Organization"
+  },
+  "@context": "https://schema.org",
+  "headline": "Directory listing – renovationsup.com",
+  "publisher": {
+    "name": "renovationsup.com",
+    "@type": "Organization"
+  }
+}
